@@ -139,7 +139,7 @@ export default function DictionaryPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold text-[#0F172A]">Từ điển Tiếng Trung</h1>
-            <p className="text-[14px] text-[#64748B]">Tra cứu và khám phá từ vựng HSK 1</p>
+            <p className="text-[14px] text-[#64748B]">Tra cứu và khám phá từ vựng</p>
           </div>
         </div>
 

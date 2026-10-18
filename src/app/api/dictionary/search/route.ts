@@ -52,6 +52,7 @@ export async function GET(request: NextRequest) {
           or(
             ilike(words.meaningVi, `%${normalized.trimmed}%`),
             ilike(words.meaningVi, `%${normalized.cleanVietnamese}%`),
+            ilike(words.hanviet, `%${normalized.trimmed}%`),
             ilike(words.hanviet, `%${normalized.cleanVietnamese}%`)
           )
         )
@@ -76,6 +77,7 @@ export async function GET(request: NextRequest) {
               ilike(words.pinyin, `%${normalized.cleanPinyin}%`),
               ilike(words.meaningVi, `%${normalized.trimmed}%`),
               ilike(words.meaningVi, `%${normalized.cleanVietnamese}%`),
+              ilike(words.hanviet, `%${normalized.trimmed}%`),
               ilike(words.hanviet, `%${normalized.cleanVietnamese}%`)
             )
           )

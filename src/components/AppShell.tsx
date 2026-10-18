@@ -61,9 +61,9 @@ export function AppShell({ children }: AppShellProps) {
           </div>
           <div>
             <div className="font-bold text-[15px] leading-tight text-[#0F172A]">
-              HSK 1 Tutor
+              Chinese Tutor
             </div>
-            <div className="text-[12px] text-[#64748B]">Học Tiếng Trung FSRS</div>
+            <div className="text-[12px] text-[#64748B]">Học Tiếng Trung</div>
           </div>
         </div>
 
@@ -124,7 +124,7 @@ export function AppShell({ children }: AppShellProps) {
               汉
             </div>
             <span className="font-bold text-[15px] text-[#0F172A]">
-              HSK 1 Tutor
+              Chinese Tutor
             </span>
           </div>
           <span className="text-[12px] bg-[#EFF6FF] text-[#1D4ED8] font-semibold px-2 py-0.5 rounded-full border border-[#BFDBFE]">
