@@ -9,12 +9,15 @@ import {
   CheckCircle2,
   Sparkles,
   ArrowRight,
+  Clock,
 } from "lucide-react";
+import { getFsrsProgress } from "@/server/actions/progress";
 
 async function HomeDashboard() {
+  // Lấy tiến độ học tập FSRS của người dùng (mặc định là user khách)
+  const progress = await getFsrsProgress();
   // Lấy dữ liệu từ cơ sở dữ liệu
   const allWords = await db.select().from(words).limit(6);  // Lấy 6 từ vựng mẫu từ cơ sở dữ liệu để hiển thị trên trang chủ
-  const totalWordsCount = (await db.select().from(words)).length;  // Lấy tổng số từ vựng trong cơ sở dữ liệu để hiển thị trên trang chủ
   const systemDeck = await db  // Lấy bộ thẻ hệ thống từ cơ sở dữ liệu
     .select()
     .from(decks)
@@ -57,35 +60,56 @@ async function HomeDashboard() {
           </div>
         </div>
 
-        {/* Thanh tiến độ tổng quan */}
-        <div className="mt-8 pt-6 border-t border-[#E2E8F0] grid grid-cols-1 sm:grid-cols-3 gap-4">
+        {/* Thanh tiến độ tổng quan FSRS */}
+        <div className="mt-8 pt-6 border-t border-[#E2E8F0] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {/* Thẻ 1: Tổng từ */}
           <div className="bg-[#F8FAFC] rounded-xl p-4 border border-[#E2E8F0]">
             <div className="text-[12px] font-medium text-[#64748B] uppercase tracking-wider">
               Tổng từ vựng HSK 1
             </div>
             <div className="text-2xl font-bold text-[#0F172A] mt-1">
-              {totalWordsCount} từ
+              {progress.totalWords} từ
             </div>
             <div className="text-[12px] text-[#15803D] mt-1 flex items-center gap-1 font-medium">
-              <CheckCircle2 className="w-3.5 h-3.5" /> Đã sẵn sàng trong Database
+              <CheckCircle2 className="w-3.5 h-3.5" /> Chuẩn HSK 2.0
             </div>
           </div>
 
+          {/* Thẻ 2: Đã học (Learned) */}
           <div className="bg-[#F8FAFC] rounded-xl p-4 border border-[#E2E8F0]">
             <div className="text-[12px] font-medium text-[#64748B] uppercase tracking-wider">
               Đã học (Learned)
             </div>
-            <div className="text-2xl font-bold text-[#1D4ED8] mt-1">0 từ</div>
+            <div className="text-2xl font-bold text-[#1D4ED8] mt-1">
+              {progress.learnedCount} từ
+            </div>
             <div className="text-[12px] text-[#64748B] mt-1">
-              Đã qua ít nhất 1 lượt ôn tập
+              Tiến độ: <strong className="text-[#1D4ED8]">{progress.percentLearned}%</strong>
             </div>
           </div>
 
+          {/* Thẻ 3: Cần ôn tập hôm nay (Due) */}
+          <div className="bg-[#F8FAFC] rounded-xl p-4 border border-[#E2E8F0]">
+            <div className="text-[12px] font-medium text-[#64748B] uppercase tracking-wider">
+              Cần ôn hôm nay
+            </div>
+            <div className={`text-2xl font-bold mt-1 ${progress.dueCount > 0 ? "text-[#D97706]" : "text-[#15803D]"}`}>
+              {progress.dueCount} từ
+            </div>
+            <div className="text-[12px] text-[#64748B] mt-1 flex items-center gap-1">
+              <Clock className="w-3.5 h-3.5 text-[#D97706]" />
+              {progress.dueCount > 0 ? "FSRS lên lịch ôn ngay" : "Đã hoàn thành hôm nay"}
+            </div>
+          </div>
+
+          {/* Thẻ 4: Đã thuộc (Mastered) */}
           <div className="bg-[#F8FAFC] rounded-xl p-4 border border-[#E2E8F0]">
             <div className="text-[12px] font-medium text-[#64748B] uppercase tracking-wider">
               Đã thuộc (Mastered)
             </div>
-            <div className="text-2xl font-bold text-[#15803D] mt-1">0 từ</div>
+            <div className="text-2xl font-bold text-[#15803D] mt-1">
+              {progress.masteredCount} từ
+            </div>
             <div className="text-[12px] text-[#64748B] mt-1">
               Độ bền FSRS S &ge; 21 ngày
             </div>
