@@ -7,11 +7,14 @@ import * as dotenv from "dotenv";   // Thư viện dotenv để nạp biến mô
 // Đảm bảo nạp biến môi trường từ .env.local trước khi kết nối
 dotenv.config({ path: ".env.local" });
 
-const connectionString = process.env.DATABASE_URL;
+const rawConnectionString = process.env.DATABASE_URL;
 
-if (!connectionString) {
-  throw new Error("❌ DATABASE_URL is missing in .env.local!");
+if (!rawConnectionString) {
+  throw new Error("❌ DATABASE_URL is missing in environment variables!");
 }
+
+// Tự động loại bỏ dấu ngoặc kép/đơn hoặc khoảng trắng thừa nếu lỡ dán vào Vercel
+const connectionString = rawConnectionString.trim().replace(/^["']|["']$/g, "");
 
 // Đối với Supabase transaction pooler, tắt prefetch (prepare: false)
 const client = postgres(connectionString, { prepare: false });
