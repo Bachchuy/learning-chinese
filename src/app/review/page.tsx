@@ -12,6 +12,8 @@ import {
   Sparkles,
   Settings,
   Target,
+  BookOpen,
+  Search,
 } from "lucide-react";
 import {
   getReviewQueueAction,
@@ -61,6 +63,7 @@ function ReviewSessionContent() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [reviewedCount, setReviewedCount] = useState(0);
   const [initialTotal, setInitialTotal] = useState(0);
+  const [totalWordsInDeck, setTotalWordsInDeck] = useState<number | null>(null); // Tổng số từ trong bộ thẻ (để hiển thị thông tin tiến độ)
 
   // Quản lý mục tiêu ngày & học thêm (lazy initialization từ localStorage)
   const [dailyLimit, setDailyLimit] = useState<number>(() => {
@@ -95,7 +98,8 @@ function ReviewSessionContent() {
           setCurrentIndex(0);
           setIsRevealed(false);
           setTodayNewCount(res.todayNewCount ?? 0);
-          setHasMoreNewWords(res.hasMoreNewWords ?? false);
+          setHasMoreNewWords(res.hasMoreNewWords ?? false); // Cập nhật trạng thái còn từ mới hay không
+          setTotalWordsInDeck(res.totalWordsInDeck ?? 0); // Cập nhật tổng số từ trong bộ thẻ để hiển thị tiến độ
         }
       })
       .catch((err) => {
@@ -252,6 +256,44 @@ function ReviewSessionContent() {
         <p className="text-[14px] text-[#64748B]">
           Đang chuẩn bị hàng đợi ôn tập FSRS...
         </p>
+      </div>
+    );
+  }
+  
+  // TRẠNG THÁI: BỘ THẺ RỖNG (CHƯA CÓ TỪ NÀO)
+  if (totalWordsInDeck === 0) {
+    return (
+      <div className="max-w-md mx-auto my-12 p-8 bg-white rounded-3xl border border-[#E2E8F0] shadow-sm text-center space-y-6 animate-in fade-in duration-200">
+        <div className="w-16 h-16 bg-[#EFF6FF] text-[#1D4ED8] rounded-2xl flex items-center justify-center mx-auto border border-[#BFDBFE]">
+          <BookOpen className="w-8 h-8" />
+        </div>
+
+        <div className="space-y-2">
+          <h2 className="text-2xl font-bold text-[#0F172A]">
+            Bộ thẻ chưa có từ vựng
+          </h2>
+          <p className="text-[14px] text-[#64748B] leading-relaxed">
+            Bộ thẻ <strong>{deckName}</strong> hiện chưa có từ nào. Bạn hãy tra cứu từ vựng trong Từ điển và bấm nút <strong>[+ Lưu vào bộ thẻ]</strong> để bắt đầu ôn tập nhé!
+          </p>
+        </div>
+
+        <div className="pt-2 flex flex-col gap-3">
+          <Link
+            href="/dictionary"
+            className="w-full py-3.5 rounded-2xl bg-[#1D4ED8] text-white font-semibold hover:bg-[#1E40AF] transition-all shadow-sm flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <Search className="w-4 h-4" />
+            <span>Đến Từ điển tra từ</span>
+          </Link>
+
+          <Link
+            href="/decks"
+            className="w-full py-3 rounded-2xl bg-white text-[#475569] font-medium hover:bg-[#F8FAFC] transition-colors border border-[#CBD5E1] flex items-center justify-center gap-2 cursor-pointer text-[14px]"
+          >
+            <ArrowLeft className="w-4 h-4" />
+            <span>Quay lại danh sách Bộ thẻ</span>
+          </Link>
+        </div>
       </div>
     );
   }

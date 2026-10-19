@@ -83,6 +83,7 @@ export async function getReviewQueueAction(
         queue: [],
         totalDue: 0,
         totalNew: 0,
+        totalWordsInDeck: 0,
       };
     }
 
@@ -153,6 +154,7 @@ export async function getReviewQueueAction(
       dailyNewLimit: baseLimit,
       remainingNewSlots: Math.max(0, effectiveLimit - todayNewCount),
       hasMoreNewWords: result.remainingPoolNew > 0,
+      totalWordsInDeck: deckWords.length,
     };
   } catch (error) {
     console.error("Lỗi khi tải hàng đợi ôn tập:", error);
@@ -252,6 +254,10 @@ export async function submitReviewGradeAction(params: {
     // Làm mới cache cho các trang liên quan
     revalidatePath("/review");
     revalidatePath("/");
+    revalidatePath("/decks");
+    if (deckId) {
+      revalidatePath(`/decks/${deckId}`);
+    }
 
     return {
       success: true,
