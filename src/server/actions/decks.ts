@@ -3,7 +3,7 @@
 
 import { db } from "@/server/db";
 import {decks, deckCards, words} from "@/server/db/schema";
-import {eq, desc} from "drizzle-orm";
+import {eq, desc, and} from "drizzle-orm";
 import {revalidatePath} from "next/cache";
 
 
@@ -144,4 +144,49 @@ export async function getDeckDetails(deckId: string) {
     console.error("Lỗi lấy chi tiết bộ thẻ:", error);
     return null;
   }
+}
+
+//thêm một từ vựng vào bộ thẻ
+export async function addWordToDeck(deckId: string, wordId: number) {
+    try{
+        // Kiểm tra xem từ vựng đã có trong bộ thẻ chưa và có phải là bộ thẻ hệ thống không
+        const targetDeck = await db
+            .select()
+            .from(decks)
+            .where(eq(decks.id, deckId))
+            .limit(1); // Lấy thông tin bộ thẻ để kiểm tra isSystem. 1 vì mỗi deckId là duy nhất nên chỉ cần lấy 1 bản ghi
+        
+        if(targetDeck.length === 0){
+            return {success:false,error:"Bộ thẻ không tồn tại"};
+        }
+        if(targetDeck[0].isSystem){  // Nếu là bộ thẻ hệ thống thì không cho phép thêm từ vựng
+            return {success:false,error:"Không thể thêm từ vựng vào bộ thẻ hệ thống"};
+        }
+
+        // Kiểm tra xem từ vựng đã có trong bộ thẻ chưa
+        const existingCard = await db
+            .select()
+            .from(deckCards)
+            .where(and(eq(deckCards.deckId, deckId), eq(deckCards.wordId, wordId))) //and vì cần kiểm tra cả 2 điều kiện: deckId và wordId
+            .limit(1); // Lấy 1 bản ghi vì mỗi cặp deckId và wordId là duy nhất
+        
+        if(existingCard.length > 0){
+            return {success:false,error:"Từ vựng đã có trong bộ thẻ"};
+        }
+
+        // Thêm từ vựng vào bộ thẻ
+        await db.insert(deckCards).values({
+            deckId,
+            wordId,
+        }); //chỉ cần insert 1 bản ghi mới vào bảng deckCards với deckId và wordId tương ứng
+
+        // Sau khi thêm từ vựng vào bộ thẻ, cần revalidate lại path /decks để cập nhật danh sách bộ thẻ và số lượng từ vựng trong mỗi bộ thẻ
+        revalidatePath("/decks");
+        revalidatePath(`/decks/${deckId}`); //revalidate path chi tiết bộ thẻ để cập nhật danh sách từ vựng trong bộ thẻ
+
+        return {success:true};
+    } catch (error) {
+        console.error("Lỗi thêm từ vựng vào bộ thẻ:", error);
+        return {success:false,error:"Không thể thêm từ vựng vào bộ thẻ lúc này"};
+    }
 }

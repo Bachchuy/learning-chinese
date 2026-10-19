@@ -9,7 +9,9 @@ import {
   BookOpen,
   Loader2,
   ChevronRight,
+  FolderPlus,
 } from "lucide-react";
+import { AddToDeckModal } from "@/components/AddToDeckModal";
 
 // 1. Định nghĩa kiểu dữ liệu từ vựng
 interface WordItem {
@@ -65,13 +67,15 @@ const FEATURED_WORDS = [
   },
 ];
 
+// 4. Component chính của trang từ điển
 export default function DictionaryPage() {
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(""); // Trạng thái truy vấn tìm kiếm
   const [searchMode, setSearchMode] = useState<SearchMode>("all");
   const [results, setResults] = useState<WordItem[]>([]);
   const [selectedWord, setSelectedWord] = useState<WordItem | null>(null);
   const [isLoading, setIsLoading] = useState(false);
-  const inputRef = useRef<HTMLInputElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);  // Ref để focus vào ô tìm kiếm
+  const [isAddToDeckOpen, setIsAddToDeckOpen] = useState(false); // Trạng thái mở modal thêm vào bộ thẻ
 
   // Phím tắt [/]: Focus nhanh vào ô tìm kiếm
   useEffect(() => {
@@ -115,7 +119,7 @@ export default function DictionaryPage() {
       } finally {
         setIsLoading(false);
       }
-    }, query.trim() ? 300 : 0);
+    }, query.trim() ? 300 : 0);  // Nếu query rỗng thì không cần debounce, gọi ngay
 
     return () => clearTimeout(timer);
   }, [query, searchMode]);
@@ -425,15 +429,25 @@ export default function DictionaryPage() {
                       </span>
                     </div>
                   </div>
-
-                  {selectedWord.hskLevel > 0 && (
-                    <div className="px-3.5 py-1.5 bg-[#EFF6FF] text-[#1D4ED8] rounded-xl border border-[#BFDBFE] flex items-center gap-2 shadow-2xs">
-                      <Sparkles className="w-4 h-4" />
-                      <span className="text-sm font-bold">
-                        HSK {selectedWord.hskLevel}
-                      </span>
-                    </div>
-                  )}
+                                    <div className="flex items-center gap-2.5">
+                    {selectedWord.hskLevel > 0 && (
+                      <div className="px-3.5 py-1.5 bg-[#EFF6FF] text-[#1D4ED8] rounded-xl border border-[#BFDBFE] flex items-center gap-2 shadow-2xs">
+                        <Sparkles className="w-4 h-4" />
+                        <span className="text-sm font-bold">
+                          HSK {selectedWord.hskLevel}
+                        </span>
+                      </div>
+                    )}
+                    {/* Nút mở Modal lưu vào bộ thẻ */}
+                    <button
+                      type="button"
+                      onClick={() => setIsAddToDeckOpen(true)}
+                      className="px-3.5 py-1.5 bg-[#1D4ED8] text-white hover:bg-[#1E40AF] rounded-xl flex items-center gap-2 text-sm font-bold shadow-xs transition-all cursor-pointer"
+                    >
+                      <FolderPlus className="w-4 h-4" />
+                      <span>Lưu vào bộ thẻ</span>
+                    </button>
+                  </div>
                 </div>
 
                 {/* Phần nghĩa */}
@@ -485,10 +499,16 @@ export default function DictionaryPage() {
                 </div>
                 <p>Chọn một từ bên trái để xem chi tiết</p>
               </div>
-            )}
+                        )}
           </div>
         </div>
       )}
+
+      <AddToDeckModal
+        isOpen={isAddToDeckOpen}
+        onClose={() => setIsAddToDeckOpen(false)}
+        word={selectedWord}
+      />
     </div>
   );
 }
