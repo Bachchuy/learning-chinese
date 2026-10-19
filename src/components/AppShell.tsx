@@ -10,7 +10,6 @@ import {
   Layers,  // Icon cho trang ôn tập
   Search,  // Icon cho trang từ điển
   FolderKanban,  // Icon cho trang bộ thẻ
-  BookOpen,  // Icon cho trang từ vựng và chưa dùng đến
   User,  // Icon cho thông tin người dùng
 } from "lucide-react";  // Thư viện icon lucide-react để hiển thị các biểu tượng trong giao diện
 

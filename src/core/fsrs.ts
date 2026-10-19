@@ -1,17 +1,14 @@
 import {
     fsrs,
     createEmptyCard,
-    Rating,
     State,
     type Card,
-    type RecordLogItem,
-    type FSRSParameters,
 } from 'ts-fsrs';
 
 //khởi tạo instance của fsrs với cấu hình chuẩn (instance là một object có các phương thức để quản lý thẻ học tập và lịch sử học tập)
 export const f=fsrs();
 
-export {Rating, State};
+export {Rating, State, type Grade} from 'ts-fsrs';
 
 //Định nghĩa kiểu dữ liệu CardState lưu trong Database để lưu trữ trạng thái của thẻ học tập
 export interface DbCardState {
@@ -22,7 +19,7 @@ export interface DbCardState {
     difficulty: number;  //độ khó của thẻ học tập
     elapsedDays: number;  
     scheduledDays: number;  //số ngày được lên lịch để học lại thẻ học tập
-    lastElapsedDays: number;  //số ngày đã trôi qua kể từ lần học cuối cùng
+    lastElapsedDays?: number;  //số ngày đã trôi qua kể từ lần học trước
     reps: number;  //tổng số lần học lại thẻ học tập 
     lapses: number;  //số lần học lại thẻ học tập khi bị quên
     lastReview: Date |null;  //ngày học lại cuối cùng

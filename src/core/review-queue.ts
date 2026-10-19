@@ -18,6 +18,7 @@ export interface ReviewQueueResult<TWord> {
   queue: QueueItem<TWord>[];   // Danh sách thẻ cần học theo thứ tự ưu tiên
   totalDue: number;            // Tổng số thẻ đến hạn ôn
   totalNew: number;            // Tổng số thẻ mới được nạp vào phiên này
+  remainingPoolNew: number;    // Số từ mới còn lại trong bộ thẻ chưa được nạp
 }
 
 /**
@@ -58,5 +59,6 @@ export function buildReviewQueue<TWord>(
     queue,
     totalDue: dueItems.length,
     totalNew: acceptedNewItems.length,
+    remainingPoolNew: Math.max(0, newItems.length - acceptedNewItems.length),
   };
 }

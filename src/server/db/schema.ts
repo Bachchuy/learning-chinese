@@ -94,7 +94,6 @@ export const cardStates = pgTable(
     difficulty: real("difficulty").default(0).notNull(), // Độ khó của từ (FSRS D)
     elapsedDays: integer("elapsed_days").default(0).notNull(),  // Số ngày đã trôi qua kể từ lần ôn tập trước
     scheduledDays: integer("scheduled_days").default(0).notNull(),  // Số ngày được lên lịch ôn tập tiếp theo
-    lastElapsedDays: integer("last_elapsed_days").default(0).notNull(), // Số ngày đã trôi qua kể từ lần ôn tập trước đó (trước lần ôn tập hiện tại)  
     reps: integer("reps").default(0).notNull(), // Số lần đã ôn
     lapses: integer("lapses").default(0).notNull(), // Số lần quên
     lastReview: timestamp("last_review"), // Lần ôn gần nhất
