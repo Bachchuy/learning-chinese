@@ -264,7 +264,7 @@ export default function DictionaryPage() {
                 </h3>
               </div>
               <p className="text-[13px] text-[#64748B] leading-relaxed">
-                Nhập chữ Hán (<code className="text-[#0F172A] font-semibold">你好</code>), Pinyin có số (<code className="text-[#0F172A] font-semibold">ni3 hao3</code>) hoặc Pinyin không dấu (<code className="text-[#0F172A] font-semibold">nihao</code>) chống lỗi gõ Telex.
+                Nhập chữ Hán (<code className="text-[#0F172A] font-semibold">你好</code>), Pinyin có số (<code className="text-[#0F172A] font-semibold">ni3 hao3</code>) hoặc Pinyin không dấu (<code className="text-[#0F172A] font-semibold">nihao</code>).
               </p>
             </button>
 
@@ -285,7 +285,7 @@ export default function DictionaryPage() {
                 </h3>
               </div>
               <p className="text-[13px] text-[#64748B] leading-relaxed">
-                Nhập nghĩa tiếng Việt (<code className="text-[#0F172A] font-semibold">học sinh</code>, <code className="text-[#0F172A] font-semibold">xin chào</code>) hoặc Âm Hán-Việt (<code className="text-[#0F172A] font-semibold">thời gian</code>, <code className="text-[#0F172A] font-semibold">bằng hữu</code>).
+                Nhập tiếng Việt (<code className="text-[#0F172A] font-semibold">học sinh</code>, <code className="text-[#0F172A] font-semibold">xin chào</code>) hoặc âm Hán-Việt (<code className="text-[#0F172A] font-semibold">thời gian</code>, <code className="text-[#0F172A] font-semibold">bằng hữu</code>).
               </p>
             </button>
           </div>

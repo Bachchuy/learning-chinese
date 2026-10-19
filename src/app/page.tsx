@@ -32,10 +32,10 @@ async function HomeDashboard() {
               <span>Lộ trình HSK 2.0 Cấp độ 1</span>
             </div>
             <h1 className="text-2xl lg:text-3xl font-bold text-[#0F172A] tracking-tight">
-              Chào mừng bạn đến với HSK 1 Tutor!
+              Chào mừng bạn đến với Chinese Tutor!
             </h1>
             <p className="text-[15px] text-[#475569] max-w-xl">
-              Hệ thống học từ vựng tiếng Trung qua cầu nối <strong>Âm Hán-Việt</strong> và thuật toán lặp lại ngắt quãng thông minh <strong>FSRS</strong>.
+              Một ngày <strong>một chữ</strong> mới, <strong>vạn từ</strong> cũng vượt qua.  <strong></strong>.
             </p>
           </div>
 
