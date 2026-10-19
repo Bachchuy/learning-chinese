@@ -11,8 +11,10 @@ import {
   Layers,
   Loader2,
   X,
+  Trash2,
 } from "lucide-react";
-import { getDeckDetails } from "@/server/actions/decks";
+import { getDeckDetails, removeWordFromDeck } from "@/server/actions/decks";
+import { ConfirmModal } from "@/components/ConfirmModal";
 
 interface WordItem {
   id: number;
@@ -49,8 +51,11 @@ export default function DeckDetailPage({
   const [words, setWords] = useState<WordItem[]>([]);
   const [searchFilter, setSearchFilter] = useState("");
   const [isLoading, setIsLoading] = useState(true);
+  // Trạng thái xóa từ vựng
+  const [wordToDelete, setWordToDelete] = useState<WordItem | null>(null); // Từ đang chờ xác nhận xóa
+  const [isDeleting, setIsDeleting] = useState(false); // Trạng thái đang xóa
 
-  // Tải chi tiết bộ thẻ và danh sách từ
+  // Sử dụng useEffect để tải dữ liệu khi component được mount
   useEffect(() => {
     let ignore = false;
     async function loadData() {
@@ -72,7 +77,7 @@ export default function DeckDetailPage({
     };
   }, [deckId]);
 
-  // Phát âm chữ Hán
+    // Phát âm chữ Hán
   const handleSpeak = (text: string) => {
     if (typeof window !== "undefined" && "speechSynthesis" in window) {
       const utterance = new SpeechSynthesisUtterance(text);
@@ -81,13 +86,32 @@ export default function DeckDetailPage({
     }
   };
 
+    // Xác nhận xóa từ khi bấm nút Xóa trên Modal
+    const handleConfirmDeleteWord = async () => {
+    if (!wordToDelete) return;
+
+    setIsDeleting(true);
+    const res = await removeWordFromDeck(deckId, wordToDelete.id);
+
+    if (res.success) {
+      // Cập nhật danh sách từ ngay lập tức
+      setWords((prev) => prev.filter((w) => w.id !== wordToDelete.id));
+      setWordToDelete(null); // Đóng modal
+    } else {
+      alert(res.error || "Không thể xóa từ lúc này.");
+    }
+    setIsDeleting(false);
+  };
+
+
   // Lọc từ vựng nội bộ theo từ khóa người dùng gõ
   const filteredWords = words.filter((w) => {
     if (!searchFilter.trim()) return true;
     const term = searchFilter.toLowerCase().trim();
     return (
-      w.hanzi.includes(term) ||
-      w.pinyin.toLowerCase().includes(term) ||
+      w.hanzi.includes(term) ||   // Tìm kiếm theo chữ Hán
+      w.traditional?.includes(term) ||  // Tìm kiếm theo chữ Hán truyền thống
+      w.pinyin.toLowerCase().includes(term) ||  // Tìm kiếm theo Pinyin
       w.pinyinClean.toLowerCase().includes(term) ||
       w.hanviet.toLowerCase().includes(term) ||
       w.meaningVi.toLowerCase().includes(term)
@@ -237,18 +261,41 @@ export default function DeckDetailPage({
                   </p>
                 </div>
 
-                {/* Cột phải: Câu ví dụ */}
-                {word.exampleHanzi && (
-                  <div className="sm:text-right text-[12px] text-[#64748B] max-w-xs space-y-0.5">
-                    <p className="text-[#0F172A] font-medium line-clamp-1">{word.exampleHanzi}</p>
-                    <p className="line-clamp-1">{word.exampleVi}</p>
-                  </div>
-                )}
+                                {/* Cột phải: Câu ví dụ & Nút Xóa */}
+                <div className="flex items-center gap-3 sm:self-center">
+                  {word.exampleHanzi && (
+                    <div className="sm:text-right text-[12px] text-[#64748B] max-w-xs space-y-0.5">
+                      <p className="text-[#0F172A] font-medium line-clamp-1">{word.exampleHanzi}</p>
+                      <p className="line-clamp-1">{word.exampleVi}</p>
+                    </div>
+                  )}
+
+                                    {/* Nút xóa từ - chỉ hiển thị trên bộ thẻ người dùng tạo */}
+                  {!deck.isSystem && (
+                    <button
+                      type="button"
+                      onClick={() => setWordToDelete(word)}
+                      className="p-2 rounded-lg text-[#94A3B8] hover:text-[#DC2626] hover:bg-[#FEF2F2] transition-colors cursor-pointer"
+                      title="Xóa từ khỏi bộ thẻ"
+                    >
+                      <Trash2 className="w-4 h-4" />
+                    </button>
+                  )}
+                </div>
               </div>
             ))}
           </div>
         )}
       </div>
+      <ConfirmModal
+        isOpen={!!wordToDelete}
+        onClose={() => setWordToDelete(null)}
+        onConfirm={handleConfirmDeleteWord}
+        title="Xóa từ khỏi bộ thẻ?"
+        description={`Bạn có chắc chắn muốn xóa từ "${wordToDelete?.hanzi}" (${wordToDelete?.pinyin} - ${wordToDelete?.meaningVi}) khỏi bộ thẻ này không?`}
+        confirmText="Xóa từ này"
+        isLoading={isDeleting}
+      />
     </div>
   );
 }

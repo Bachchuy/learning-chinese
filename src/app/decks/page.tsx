@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { getSystemDecks, getUserDecks, deleteDeck } from "@/server/actions/decks";
 import { CreateDeckModal } from "@/components/CreateDeckModal";
+import { ConfirmModal } from "@/components/ConfirmModal";
 
 interface DeckItem {
   id: string;
@@ -30,7 +31,9 @@ export default function DecksPage() {
   const [userDecks, setUserDecks] = useState<DeckItem[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [deletingId, setDeletingId] = useState<string | null>(null);
+  // Trạng thái xóa bộ thẻ
+  const [deckToDelete, setDeckToDelete] = useState<DeckItem | null>(null); // Bộ thẻ chờ xóa
+  const [isDeletingDeck, setIsDeletingDeck] = useState(false); // Trạng thái đang xóa
 
   // Tải dữ liệu các bộ thẻ từ Server Actions
   const loadDecks = useCallback(async () => {
@@ -57,16 +60,16 @@ export default function DecksPage() {
   }, [loadDecks]);
 
   // Xóa bộ thẻ cá nhân
-  const handleDeleteDeck = async (deckId: string, deckName: string) => {
-    if (!window.confirm(`Bạn có chắc muốn xóa bộ thẻ "${deckName}" không?`)) {
-      return;
-    }
+  // Xác nhận xóa bộ thẻ trên Modal
+  const handleConfirmDeleteDeck = async () => {
+    if (!deckToDelete) return;
 
-    setDeletingId(deckId);
+    setIsDeletingDeck(true);
     try {
-      const res = await deleteDeck(deckId);
+      const res = await deleteDeck(deckToDelete.id);
       if (res.success) {
-        setUserDecks((prev) => prev.filter((d) => d.id !== deckId));
+        setUserDecks((prev) => prev.filter((d) => d.id !== deckToDelete.id));
+        setDeckToDelete(null); // Đóng modal
       } else {
         alert(res.error || "Không thể xóa bộ thẻ lúc này");
       }
@@ -74,10 +77,9 @@ export default function DecksPage() {
       console.error("Lỗi khi xóa:", err);
       alert("Đã xảy ra lỗi khi xóa");
     } finally {
-      setDeletingId(null);
+      setIsDeletingDeck(false);
     }
   };
-
   if (isLoading) {
     return (
       <div className="flex flex-col items-center justify-center min-h-[400px] space-y-3">
@@ -218,20 +220,19 @@ export default function DecksPage() {
               >
                 <div className="space-y-2">
                   <div className="flex items-start justify-between gap-3">
-                    <h3 className="font-bold text-[#0F172A] text-[17px] leading-tight">
+                    <Link
+                      href={`/decks/${deck.id}`}
+                      className="font-bold text-[#0F172A] text-[17px] leading-tight hover:text-[#1D4ED8] transition-colors flex-1"
+                    >
                       {deck.name}
-                    </h3>
+                    </Link>
                     <button
-                      onClick={() => handleDeleteDeck(deck.id, deck.name)}
-                      disabled={deletingId === deck.id}
+                      type="button"
+                      onClick={() => setDeckToDelete(deck)}
                       className="p-1.5 text-[#94A3B8] hover:text-red-600 rounded-lg hover:bg-red-50 transition-colors"
                       title="Xóa bộ thẻ"
-                    >
-                      {deletingId === deck.id ? (
-                        <Loader2 className="w-4 h-4 animate-spin text-red-600" />
-                      ) : (
-                        <Trash2 className="w-4 h-4" />
-                      )}
+                      >
+                      <Trash2 className="w-4 h-4" />
                     </button>
                   </div>
 
@@ -246,13 +247,22 @@ export default function DecksPage() {
                   <span className="text-[13px] font-medium text-[#64748B]">
                     {deck.cardCount || 0} từ vựng
                   </span>
-                  <Link
-                    href={`/review?deckId=${deck.id}`}
-                    className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#1D4ED8] hover:text-[#1E40AF] transition-colors"
-                  >
-                    <span>Ôn tập</span>
-                    <ArrowRight className="w-4 h-4" />
-                  </Link>
+                  <div className="flex items-center gap-3">
+                    <Link
+                      href={`/decks/${deck.id}`}
+                      className="inline-flex items-center gap-1.5 text-[13px] font-medium text-[#64748B] hover:text-[#0F172A] transition-colors"
+                    >
+                      <BookOpen className="w-3.5 h-3.5" />
+                      <span>Xem từ</span>
+                    </Link>
+                    <Link
+                      href={`/review?deckId=${deck.id}`}
+                      className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#1D4ED8] hover:text-[#1E40AF] transition-colors"
+                    >
+                      <span>Ôn tập</span>
+                      <ArrowRight className="w-4 h-4" />
+                    </Link>
+                  </div>
                 </div>
               </div>
             ))}
@@ -267,6 +277,17 @@ export default function DecksPage() {
           setIsModalOpen(false);
           loadDecks();
         }}
+      />
+
+      {/* 5. MODAL XÁC NHẬN XÓA BỘ THẺ */}
+      <ConfirmModal
+        isOpen={!!deckToDelete}
+        onClose={() => setDeckToDelete(null)}
+        onConfirm={handleConfirmDeleteDeck}
+        title="Xóa bộ thẻ cá nhân?"
+        description={`Bạn có chắc chắn muốn xóa bộ thẻ "${deckToDelete?.name}"? Toàn bộ từ vựng trong bộ thẻ này sẽ bị gỡ bỏ và hành động này không thể hoàn tác.`}
+        confirmText="Xóa bộ thẻ"
+        isLoading={isDeletingDeck}
       />
     </div>
   );

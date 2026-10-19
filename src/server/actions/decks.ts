@@ -190,3 +190,44 @@ export async function addWordToDeck(deckId: string, wordId: number) {
         return {success:false,error:"Không thể thêm từ vựng vào bộ thẻ lúc này"};
     }
 }
+
+
+
+
+
+
+// Xóa một từ vựng khỏi bộ thẻ cá nhân
+export async function removeWordFromDeck(deckId: string, wordId: number) {
+  try {
+    // 1. Kiểm tra bộ thẻ có phải là bộ hệ thống không
+    const targetDeck = await db
+      .select()
+      .from(decks)
+      .where(eq(decks.id, deckId))
+      .limit(1);
+
+    if (targetDeck.length === 0) {
+      return { success: false, error: "Bộ thẻ không tồn tại." };
+    }
+
+    if (targetDeck[0].isSystem) {
+      return { success: false, error: "Không thể xóa từ khỏi bộ thẻ hệ thống." };
+    }
+
+    // 2. Xóa liên kết từ vựng trong bảng deckCards
+    await db
+      .delete(deckCards)
+      .where(
+        and(eq(deckCards.deckId, deckId), eq(deckCards.wordId, wordId))
+      );
+
+    // 3. Làm mới cache để cập nhật số lượng và danh sách từ
+    revalidatePath("/decks");
+    revalidatePath(`/decks/${deckId}`);
+
+    return { success: true };
+  } catch (error) {
+    console.error("Lỗi xóa từ khỏi bộ thẻ:", error);
+    return { success: false, error: "Không thể xóa từ lúc này." };
+  }
+}
