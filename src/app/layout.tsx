@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import React, { Suspense } from "react";
 import { Geist, Geist_Mono } from "next/font/google";
 import { AppShell } from "@/components/AppShell";
 import "./globals.css";
@@ -14,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "HSK 1 Tutor — Ứng dụng Học Tiếng Trung & Ôn Tập FSRS",
+  title: "Chinese Tutor — Ứng dụng Học Tiếng Trung",
   description:
-    "Ứng dụng web học 150 từ vựng HSK 2.0 Cấp 1 kết hợp Âm Hán-Việt và thuật toán ghi nhớ lặp lại ngắt quãng FSRS.",
+    "Ứng dụng trang web học 150 từ vựng HSK 2.0 Cấp 1 kết hợp Âm Hán-Việt và thuật toán ghi nhớ lặp lại ngắt quãng FSRS.",
 };
 
 export default function RootLayout({
@@ -30,7 +31,10 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans">
-        <AppShell>{children}</AppShell>
+        {/* Bọc AppShell trong Suspense để thỏa mãn điều kiện Prerendering của Next.js 16 */}
+        <Suspense fallback={<div className="min-h-screen bg-[#F8FAFC]" />}>
+          <AppShell>{children}</AppShell>
+        </Suspense>
       </body>
     </html>
   );

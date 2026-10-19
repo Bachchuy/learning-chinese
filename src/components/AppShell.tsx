@@ -1,21 +1,24 @@
-"use client";
+//file này có chức năng gì? 
+// AppShell là một component chứa cấu trúc tổng quát của ứng dụng, bao gồm sidebar, header, main content và bottom navigation bar.
+"use client";  // Vì AppShell sử dụng hook usePathname từ Next.js, nên cần đánh dấu là "client component" để có thể chạy trên trình duyệt.
 
 import React from "react";
-import Link from "next/link";
-import { usePathname } from "next/navigation";
+import Link from "next/link";  // Link từ Next.js để điều hướng giữa các trang mà không reload lại toàn bộ trang
+import { usePathname } from "next/navigation";   // Hook usePathname từ Next.js để lấy đường dẫn hiện tại, giúp xác định trang đang hiển thị và highlight menu tương ứng.
 import {
-  LayoutDashboard,
-  Layers,
-  Search,
-  FolderKanban,
-  BookOpen,
-  User,
-} from "lucide-react";
+  LayoutDashboard,  // Icon cho trang tổng quan
+  Layers,  // Icon cho trang ôn tập
+  Search,  // Icon cho trang từ điển
+  FolderKanban,  // Icon cho trang bộ thẻ
+  User,  // Icon cho thông tin người dùng
+} from "lucide-react";  // Thư viện icon lucide-react để hiển thị các biểu tượng trong giao diện
 
-interface AppShellProps {
+//interface AppShellProps dùng để định nghĩa kiểu dữ liệu cho props của component AppShell. Nó chỉ có một thuộc tính duy nhất là children, kiểu React.ReactNode, cho phép truyền bất kỳ nội dung React nào vào bên trong AppShell.
+interface AppShellProps {  // Định nghĩa kiểu props cho component AppShell
   children: React.ReactNode;
 }
 
+// Mảng NAV_ITEMS chứa thông tin về các mục điều hướng trong sidebar và bottom navigation bar, bao gồm đường dẫn (href), nhãn (label) và biểu tượng (icon) tương ứng.
 const NAV_ITEMS = [
   {
     href: "/",
@@ -39,12 +42,13 @@ const NAV_ITEMS = [
   },
 ];
 
+// Component AppShell là khung tổng thể của ứng dụng, bao gồm sidebar, header, main content và bottom navigation bar. Nó nhận props children để hiển thị nội dung chính của từng trang.
 export function AppShell({ children }: AppShellProps) {
   const pathname = usePathname();
 
   // Quy chuẩn UX cốt lõi: Ẩn hoàn toàn Bottom Bar khi đang trong phiên ôn tập /review
-  const isReviewSession = pathname.startsWith("/review");
-
+  const isReviewSession = pathname.startsWith("/review");  // Kiểm tra xem có đang trong phiên ôn tập không
+  //return: trả về cấu trúc giao diện của AppShell, bao gồm sidebar, header, main content và bottom navigation bar. Sử dụng Tailwind CSS để tạo kiểu dáng và bố cục.
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-[#0F172A] flex flex-col lg:flex-row">
       {/* 1. SIDEBAR CHO DESKTOP (>= 1024px) */}
@@ -56,9 +60,9 @@ export function AppShell({ children }: AppShellProps) {
           </div>
           <div>
             <div className="font-bold text-[15px] leading-tight text-[#0F172A]">
-              HSK 1 Tutor
+              Chinese Tutor
             </div>
-            <div className="text-[12px] text-[#64748B]">Học Tiếng Trung FSRS</div>
+            <div className="text-[12px] text-[#64748B]">Học Tiếng Trung</div>
           </div>
         </div>
 
@@ -119,7 +123,7 @@ export function AppShell({ children }: AppShellProps) {
               汉
             </div>
             <span className="font-bold text-[15px] text-[#0F172A]">
-              HSK 1 Tutor
+              Chinese Tutor
             </span>
           </div>
           <span className="text-[12px] bg-[#EFF6FF] text-[#1D4ED8] font-semibold px-2 py-0.5 rounded-full border border-[#BFDBFE]">

@@ -11,7 +11,7 @@ async function seed() {
 
   try {
     // 1. Tạo hoặc lấy Bộ thẻ hệ thống HSK 1
-    let systemDeck = await db
+    const systemDeck = await db  //truoc do la let systemDeck = await db
       .select()
       .from(decks)
       .where(eq(decks.isSystem, true))
@@ -25,7 +25,7 @@ async function seed() {
         .insert(decks)
         .values({
           name: "HSK 2.0 Cấp độ 1",
-          description: "150 từ vựng cốt lõi tiếng Trung HSK cấp 1 kèm Âm Hán-Việt chuẩn.",
+          description: "150 từ vựng cốt lõi tiếng Trung HSK cấp 1 kèm âm Hán-Việt.",
           isSystem: true,
           userId: null,
         })
