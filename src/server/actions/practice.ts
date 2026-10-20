@@ -118,3 +118,136 @@ export async function getSentenceExercisesAction(
     };
   }
 }
+
+export interface FillBlankOption {
+  id: number;
+  hanzi: string;
+  pinyin: string;
+  meaningVi: string;
+}
+
+export interface FillBlankExercise {
+  id: number;
+  fullSentence: string;
+  prefixSentence: string;
+  suffixSentence: string;
+  correctOptionId: number;
+  correctWord: FillBlankOption;
+  options: FillBlankOption[];
+  pinyin: string;
+  meaningVi: string;
+}
+
+/**
+ * Lấy danh sách bài tập Điền từ vào chỗ trống từ kho HSK
+ */
+export async function getFillBlankExercisesAction(
+  limit = 10,
+  hskLevel = 1
+): Promise<{
+  success: boolean;
+  exercises?: FillBlankExercise[];
+  error?: string;
+}> {
+  try {
+    const allWords = await db
+      .select({
+        id: words.id,
+        hanzi: words.hanzi,
+        pinyin: words.pinyin,
+        meaningVi: words.meaningVi,
+        exampleHanzi: words.exampleHanzi,
+        examplePinyin: words.examplePinyin,
+        exampleVi: words.exampleVi,
+      })
+      .from(words)
+      .where(
+        and(
+          eq(words.hskLevel, hskLevel),
+          isNotNull(words.exampleHanzi),
+          isNotNull(words.exampleVi)
+        )
+      );
+
+    // Lọc các từ mà trong câu ví dụ có chứa chính từ đó
+    const candidates = allWords.filter(
+      (w) => w.exampleHanzi && w.exampleHanzi.includes(w.hanzi)
+    );
+
+    if (candidates.length === 0) {
+      return { success: true, exercises: [] };
+    }
+
+    // Xáo trộn danh sách ứng viên (Fisher-Yates)
+    const shuffledCandidates = [...candidates];
+    for (let i = shuffledCandidates.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffledCandidates[i], shuffledCandidates[j]] = [
+        shuffledCandidates[j],
+        shuffledCandidates[i],
+      ];
+    }
+
+    const selectedList = shuffledCandidates.slice(0, limit);
+    const exercises: FillBlankExercise[] = [];
+
+    for (const item of selectedList) {
+      const full = item.exampleHanzi!;
+      const idx = full.indexOf(item.hanzi);
+      const prefixSentence = full.slice(0, idx);
+      const suffixSentence = full.slice(idx + item.hanzi.length);
+
+      const correctOption: FillBlankOption = {
+        id: item.id,
+        hanzi: item.hanzi,
+        pinyin: item.pinyin,
+        meaningVi: item.meaningVi,
+      };
+
+      // Chọn 3 từ gây nhiễu ngẫu nhiên từ kho từ còn lại
+      const otherWords = allWords.filter(
+        (w) => w.id !== item.id && w.hanzi !== item.hanzi
+      );
+      for (let i = otherWords.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [otherWords[i], otherWords[j]] = [otherWords[j], otherWords[i]];
+      }
+      const distractors = otherWords.slice(0, 3).map((w) => ({
+        id: w.id,
+        hanzi: w.hanzi,
+        pinyin: w.pinyin,
+        meaningVi: w.meaningVi,
+      }));
+
+      // Gộp 1 đúng + 3 nhiễu và xáo trộn vị trí các đáp án A, B, C, D
+      const options: FillBlankOption[] = [correctOption, ...distractors];
+      for (let i = options.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [options[i], options[j]] = [options[j], options[i]];
+      }
+
+      exercises.push({
+        id: item.id,
+        fullSentence: full,
+        prefixSentence,
+        suffixSentence,
+        correctOptionId: item.id,
+        correctWord: correctOption,
+        options,
+        pinyin: item.examplePinyin || "",
+        meaningVi: item.exampleVi || "",
+      });
+    }
+
+    return {
+      success: true,
+      exercises,
+    };
+  } catch (err) {
+    console.error("Lỗi khi lấy bài tập điền từ:", err);
+    return {
+      success: false,
+      error: "Không thể nạp bài tập điền từ lúc này",
+    };
+  }
+}
