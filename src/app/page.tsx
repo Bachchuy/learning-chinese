@@ -1,8 +1,7 @@
 import React, { Suspense } from "react";
 import Link from "next/link";
 import { db } from "@/server/db";
-import { words, decks } from "@/server/db/schema";
-import { eq } from "drizzle-orm";
+import { words } from "@/server/db/schema";
 import {
   Layers,
   Search,
@@ -10,22 +9,21 @@ import {
   Sparkles,
   ArrowRight,
   Clock,
+  Loader2,
 } from "lucide-react";
 import { getFsrsProgress } from "@/server/actions/progress";
+import { getSystemDecks } from "@/server/actions/decks";
 
 async function HomeDashboard() {
-  // Lấy tiến độ học tập FSRS của người dùng (mặc định là user khách)
-  const progress = await getFsrsProgress();
-  // Lấy dữ liệu từ cơ sở dữ liệu
-  const allWords = await db.select().from(words).limit(6);  // Lấy 6 từ vựng mẫu từ cơ sở dữ liệu để hiển thị trên trang chủ
-  const systemDeck = await db  // Lấy bộ thẻ hệ thống từ cơ sở dữ liệu
-    .select()
-    .from(decks)
-    .where(eq(decks.isSystem, true))
-    .limit(1);
+  // Tải đồng thời tất cả dữ liệu (Parallel Promise.all) giúp trang mở tức thì
+  const [progress, allWords, systemDeck] = await Promise.all([
+    getFsrsProgress(),
+    db.select().from(words).limit(6),
+    getSystemDecks(),
+  ]);
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-8 animate-in fade-in duration-150">
       {/* 1. HERO / BANNER NHIỆM VỤ HÔM NAY */}
       <section className="bg-white rounded-2xl border border-[#E2E8F0] p-6 lg:p-8 shadow-sm">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
@@ -38,7 +36,7 @@ async function HomeDashboard() {
               Chào mừng bạn đến với nune<span className="text-[#1D4ED8]">paho</span>!
             </h1>
             <p className="text-[15px] text-[#475569] max-w-xl">
-              Một ngày <strong>một chữ</strong> mới, <strong>vạn từ</strong> cũng vượt qua.  <strong></strong>.
+              Một ngày <strong>một chữ</strong> mới, <strong>vạn từ</strong> cũng vượt qua.
             </p>
           </div>
 
@@ -131,7 +129,7 @@ async function HomeDashboard() {
           </Link>
         </div>
 
-        {systemDeck.length > 0 && (
+        {systemDeck && (
           <div className="bg-white rounded-2xl border-2 border-[#BFDBFE] p-6 shadow-sm relative overflow-hidden">
             <div className="absolute top-0 left-0 bottom-0 w-2 bg-[#1D4ED8]" />
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -145,22 +143,22 @@ async function HomeDashboard() {
                   </span>
                 </div>
                 <h3 className="text-xl font-bold text-[#0F172A]">
-                  {systemDeck[0].name}
+                  {systemDeck.name}
                 </h3>
                 <p className="text-[14px] text-[#64748B]">
-                  {systemDeck[0].description}
+                  {systemDeck.description}
                 </p>
               </div>
 
               <div className="flex items-center gap-2 sm:self-center pl-2 sm:pl-0">
                 <Link
-                  href={`/decks/${systemDeck[0].id}`}
+                  href={`/decks/${systemDeck.id}`}
                   className="px-4 py-2.5 rounded-lg border border-[#CBD5E1] hover:bg-[#F8FAFC] text-[14px] font-medium text-[#0F172A] transition-colors"
                 >
                   Xem 150 từ
                 </Link>
                 <Link
-                  href={`/review?deckId=${systemDeck[0].id}`}
+                  href={`/review?deckId=${systemDeck.id}`}
                   className="px-4 py-2.5 rounded-lg bg-[#1D4ED8] hover:bg-[#1E40AF] text-[14px] font-semibold text-white shadow-sm transition-colors"
                 >
                   Bắt đầu học
@@ -231,22 +229,39 @@ async function HomeDashboard() {
   );
 }
 
-//DashboardSkeleton là một component React hiển thị giao diện tạm thời (skeleton) trong khi dữ liệu từ cơ sở dữ liệu đang được tải. Nó sử dụng hiệu ứng "animate-pulse" để tạo cảm giác đang tải dữ liệu, giúp người dùng biết rằng nội dung sẽ xuất hiện sớm.
-function DashboardSkeleton() {
+// Component Loading Spinner & Skeleton cho trang Tổng quan
+export function DashboardSkeleton() {
   return (
-    <div className="space-y-8 animate-pulse">
-      <div className="bg-white rounded-2xl border border-[#E2E8F0] p-8 h-64" />
-      <div className="bg-white rounded-2xl border border-[#BFDBFE] p-6 h-32" />
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        {[1, 2, 3, 4].map((i) => (
-          <div key={i} className="bg-white rounded-xl border border-[#E2E8F0] p-4 h-28" />
-        ))}
+    <div className="space-y-8 animate-in fade-in duration-150">
+      {/* Khối Spinner nổi bật với trạng thái rõ ràng */}
+      <div className="bg-white rounded-2xl border border-[#E2E8F0] p-10 shadow-sm flex flex-col items-center justify-center text-center gap-4">
+        <div className="relative flex items-center justify-center">
+          <div className="w-12 h-12 rounded-full border-4 border-[#EFF6FF] border-t-[#1D4ED8] animate-spin" />
+          <Loader2 className="w-6 h-6 text-[#1D4ED8] absolute animate-pulse" />
+        </div>
+        <div>
+          <h3 className="text-[16px] font-semibold text-[#0F172A]">
+            Đang tải dữ liệu tổng quan...
+          </h3>
+          <p className="text-[13px] text-[#64748B] mt-0.5">
+            Đang đồng bộ tiến độ học tập và dữ liệu HSK 1
+          </p>
+        </div>
+      </div>
+
+      {/* Bộ khung Cards mờ phía dưới */}
+      <div className="space-y-4 opacity-40 animate-pulse">
+        <div className="bg-white rounded-2xl border border-[#E2E8F0] p-6 h-28" />
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {[1, 2, 3, 4].map((i) => (
+            <div key={i} className="bg-white rounded-xl border border-[#E2E8F0] p-4 h-24" />
+          ))}
+        </div>
       </div>
     </div>
   );
 }
 
-// HomePage là component chính của trang chủ, sử dụng Suspense để hiển thị DashboardSkeleton trong khi HomeDashboard đang tải dữ liệu từ cơ sở dữ liệu. Khi dữ liệu đã sẵn sàng, HomeDashboard sẽ được hiển thị.
 export default function HomePage() {
   return (
     <Suspense fallback={<DashboardSkeleton />}>
