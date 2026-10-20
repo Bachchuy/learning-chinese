@@ -12,9 +12,9 @@ import {
   FolderPlus,
   PenTool,
 } from "lucide-react";
-import { AddToDeckModal } from "@/components/AddToDeckModal";
-import { HanziWriterModal } from "@/components/HanziWriterModal";
-import { HandwritingSearchModal } from "@/components/HandwritingSearchModal"; 
+import { AddToDeckPopover } from "@/components/AddToDeckPopover";
+import { HanziWriterView } from "@/components/HanziWriterView";
+import { HandwritingSearchDropdown } from "@/components/HandwritingSearchDropdown";
 
 // 1. Định nghĩa kiểu dữ liệu từ vựng
 interface WordItem {
@@ -34,6 +34,7 @@ interface WordItem {
 }
 
 type SearchMode = "all" | "zh-vi" | "vi-zh";
+type DetailTab = "definition" | "strokes";
 
 // 2. Chip từ vựng gợi ý trên thanh tìm kiếm
 const QUICK_CHIPS = ["你好", "学习", "朋友", "喜欢", "时间", "苹果"];
@@ -72,32 +73,38 @@ const FEATURED_WORDS = [
 
 // 4. Component chính của trang từ điển
 export default function DictionaryPage() {
-  const [query, setQuery] = useState(""); // Trạng thái truy vấn tìm kiếm
+  const [query, setQuery] = useState("");
   const [searchMode, setSearchMode] = useState<SearchMode>("all");
   const [results, setResults] = useState<WordItem[]>([]);
   const [selectedWord, setSelectedWord] = useState<WordItem | null>(null);
-  const [isLoading, setIsLoading] = useState(false); // Trạng thái loading khi gọi API
-  const inputRef = useRef<HTMLInputElement>(null);  // Ref để focus vào ô tìm kiếm
+  const [isLoading, setIsLoading] = useState(false);
+  const inputRef = useRef<HTMLInputElement>(null);
 
-  const [isAddToDeckOpen, setIsAddToDeckOpen] = useState(false); // Trạng thái mở modal thêm vào bộ thẻ
+  // Quản lý tab hiển thị chi tiết từ vựng: Định nghĩa & Ví dụ VS Nét bút thuận
+  const [detailTab, setDetailTab] = useState<DetailTab>("definition");
 
-  const [isWritingOpen, setIsWritingOpen] = useState(false); // Trạng thái mở modal Hanzi Writer
+  // Popover lưu vào bộ thẻ (không dùng modal che màn hình)
+  const [isAddToDeckOpen, setIsAddToDeckOpen] = useState(false);
 
-  const [isHandwritingSearchOpen, setIsHandwritingSearchOpen] = useState(false); // Trạng thái mở modal tìm kiếm bằng chữ viết tay
+  // Dropdown bàn vẽ tay gắn dưới thanh tìm kiếm (không dùng modal che màn hình)
+  const [isHandwritingOpen, setIsHandwritingOpen] = useState(false);
 
-  // Phím tắt [/]: Focus nhanh vào ô tìm kiếm
+  // Phím tắt [/]: Focus nhanh vào ô tìm kiếm; [Alt + W]: Bật/tắt bàn vẽ tay
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "/" && document.activeElement !== inputRef.current) {
         e.preventDefault();
         inputRef.current?.focus();
+      } else if (e.altKey && (e.key === "w" || e.key === "W")) {
+        e.preventDefault();
+        setIsHandwritingOpen((prev) => !prev);
       }
     };
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, []);
 
-  // Debounce 300ms gọi API (truyền thêm searchMode)
+  // Debounce 300ms gọi API tìm kiếm
   useEffect(() => {
     const timer = setTimeout(async () => {
       const trimmed = query.trim();
@@ -127,7 +134,7 @@ export default function DictionaryPage() {
       } finally {
         setIsLoading(false);
       }
-    }, query.trim() ? 300 : 0);  // Nếu query rỗng thì không cần debounce, gọi ngay
+    }, query.trim() ? 300 : 0);
 
     return () => clearTimeout(timer);
   }, [query, searchMode]);
@@ -151,7 +158,7 @@ export default function DictionaryPage() {
           </div>
           <div>
             <h1 className="text-2xl font-bold text-[#0F172A]">Từ điển Tiếng Trung</h1>
-            <p className="text-[14px] text-[#64748B]">Tra cứu và khám phá từ vựng</p>
+            <p className="text-[14px] text-[#64748B]">Tra cứu và khám phá từ vựng HSK</p>
           </div>
         </div>
 
@@ -192,7 +199,7 @@ export default function DictionaryPage() {
           </button>
         </div>
 
-        {/* Ô tìm kiếm */}
+        {/* Ô tìm kiếm & Dropdown Bàn vẽ tay gắn liền bên dưới */}
         <div className="relative max-w-2xl">
           <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-[#94A3B8] pointer-events-none" />
           <input
@@ -207,7 +214,7 @@ export default function DictionaryPage() {
                 ? "Tìm nghĩa tiếng Việt (học sinh) hoặc Âm Hán-Việt (thời gian)..."
                 : "Tìm chữ Hán, Pinyin, Hán Việt hoặc nghĩa tiếng Việt..."
             }
-            className="w-full h-[52px] pl-12 pr-14 rounded-xl bg-white border border-[#CBD5E1] hover:border-[#94A3B8] focus:border-[#1D4ED8] focus:ring-4 focus:ring-[#1D4ED8]/10 outline-none text-[15px] text-[#0F172A] placeholder:text-[#94A3B8] shadow-xs transition-all"
+            className="w-full h-[52px] pl-12 pr-24 rounded-2xl bg-white border border-[#CBD5E1] hover:border-[#94A3B8] focus:border-[#1D4ED8] focus:ring-4 focus:ring-[#1D4ED8]/10 outline-none text-[15px] text-[#0F172A] placeholder:text-[#94A3B8] shadow-xs transition-all"
             autoComplete="off"
             spellCheck={false}
           />
@@ -216,33 +223,20 @@ export default function DictionaryPage() {
             {isLoading && (
               <Loader2 className="w-5 h-5 animate-spin text-[#1D4ED8]" />
             )}
-            {/* NÚT MỞ BẢNG VẼ TAY TRA CỨU */}
+
+            {/* NÚT BẬT/TẮT BÀN VẼ TAY TRỰC TIẾP */}
             <button
               type="button"
-              onClick={() => setIsHandwritingSearchOpen(true)}
-              className={`p-1.5 rounded-lg text-[#64748B] hover:text-[#1D4ED8] hover:bg-[#EFF6FF] transition-colors ${
-                isHandwritingSearchOpen ? "text-[#1D4ED8] bg-[#EFF6FF]" : ""
+              onClick={() => setIsHandwritingOpen((prev) => !prev)}
+              className={`p-2 rounded-xl transition-all ${
+                isHandwritingOpen
+                  ? "text-[#1D4ED8] bg-[#EFF6FF] ring-2 ring-[#1D4ED8]/20"
+                  : "text-[#64748B] hover:text-[#1D4ED8] hover:bg-[#EFF6FF]"
               }`}
-              title="Vẽ chữ Hán để tra từ (Handwriting Search)"
+              title="Vẽ chữ Hán để tra từ (Phím tắt: Alt + W)"
             >
               <PenTool className="w-4 h-4" />
             </button>
-            {query ? (
-              <button
-                onClick={() => {
-                  setQuery("");
-                  inputRef.current?.focus();
-                }}
-                className="w-8 h-8 flex items-center justify-center text-[#64748B] hover:text-[#0F172A] rounded-lg hover:bg-[#F1F5F9] transition-colors"
-                title="Xóa tìm kiếm"
-              >
-                <X className="w-4 h-4" />
-              </button>
-            ) : (
-              <kbd className="hidden sm:inline-flex items-center justify-center h-6 px-2 text-[12px] font-semibold text-[#64748B] bg-[#F1F5F9] border border-[#E2E8F0] rounded-md shadow-2xs">
-                /
-              </kbd>
-            )}
 
             {query ? (
               <button
@@ -261,6 +255,16 @@ export default function DictionaryPage() {
               </kbd>
             )}
           </div>
+
+          {/* BÀN VẼ TAY GẮN THẢ TRỰC TIẾP DƯỚI THANH TÌM KIẾM (KHÔNG DÙNG MODAL) */}
+          <HandwritingSearchDropdown
+            isOpen={isHandwritingOpen}
+            onClose={() => setIsHandwritingOpen(false)}
+            onSelectWord={(text) => {
+              setQuery(text);
+              inputRef.current?.focus();
+            }}
+          />
         </div>
 
         {/* Chip từ vựng gợi ý */}
@@ -285,7 +289,7 @@ export default function DictionaryPage() {
       {!query.trim() ? (
         /* TRẠNG THÁI MẶC ĐỊNH: HƯỚNG DẪN 2 CHIỀU & KHÁM PHÁ TỪ VỰNG */
         <div className="space-y-8 pt-2">
-          {/* 1. Hướng dẫn 2 chiều: Trung - Việt & Việt - Trung */}
+          {/* Hướng dẫn 2 chiều: Trung - Việt & Việt - Trung */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <button
               type="button"
@@ -330,12 +334,12 @@ export default function DictionaryPage() {
             </button>
           </div>
 
-          {/* 2. Phần "Khám phá từ vựng" (4 thẻ HSK 1) */}
+          {/* Phần "Khám phá từ vựng" (4 thẻ HSK 1) */}
           <div className="space-y-3">
             <div className="flex items-center justify-between">
               <div>
                 <h2 className="text-base font-bold text-[#0F172A]">Khám phá từ vựng HSK 1</h2>
-                <p className="text-[13px] text-[#64748B]">Bấm vào một từ để xem phát âm, nghĩa và ví dụ câu</p>
+                <p className="text-[13px] text-[#64748B]">Bấm vào một từ để xem phát âm, nghĩa, ví dụ và nét viết</p>
               </div>
               <span className="px-2.5 py-1 rounded-full bg-[#EFF6FF] border border-[#BFDBFE] text-[#1D4ED8] text-[12px] font-bold">
                 HSK 1
@@ -384,14 +388,14 @@ export default function DictionaryPage() {
             Không tìm thấy từ nào khớp với &quot;{query}&quot;
           </p>
           <p className="text-[13px] text-[#64748B]">
-            Gợi ý: Thử kiểm tra lỗi chính tả, gõ Pinyin không dấu hoặc tìm bằng nghĩa tiếng Việt.
+            Gợi ý: Thử kiểm tra lỗi chính tả, gõ Pinyin không dấu hoặc dùng bàn vẽ tay ✍️ để vẽ chữ.
           </p>
         </div>
       ) : (
         /* MASTER-DETAIL (KHI CÓ KẾT QUẢ TÌM KIẾM) */
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 h-[calc(100vh-320px)] min-h-[500px]">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 min-h-[580px]">
           {/* CỘT TRÁI: DANH SÁCH (MASTER) */}
-          <div className="md:col-span-4 bg-white rounded-2xl border border-[#E2E8F0] overflow-hidden flex flex-col shadow-xs">
+          <div className="md:col-span-4 bg-white rounded-2xl border border-[#E2E8F0] overflow-hidden flex flex-col shadow-xs max-h-[700px]">
             <div className="p-3.5 border-b border-[#F1F5F9] bg-[#F8FAFC]">
               <span className="text-[12px] font-bold text-[#64748B] uppercase tracking-wider">
                 Kết quả ({results.length})
@@ -433,23 +437,24 @@ export default function DictionaryPage() {
             </div>
           </div>
 
-          {/* CỘT PHẢI: CHI TIẾT (DETAIL) */}
-          <div className="md:col-span-8 bg-white rounded-2xl border border-[#E2E8F0] shadow-xs overflow-y-auto">
+          {/* CỘT PHẢI: CHI TIẾT (DETAIL) NHÚNG TRỰC TIẾP TABS */}
+          <div className="md:col-span-8 bg-white rounded-2xl border border-[#E2E8F0] shadow-xs overflow-y-auto max-h-[700px]">
             {selectedWord ? (
-              <div className="p-8 space-y-8">
-                {/* Header Chi tiết */}
-                <div className="flex flex-wrap items-start justify-between gap-4">
+              <div className="p-6 sm:p-8 space-y-6">
+                {/* Header Chi tiết Từ vựng */}
+                <div className="flex flex-wrap items-start justify-between gap-4 pb-4 border-b border-[#F1F5F9]">
                   <div className="space-y-2">
                     <div className="flex items-end gap-4">
-                      <h2 className="text-6xl font-bold text-[#0F172A] tracking-tight">
+                      <h2 className="text-5xl sm:text-6xl font-bold text-[#0F172A] tracking-tight">
                         {selectedWord.hanzi}
                       </h2>
                       <button
+                        type="button"
                         onClick={() => handleSpeak(selectedWord.hanzi)}
-                        className="mb-2 p-2.5 rounded-full bg-[#EFF6FF] text-[#1D4ED8] hover:bg-[#1D4ED8] hover:text-white transition-all shadow-2xs"
+                        className="mb-1.5 p-2.5 rounded-full bg-[#EFF6FF] text-[#1D4ED8] hover:bg-[#1D4ED8] hover:text-white transition-all shadow-2xs"
                         title="Nghe phát âm"
                       >
-                        <Volume2 className="w-6 h-6" />
+                        <Volume2 className="w-5 h-5" />
                       </button>
                     </div>
                     <div className="flex items-center gap-3">
@@ -465,115 +470,130 @@ export default function DictionaryPage() {
                       </span>
                     </div>
                   </div>
-                                    <div className="flex items-center gap-2.5">
+
+                  <div className="flex items-center gap-2.5">
                     {selectedWord.hskLevel > 0 && (
-                      <div className="px-3.5 py-1.5 bg-[#EFF6FF] text-[#1D4ED8] rounded-xl border border-[#BFDBFE] flex items-center gap-2 shadow-2xs">
+                      <div className="px-3 py-1.5 bg-[#EFF6FF] text-[#1D4ED8] rounded-xl border border-[#BFDBFE] flex items-center gap-1.5 shadow-2xs">
                         <Sparkles className="w-4 h-4" />
-                        <span className="text-sm font-bold">
+                        <span className="text-xs font-bold">
                           HSK {selectedWord.hskLevel}
                         </span>
                       </div>
                     )}
-                    {/* Nút mở Modal tập viết chữ Hán */}
-                    <button
-                      type="button"
-                      onClick={() => setIsWritingOpen(true)}
-                      className="px-3.5 py-1.5 bg-[#EFF6FF] text-[#1D4ED8] hover:bg-[#DBEAFE] border border-[#BFDBFE] rounded-xl flex items-center gap-2 text-sm font-bold shadow-2xs transition-all cursor-pointer"
-                    >
-                      <PenTool className="w-4 h-4" />
-                      <span>Tập viết</span>
-                    </button>
-                    {/* Nút mở Modal lưu vào bộ thẻ */}
-                    <button
-                      type="button"
-                      onClick={() => setIsAddToDeckOpen(true)}
-                      className="px-3.5 py-1.5 bg-[#1D4ED8] text-white hover:bg-[#1E40AF] rounded-xl flex items-center gap-2 text-sm font-bold shadow-xs transition-all cursor-pointer"
-                    >
-                      <FolderPlus className="w-4 h-4" />
-                      <span>Lưu vào bộ thẻ</span>
-                    </button>
-                  </div>
-                </div>
 
-                {/* Phần nghĩa */}
-                <div className="space-y-3">
-                  <div className="flex items-center gap-2 text-[#64748B]">
-                    <BookOpen className="w-5 h-5" />
-                    <h3 className="font-bold uppercase text-[12px] tracking-widest">
-                      Định nghĩa &amp; Nghĩa
-                    </h3>
-                  </div>
-                  <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#F1F5F9]">
-                    <p className="text-xl text-[#0F172A] leading-relaxed font-medium">
-                      {selectedWord.meaningVi}
-                    </p>
-                    {selectedWord.meaningEn && (
-                      <p className="mt-2 text-[#64748B] italic text-[14px]">
-                        English: {selectedWord.meaningEn}
-                      </p>
-                    )}
-                  </div>
-                </div>
+                    {/* NÚT LƯU VÀO BỘ THẺ DẠNG POPOVER (KHÔNG BẬT MODAL) */}
+                    <div className="relative">
+                      <button
+                        type="button"
+                        onClick={() => setIsAddToDeckOpen((prev) => !prev)}
+                        className="px-3.5 py-1.5 bg-[#1D4ED8] text-white hover:bg-[#1E40AF] rounded-xl flex items-center gap-2 text-sm font-bold shadow-xs transition-all cursor-pointer"
+                      >
+                        <FolderPlus className="w-4 h-4" />
+                        <span>Lưu vào bộ thẻ</span>
+                      </button>
 
-                {/* Phần ví dụ */}
-                {selectedWord.exampleHanzi && (
-                  <div className="space-y-3">
-                    <h3 className="font-bold uppercase text-[12px] tracking-widest text-[#64748B]">
-                      Ví dụ minh họa
-                    </h3>
-                    <div className="p-5 rounded-2xl border border-[#E2E8F0] space-y-2 hover:border-[#BFDBFE] transition-colors">
-                      <p className="text-2xl text-[#0F172A] font-medium">
-                        {selectedWord.exampleHanzi}
-                      </p>
-                      <div className="space-y-0.5">
-                        <p className="text-[#1D4ED8] font-medium text-[15px]">
-                          {selectedWord.examplePinyin}
-                        </p>
-                        <p className="text-[#475569] text-[14px]">
-                          {selectedWord.exampleVi}
-                        </p>
-                      </div>
+                      <AddToDeckPopover
+                        isOpen={isAddToDeckOpen}
+                        onClose={() => setIsAddToDeckOpen(false)}
+                        word={selectedWord}
+                      />
                     </div>
                   </div>
+                </div>
+
+                {/* HỆ THỐNG TABS NỘI DUNG NHÚNG TRỰC TIẾP (INLINE TABS) */}
+                <div className="flex items-center gap-1.5 p-1 bg-[#F1F5F9] rounded-xl w-fit border border-[#E2E8F0]">
+                  <button
+                    type="button"
+                    onClick={() => setDetailTab("definition")}
+                    className={`px-3.5 py-1.5 rounded-lg text-[13px] font-semibold transition-all ${
+                      detailTab === "definition"
+                        ? "bg-white text-[#0F172A] shadow-2xs"
+                        : "text-[#64748B] hover:text-[#0F172A]"
+                    }`}
+                  >
+                    📖 Định nghĩa &amp; Ví dụ
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setDetailTab("strokes")}
+                    className={`px-3.5 py-1.5 rounded-lg text-[13px] font-semibold transition-all flex items-center gap-1.5 ${
+                      detailTab === "strokes"
+                        ? "bg-white text-[#1D4ED8] shadow-2xs"
+                        : "text-[#64748B] hover:text-[#0F172A]"
+                    }`}
+                  >
+                    <PenTool className="w-3.5 h-3.5" />
+                    <span>Nét bút thuận &amp; Tập viết</span>
+                  </button>
+                </div>
+
+                {/* NỘI DUNG THEO TAB */}
+                {detailTab === "definition" ? (
+                  <div className="space-y-6 animate-in fade-in duration-150">
+                    {/* Phần nghĩa */}
+                    <div className="space-y-2.5">
+                      <div className="flex items-center gap-2 text-[#64748B]">
+                        <BookOpen className="w-4 h-4" />
+                        <h3 className="font-bold uppercase text-[12px] tracking-widest">
+                          Định nghĩa &amp; Nghĩa
+                        </h3>
+                      </div>
+                      <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#F1F5F9]">
+                        <p className="text-xl text-[#0F172A] leading-relaxed font-medium">
+                          {selectedWord.meaningVi}
+                        </p>
+                        {selectedWord.meaningEn && (
+                          <p className="mt-2 text-[#64748B] italic text-[14px]">
+                            English: {selectedWord.meaningEn}
+                          </p>
+                        )}
+                      </div>
+                    </div>
+
+                    {/* Phần ví dụ */}
+                    {selectedWord.exampleHanzi && (
+                      <div className="space-y-2.5">
+                        <h3 className="font-bold uppercase text-[12px] tracking-widest text-[#64748B]">
+                          Ví dụ minh họa
+                        </h3>
+                        <div className="p-5 rounded-2xl border border-[#E2E8F0] space-y-2 hover:border-[#BFDBFE] transition-colors bg-white">
+                          <p className="text-2xl text-[#0F172A] font-medium">
+                            {selectedWord.exampleHanzi}
+                          </p>
+                          <div className="space-y-0.5">
+                            <p className="text-[#1D4ED8] font-medium text-[15px]">
+                              {selectedWord.examplePinyin}
+                            </p>
+                            <p className="text-[#475569] text-[14px]">
+                              {selectedWord.exampleVi}
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                ) : (
+                  /* TAB NÉT BÚT THUẬN & TẬP VIẾT NHÚNG TRỰC TIẾP (KHÔNG BẬT MODAL) */
+                  <HanziWriterView
+                    key={selectedWord.id}
+                    hanzi={selectedWord.hanzi}
+                    pinyin={selectedWord.pinyin}
+                    meaning={selectedWord.meaningVi}
+                  />
                 )}
               </div>
             ) : (
-              <div className="h-full flex flex-col items-center justify-center text-[#94A3B8] p-8 text-center">
+              <div className="h-full flex flex-col items-center justify-center text-[#94A3B8] p-8 text-center min-h-[400px]">
                 <div className="w-16 h-16 bg-[#F8FAFC] rounded-full flex items-center justify-center mb-4">
                   <Search className="w-8 h-8 opacity-20" />
                 </div>
-                <p>Chọn một từ bên trái để xem chi tiết</p>
+                <p>Chọn một từ bên trái để xem chi tiết và nét viết</p>
               </div>
-                        )}
+            )}
           </div>
         </div>
       )}
-
-      <AddToDeckModal
-        isOpen={isAddToDeckOpen}
-        onClose={() => setIsAddToDeckOpen(false)}
-        word={selectedWord}
-      />
-      {/* Modal Luyện viết chữ Hán */}
-      {selectedWord && (
-        <HanziWriterModal
-          key={selectedWord.id}
-          isOpen={isWritingOpen}
-          onClose={() => setIsWritingOpen(false)}
-          hanzi={selectedWord.hanzi}
-          pinyin={selectedWord.pinyin}
-          meaning={selectedWord.meaningVi}
-        />
-      )}
-
-      <HandwritingSearchModal
-        isOpen={isHandwritingSearchOpen}
-        onClose={() => setIsHandwritingSearchOpen(false)}
-        onSelectWord={(text) => {
-          setQuery(text);
-          inputRef.current?.focus();
-        }}
-      />
     </div>
   );
 }

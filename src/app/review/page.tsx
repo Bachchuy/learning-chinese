@@ -34,7 +34,7 @@ import {
   DEFAULT_DAILY_LIMIT,
 } from "@/components/DailyTargetModal";
 
-import { HanziWriterModal } from "@/components/HanziWriterModal";
+import { HanziWriterView } from "@/components/HanziWriterView";
 
 interface WordItem {
   id: number;
@@ -77,7 +77,7 @@ function ReviewSessionContent() {
   const [isTargetModalOpen, setIsTargetModalOpen] = useState(false); // Trạng thái mở Modal chỉnh mục tiêu từ mới hàng ngày
   const [isAddingMore, setIsAddingMore] = useState(false); // Trạng thái đang nạp thêm 5 từ mới
 
-  const [isWritingOpen, setIsWritingOpen] = useState(false); // Trạng thái mở modal Hanzi Writer
+  const [isWritingActive, setIsWritingActive] = useState(false); // Trạng thái mở inline Hanzi Writer (nét bút & tập viết)
 
   // Quản lý mục tiêu ngày & học thêm (lazy initialization từ localStorage)
   const [dailyLimit, setDailyLimit] = useState<number>(() => {
@@ -106,6 +106,7 @@ function ReviewSessionContent() {
           setInitialTotal(res.queue.length);
           setCurrentIndex(0);
           setIsRevealed(false);
+        setIsWritingActive(false);
           setTodayNewCount(res.todayNewCount ?? 0);
           setHasMoreNewWords(res.hasMoreNewWords ?? false); // Cập nhật trạng thái còn từ mới hay không
           setTotalWordsInDeck(res.totalWordsInDeck ?? 0); // Cập nhật tổng số từ trong bộ thẻ để hiển thị tiến độ
@@ -175,6 +176,7 @@ function ReviewSessionContent() {
 
         // Chuyển sang thẻ tiếp theo
         setIsRevealed(false);
+        setIsWritingActive(false);
         setCurrentIndex((prev) => prev + 1);
       } catch (error) {
         console.error("Lỗi chấm điểm:", error);
@@ -199,6 +201,7 @@ function ReviewSessionContent() {
         setInitialTotal(res.queue.length);
         setCurrentIndex(0);
         setIsRevealed(false);
+        setIsWritingActive(false);
         setHasMoreNewWords(res.hasMoreNewWords ?? false);
       }
     } catch (err) {
@@ -218,7 +221,7 @@ function ReviewSessionContent() {
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
 
-      if (isWritingOpen || isTargetModalOpen) return;// Không xử lý phím tắt khi đang mở modal tập viết hoặc modal chỉnh mục tiêu
+      if (isWritingActive || isTargetModalOpen) return; // Khóa phím tắt khi đang mở chế độ tập viết hoặc modal chỉnh mục tiêu
       if (
         e.target instanceof HTMLInputElement ||
         e.target instanceof HTMLTextAreaElement
@@ -245,7 +248,7 @@ function ReviewSessionContent() {
 
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [isRevealed, isSubmitting, currentItem, handleGrade, handleSpeak, isWritingOpen, isTargetModalOpen]);
+  }, [isRevealed, isSubmitting, currentItem, handleGrade, handleSpeak, isWritingActive, isTargetModalOpen]);
 
   // Tính toán trước nhãn interval cho 4 nút bấm
   const nextIntervals = React.useMemo(() => {
@@ -485,16 +488,33 @@ function ReviewSessionContent() {
               <span className="text-[15px] font-semibold text-[#0369A1] uppercase tracking-wider bg-[#E0F2FE] px-3 py-1 rounded-lg">
                 Hán-Việt: {currentItem.word.hanviet}
               </span>
-              {/* Nút mở Modal tập viết chữ Hán */}
+              {/* Nút bật/tắt inline tập viết chữ Hán */}
               <button
                 type="button"
-                onClick={() => setIsWritingOpen(true)}
-                className="px-3 py-1 bg-white hover:bg-[#EFF6FF] text-[#1D4ED8] border border-[#BFDBFE] rounded-lg text-[13px] font-semibold flex items-center gap-1.5 shadow-2xs transition-all cursor-pointer"
+                onClick={() => setIsWritingActive((prev) => !prev)}
+                className={`px-3 py-1 rounded-lg text-[13px] font-semibold flex items-center gap-1.5 shadow-2xs transition-all cursor-pointer ${
+                  isWritingActive
+                    ? "bg-[#1D4ED8] text-white border border-[#1D4ED8]"
+                    : "bg-white hover:bg-[#EFF6FF] text-[#1D4ED8] border border-[#BFDBFE]"
+                }`}
+                title="Mở khu vực xem nét bút và tập viết trực tiếp"
               >
                 <PenTool className="w-3.5 h-3.5" />
-                <span>Tập viết</span>
+                <span>{isWritingActive ? "Đóng nét bút" : "Nét bút & Tập viết"}</span>
               </button>
             </div>
+
+            {/* KHU VỰC TẬP VIẾT INLINE TRỰC TIẾP TRÊN THẺ */}
+            {isWritingActive && (
+              <div className="bg-white p-4 sm:p-6 rounded-2xl border border-[#CBD5E1] shadow-2xs animate-in fade-in duration-200">
+                <HanziWriterView
+                  key={currentItem.word.id}
+                  hanzi={currentItem.word.hanzi}
+                  pinyin={currentItem.word.pinyin}
+                  meaning={currentItem.word.meaningVi}
+                />
+              </div>
+            )}
 
             
 
@@ -614,17 +634,6 @@ function ReviewSessionContent() {
         onSave={handleSaveTarget}
       />
 
-      {/* MODAL LUYỆN VIẾT CHỮ HÁN TRÊN FLASHCARD */}
-      {currentItem && (
-        <HanziWriterModal
-          key={currentItem.word.id}
-          isOpen={isWritingOpen}
-          onClose={() => setIsWritingOpen(false)}
-          hanzi={currentItem.word.hanzi}
-          pinyin={currentItem.word.pinyin}
-          meaning={currentItem.word.meaningVi}
-        />
-      )}
     </div>
   );
 }
