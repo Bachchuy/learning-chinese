@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "nunepaho — Học Tiếng Trung HSK & Hán-Việt với FSRS",
+  title: "nunepaho - Ngốc nên phải học ",
   description:
     "Ứng dụng học 150 từ vựng HSK 2.0 Cấp 1 kết hợp Âm Hán-Việt và thuật toán ghi nhớ lặp lại ngắt quãng FSRS.",
   icons: {

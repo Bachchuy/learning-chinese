@@ -150,13 +150,13 @@ export default function PracticeHubPage() {
                   Nét bút thuận & Tập viết chữ Hán
                 </h3>
                 <p className="text-[14px] text-[#64748B] mt-1.5 leading-relaxed">
-                  Xem hoạt hình từng nét viết theo chuẩn quốc gia, đếm số nét, viết thử trên ô chữ Mễ và làm Quiz kiểm tra khả năng nhớ nét chữ.
+                  Xem hoạt hình từng nét viết theo chuẩn quốc gia, đếm số nét, viết thử trên ô chữ và làm Quiz kiểm tra khả năng nhớ nét chữ.
                 </p>
               </div>
 
               <div className="flex flex-wrap gap-2 pt-1">
                 <span className="px-2.5 py-1 rounded-lg bg-[#F1F5F9] text-[#475569] text-[12px] font-medium">
-                  ✍️ Ô kẻ chữ Mễ
+                  ✍️ Ô kẻ chữ 
                 </span>
                 <span className="px-2.5 py-1 rounded-lg bg-[#F1F5F9] text-[#475569] text-[12px] font-medium">
                   🎬 Hoạt hình nét bút

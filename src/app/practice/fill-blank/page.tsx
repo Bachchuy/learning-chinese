@@ -14,6 +14,7 @@ import {
   ArrowRight,
   Eye,
   EyeOff,
+  Lightbulb,
 } from "lucide-react";
 
 import {
@@ -35,6 +36,7 @@ export default function FillInTheBlankPage() {
   const [score, setScore] = useState(0);
   const [isCompleted, setIsCompleted] = useState(false);
   const [showHint, setShowHint] = useState(false);
+  const [showMeaningHint, setShowMeaningHint] = useState(false);
 
   // Phát âm tiếng Trung
   const handleSpeak = useCallback((text: string) => {
@@ -56,6 +58,7 @@ export default function FillInTheBlankPage() {
     setStatus("idle");
     setSelectedOptionId(null);
     setShowHint(false);
+    setShowMeaningHint(false);
 
     try {
       const res = await getFillBlankExercisesAction(10, 1);
@@ -108,6 +111,7 @@ export default function FillInTheBlankPage() {
       setSelectedOptionId(null);
       setStatus("idle");
       setShowHint(false);
+      setShowMeaningHint(false);
     } else {
       setIsCompleted(true);
     }
@@ -274,11 +278,29 @@ export default function FillInTheBlankPage() {
             {/* Gợi ý pinyin */}
             <button
               onClick={() => setShowHint(!showHint)}
-              className="flex items-center gap-1 px-2.5 py-1 rounded-lg text-[12px] font-medium text-[#64748B] hover:text-[#0F172A] hover:bg-[#F1F5F9] transition-colors cursor-pointer"
+              className={`flex items-center gap-1 px-2.5 py-1 rounded-lg text-[12px] font-medium transition-colors cursor-pointer ${
+                showHint
+                  ? "bg-[#EFF6FF] text-[#1D4ED8] border border-[#BFDBFE]"
+                  : "text-[#64748B] hover:text-[#0F172A] hover:bg-[#F1F5F9]"
+              }`}
               title="Xem gợi ý Pinyin"
             >
               {showHint ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
               <span>{showHint ? "Ẩn Pinyin" : "Gợi ý Pinyin"}</span>
+            </button>
+
+            {/* Gợi ý nghĩa câu */}
+            <button
+              onClick={() => setShowMeaningHint(!showMeaningHint)}
+              className={`flex items-center gap-1 px-2.5 py-1 rounded-lg text-[12px] font-medium transition-colors cursor-pointer ${
+                showMeaningHint
+                  ? "bg-[#EFF6FF] text-[#1D4ED8] border border-[#BFDBFE]"
+                  : "text-[#64748B] hover:text-[#0F172A] hover:bg-[#F1F5F9]"
+              }`}
+              title="Xem gợi ý dịch nghĩa"
+            >
+              <Lightbulb className="w-3.5 h-3.5" />
+              <span>{showMeaningHint ? "Ẩn nghĩa" : "Gợi ý nghĩa"}</span>
             </button>
 
             {/* Nút nghe câu */}
@@ -314,14 +336,21 @@ export default function FillInTheBlankPage() {
           <span>{currentExercise.suffixSentence}</span>
         </div>
 
-        {/* NGHĨA TIẾNG VIỆT */}
-        <div className="text-center">
-          <p className="text-[17px] font-medium text-[#475569]">
-            &ldquo;{currentExercise.meaningVi}&rdquo;
-          </p>
+        {/* NGHĨA TIẾNG VIỆT (CHỈ HIỂN THỊ KHI BẬT GỢI Ý HOẶC SAU KHI ĐÃ TRẢ LỜI) */}
+        <div className="text-center min-h-[32px] flex flex-col items-center justify-center">
+          {showMeaningHint || status !== "idle" ? (
+            <p className="text-[16px] font-medium text-[#475569] animate-in fade-in duration-150">
+              &ldquo;{currentExercise.meaningVi}&rdquo;
+            </p>
+          ) : (
+            <p className="text-[13px] text-[#94A3B8] italic select-none">
+              💡 Đọc hiểu ngữ cảnh câu tiếng Trung và chọn Hán tự thích hợp
+            </p>
+          )}
+
           {showHint && (
-            <p className="text-[14px] text-[#1D4ED8] font-mono mt-1.5 animate-in fade-in duration-150">
-              💡 {currentExercise.pinyin}
+            <p className="text-[14px] text-[#1D4ED8] font-medium mt-1.5 animate-in fade-in duration-150">
+              Pinyin: {currentExercise.pinyin}
             </p>
           )}
         </div>
@@ -367,9 +396,9 @@ export default function FillInTheBlankPage() {
                 key={option.id}
                 onClick={() => handleSelectOption(option.id)}
                 disabled={status !== "idle"}
-                className={`p-4 rounded-2xl border-2 transition-all flex items-center justify-between cursor-pointer select-none text-left ${cardStyle}`}
+                className={`p-4 rounded-2xl border-2 transition-all flex items-center justify-between cursor-pointer select-none text-left min-h-[72px] ${cardStyle}`}
               >
-                <div className="flex items-center gap-3">
+                <div className="flex items-center gap-3.5">
                   <div
                     className={`w-8 h-8 rounded-xl flex items-center justify-center font-bold text-[13px] shrink-0 transition-colors ${badgeStyle}`}
                   >
@@ -377,14 +406,22 @@ export default function FillInTheBlankPage() {
                   </div>
 
                   <div>
-                    <div className="text-xl font-bold">{option.hanzi}</div>
-                    <div className="text-[12px] opacity-80">{option.pinyin}</div>
+                    {/* CHỮ HÁN HIỂN THỊ TO RÕ RÀNG */}
+                    <div className="text-2xl font-bold">{option.hanzi}</div>
+                    
+                    {/* CHỈ HIỆN PINYIN SAU KHI ĐÃ KIỂM TRA ĐÁP ÁN (TRÁNH SPOIL) */}
+                    {status !== "idle" && (
+                      <div className="text-[12px] opacity-80 mt-0.5">{option.pinyin}</div>
+                    )}
                   </div>
                 </div>
 
-                <div className="text-[13px] text-right max-w-[120px] truncate opacity-85">
-                  {option.meaningVi}
-                </div>
+                {/* CHỈ HIỆN NGHĨA TIẾNG VIỆT SAU KHI ĐÃ KIỂM TRA ĐÁP ÁN */}
+                {status !== "idle" && (
+                  <div className="text-[13px] text-right max-w-[130px] truncate opacity-85 font-medium animate-in fade-in duration-150">
+                    {option.meaningVi}
+                  </div>
+                )}
               </button>
             );
           })}

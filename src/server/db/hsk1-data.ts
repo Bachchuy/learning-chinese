@@ -122,9 +122,9 @@ export const HSK1_WORDS: HSKWordSeed[] = [
     meaningEn: "you're welcome; don't mention it",
     partsOfSpeech: "cụm từ",
     hskLevel: 1,
-    exampleHanzi: "谢谢你！——不客气。",
-    examplePinyin: "Xièxie nǐ! —— Bú kèqi.",
-    exampleVi: "Cảm ơn bạn! —— Đừng khách sáo."
+    exampleHanzi: "谢谢你！— 不客气。",
+    examplePinyin: "Xièxie nǐ! — Bú kèqi.",
+    exampleVi: "Cảm ơn bạn! — Đừng khách sáo."
   },
   {
     hanzi: "菜",
@@ -892,9 +892,9 @@ export const HSK1_WORDS: HSKWordSeed[] = [
     meaningEn: "it doesn't matter; that's all right",
     partsOfSpeech: "cụm từ",
     hskLevel: 1,
-    exampleHanzi: "对不起！——没关系。",
-    examplePinyin: "Duìbuqǐ! —— Méi guānxi.",
-    exampleVi: "Xin lỗi! —— Không sao đâu."
+    exampleHanzi: "对不起！— 没关系。",
+    examplePinyin: "Duìbuqǐ! — Méi guānxi.",
+    exampleVi: "Xin lỗi! — Không sao đâu."
   },
   {
     hanzi: "没有",
@@ -1774,9 +1774,9 @@ export const HSK1_WORDS: HSKWordSeed[] = [
     meaningEn: "to thank; thanks",
     partsOfSpeech: "động từ",
     hskLevel: 1,
-    exampleHanzi: "非常感谢！——不用谢。",
-    examplePinyin: "Fēicháng gǎnxiè! —— Bú yòng xiè.",
-    exampleVi: "Vô cùng cảm ơn! —— Không có gì."
+    exampleHanzi: "非常感谢！— 不用谢。",
+    examplePinyin: "Fēicháng gǎnxiè! — Bú yòng xiè.",
+    exampleVi: "Vô cùng cảm ơn! — Không có gì."
   },
   {
     hanzi: "星期",

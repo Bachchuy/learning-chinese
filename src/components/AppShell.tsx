@@ -65,7 +65,7 @@ export function AppShell({ children }: AppShellProps) {
           href="/"
           className="h-16 flex items-center px-6 border-b border-[#E2E8F0] gap-3 hover:opacity-95 transition-opacity"
         >
-          <BrandLogo size={28} showWordmark={true} subtitle="Học Tiếng Trung" />
+          <BrandLogo size={28} showWordmark={true} subtitle="Ngốc nên phải học" />
         </Link>
 
         {/* Navigation Links */}
