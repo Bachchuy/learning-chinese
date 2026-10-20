@@ -20,9 +20,22 @@ import {
 
 import {
   getSentenceExercisesAction,
-  type SentenceExercise,
   type SentenceToken,
 } from "@/server/actions/practice";
+import type { GrammarAnalysisResult } from "@/core/grammar";
+
+export interface SentenceExercise {
+  id: number;
+  targetHanzi: string;
+  targetClean: string;
+  pinyin: string;
+  meaningVi: string;
+  coreWordHanzi: string;
+  coreWordPinyin: string;
+  tokens: SentenceToken[];
+  correctTokens: string[];
+  grammar?: GrammarAnalysisResult;
+}
 
 export default function SentenceReorderingPage() {
   const [exercises, setExercises] = useState<SentenceExercise[]>([]);
@@ -338,7 +351,7 @@ export default function SentenceReorderingPage() {
       {/* 3. KHU VỰC GHÉP CÂU (TARGET DROP ZONE) */}
       <div className="space-y-2">
         <div className="flex items-center justify-between text-[13px] font-medium text-[#64748B] px-1">
-          <span>Câu của bạn (Bấm để gỡ từ):</span>
+          <span>Câu của bạn:</span>
           {selectedTokens.length > 0 && status !== "correct" && (
             <div className="flex items-center gap-2">
               <button
