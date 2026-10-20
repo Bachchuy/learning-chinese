@@ -16,6 +16,7 @@ import {
 import { getSystemDecks, getUserDecks, deleteDeck } from "@/server/actions/decks";
 import { CreateDeckModal } from "@/components/CreateDeckModal";
 import { ConfirmModal } from "@/components/ConfirmModal";
+import { getFsrsProgress, type FsrsProgress } from "@/server/actions/progress";
 
 interface DeckItem {
   id: string;
@@ -35,15 +36,19 @@ export default function DecksPage() {
   const [deckToDelete, setDeckToDelete] = useState<DeckItem | null>(null); // Bộ thẻ chờ xóa
   const [isDeletingDeck, setIsDeletingDeck] = useState(false); // Trạng thái đang xóa
 
+  const [progress, setProgress] = useState<FsrsProgress | null>(null); // Trạng thái tiến độ FSRS
+
   // Tải dữ liệu các bộ thẻ từ Server Actions
   const loadDecks = useCallback(async () => {
     try {
-      const [sys, user] = await Promise.all([
+      const [sys, user, prog] = await Promise.all([
         getSystemDecks(),
         getUserDecks(),
+        getFsrsProgress(), // Lấy tiến độ FSRS tổng quan
       ]);
       setSystemDeck(sys as DeckItem | null);
       setUserDecks(user as DeckItem[]);
+      setProgress(prog);
     } catch (err) {
       console.error("Lỗi tải bộ thẻ:", err);
     } finally {
@@ -56,7 +61,6 @@ export default function DecksPage() {
       loadDecks();
     }, 0); // Đặt timeout 0 để đảm bảo loadDecks được gọi sau khi component mount. Tại sao lại chọn 0ms? Vì chúng ta muốn đảm bảo rằng loadDecks được gọi sau khi component đã được render lần đầu tiên, nhưng không muốn delay quá lâu. 0ms là một cách để đưa hàm vào hàng đợi thực thi sau khi các tác vụ hiện tại hoàn thành.
     return () => clearTimeout(timer); // Cleanup: hủy timeout nếu component unmount trước khi timeout kết thúc
-    loadDecks();
   }, [loadDecks]);
 
   // Xóa bộ thẻ cá nhân
@@ -146,16 +150,37 @@ export default function DecksPage() {
             </div>
 
             {/* Thanh tiến độ */}
+                        {/* Thanh tiến độ FSRS */}
             <div className="space-y-2 pt-1">
               <div className="flex items-center justify-between text-[13px]">
                 <span className="text-[#64748B]">
-                  Tiến độ: <strong className="text-[#0F172A]">0/150 từ</strong>
+                  Tiến độ:{" "}
+                  <strong className="text-[#0F172A]">
+                    {progress?.learnedCount || 0}/{progress?.totalWords || 150} từ
+                  </strong>
                 </span>
-                <span className="text-[#1D4ED8] font-semibold">0%</span>
+                <span className="text-[#1D4ED8] font-semibold">
+                  {progress?.percentLearned || 0}%
+                </span>
               </div>
               <div className="w-full h-2 rounded-full bg-[#E2E8F0] overflow-hidden flex">
-                <div className="bg-[#15803D] h-full" style={{ width: "0%" }} title="Đã thuộc: 0" />
-                <div className="bg-[#1D4ED8] h-full" style={{ width: "0%" }} title="Đã học: 0" />
+                {/* Dải xanh lá: Đã thuộc */}
+                <div
+                  className="bg-[#15803D] h-full transition-all duration-500"
+                  style={{ width: `${progress?.percentMastered || 0}%` }}
+                  title={`Đã thuộc: ${progress?.masteredCount || 0} từ`}
+                />
+                {/* Dải xanh dương: Đang học */}
+                <div
+                  className="bg-[#1D4ED8] h-full transition-all duration-500"
+                  style={{
+                    width: `${Math.max(
+                      0,
+                      (progress?.percentLearned || 0) - (progress?.percentMastered || 0)
+                    )}%`,
+                  }}
+                  title={`Đang học: ${(progress?.learnedCount || 0) - (progress?.masteredCount || 0)} từ`}
+                />
               </div>
             </div>
 

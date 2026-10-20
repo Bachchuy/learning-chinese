@@ -4,6 +4,7 @@ import { words } from "@/server/db/schema";
 import { normalizeSearchQuery } from "@/core/search-normalize";
 import { or, ilike } from "drizzle-orm";
 
+export const dynamic = "force-dynamic";
 export async function GET(request: NextRequest) {
   try {
     const { searchParams } = new URL(request.url);

@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { getDeckDetails, removeWordFromDeck } from "@/server/actions/decks";
 import { ConfirmModal } from "@/components/ConfirmModal";
+import { getFsrsProgress, type FsrsProgress } from "@/server/actions/progress";
 
 interface WordItem {
   id: number;
@@ -51,6 +52,7 @@ export default function DeckDetailPage({
   const [words, setWords] = useState<WordItem[]>([]);
   const [searchFilter, setSearchFilter] = useState("");
   const [isLoading, setIsLoading] = useState(true);
+  const [progress, setProgress] = useState<FsrsProgress | null>(null); // Trạng thái tiến độ FSRS của bộ thẻ 
   // Trạng thái xóa từ vựng
   const [wordToDelete, setWordToDelete] = useState<WordItem | null>(null); // Từ đang chờ xác nhận xóa
   const [isDeleting, setIsDeleting] = useState(false); // Trạng thái đang xóa
@@ -60,10 +62,16 @@ export default function DeckDetailPage({
     let ignore = false;
     async function loadData() {
       try {
-        const res = await getDeckDetails(deckId);
+        const [res, prog] = await Promise.all([
+          getDeckDetails(deckId),
+          getFsrsProgress(deckId)
+        ]);
+        // Lấy chi tiết bộ thẻ
+        // Lấy tiến độ FSRS của bộ thẻ
         if (!ignore && res) {
           setDeck(res.deck as DeckItem);
-          setWords(res.words as WordItem[]);
+          setWords(res.words as WordItem[]); // Lưu danh sách từ vựng vào state
+          setProgress(prog);
         }
       } catch (err) {
         if (!ignore) console.error("Lỗi tải chi tiết bộ thẻ:", err);
@@ -174,6 +182,41 @@ export default function DeckDetailPage({
             <p className="text-[14px] text-[#64748B]">
               {words.length} từ vựng cốt lõi • {deck.description || "Danh sách từ vựng chi tiết"}
             </p>
+                        {/* Thanh tiến độ FSRS của riêng bộ thẻ này */}
+            {progress && progress.totalWords > 0 && (
+              <div className="space-y-1.5 pt-2 max-w-sm">
+                <div className="flex items-center justify-between text-[12px]">
+                  <span className="text-[#64748B]">
+                    Tiến độ:{" "}
+                    <strong className="text-[#0F172A]">
+                      {progress.learnedCount}/{progress.totalWords} từ
+                    </strong>
+                  </span>
+                  <span className="text-[#1D4ED8] font-bold">
+                    {progress.percentLearned}%
+                  </span>
+                </div>
+                <div className="w-full h-2 rounded-full bg-[#E2E8F0] overflow-hidden flex">
+                  {/* Dải xanh lá: Đã thuộc */}
+                  <div
+                    className="bg-[#15803D] h-full transition-all duration-500"
+                    style={{ width: `${progress.percentMastered}%` }}
+                    title={`Đã thuộc: ${progress.masteredCount} từ`}
+                  />
+                  {/* Dải xanh dương: Đang học */}
+                  <div
+                    className="bg-[#1D4ED8] h-full transition-all duration-500"
+                    style={{
+                      width: `${Math.max(
+                        0,
+                        progress.percentLearned - progress.percentMastered
+                      )}%`,
+                    }}
+                    title={`Đang học: ${progress.learnedCount - progress.masteredCount} từ`}
+                  />
+                </div>
+              </div>
+            )}
           </div>
 
           <Link
