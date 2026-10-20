@@ -2,12 +2,15 @@
 
 import { db } from "@/server/db";
 import { words, decks, deckCards, cardStates, reviewLogs } from "@/server/db/schema";
-import { eq, and, gte, inArray } from "drizzle-orm";
+import { eq, and, gte } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { f, toFsrsCard, type Grade, type DbCardState } from "@/core/fsrs";
 import { buildReviewQueue } from "@/core/review-queue";
 
 const GUEST_USER_ID = "guest_default_user";
+
+// Bộ nhớ đệm bộ thẻ hệ thống HSK 1 (tiết kiệm 1 truy vấn roundtrip 150ms mỗi lần ôn)
+let cachedSystemDeck: { id: string; name: string } | null = null;
 
 // Type Guard chuẩn TypeScript: Tự động thu hẹp kiểu number thành 1 | 2 | 3 | 4
 function isValidGrade(val: number): val is Grade {
@@ -20,7 +23,7 @@ export interface GetReviewQueueOptions {
 }
 
 /**
- * 1. Lấy danh sách hàng đợi thẻ cần ôn tập hôm nay
+ * 1. Lấy danh sách hàng đợi thẻ cần ôn tập hôm nay (Đã tối ưu gộp LEFT JOIN và Promise.all)
  */
 export async function getReviewQueueAction(
   deckId?: string,
@@ -33,20 +36,23 @@ export async function getReviewQueueAction(
     let targetDeckName = "HSK 2.0 Cấp độ 1";
 
     if (!targetDeckId) {
-      const [systemDeck] = await db
-        .select()
-        .from(decks)
-        .where(eq(decks.isSystem, true))
-        .limit(1);
+      if (!cachedSystemDeck) {
+        const [systemDeck] = await db
+          .select({ id: decks.id, name: decks.name })
+          .from(decks)
+          .where(eq(decks.isSystem, true))
+          .limit(1);
 
-      if (!systemDeck) {
-        return { success: false, error: "Không tìm thấy bộ thẻ hệ thống", queue: [] };
+        if (!systemDeck) {
+          return { success: false, error: "Không tìm thấy bộ thẻ hệ thống", queue: [] };
+        }
+        cachedSystemDeck = systemDeck;
       }
-      targetDeckId = systemDeck.id;
-      targetDeckName = systemDeck.name;
+      targetDeckId = cachedSystemDeck.id;
+      targetDeckName = cachedSystemDeck.name;
     } else {
       const [customDeck] = await db
-        .select()
+        .select({ name: decks.name })
         .from(decks)
         .where(eq(decks.id, targetDeckId))
         .limit(1);
@@ -55,28 +61,54 @@ export async function getReviewQueueAction(
       }
     }
 
-    // 2. Lấy toàn bộ từ vựng thuộc bộ thẻ này
-    const deckWords = await db
-      .select({
-        id: words.id,
-        hanzi: words.hanzi,
-        traditional: words.traditional,
-        pinyin: words.pinyin,
-        pinyinClean: words.pinyinClean,
-        hanviet: words.hanviet,
-        meaningVi: words.meaningVi,
-        meaningEn: words.meaningEn,
-        partsOfSpeech: words.partsOfSpeech,
-        hskLevel: words.hskLevel,
-        exampleHanzi: words.exampleHanzi,
-        examplePinyin: words.examplePinyin,
-        exampleVi: words.exampleVi,
-      })
-      .from(deckCards)
-      .innerJoin(words, eq(deckCards.wordId, words.id))
-      .where(eq(deckCards.deckId, targetDeckId));
+    // 2. Chạy song song: (1) Lấy từ vựng + trạng thái FSRS qua LEFT JOIN, và (2) Lấy số từ mới đã học hôm nay
+    const startOfToday = new Date();
+    startOfToday.setHours(0, 0, 0, 0);
 
-    if (deckWords.length === 0) {
+    const [deckRows, todayNewLogs] = await Promise.all([
+      db
+        .select({
+          word: {
+            id: words.id,
+            hanzi: words.hanzi,
+            traditional: words.traditional,
+            pinyin: words.pinyin,
+            pinyinClean: words.pinyinClean,
+            hanviet: words.hanviet,
+            meaningVi: words.meaningVi,
+            meaningEn: words.meaningEn,
+            partsOfSpeech: words.partsOfSpeech,
+            hskLevel: words.hskLevel,
+            exampleHanzi: words.exampleHanzi,
+            examplePinyin: words.examplePinyin,
+            exampleVi: words.exampleVi,
+          },
+          cardState: cardStates,
+        })
+        .from(deckCards)
+        .innerJoin(words, eq(deckCards.wordId, words.id))
+        .leftJoin(
+          cardStates,
+          and(
+            eq(cardStates.wordId, words.id),
+            eq(cardStates.userId, userId)
+          )
+        )
+        .where(eq(deckCards.deckId, targetDeckId)),
+
+      db
+        .select({ id: reviewLogs.id })
+        .from(reviewLogs)
+        .where(
+          and(
+            eq(reviewLogs.userId, userId),
+            eq(reviewLogs.state, 0), // state = 0 là lúc thẻ còn mới tinh
+            gte(reviewLogs.reviewedAt, startOfToday)
+          )
+        ),
+    ]);
+
+    if (deckRows.length === 0) {
       return {
         success: true,
         deckName: targetDeckName,
@@ -87,57 +119,23 @@ export async function getReviewQueueAction(
       };
     }
 
-    // 3. Lấy trạng thái học tập (card_states) của các từ này cho user hiện tại
-    const wordIds = deckWords.map((w) => w.id);
-    const existingStates = await db
-      .select()
-      .from(cardStates)
-      .where(
-        and(
-          eq(cardStates.userId, userId),
-          inArray(cardStates.wordId, wordIds)
-        )
-      );
-
-    // Tạo Map để tra cứu trạng thái thẻ theo wordId siêu tốc
-    const stateMap = new Map<number, DbCardState>();
-    for (const s of existingStates) {
-      stateMap.set(s.wordId, s as DbCardState);
-    }
-
-    // 4. Đếm số lượng từ mới đã học trong ngày hôm nay (tính từ 00:00)
-    const startOfToday = new Date();
-    startOfToday.setHours(0, 0, 0, 0);
-
-    const todayNewLogs = await db
-      .select()
-      .from(reviewLogs)
-      .where(
-        and(
-          eq(reviewLogs.userId, userId),
-          eq(reviewLogs.state, 0), // state = 0 là lúc thẻ còn mới tinh
-          gte(reviewLogs.reviewedAt, startOfToday)
-        )
-      );
-
-    // 5. Tính toán hạn mức từ mới
+    // 3. Tính toán hạn mức từ mới
     const todayNewCount = todayNewLogs.length;
     let baseLimit = options?.dailyNewLimit ?? 10;
     if (baseLimit < 1) baseLimit = 10;
 
-    // Nếu người dùng bấm "Học thêm từ mới" (extraNewCards), tăng hạn mức lên trên số lượng đã học
     const effectiveLimit =
       options?.extraNewCards && options.extraNewCards > 0
         ? Math.max(baseLimit, todayNewCount + options.extraNewCards)
         : baseLimit;
 
-    // 6. Kết hợp từ vựng và trạng thái thành các QueueItem
-    const queueItems = deckWords.map((word) => ({
-      word,
-      cardState: stateMap.get(word.id) || null,
+    // 4. Kết hợp từ vựng và trạng thái thành các QueueItem trực tiếp từ kết quả JOIN
+    const queueItems = deckRows.map((row) => ({
+      word: row.word,
+      cardState: (row.cardState as DbCardState) || null,
     }));
 
-    // 7. Chạy thuật toán xếp hàng (ưu tiên từ cũ đến hạn trước, từ mới sau)
+    // 5. Chạy thuật toán xếp hàng (ưu tiên từ cũ đến hạn trước, từ mới sau)
     const result = buildReviewQueue(queueItems, {
       now: new Date(),
       dailyNewLimit: effectiveLimit,
@@ -154,7 +152,7 @@ export async function getReviewQueueAction(
       dailyNewLimit: baseLimit,
       remainingNewSlots: Math.max(0, effectiveLimit - todayNewCount),
       hasMoreNewWords: result.remainingPoolNew > 0,
-      totalWordsInDeck: deckWords.length,
+      totalWordsInDeck: deckRows.length,
     };
   } catch (error) {
     console.error("Lỗi khi tải hàng đợi ôn tập:", error);

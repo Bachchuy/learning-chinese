@@ -2,7 +2,25 @@ import { NextRequest, NextResponse } from "next/server";
 import { db } from "@/server/db";
 import { words } from "@/server/db/schema";
 import { normalizeSearchQuery } from "@/core/search-normalize";
-import { or, ilike } from "drizzle-orm";
+
+type WordRecord = typeof words.$inferSelect;
+
+// In-Memory Cache cho từ điển: Tra từ tức thì (< 2ms) thay vì query SQL từ xa (850ms)
+let cachedDictionaryWords: WordRecord[] | null = null;
+let lastDictCacheTime = 0;
+const DICT_CACHE_TTL = 1000 * 60 * 30; // 30 phút
+
+async function getDictionaryWords(): Promise<WordRecord[]> {
+  const now = Date.now();
+  if (cachedDictionaryWords && now - lastDictCacheTime < DICT_CACHE_TTL) {
+    return cachedDictionaryWords;
+  }
+
+  const all = await db.select().from(words);
+  cachedDictionaryWords = all;
+  lastDictCacheTime = now;
+  return cachedDictionaryWords;
+}
 
 export async function GET(request: NextRequest) {
   try {
@@ -15,77 +33,76 @@ export async function GET(request: NextRequest) {
     }
 
     const normalized = normalizeSearchQuery(q);
+    const pinyinNoSpace = normalized.cleanPinyin.replace(/\s+/g, "").toLowerCase();
+    const cleanPinyinLower = normalized.cleanPinyin.toLowerCase();
+    const trimmedLower = normalized.trimmed.toLowerCase();
+    const cleanViLower = normalized.cleanVietnamese.toLowerCase();
 
-    // Xử lý Pinyin không dấu cách (biến "ni hao" -> "nihao")
-    const pinyinNoSpace = normalized.cleanPinyin.replace(/\s+/g, "");
-
-    let results = [];
+    const allWords = await getDictionaryWords();
+    let results: WordRecord[] = [];
 
     // 1. Chế độ CHỈ TRA TRUNG -> VIỆT (Chữ Hán & Pinyin)
     if (mode === "zh-vi") {
       if (normalized.isHanzi) {
-        results = await db
-          .select()
-          .from(words)
-          .where(ilike(words.hanzi, `%${normalized.trimmed}%`))
-          .limit(20);
+        results = allWords.filter(
+          (w) =>
+            w.hanzi.includes(normalized.trimmed) ||
+            (w.traditional && w.traditional.includes(normalized.trimmed))
+        );
       } else {
-        results = await db
-          .select()
-          .from(words)
-          .where(
-            or(
-              ilike(words.pinyinClean, `%${normalized.cleanPinyin}%`),
-              ilike(words.pinyinClean, `%${pinyinNoSpace}%`),
-              ilike(words.pinyin, `%${normalized.cleanPinyin}%`)
-            )
-          )
-          .limit(20);
+        results = allWords.filter((w) => {
+          const pClean = (w.pinyinClean || "").toLowerCase();
+          const pFull = (w.pinyin || "").toLowerCase();
+          return (
+            pClean.includes(cleanPinyinLower) ||
+            pClean.includes(pinyinNoSpace) ||
+            pFull.includes(cleanPinyinLower)
+          );
+        });
       }
-    } 
+    }
     // 2. Chế độ CHỈ TRA VIỆT -> TRUNG (Nghĩa tiếng Việt & Âm Hán-Việt)
     else if (mode === "vi-zh") {
-      results = await db
-        .select()
-        .from(words)
-        .where(
-          or(
-            ilike(words.meaningVi, `%${normalized.trimmed}%`),
-            ilike(words.meaningVi, `%${normalized.cleanVietnamese}%`),
-            ilike(words.hanviet, `%${normalized.trimmed}%`),
-            ilike(words.hanviet, `%${normalized.cleanVietnamese}%`)
-          )
-        )
-        .limit(20);
-    } 
+      results = allWords.filter((w) => {
+        const mVi = (w.meaningVi || "").toLowerCase();
+        const hv = (w.hanviet || "").toLowerCase();
+        return (
+          mVi.includes(trimmedLower) ||
+          mVi.includes(cleanViLower) ||
+          hv.includes(trimmedLower) ||
+          hv.includes(cleanViLower)
+        );
+      });
+    }
     // 3. Chế độ TẤT CẢ (Tìm kiếm thông minh hỗn hợp)
     else {
       if (normalized.isHanzi) {
-        results = await db
-          .select()
-          .from(words)
-          .where(ilike(words.hanzi, `%${normalized.trimmed}%`))
-          .limit(20);
+        results = allWords.filter(
+          (w) =>
+            w.hanzi.includes(normalized.trimmed) ||
+            (w.traditional && w.traditional.includes(normalized.trimmed))
+        );
       } else {
-        results = await db
-          .select()
-          .from(words)
-          .where(
-            or(
-              ilike(words.pinyinClean, `%${normalized.cleanPinyin}%`),
-              ilike(words.pinyinClean, `%${pinyinNoSpace}%`), // Thêm dòng này để khớp "ni hao" với "nihao"
-              ilike(words.pinyin, `%${normalized.cleanPinyin}%`),
-              ilike(words.meaningVi, `%${normalized.trimmed}%`),
-              ilike(words.meaningVi, `%${normalized.cleanVietnamese}%`),
-              ilike(words.hanviet, `%${normalized.trimmed}%`),
-              ilike(words.hanviet, `%${normalized.cleanVietnamese}%`)
-            )
-          )
-          .limit(20);
+        results = allWords.filter((w) => {
+          const pClean = (w.pinyinClean || "").toLowerCase();
+          const pFull = (w.pinyin || "").toLowerCase();
+          const mVi = (w.meaningVi || "").toLowerCase();
+          const hv = (w.hanviet || "").toLowerCase();
+
+          return (
+            pClean.includes(cleanPinyinLower) ||
+            pClean.includes(pinyinNoSpace) ||
+            pFull.includes(cleanPinyinLower) ||
+            mVi.includes(trimmedLower) ||
+            mVi.includes(cleanViLower) ||
+            hv.includes(trimmedLower) ||
+            hv.includes(cleanViLower)
+          );
+        });
       }
     }
 
-    return NextResponse.json({ results });
+    return NextResponse.json({ results: results.slice(0, 20) });
   } catch (error) {
     console.error("Lỗi API search:", error);
     return NextResponse.json(

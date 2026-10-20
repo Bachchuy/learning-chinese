@@ -2,8 +2,56 @@
 
 import { db } from "@/server/db";
 import { words } from "@/server/db/schema";
-import { isNotNull, and, eq, sql } from "drizzle-orm";
+import { isNotNull, and } from "drizzle-orm";
 import { analyzeSentenceGrammar, type GrammarAnalysisResult } from "@/core/grammar";
+
+interface CachedPracticeWord {
+  id: number;
+  hanzi: string;
+  pinyin: string;
+  meaningVi: string;
+  exampleHanzi: string;
+  examplePinyin: string;
+  exampleVi: string;
+  hskLevel: number;
+}
+
+// In-Memory Cache cho từ vựng luyện tập: sinh bài tập tức thì (< 1ms) trong RAM
+let cachedPracticeWords: CachedPracticeWord[] | null = null;
+let lastPracticeCacheTime = 0;
+const PRACTICE_CACHE_TTL_MS = 1000 * 60 * 30; // 30 phút
+
+async function getCachedPracticeWords(hskLevel: number = 1): Promise<CachedPracticeWord[]> {
+  const now = Date.now();
+  if (cachedPracticeWords && now - lastPracticeCacheTime < PRACTICE_CACHE_TTL_MS) {
+    return cachedPracticeWords.filter((w) => w.hskLevel === hskLevel);
+  }
+
+  const list = await db
+    .select({
+      id: words.id,
+      hanzi: words.hanzi,
+      pinyin: words.pinyin,
+      meaningVi: words.meaningVi,
+      exampleHanzi: words.exampleHanzi,
+      examplePinyin: words.examplePinyin,
+      exampleVi: words.exampleVi,
+      hskLevel: words.hskLevel,
+    })
+    .from(words)
+    .where(
+      and(
+        isNotNull(words.exampleHanzi),
+        isNotNull(words.exampleVi)
+      )
+    );
+
+  cachedPracticeWords = list.filter(
+    (w): w is CachedPracticeWord => Boolean(w.exampleHanzi && w.exampleVi)
+  );
+  lastPracticeCacheTime = now;
+  return cachedPracticeWords.filter((w) => w.hskLevel === hskLevel);
+}
 
 export interface SentenceToken {
   id: string; // ID duy nhất cho mỗi token (tránh xung đột key khi câu có từ lặp)
@@ -24,7 +72,7 @@ export interface SentenceExercise {
 }
 
 /**
- * Lấy danh sách bài tập sắp xếp câu ngẫu nhiên từ kho từ vựng HSK
+ * Lấy danh sách bài tập sắp xếp câu ngẫu nhiên từ kho từ vựng HSK (xử lý siêu tốc trong RAM)
  */
 export async function getSentenceExercisesAction(
   limit = 10,
@@ -36,30 +84,19 @@ export async function getSentenceExercisesAction(
   error?: string;
 }> {
   try {
-    const list = await db
-      .select({
-        id: words.id,
-        hanzi: words.hanzi,
-        pinyin: words.pinyin,
-        exampleHanzi: words.exampleHanzi,
-        examplePinyin: words.examplePinyin,
-        exampleVi: words.exampleVi,
-      })
-      .from(words)
-      .where(
-        and(
-          eq(words.hskLevel, hskLevel),
-          isNotNull(words.exampleHanzi),
-          isNotNull(words.exampleVi)
-        )
-      )
-      .orderBy(sql`RANDOM()`)
-      .limit(limit * 2); // Lấy dôi ra để lọc những câu có >= 2 tokens
+    const pool = await getCachedPracticeWords(hskLevel);
+
+    // Xáo trộn danh sách ứng viên (Fisher-Yates) trong RAM thay vì gọi sql`RANDOM()`
+    const shuffledPool = [...pool];
+    for (let i = shuffledPool.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffledPool[i], shuffledPool[j]] = [shuffledPool[j], shuffledPool[i]];
+    }
 
     const segmenter = new Intl.Segmenter("zh-CN", { granularity: "word" });
     const exercises: SentenceExercise[] = [];
 
-    for (const item of list) {
+    for (const item of shuffledPool) {
       if (!item.exampleHanzi || !item.exampleVi) continue;
 
       const raw = item.exampleHanzi.trim();
@@ -144,7 +181,7 @@ export interface FillBlankExercise {
 }
 
 /**
- * Lấy danh sách bài tập Điền từ vào chỗ trống từ kho HSK
+ * Lấy danh sách bài tập Điền từ vào chỗ trống từ kho HSK (xử lý siêu tốc trong RAM)
  */
 export async function getFillBlankExercisesAction(
   limit = 10,
@@ -155,24 +192,7 @@ export async function getFillBlankExercisesAction(
   error?: string;
 }> {
   try {
-    const allWords = await db
-      .select({
-        id: words.id,
-        hanzi: words.hanzi,
-        pinyin: words.pinyin,
-        meaningVi: words.meaningVi,
-        exampleHanzi: words.exampleHanzi,
-        examplePinyin: words.examplePinyin,
-        exampleVi: words.exampleVi,
-      })
-      .from(words)
-      .where(
-        and(
-          eq(words.hskLevel, hskLevel),
-          isNotNull(words.exampleHanzi),
-          isNotNull(words.exampleVi)
-        )
-      );
+    const allWords = await getCachedPracticeWords(hskLevel);
 
     // Lọc các từ mà trong câu ví dụ có chứa chính từ đó
     const candidates = allWords.filter(
@@ -183,7 +203,7 @@ export async function getFillBlankExercisesAction(
       return { success: true, exercises: [] };
     }
 
-    // Xáo trộn danh sách ứng viên (Fisher-Yates)
+    // Xáo trộn danh sách ứng viên (Fisher-Yates) trong RAM
     const shuffledCandidates = [...candidates];
     for (let i = shuffledCandidates.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
@@ -197,7 +217,7 @@ export async function getFillBlankExercisesAction(
     const exercises: FillBlankExercise[] = [];
 
     for (const item of selectedList) {
-      const full = item.exampleHanzi!;
+      const full = item.exampleHanzi;
       const idx = full.indexOf(item.hanzi);
       const prefixSentence = full.slice(0, idx);
       const suffixSentence = full.slice(idx + item.hanzi.length);

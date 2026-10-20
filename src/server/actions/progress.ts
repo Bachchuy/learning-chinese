@@ -2,9 +2,12 @@
 
 import { db } from "@/server/db";
 import { words, deckCards, cardStates } from "@/server/db/schema";
-import { eq, and, inArray } from "drizzle-orm";
+import { eq, and, inArray, sql } from "drizzle-orm";
 
 const GUEST_USER_ID = "guest_default_user";
+
+// Bộ nhớ đệm tổng số lượng từ vựng hệ thống
+let cachedTotalWordsCount: number | null = null;
 
 export interface FsrsProgress {
   totalWords: number;      // Tổng số từ trong bộ thẻ / hệ thống
@@ -16,14 +19,14 @@ export interface FsrsProgress {
   percentMastered: number; // Tỷ lệ % đã thuộc
 }
 
-// Hàm lấy tiến độ học tập FSRS của người dùng cho một bộ thẻ cụ thể hoặc toàn bộ từ vựng HSK 1 nếu không truyền deckId
+// Hàm lấy tiến độ học tập FSRS của người dùng (Đã tối ưu truy vấn)
 export async function getFsrsProgress(
   deckId?: string,  // Nếu không truyền deckId thì lấy tiến độ toàn bộ từ vựng HSK 1
   userId: string = GUEST_USER_ID  // Mặc định là user khách
 ): Promise<FsrsProgress> {
   try {
-    let targetWordIds: number[] = [];  // Danh sách ID từ vựng cần tính tiến độ
-    let totalWords = 0;  // Tổng số từ vựng cần tính tiến độ
+    let targetWordIds: number[] = [];
+    let totalWords = 0;
 
     // 1. Xác định danh sách từ cần tính tiến độ
     if (deckId) {
@@ -33,16 +36,20 @@ export async function getFsrsProgress(
         .from(deckCards)
         .where(eq(deckCards.deckId, deckId));
 
-      targetWordIds = cardsInDeck.map((c) => c.wordId);  // Lấy danh sách ID từ vựng từ các thẻ trong bộ thẻ
+      targetWordIds = cardsInDeck.map((c) => c.wordId);
       totalWords = targetWordIds.length;
     } else {
-      // Nếu không truyền deckId: lấy mặc định toàn bộ từ vựng HSK 1
-      const allWords = await db.select({ id: words.id }).from(words);
-      targetWordIds = allWords.map((w) => w.id);
-      totalWords = targetWordIds.length;
+      // Nếu không truyền deckId: lấy tổng số từ đã cache
+      if (!cachedTotalWordsCount) {
+        const countRes = await db
+          .select({ count: sql<number>`count(*)::int` })
+          .from(words);
+        cachedTotalWordsCount = countRes[0]?.count || 150;
+      }
+      totalWords = cachedTotalWordsCount;
     }
 
-    if (totalWords === 0) {  // Nếu không có từ vựng nào để tính tiến độ, trả về tiến độ mặc định
+    if (totalWords === 0) {
       return {
         totalWords: 0,
         learnedCount: 0,
@@ -54,24 +61,26 @@ export async function getFsrsProgress(
       };
     }
 
-    // 2. Lấy trạng thái FSRS của người dùng cho các từ vựng này
+    // 2. Lấy trạng thái FSRS của người dùng
     const states = await db
       .select()
       .from(cardStates)
       .where(
-        and(
-          eq(cardStates.userId, userId),
-          inArray(cardStates.wordId, targetWordIds)
-        )
+        deckId && targetWordIds.length > 0
+          ? and(
+              eq(cardStates.userId, userId),
+              inArray(cardStates.wordId, targetWordIds)
+            )
+          : eq(cardStates.userId, userId)
       );
 
     const now = new Date();
 
     // 3. Phân loại theo tiêu chuẩn FSRS
-    const learnedCount = states.filter((s) => s.reps > 0).length;  // Đã học ít nhất 1 lần (reps > 0)
-    const masteredCount = states.filter((s) => s.stability >= 21).length;  // Đã thuộc dài hạn (stability >= 21 ngày)
-    const dueCount = states.filter((s) => new Date(s.due) <= now && s.state !== 0).length;  // Cần ôn tập ngay hôm nay (due <= now) và không phải là trạng thái chưa học (state !== 0)
-    const learningCount = states.filter((s) => s.state === 1 || s.state === 3).length;  // Đang trong chu kỳ nạp từ mới (state = 1 hoặc state = 3)
+    const learnedCount = states.filter((s) => s.reps > 0).length;
+    const masteredCount = states.filter((s) => s.stability >= 21).length;
+    const dueCount = states.filter((s) => new Date(s.due) <= now && s.state !== 0).length;
+    const learningCount = states.filter((s) => s.state === 1 || s.state === 3).length;
 
     const percentLearned = Math.min(
       100,
@@ -93,7 +102,7 @@ export async function getFsrsProgress(
       percentMastered,
     };
   } catch (error) {
-    console.error("Lỗi lấy tiến độ FSRS:", error);  // Ghi log lỗi ra console để dễ dàng debug
+    console.error("Lỗi lấy tiến độ FSRS:", error);
     return {
       totalWords: 0,
       learnedCount: 0,

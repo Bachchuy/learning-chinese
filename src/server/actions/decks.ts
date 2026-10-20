@@ -2,26 +2,33 @@
 "use server";
 
 import { db } from "@/server/db";
-import {decks, deckCards, words} from "@/server/db/schema";
-import {eq, desc, and} from "drizzle-orm";
-import {revalidatePath} from "next/cache";
+import { decks, deckCards, words } from "@/server/db/schema";
+import { eq, desc, and, inArray, sql } from "drizzle-orm";
+import { revalidatePath } from "next/cache";
 
+let cachedSystemDeckSummary: typeof decks.$inferSelect | null = null;
 
-// Lấy danh sách các bộ thẻ hệ thống hsk1
+// Lấy danh sách các bộ thẻ hệ thống hsk1 (Đã cache in-memory)
 export async function getSystemDecks() {
-    try{
+    try {
+        if (cachedSystemDeckSummary) {
+            return cachedSystemDeckSummary;
+        }
+
         const systemDecks = await db
             .select()
             .from(decks)
             .where(eq(decks.isSystem, true))
-            .limit(5); // Giới hạn kết quả trả về là 5 bản ghi
+            .limit(1);
 
-        return systemDecks[0] || null; // Trả về bản ghi đầu tiên hoặc null nếu không có
+        cachedSystemDeckSummary = systemDecks[0] || null;
+        return cachedSystemDeckSummary;
     } catch (error) {
         console.error("Lỗi lấy dữ liệu deck hệ thống:", error);
-        return null; // Trả về null nếu có lỗi xảy ra   
+        return null;
     }
 }
+
 export async function getUserDecks(userId?: string) {  // Thêm tham số userId để lọc theo người dùng, nếu không có userId thì trả về tất cả các bộ thẻ người dùng
     try {
         const userDecks = await db
@@ -30,22 +37,27 @@ export async function getUserDecks(userId?: string) {  // Thêm tham số userId
             .where(userId ? eq(decks.userId, userId) : eq(decks.isSystem, false))
             .orderBy(desc(decks.createdAt));    
         
-        // Lấy số lượng thẻ cho từng bộ thẻ
-        const decksWithCount = await Promise.all(
-            userDecks.map(async (deck) => {
-                const cardCount = await db
-                    .select()
-                    .from(deckCards)
-                    .where(eq(deckCards.deckId, deck.id));
-                
-                return {
-                    ...deck, //sao chép tất cả các thuộc tính của deck vào đối tượng mới là decksWithCount. 
-                    cardCount: cardCount.length, // Thêm số lượng thẻ vào đối tượng deck 
-                };
-            })
-        );
+        if (userDecks.length === 0) {
+            return [];
+        }
 
-        return decksWithCount;
+        // Lấy số lượng thẻ cho tất cả các bộ thẻ trong 1 truy vấn duy nhất (Tránh N+1 query problem)
+        const deckIds = userDecks.map((d) => d.id);
+        const cardCounts = await db
+            .select({
+                deckId: deckCards.deckId,
+                count: sql<number>`count(*)::int`,
+            })
+            .from(deckCards)
+            .where(inArray(deckCards.deckId, deckIds))
+            .groupBy(deckCards.deckId);
+
+        const countMap = new Map(cardCounts.map((c) => [c.deckId, c.count]));
+
+        return userDecks.map((deck) => ({
+            ...deck,
+            cardCount: countMap.get(deck.id) || 0,
+        }));
     } catch (error) {
         console.error("Lỗi lấy dữ liệu deck người dùng:", error);
         return []; // Trả về mảng rỗng nếu có lỗi xảy ra   
@@ -55,13 +67,13 @@ export async function getUserDecks(userId?: string) {  // Thêm tham số userId
 // Thêm một thẻ mới vào bộ thẻ
 export async function createDeck(name: string, description?: string) {
     try {
-        const trimmedName=name.trim();
-        if(trimmedName.length===0){
-            return{success:false,error:"Tên bộ thẻ không được để trống"};
+        const trimmedName = name.trim();
+        if (trimmedName.length === 0) {
+            return { success: false, error: "Tên bộ thẻ không được để trống" };
         }
 
-        if (trimmedName.length>50){
-            return{success:false,error:"Tên bộ thẻ không được vượt quá 50 ký tự"};
+        if (trimmedName.length > 50) {
+            return { success: false, error: "Tên bộ thẻ không được vượt quá 50 ký tự" };
         }
 
         const [newDeck] = await db
@@ -74,7 +86,7 @@ export async function createDeck(name: string, description?: string) {
             })
             .returning();
 
-        revalidatePath("/decks"); //thông báo cho Next.js biết rằng dữ liệu đã thay đổi và cần được làm mới. Điều này giúp đảm bảo rằng khi người dùng truy cập lại trang /decks, họ sẽ thấy danh sách bộ thẻ mới nhất, bao gồm cả bộ thẻ vừa được tạo.
+        revalidatePath("/decks"); //thông báo cho Next.js biết rằng dữ liệu đã thay đổi và cần được làm mới.
 
         return { success: true, deck: newDeck };
     } catch (error) {
@@ -101,10 +113,10 @@ export async function deleteDeck(deckId: string) {
         await db.delete(decks).where(eq(decks.id, deckId));
         revalidatePath("/decks");
         return { success: true };
-        } catch (error) {
-            console.error("Lỗi xóa bộ thẻ:", error);
-            return { success: false, error: "Không thể xóa bộ thẻ lúc này" };
-        }
+    } catch (error) {
+        console.error("Lỗi xóa bộ thẻ:", error);
+        return { success: false, error: "Không thể xóa bộ thẻ lúc này" };
+    }
 }
 
 export async function getDeckDetails(deckId: string) {
@@ -190,11 +202,6 @@ export async function addWordToDeck(deckId: string, wordId: number) {
         return {success:false,error:"Không thể thêm từ vựng vào bộ thẻ lúc này"};
     }
 }
-
-
-
-
-
 
 // Xóa một từ vựng khỏi bộ thẻ cá nhân
 export async function removeWordFromDeck(deckId: string, wordId: number) {
