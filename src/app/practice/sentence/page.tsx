@@ -15,6 +15,7 @@ import {
   Eye,
   EyeOff,
   Undo2,
+  Lightbulb,
 } from "lucide-react";
 
 import {
@@ -438,18 +439,28 @@ export default function SentenceReorderingPage() {
             {currentExercise.pinyin}
           </div>
 
-          {/* GHI CHÚ NGỮ PHÁP THEO CATALOG CHUẨN */}
+          {/* GHI CHÚ NGỮ PHÁP TINH TẾ & THÂN THIỆN */}
           {currentExercise.grammar && (
-            <div className="pt-3 mt-2 border-t border-[#86EFAC]/50 space-y-1.5 text-left">
-              <div className="text-[13px] font-bold text-[#0F172A]">
-                📚 {currentExercise.grammar.title}
+            <div className="pt-3 mt-2 border-t border-[#86EFAC]/60 space-y-2 text-left">
+              <div className="flex items-center gap-2">
+                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#DCFCE7] text-[#15803D] border border-[#BBF7D0]">
+                  <Lightbulb className="w-3.5 h-3.5 text-[#16A34A]" />
+                  <span>Điểm ngữ pháp</span>
+                </span>
+                <span className="text-[13px] font-bold text-[#0F172A]">
+                  {currentExercise.grammar.title}
+                </span>
               </div>
-              <div className="text-[12px] text-[#1D4ED8] font-mono bg-white px-2.5 py-1 rounded-lg border border-[#BBF7D0] inline-block font-semibold">
-                Công thức: {currentExercise.grammar.formula}
+
+              <div className="bg-white/90 rounded-2xl p-3.5 border border-[#BBF7D0] space-y-1.5 shadow-2xs">
+                <div className="text-[13px] text-[#1D4ED8] flex items-center gap-1.5 flex-wrap">
+                  <span className="text-[#64748B] text-[12px] font-medium">Mẫu câu:</span>
+                  <span className="font-bold tracking-wide">{currentExercise.grammar.formula}</span>
+                </div>
+                <p className="text-[13px] text-[#334155] leading-relaxed">
+                  {currentExercise.grammar.explanation}
+                </p>
               </div>
-              <p className="text-[13px] text-[#166534] leading-relaxed">
-                {currentExercise.grammar.explanation}
-              </p>
             </div>
           )}
         </div>
@@ -468,18 +479,28 @@ export default function SentenceReorderingPage() {
             {currentExercise.pinyin}
           </div>
 
-          {/* GHI CHÚ NGỮ PHÁP THEO CATALOG CHUẨN */}
+          {/* GHI CHÚ NGỮ PHÁP TINH TẾ & THÂN THIỆN */}
           {currentExercise.grammar && (
-            <div className="pt-3 mt-2 border-t border-[#FCA5A5]/50 space-y-1.5 text-left">
-              <div className="text-[13px] font-bold text-[#0F172A]">
-                📚 {currentExercise.grammar.title}
+            <div className="pt-3 mt-2 border-t border-[#FCA5A5]/60 space-y-2 text-left">
+              <div className="flex items-center gap-2">
+                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#FEE2E2] text-[#B91C1C] border border-[#FECACA]">
+                  <Lightbulb className="w-3.5 h-3.5 text-[#DC2626]" />
+                  <span>Điểm ngữ pháp</span>
+                </span>
+                <span className="text-[13px] font-bold text-[#0F172A]">
+                  {currentExercise.grammar.title}
+                </span>
               </div>
-              <div className="text-[12px] text-[#1D4ED8] font-mono bg-white px-2.5 py-1 rounded-lg border border-[#FED7AA] inline-block font-semibold">
-                Công thức: {currentExercise.grammar.formula}
+
+              <div className="bg-white/90 rounded-2xl p-3.5 border border-[#FECACA] space-y-1.5 shadow-2xs">
+                <div className="text-[13px] text-[#1D4ED8] flex items-center gap-1.5 flex-wrap">
+                  <span className="text-[#64748B] text-[12px] font-medium">Mẫu câu:</span>
+                  <span className="font-bold tracking-wide">{currentExercise.grammar.formula}</span>
+                </div>
+                <p className="text-[13px] text-[#334155] leading-relaxed">
+                  {currentExercise.grammar.explanation}
+                </p>
               </div>
-              <p className="text-[13px] text-[#475569] leading-relaxed">
-                {currentExercise.grammar.explanation}
-              </p>
             </div>
           )}
         </div>
