@@ -229,35 +229,12 @@ async function HomeDashboard() {
   );
 }
 
-// Component Loading Spinner & Skeleton DÀNH RIÊNG cho trang Tổng quan
+// Component Loading Spinner đơn giản, đồng bộ như các trang khác
 function DashboardSkeleton() {
   return (
-    <div className="space-y-8 animate-in fade-in duration-150">
-      {/* Khối Spinner nổi bật với trạng thái rõ ràng */}
-      <div className="bg-white rounded-2xl border border-[#E2E8F0] p-10 shadow-sm flex flex-col items-center justify-center text-center gap-4">
-        <div className="relative flex items-center justify-center">
-          <div className="w-12 h-12 rounded-full border-4 border-[#EFF6FF] border-t-[#1D4ED8] animate-spin" />
-          <Loader2 className="w-6 h-6 text-[#1D4ED8] absolute animate-pulse" />
-        </div>
-        <div>
-          <h3 className="text-[16px] font-semibold text-[#0F172A]">
-            Đang tải dữ liệu tổng quan...
-          </h3>
-          <p className="text-[13px] text-[#64748B] mt-0.5">
-            Đang đồng bộ tiến độ học tập và dữ liệu HSK 1
-          </p>
-        </div>
-      </div>
-
-      {/* Bộ khung Cards mờ phía dưới */}
-      <div className="space-y-4 opacity-40 animate-pulse">
-        <div className="bg-white rounded-2xl border border-[#E2E8F0] p-6 h-28" />
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {[1, 2, 3, 4].map((i) => (
-            <div key={i} className="bg-white rounded-xl border border-[#E2E8F0] p-4 h-24" />
-          ))}
-        </div>
-      </div>
+    <div className="flex flex-col items-center justify-center min-h-[400px] gap-3">
+      <Loader2 className="w-8 h-8 text-[#1D4ED8] animate-spin" />
+      <p className="text-[14px] text-[#64748B]">Đang tải dữ liệu tổng quan...</p>
     </div>
   );
 }
