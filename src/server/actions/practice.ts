@@ -3,6 +3,7 @@
 import { db } from "@/server/db";
 import { words } from "@/server/db/schema";
 import { isNotNull, and, eq, sql } from "drizzle-orm";
+import { analyzeSentenceGrammar, type GrammarAnalysisResult } from "@/core/grammar";
 
 export interface SentenceToken {
   id: string; // ID duy nhất cho mỗi token (tránh xung đột key khi câu có từ lặp)
@@ -19,6 +20,7 @@ export interface SentenceExercise {
   coreWordPinyin: string;
   tokens: SentenceToken[]; // Danh sách các token đã xáo trộn
   correctTokens: string[]; // Mảng các token theo thứ tự đúng ban đầu
+  grammar?: GrammarAnalysisResult; // Phân tích ngữ pháp chi tiết theo Catalog
 }
 
 /**
@@ -90,6 +92,8 @@ export async function getSentenceExercisesAction(
         shuffled.length > 2
       );
 
+      const grammar = analyzeSentenceGrammar(raw, segments);
+
       exercises.push({
         id: item.id,
         targetHanzi: raw,
@@ -100,6 +104,7 @@ export async function getSentenceExercisesAction(
         coreWordPinyin: item.pinyin,
         tokens: shuffled,
         correctTokens: segments,
+        grammar,
       });
 
       if (exercises.length >= limit) break;

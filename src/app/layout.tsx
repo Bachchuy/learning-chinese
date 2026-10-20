@@ -15,9 +15,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Chinese Tutor — Ứng dụng Học Tiếng Trung",
+  title: "nunepaho — Học Tiếng Trung HSK & Hán-Việt với FSRS",
   description:
-    "Ứng dụng trang web học 150 từ vựng HSK 2.0 Cấp 1 kết hợp Âm Hán-Việt và thuật toán ghi nhớ lặp lại ngắt quãng FSRS.",
+    "Ứng dụng học 150 từ vựng HSK 2.0 Cấp 1 kết hợp Âm Hán-Việt và thuật toán ghi nhớ lặp lại ngắt quãng FSRS.",
+  icons: {
+    icon: "/icon.svg",
+  },
 };
 
 export default function RootLayout({

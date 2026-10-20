@@ -58,7 +58,7 @@ export default function SentenceReorderingPage() {
     setStatus("idle");
     setShowHint(false);
 
-    try {
+        try {
       const res = await getSentenceExercisesAction(10, 1);
       if (res.success && res.exercises && res.exercises.length > 0) {
         setExercises(res.exercises);
@@ -81,10 +81,13 @@ export default function SentenceReorderingPage() {
 
   const currentExercise = exercises[currentIndex];
 
-  // Khi chọn 1 token từ kho từ bên dưới đưa lên khu vực ghép
+    // Khi chọn 1 token từ kho từ bên dưới đưa lên khu vực ghép
   const handleSelectToken = (token: SentenceToken) => {
     if (status === "correct") return; // Đã đúng thì không cho sửa nữa
 
+    // Phát âm từ khi chọn
+    handleSpeak(token.text);
+    
     setAvailableTokens((prev) => prev.filter((t) => t.id !== token.id));
     setSelectedTokens((prev) => [...prev, token]);
     if (status === "wrong") setStatus("idle");
@@ -93,6 +96,9 @@ export default function SentenceReorderingPage() {
   // Khi bấm vào 1 token trên khu vực ghép để trả lại kho từ
   const handleDeselectToken = (token: SentenceToken) => {
     if (status === "correct") return;
+
+    // Phát âm từ khi gỡ
+    handleSpeak(token.text);
 
     setSelectedTokens((prev) => prev.filter((t) => t.id !== token.id));
     setAvailableTokens((prev) => [...prev, token]);
@@ -420,22 +426,37 @@ export default function SentenceReorderingPage() {
 
       {/* 5. PHẢN HỒI KẾT QUẢ KHI CHECK */}
       {status === "correct" && (
-        <div className="p-5 rounded-2xl bg-[#F0FDF4] border-2 border-[#86EFAC] text-[#15803D] space-y-2 animate-in fade-in zoom-in-95 duration-150">
+        <div className="p-5 rounded-2xl bg-[#F0FDF4] border-2 border-[#86EFAC] text-[#15803D] space-y-2.5 animate-in fade-in zoom-in-95 duration-150">
           <div className="flex items-center gap-2 font-bold text-[16px]">
             <CheckCircle2 className="w-5 h-5 text-[#16A34A]" />
             <span>Chính xác tuyệt vời!</span>
           </div>
-          <div className="text-[15px] font-semibold text-[#0F172A]">
+          <div className="text-[16px] font-bold text-[#0F172A]">
             {currentExercise.targetHanzi}
           </div>
           <div className="text-[13px] text-[#16A34A]">
             {currentExercise.pinyin}
           </div>
+
+          {/* GHI CHÚ NGỮ PHÁP THEO CATALOG CHUẨN */}
+          {currentExercise.grammar && (
+            <div className="pt-3 mt-2 border-t border-[#86EFAC]/50 space-y-1.5 text-left">
+              <div className="text-[13px] font-bold text-[#0F172A]">
+                📚 {currentExercise.grammar.title}
+              </div>
+              <div className="text-[12px] text-[#1D4ED8] font-mono bg-white px-2.5 py-1 rounded-lg border border-[#BBF7D0] inline-block font-semibold">
+                Công thức: {currentExercise.grammar.formula}
+              </div>
+              <p className="text-[13px] text-[#166534] leading-relaxed">
+                {currentExercise.grammar.explanation}
+              </p>
+            </div>
+          )}
         </div>
       )}
 
       {status === "wrong" && (
-        <div className="p-5 rounded-2xl bg-[#FEF2F2] border-2 border-[#FCA5A5] text-[#991B1B] space-y-2 animate-in fade-in zoom-in-95 duration-150">
+        <div className="p-5 rounded-2xl bg-[#FEF2F2] border-2 border-[#FCA5A5] text-[#991B1B] space-y-2.5 animate-in fade-in zoom-in-95 duration-150">
           <div className="flex items-center gap-2 font-bold text-[16px]">
             <XCircle className="w-5 h-5 text-[#DC2626]" />
             <span>Chưa chính xác! Thứ tự câu đúng là:</span>
@@ -446,6 +467,21 @@ export default function SentenceReorderingPage() {
           <div className="text-[13px] text-[#1D4ED8]">
             {currentExercise.pinyin}
           </div>
+
+          {/* GHI CHÚ NGỮ PHÁP THEO CATALOG CHUẨN */}
+          {currentExercise.grammar && (
+            <div className="pt-3 mt-2 border-t border-[#FCA5A5]/50 space-y-1.5 text-left">
+              <div className="text-[13px] font-bold text-[#0F172A]">
+                📚 {currentExercise.grammar.title}
+              </div>
+              <div className="text-[12px] text-[#1D4ED8] font-mono bg-white px-2.5 py-1 rounded-lg border border-[#FED7AA] inline-block font-semibold">
+                Công thức: {currentExercise.grammar.formula}
+              </div>
+              <p className="text-[13px] text-[#475569] leading-relaxed">
+                {currentExercise.grammar.explanation}
+              </p>
+            </div>
+          )}
         </div>
       )}
 

@@ -13,6 +13,7 @@ import {
   Gamepad2, // Icon cho trang luyện tập
   User,  // Icon cho thông tin người dùng
 } from "lucide-react";  // Thư viện icon lucide-react để hiển thị các biểu tượng trong giao diện
+import { BrandLogo } from "@/components/BrandLogo";
 
 //interface AppShellProps dùng để định nghĩa kiểu dữ liệu cho props của component AppShell. Nó chỉ có một thuộc tính duy nhất là children, kiểu React.ReactNode, cho phép truyền bất kỳ nội dung React nào vào bên trong AppShell.
 interface AppShellProps {  // Định nghĩa kiểu props cho component AppShell
@@ -60,17 +61,12 @@ export function AppShell({ children }: AppShellProps) {
       {/* 1. SIDEBAR CHO DESKTOP (>= 1024px) */}
       <aside className="hidden lg:flex lg:flex-col lg:w-60 lg:fixed lg:inset-y-0 bg-white border-r border-[#E2E8F0] z-30">
         {/* Logo / Brand Header */}
-        <div className="h-16 flex items-center px-6 border-b border-[#E2E8F0] gap-3">
-          <div className="w-9 h-9 rounded-lg bg-[#1D4ED8] flex items-center justify-center text-white font-bold text-lg shadow-sm">
-            汉
-          </div>
-          <div>
-            <div className="font-bold text-[15px] leading-tight text-[#0F172A]">
-              Chinese Tutor
-            </div>
-            <div className="text-[12px] text-[#64748B]">Học Tiếng Trung</div>
-          </div>
-        </div>
+        <Link
+          href="/"
+          className="h-16 flex items-center px-6 border-b border-[#E2E8F0] gap-3 hover:opacity-95 transition-opacity"
+        >
+          <BrandLogo size={28} showWordmark={true} subtitle="Học Tiếng Trung" />
+        </Link>
 
         {/* Navigation Links */}
         <nav className="flex-1 px-3 py-4 space-y-1">
@@ -124,14 +120,12 @@ export function AppShell({ children }: AppShellProps) {
       <div className="flex-1 lg:pl-60 flex flex-col min-h-screen">
         {/* Mobile Header (hiện khi < 1024px) */}
         <header className="lg:hidden h-14 bg-white border-b border-[#E2E8F0] px-4 flex items-center justify-between sticky top-0 z-20">
-          <div className="flex items-center gap-2">
-            <div className="w-7 h-7 rounded-md bg-[#1D4ED8] flex items-center justify-center text-white font-bold text-sm">
-              汉
-            </div>
-            <span className="font-bold text-[15px] text-[#0F172A]">
-              Chinese Tutor
-            </span>
-          </div>
+          <Link
+            href="/"
+            className="flex items-center gap-2 hover:opacity-95 transition-opacity"
+          >
+            <BrandLogo size={24} showWordmark={true} />
+          </Link>
           <span className="text-[12px] bg-[#EFF6FF] text-[#1D4ED8] font-semibold px-2 py-0.5 rounded-full border border-[#BFDBFE]">
             HSK 2.0
           </span>

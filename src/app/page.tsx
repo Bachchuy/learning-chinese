@@ -35,7 +35,7 @@ async function HomeDashboard() {
               <span>Lộ trình HSK 2.0 Cấp độ 1</span>
             </div>
             <h1 className="text-2xl lg:text-3xl font-bold text-[#0F172A] tracking-tight">
-              Chào mừng bạn đến với Chinese Tutor!
+              Chào mừng bạn đến với nune<span className="text-[#1D4ED8]">paho</span>!
             </h1>
             <p className="text-[15px] text-[#475569] max-w-xl">
               Một ngày <strong>một chữ</strong> mới, <strong>vạn từ</strong> cũng vượt qua.  <strong></strong>.
