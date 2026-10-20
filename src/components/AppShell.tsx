@@ -10,6 +10,7 @@ import {
   Layers,  // Icon cho trang ôn tập
   Search,  // Icon cho trang từ điển
   FolderKanban,  // Icon cho trang bộ thẻ
+  Gamepad2, // Icon cho trang luyện tập
   User,  // Icon cho thông tin người dùng
 } from "lucide-react";  // Thư viện icon lucide-react để hiển thị các biểu tượng trong giao diện
 
@@ -24,6 +25,11 @@ const NAV_ITEMS = [
     href: "/",
     label: "Tổng quan",
     icon: LayoutDashboard,
+  },
+  {
+    href: "/practice",
+    label: "Luyện tập",
+    icon: Gamepad2,
   },
   {
     href: "/review",
@@ -46,8 +52,8 @@ const NAV_ITEMS = [
 export function AppShell({ children }: AppShellProps) {
   const pathname = usePathname();
 
-  // Quy chuẩn UX cốt lõi: Ẩn hoàn toàn Bottom Bar khi đang trong phiên ôn tập /review
-  const isReviewSession = pathname.startsWith("/review");  // Kiểm tra xem có đang trong phiên ôn tập không
+  // Quy chuẩn UX cốt lõi: Ẩn hoàn toàn Bottom Bar khi đang trong phiên học tập trung /review hoặc /practice/sentence
+  const isReviewSession = pathname.startsWith("/review") || pathname.startsWith("/practice/sentence");  // Kiểm tra xem có đang trong phiên ôn tập không
   //return: trả về cấu trúc giao diện của AppShell, bao gồm sidebar, header, main content và bottom navigation bar. Sử dụng Tailwind CSS để tạo kiểu dáng và bố cục.
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-[#0F172A] flex flex-col lg:flex-row">
