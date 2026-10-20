@@ -14,21 +14,27 @@ import {
   Target,
   BookOpen,
   Search,
+  PenTool,
 } from "lucide-react";
+
 import {
   getReviewQueueAction,
   submitReviewGradeAction,
 } from "@/server/actions/reviews";
+
 import {
   getNextReviewScheduling,
   formatReviewInterval,
   type DbCardState,
 } from "@/core/fsrs";
+
 import {
   DailyTargetModal,
   DAILY_LIMIT_STORAGE_KEY,
   DEFAULT_DAILY_LIMIT,
 } from "@/components/DailyTargetModal";
+
+import { HanziWriterModal } from "@/components/HanziWriterModal";
 
 interface WordItem {
   id: number;
@@ -65,6 +71,14 @@ function ReviewSessionContent() {
   const [initialTotal, setInitialTotal] = useState(0);
   const [totalWordsInDeck, setTotalWordsInDeck] = useState<number | null>(null); // Tổng số từ trong bộ thẻ (để hiển thị thông tin tiến độ)
 
+  const [todayNewCount, setTodayNewCount] = useState(0);
+  const [reviewedWordIds, setReviewedWordIds] = useState<Set<number>>(new Set());
+  const [hasMoreNewWords, setHasMoreNewWords] = useState(false);
+  const [isTargetModalOpen, setIsTargetModalOpen] = useState(false); // Trạng thái mở Modal chỉnh mục tiêu từ mới hàng ngày
+  const [isAddingMore, setIsAddingMore] = useState(false); // Trạng thái đang nạp thêm 5 từ mới
+
+  const [isWritingOpen, setIsWritingOpen] = useState(false); // Trạng thái mở modal Hanzi Writer
+
   // Quản lý mục tiêu ngày & học thêm (lazy initialization từ localStorage)
   const [dailyLimit, setDailyLimit] = useState<number>(() => {
     if (typeof window !== "undefined") {
@@ -77,12 +91,7 @@ function ReviewSessionContent() {
     return DEFAULT_DAILY_LIMIT;
   });
 
-  const [todayNewCount, setTodayNewCount] = useState(0);
-  const [reviewedWordIds, setReviewedWordIds] = useState<Set<number>>(new Set());
-  const [hasMoreNewWords, setHasMoreNewWords] = useState(false);
-  const [isTargetModalOpen, setIsTargetModalOpen] = useState(false);
-  const [isAddingMore, setIsAddingMore] = useState(false);
-
+  
   // Tải danh sách hàng đợi
   useEffect(() => {
     let ignore = false;
@@ -208,6 +217,8 @@ function ReviewSessionContent() {
   // Lắng nghe phím tắt (Space, 1, 2, 3, 4, R)
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
+
+      if (isWritingOpen || isTargetModalOpen) return;// Không xử lý phím tắt khi đang mở modal tập viết hoặc modal chỉnh mục tiêu
       if (
         e.target instanceof HTMLInputElement ||
         e.target instanceof HTMLTextAreaElement
@@ -234,7 +245,7 @@ function ReviewSessionContent() {
 
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [isRevealed, isSubmitting, currentItem, handleGrade, handleSpeak]);
+  }, [isRevealed, isSubmitting, currentItem, handleGrade, handleSpeak, isWritingOpen, isTargetModalOpen]);
 
   // Tính toán trước nhãn interval cho 4 nút bấm
   const nextIntervals = React.useMemo(() => {
@@ -474,7 +485,18 @@ function ReviewSessionContent() {
               <span className="text-[15px] font-semibold text-[#0369A1] uppercase tracking-wider bg-[#E0F2FE] px-3 py-1 rounded-lg">
                 Hán-Việt: {currentItem.word.hanviet}
               </span>
+              {/* Nút mở Modal tập viết chữ Hán */}
+              <button
+                type="button"
+                onClick={() => setIsWritingOpen(true)}
+                className="px-3 py-1 bg-white hover:bg-[#EFF6FF] text-[#1D4ED8] border border-[#BFDBFE] rounded-lg text-[13px] font-semibold flex items-center gap-1.5 shadow-2xs transition-all cursor-pointer"
+              >
+                <PenTool className="w-3.5 h-3.5" />
+                <span>Tập viết</span>
+              </button>
             </div>
+
+            
 
             {/* Nghĩa Tiếng Việt */}
             <div className="bg-white p-5 rounded-2xl border border-[#E2E8F0] text-center shadow-2xs">
@@ -591,6 +613,18 @@ function ReviewSessionContent() {
         currentLimit={dailyLimit}
         onSave={handleSaveTarget}
       />
+
+      {/* MODAL LUYỆN VIẾT CHỮ HÁN TRÊN FLASHCARD */}
+      {currentItem && (
+        <HanziWriterModal
+          key={currentItem.word.id}
+          isOpen={isWritingOpen}
+          onClose={() => setIsWritingOpen(false)}
+          hanzi={currentItem.word.hanzi}
+          pinyin={currentItem.word.pinyin}
+          meaning={currentItem.word.meaningVi}
+        />
+      )}
     </div>
   );
 }

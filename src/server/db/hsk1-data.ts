@@ -999,7 +999,7 @@ export const HSK1_WORDS: HSKWordSeed[] = [
     traditional: "呢",
     pinyin: "ne",
     pinyinClean: "ne",
-    hanviet: "NIÊ",
+    hanviet: "NI",
     meaningVi: "thế, nhé, đang (trợ từ ngữ khí)",
     meaningEn: "particle indicating action in progress or question",
     partsOfSpeech: "trợ từ",

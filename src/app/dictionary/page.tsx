@@ -10,8 +10,10 @@ import {
   Loader2,
   ChevronRight,
   FolderPlus,
+  PenTool,
 } from "lucide-react";
 import { AddToDeckModal } from "@/components/AddToDeckModal";
+import { HanziWriterModal } from "@/components/HanziWriterModal";
 
 // 1. Định nghĩa kiểu dữ liệu từ vựng
 interface WordItem {
@@ -73,9 +75,12 @@ export default function DictionaryPage() {
   const [searchMode, setSearchMode] = useState<SearchMode>("all");
   const [results, setResults] = useState<WordItem[]>([]);
   const [selectedWord, setSelectedWord] = useState<WordItem | null>(null);
-  const [isLoading, setIsLoading] = useState(false);
+  const [isLoading, setIsLoading] = useState(false); // Trạng thái loading khi gọi API
   const inputRef = useRef<HTMLInputElement>(null);  // Ref để focus vào ô tìm kiếm
+
   const [isAddToDeckOpen, setIsAddToDeckOpen] = useState(false); // Trạng thái mở modal thêm vào bộ thẻ
+
+  const [isWritingOpen, setIsWritingOpen] = useState(false); // Trạng thái mở modal Hanzi Writer
 
   // Phím tắt [/]: Focus nhanh vào ô tìm kiếm
   useEffect(() => {
@@ -438,6 +443,15 @@ export default function DictionaryPage() {
                         </span>
                       </div>
                     )}
+                    {/* Nút mở Modal tập viết chữ Hán */}
+                    <button
+                      type="button"
+                      onClick={() => setIsWritingOpen(true)}
+                      className="px-3.5 py-1.5 bg-[#EFF6FF] text-[#1D4ED8] hover:bg-[#DBEAFE] border border-[#BFDBFE] rounded-xl flex items-center gap-2 text-sm font-bold shadow-2xs transition-all cursor-pointer"
+                    >
+                      <PenTool className="w-4 h-4" />
+                      <span>Tập viết</span>
+                    </button>
                     {/* Nút mở Modal lưu vào bộ thẻ */}
                     <button
                       type="button"
@@ -509,6 +523,17 @@ export default function DictionaryPage() {
         onClose={() => setIsAddToDeckOpen(false)}
         word={selectedWord}
       />
+      {/* Modal Luyện viết chữ Hán */}
+      {selectedWord && (
+        <HanziWriterModal
+          key={selectedWord.id}
+          isOpen={isWritingOpen}
+          onClose={() => setIsWritingOpen(false)}
+          hanzi={selectedWord.hanzi}
+          pinyin={selectedWord.pinyin}
+          meaning={selectedWord.meaningVi}
+        />
+      )}
     </div>
   );
 }
