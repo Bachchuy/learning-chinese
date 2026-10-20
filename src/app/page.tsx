@@ -229,8 +229,8 @@ async function HomeDashboard() {
   );
 }
 
-// Component Loading Spinner & Skeleton cho trang Tổng quan
-export function DashboardSkeleton() {
+// Component Loading Spinner & Skeleton DÀNH RIÊNG cho trang Tổng quan
+function DashboardSkeleton() {
   return (
     <div className="space-y-8 animate-in fade-in duration-150">
       {/* Khối Spinner nổi bật với trạng thái rõ ràng */}
