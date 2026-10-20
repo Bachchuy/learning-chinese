@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { AddToDeckModal } from "@/components/AddToDeckModal";
 import { HanziWriterModal } from "@/components/HanziWriterModal";
+import { HandwritingSearchModal } from "@/components/HandwritingSearchModal"; 
 
 // 1. Định nghĩa kiểu dữ liệu từ vựng
 interface WordItem {
@@ -81,6 +82,8 @@ export default function DictionaryPage() {
   const [isAddToDeckOpen, setIsAddToDeckOpen] = useState(false); // Trạng thái mở modal thêm vào bộ thẻ
 
   const [isWritingOpen, setIsWritingOpen] = useState(false); // Trạng thái mở modal Hanzi Writer
+
+  const [isHandwritingSearchOpen, setIsHandwritingSearchOpen] = useState(false); // Trạng thái mở modal tìm kiếm bằng chữ viết tay
 
   // Phím tắt [/]: Focus nhanh vào ô tìm kiếm
   useEffect(() => {
@@ -213,6 +216,34 @@ export default function DictionaryPage() {
             {isLoading && (
               <Loader2 className="w-5 h-5 animate-spin text-[#1D4ED8]" />
             )}
+            {/* NÚT MỞ BẢNG VẼ TAY TRA CỨU */}
+            <button
+              type="button"
+              onClick={() => setIsHandwritingSearchOpen(true)}
+              className={`p-1.5 rounded-lg text-[#64748B] hover:text-[#1D4ED8] hover:bg-[#EFF6FF] transition-colors ${
+                isHandwritingSearchOpen ? "text-[#1D4ED8] bg-[#EFF6FF]" : ""
+              }`}
+              title="Vẽ chữ Hán để tra từ (Handwriting Search)"
+            >
+              <PenTool className="w-4 h-4" />
+            </button>
+            {query ? (
+              <button
+                onClick={() => {
+                  setQuery("");
+                  inputRef.current?.focus();
+                }}
+                className="w-8 h-8 flex items-center justify-center text-[#64748B] hover:text-[#0F172A] rounded-lg hover:bg-[#F1F5F9] transition-colors"
+                title="Xóa tìm kiếm"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            ) : (
+              <kbd className="hidden sm:inline-flex items-center justify-center h-6 px-2 text-[12px] font-semibold text-[#64748B] bg-[#F1F5F9] border border-[#E2E8F0] rounded-md shadow-2xs">
+                /
+              </kbd>
+            )}
+
             {query ? (
               <button
                 onClick={() => {
@@ -534,6 +565,15 @@ export default function DictionaryPage() {
           meaning={selectedWord.meaningVi}
         />
       )}
+
+      <HandwritingSearchModal
+        isOpen={isHandwritingSearchOpen}
+        onClose={() => setIsHandwritingSearchOpen(false)}
+        onSelectWord={(text) => {
+          setQuery(text);
+          inputRef.current?.focus();
+        }}
+      />
     </div>
   );
 }
