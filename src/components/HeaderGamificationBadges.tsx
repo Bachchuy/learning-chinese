@@ -1,8 +1,8 @@
 "use client";
 
-import React, { useState, useEffect, useTransition, useRef } from "react";
+import React, { useState, useEffect, useTransition, useRef, useSyncExternalStore } from "react";
 import Link from "next/link";
-import { Flame, Target, CheckCircle2, Calendar, Sparkles, ChevronRight, X } from "lucide-react";
+import { Flame, Target, CheckCircle2, Sparkles, ChevronRight, X } from "lucide-react";
 import {
   DailyTargetModal,
   DAILY_LIMIT_STORAGE_KEY,
@@ -10,6 +10,36 @@ import {
 } from "@/components/DailyTargetModal";
 import { getGamificationStats, type GamificationStats } from "@/server/actions/progress";
 import { getWeeklyStreakDays, type StreakDayItem } from "@/core/streak";
+
+// Subscribe vào sự thay đổi của localStorage và custom event
+function subscribeToDailyLimit(callback: () => void) {
+  if (typeof window === "undefined") return () => {};
+  window.addEventListener("storage", callback);
+  window.addEventListener("dailyLimitChange", callback);
+  return () => {
+    window.removeEventListener("storage", callback);
+    window.removeEventListener("dailyLimitChange", callback);
+  };
+}
+
+// Lấy giá trị limit hiện tại an toàn
+function getDailyLimitSnapshot(): number {
+  if (typeof window === "undefined") return DEFAULT_DAILY_LIMIT;
+  try {
+    const stored = localStorage.getItem(DAILY_LIMIT_STORAGE_KEY);
+    if (stored) {
+      const val = parseInt(stored, 10);
+      if (!isNaN(val) && val > 0) return val;
+    }
+  } catch {
+    // Fallback nếu browser block localStorage
+  }
+  return DEFAULT_DAILY_LIMIT;
+}
+
+function getDailyLimitServerSnapshot(): number {
+  return DEFAULT_DAILY_LIMIT;
+}
 
 interface HeaderGamificationBadgesProps {
   initialStats?: GamificationStats;
@@ -21,28 +51,21 @@ export function HeaderGamificationBadges({
   compact = false,
 }: HeaderGamificationBadgesProps) {
   const [stats, setStats] = useState<GamificationStats | null>(initialStats ?? null);
-  const [dailyLimit, setDailyLimit] = useState<number>(DEFAULT_DAILY_LIMIT);
   const [isGoalModalOpen, setIsGoalModalOpen] = useState(false);
   const [isStreakPopoverOpen, setIsStreakPopoverOpen] = useState(false);
-  const [isPending, startTransition] = useTransition();
+  const [, startTransition] = useTransition();
+
+  // Sử dụng useSyncExternalStore để đọc localStorage không gây cascading renders hoặc hydration mismatch
+  const dailyLimit = useSyncExternalStore(
+    subscribeToDailyLimit,
+    getDailyLimitSnapshot,
+    getDailyLimitServerSnapshot
+  );
 
   const popoverRef = useRef<HTMLDivElement>(null);
   const streakButtonRef = useRef<HTMLButtonElement>(null);
 
-  // 1. Đọc hạn mức từ localStorage khi mount
-  useEffect(() => {
-    if (typeof window !== "undefined") {
-      const stored = localStorage.getItem(DAILY_LIMIT_STORAGE_KEY);
-      if (stored) {
-        const val = parseInt(stored, 10);
-        if (!isNaN(val) && val > 0) {
-          setDailyLimit(val);
-        }
-      }
-    }
-  }, []);
-
-  // 2. Tự động lấy stats nếu chưa được truyền từ server
+  // 1. Tự động lấy stats nếu chưa được truyền từ server
   useEffect(() => {
     if (!initialStats) {
       startTransition(async () => {
@@ -51,6 +74,13 @@ export function HeaderGamificationBadges({
       });
     }
   }, [initialStats]);
+
+  const handleSaveLimit = (newLimit: number) => {
+    if (typeof window !== "undefined") {
+      localStorage.setItem(DAILY_LIMIT_STORAGE_KEY, newLimit.toString());
+      window.dispatchEvent(new Event("dailyLimitChange"));
+    }
+  };
 
   // 3. Đóng popover khi click ra ngoài hoặc bấm Escape
   useEffect(() => {
@@ -80,10 +110,6 @@ export function HeaderGamificationBadges({
       document.removeEventListener("keydown", handleKeyDown);
     };
   }, [isStreakPopoverOpen]);
-
-  const handleSaveLimit = (newLimit: number) => {
-    setDailyLimit(newLimit);
-  };
 
   const streakCount = stats?.streak.currentStreak ?? 0;
   const isActiveToday = stats?.streak.isActiveToday ?? false;
