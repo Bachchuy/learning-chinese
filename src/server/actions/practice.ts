@@ -167,6 +167,7 @@ export interface FillBlankOption {
   id: number;
   hanzi: string;
   pinyin: string;
+  hanviet?: string;
   meaningVi: string;
 }
 
@@ -228,6 +229,7 @@ export async function getFillBlankExercisesAction(
         id: item.id,
         hanzi: item.hanzi,
         pinyin: item.pinyin,
+        hanviet: item.hanviet,
         meaningVi: item.meaningVi,
       };
 
@@ -243,6 +245,7 @@ export async function getFillBlankExercisesAction(
         id: w.id,
         hanzi: w.hanzi,
         pinyin: w.pinyin,
+        hanviet: w.hanviet,
         meaningVi: w.meaningVi,
       }));
 

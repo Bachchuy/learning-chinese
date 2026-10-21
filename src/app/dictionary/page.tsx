@@ -406,20 +406,25 @@ export default function DictionaryPage() {
                 <button
                   key={item.id}
                   onClick={() => setSelectedWord(item)}
-                  className={`w-full text-left p-4 hover:bg-[#F8FAFC] transition-colors flex items-center justify-between group ${
+                  className={`w-full text-left p-3.5 sm:p-4 hover:bg-[#F8FAFC] transition-colors flex items-center justify-between group ${
                     selectedWord?.id === item.id
                       ? "bg-[#EFF6FF] border-r-4 border-[#1D4ED8]"
                       : ""
                   }`}
                 >
                   <div className="space-y-1">
-                    <div className="flex items-center gap-2">
-                      <span className="text-lg font-bold text-[#0F172A]">
+                    <div className="flex items-baseline gap-2">
+                      <span className="text-[20px] font-bold text-[#0F172A] group-hover:text-[#1D4ED8] transition-colors tracking-tight">
                         {item.hanzi}
                       </span>
                       <span className="text-[13px] text-[#1D4ED8] font-medium">
                         {item.pinyin}
                       </span>
+                      {item.hanviet && (
+                        <span className="text-[11px] font-semibold text-[#0369A1] uppercase tracking-wide bg-[#F0F9FF] px-1.5 py-0.5 rounded">
+                          {item.hanviet}
+                        </span>
+                      )}
                     </div>
                     <p className="text-[13px] text-[#64748B] line-clamp-1">
                       {item.meaningVi}

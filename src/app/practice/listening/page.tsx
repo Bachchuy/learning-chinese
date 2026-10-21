@@ -362,7 +362,9 @@ export default function ListeningPracticePage() {
                   {status !== "idle" && (
                     <div className="text-[12px] opacity-85 mt-1 flex items-center gap-1.5 flex-wrap animate-in fade-in duration-150">
                       <span className="font-semibold">{option.pinyin}</span>
-                      <span className="text-[#0369A1] font-medium">[{option.hanviet}]</span>
+                      <span className="text-[#0369A1] font-bold uppercase text-[10px] bg-[#F0F9FF] px-1 rounded">
+                        [{option.hanviet}]
+                      </span>
                     </div>
                   )}
                 </div>

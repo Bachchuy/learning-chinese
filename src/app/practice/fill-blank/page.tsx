@@ -407,18 +407,25 @@ export default function FillInTheBlankPage() {
 
                   <div>
                     {/* CHỮ HÁN HIỂN THỊ TO RÕ RÀNG */}
-                    <div className="text-2xl font-bold">{option.hanzi}</div>
+                    <div className="text-2xl font-bold tracking-tight">{option.hanzi}</div>
                     
-                    {/* CHỈ HIỆN PINYIN SAU KHI ĐÃ KIỂM TRA ĐÁP ÁN (TRÁNH SPOIL) */}
+                    {/* CHỈ HIỆN PINYIN VÀ HÁN-VIỆT SAU KHI ĐÃ KIỂM TRA ĐÁP ÁN (TRÁNH SPOIL) */}
                     {status !== "idle" && (
-                      <div className="text-[12px] opacity-80 mt-0.5">{option.pinyin}</div>
+                      <div className="text-[12px] opacity-85 mt-0.5 flex items-center gap-1.5 animate-in fade-in duration-150">
+                        <span className="font-semibold">{option.pinyin}</span>
+                        {option.hanviet && (
+                          <span className="text-[#0369A1] font-semibold uppercase text-[10px] bg-[#F0F9FF] px-1 rounded">
+                            {option.hanviet}
+                          </span>
+                        )}
+                      </div>
                     )}
                   </div>
                 </div>
 
                 {/* CHỈ HIỆN NGHĨA TIẾNG VIỆT SAU KHI ĐÃ KIỂM TRA ĐÁP ÁN */}
                 {status !== "idle" && (
-                  <div className="text-[13px] text-right max-w-[130px] truncate opacity-85 font-medium animate-in fade-in duration-150">
+                  <div className="text-[13px] text-right max-w-[140px] truncate opacity-90 font-medium animate-in fade-in duration-150">
                     {option.meaningVi}
                   </div>
                 )}
