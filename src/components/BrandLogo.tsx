@@ -3,72 +3,22 @@ import React from "react";
 export interface BrandLogoProps {
   size?: number;
   className?: string;
-  variant?: "A" | "B";
   showWordmark?: boolean;
   wordmarkVariant?: "two-tone" | "single";
   subtitle?: string;
 }
 
+/**
+ * Biểu tượng nhận diện chính thức của nunepaho
+ * Ý nghĩa: Ô Điền 4 tầng tương ứng phương pháp độc quyền (Hán tự ➔ Pinyin ➔ Hán-Việt ➔ Nghĩa)
+ */
 export function BrandLogoIcon({
   size = 28,
-  variant = "A",
   className = "",
 }: {
   size?: number;
-  variant?: "A" | "B";
   className?: string;
 }) {
-  if (variant === "B") {
-    // Phương án B: Giao Điểm Văn–Học (Chữ 文 + Dấu Sắc & Tâm Chữ V)
-    return (
-      <svg
-        width={size}
-        height={size}
-        viewBox="0 0 32 32"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        aria-label="nunepaho logo - Phương án B"
-        className={`flex-shrink-0 ${className}`}
-      >
-        <rect
-          x="2"
-          y="2"
-          width="28"
-          height="28"
-          rx="6"
-          fill="#FFFFFF"
-          stroke="#1D4ED8"
-          strokeWidth="2"
-        />
-        <path
-          d="M14.5 7.5L19.5 4.5"
-          stroke="#0369A1"
-          strokeWidth="3.2"
-          strokeLinecap="round"
-        />
-        <path
-          d="M7 11.5H25"
-          stroke="#1D4ED8"
-          strokeWidth="3.2"
-          strokeLinecap="round"
-        />
-        <path
-          d="M20.5 11.5C19 17.5 14.5 22.5 7.5 25.5"
-          stroke="#1D4ED8"
-          strokeWidth="3.2"
-          strokeLinecap="round"
-        />
-        <path
-          d="M11.5 13C14 18 18.5 22.5 24.5 25.5"
-          stroke="#1D4ED8"
-          strokeWidth="3.2"
-          strokeLinecap="round"
-        />
-      </svg>
-    );
-  }
-
-  // Phương án A (Mặc định): Ô Điền 4 Âm Tiết (2x2 Radical & FSRS Card Grid)
   return (
     <svg
       width={size}
@@ -76,8 +26,8 @@ export function BrandLogoIcon({
       viewBox="0 0 32 32"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
-      aria-label="nunepaho logo - Phương án A"
-      className={`flex-shrink-0 ${className}`}
+      aria-label="nunepaho logo"
+      className={`shrink-0 ${className}`}
     >
       <path
         d="M6 4H12.5C13.3284 4 14 4.67157 14 5.5V14.5C14 15.3284 13.3284 16 12.5 16H3.5C2.67157 16 2 15.3284 2 14.5V8C2 5.79086 3.79086 4 6 4Z"
@@ -97,9 +47,11 @@ export function BrandLogoIcon({
   );
 }
 
+/**
+ * Component BrandLogo chính thức cho nunepaho
+ */
 export function BrandLogo({
   size = 28,
-  variant = "A",
   showWordmark = true,
   wordmarkVariant = "two-tone",
   subtitle,
@@ -107,7 +59,7 @@ export function BrandLogo({
 }: BrandLogoProps) {
   return (
     <div className={`inline-flex items-center gap-2.5 ${className}`}>
-      <BrandLogoIcon size={size} variant={variant} />
+      <BrandLogoIcon size={size} />
       {showWordmark && (
         <div className="flex flex-col justify-center">
           <div className="text-[19px] font-bold tracking-tight text-[#0F172A] leading-tight select-none">
