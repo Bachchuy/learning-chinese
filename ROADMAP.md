@@ -25,6 +25,10 @@
 - [x] **Lưu từ 1 chạm (`AddToDeckPopover`):** Menu popover thả xuống nhanh, tick xanh xác nhận.
 
 ### Giai đoạn 2: Tương tác & Luyện tập Thực chiến (Interactive Lab - 4/4 Phân hệ Hoàn tất)
+- [x] **Hệ thống Gamification Duy trì Thói quen (Streak & Daily Goal):**
+  - **🔥 Chuỗi ngày học liên tục (Streak):** Thuật toán pure logic (`src/core/streak.ts`) tính ngày học chuẩn theo múi giờ local, nhận diện trạng thái Active hôm nay và cảnh báo nguy cơ đứt chuỗi.
+  - **🎯 Mục tiêu nạp từ mới hôm nay (Daily Goal):** Huy hiệu tương tác trên Header (`HeaderGamificationBadges.tsx`), tích hợp mở nhanh popup chọn hạn mức học (`DailyTargetModal`), đổi màu xanh Emerald và tick mừng khi hoàn thành.
+  - **Thống kê Dashboard:** Thẻ đo lường Streak ngay trên lưới chỉ số Trang chủ (`/`).
 - [x] **Nét bút thuận & Tập viết (`HanziWriterView`):** 
   - Xem animation thứ tự nét, đếm tổng nét, chế độ xem từng nét (Step), làm bài Quiz viết nét.
   - Tích hợp dạng **Inline Tab** ngay trong Từ điển và nhúng trực tiếp trong mặt sau Flashcard.
@@ -65,13 +69,7 @@
 
 ## 🚀 4. Hạng mục TIẾP THEO CẦN LÀM (Next Up)
 
-### Ưu tiên 1: Hệ thống Gamification trên Header (Streak & Daily Goal)
-- **Mục tiêu:** Tạo động lực duy trì thói quen học tập mỗi ngày (Habit Loop).
-- **Giao diện:** 2 huy hiệu nhỏ gọn ở góc phải Header:
-  - 🔥 **Chuỗi ngày học liên tục (Streak):** Tính toán số ngày ôn tập liên tiếp từ `review_logs`.
-  - 🎯 **Mục tiêu hôm nay:** Đo lường tiến độ từ mới (ví dụ: `🎯 8/10 từ`).
-
-### Ưu tiên 2: Giai đoạn 3 — Tài khoản Cloud & Mở rộng từ vựng
+### Ưu tiên 1: Giai đoạn 3 — Tài khoản Cloud & Mở rộng từ vựng
 - **Supabase Auth Integration:** Đăng nhập Google / Email để đồng bộ lịch ôn tập FSRS xuyên suốt giữa Máy tính và Điện thoại.
 - **Mở rộng kho từ vựng HSK 2:** Nạp thêm 150 từ vựng HSK 2 kèm câu ví dụ và mở rộng catalog ngữ pháp `hsk2.ts`.
 
