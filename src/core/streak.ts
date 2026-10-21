@@ -3,6 +3,16 @@
  * Tuân thủ quy chuẩn AI_MENTOR_GUIDE: 100% Pure Logic, không import DB hay Server.
  */
 
+export interface StreakDayItem {
+  date: Date;
+  dateKey: string;     // YYYY-MM-DD
+  dayLabel: string;    // "T2", "T3", ..., "CN"
+  dayNumber: number;   // 1 - 31
+  isLearned: boolean;  // Đã học vào ngày này
+  isToday: boolean;    // Là hôm nay
+  isFuture: boolean;   // Ngày trong tương lai
+}
+
 export interface StreakResult {
   currentStreak: number;       // Số ngày học liên tiếp hiện tại
   isActiveToday: boolean;       // Hôm nay đã học ít nhất 1 bài/thẻ chưa
@@ -30,15 +40,85 @@ export function subtractDays(date: Date, days: number): Date {
 }
 
 /**
+ * Thêm N ngày vào date
+ */
+export function addDays(date: Date, days: number): Date {
+  const result = new Date(date);
+  result.setDate(result.getDate() + days);
+  return result;
+}
+
+/**
+ * Lấy nhãn thứ viết tắt tiếng Việt ("T2", "T3", ..., "CN")
+ */
+export function getVietnameseDayLabel(date: Date): string {
+  const day = date.getDay(); // 0: CN, 1: T2, ..., 6: T7
+  switch (day) {
+    case 0:
+      return "CN";
+    case 1:
+      return "T2";
+    case 2:
+      return "T3";
+    case 3:
+      return "T4";
+    case 4:
+      return "T5";
+    case 5:
+      return "T6";
+    case 6:
+      return "T7";
+    default:
+      return "";
+  }
+}
+
+/**
+ * Sinh danh sách 7 ngày trong tuần hiện tại (từ Thứ Hai đến Chủ Nhật)
+ * Phong cách Duolingo Weekly Habit Loop
+ */
+export function getWeeklyStreakDays(
+  learnedDates: string[],
+  currentDate: Date = new Date()
+): StreakDayItem[] {
+  const learnedSet = new Set(learnedDates);
+  const todayKey = formatDateKey(currentDate);
+
+  // Xác định ngày Thứ Hai của tuần hiện tại (Monday as first day of week)
+  const currentDayOfWeek = currentDate.getDay(); // 0 = CN, 1 = T2, ..., 6 = T7
+  const diffToMonday = currentDayOfWeek === 0 ? -6 : 1 - currentDayOfWeek;
+
+  const monday = new Date(currentDate);
+  monday.setDate(currentDate.getDate() + diffToMonday);
+  monday.setHours(0, 0, 0, 0);
+
+  const days: StreakDayItem[] = [];
+
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(monday);
+    d.setDate(monday.getDate() + i);
+    const dateKey = formatDateKey(d);
+
+    const isToday = dateKey === todayKey;
+    const isFuture = d > currentDate && !isToday;
+    const isLearned = learnedSet.has(dateKey);
+
+    days.push({
+      date: d,
+      dateKey,
+      dayLabel: getVietnameseDayLabel(d),
+      dayNumber: d.getDate(),
+      isLearned,
+      isToday,
+      isFuture,
+    });
+  }
+
+  return days;
+}
+
+/**
  * Tính toán số ngày học liên tiếp (Streak) từ mảng các mốc thời gian học (reviewedAt timestamps)
- * 
- * Thuật toán:
- * 1. Chuyển đổi mọi timestamp thành mốc ngày YYYY-MM-DD (loại bỏ trùng lặp).
- * 2. Sắp xếp các ngày theo thứ tự giảm dần từ mới nhất đến cũ nhất.
- * 3. So khớp với Hôm nay (Today) và Hôm qua (Yesterday):
- *    - Nếu có Hôm nay: Streak bắt đầu tính từ hôm nay, isActiveToday = true.
- *    - Nếu không có Hôm nay nhưng có Hôm qua: Streak chưa đứt (vẫn giữ chuỗi của ngày hôm qua), nhưng isActiveToday = false.
- *    - Nếu không có cả Hôm nay lẫn Hôm qua: Chuỗi đã bị đứt (streak = 0).
  */
 export function calculateStreak(
   reviewTimestamps: (Date | string | number)[],
