@@ -24,28 +24,27 @@
 - [x] **Quản lý Bộ thẻ (`/decks`):** Lộ trình chuẩn HSK 1 (151 từ) + Tạo, xóa, quản lý bộ thẻ cá nhân.
 - [x] **Lưu từ 1 chạm (`AddToDeckPopover`):** Menu popover thả xuống nhanh, tick xanh xác nhận.
 
-### Giai đoạn 2: Tương tác & Luyện tập Thực chiến (Interactive Lab)
+### Giai đoạn 2: Tương tác & Luyện tập Thực chiến (Interactive Lab - 4/4 Phân hệ Hoàn tất)
 - [x] **Nét bút thuận & Tập viết (`HanziWriterView`):** 
   - Xem animation thứ tự nét, đếm tổng nét, chế độ xem từng nét (Step), làm bài Quiz viết nét.
-  - Tích hợp dạng **Inline Tab** ngay trong Từ điển và nhúng trực tiếp trong mặt sau Flashcard (không dùng popup che màn hình).
+  - Tích hợp dạng **Inline Tab** ngay trong Từ điển và nhúng trực tiếp trong mặt sau Flashcard.
 - [x] **Tra cứu chữ Hán bằng vẽ tay (`HandwritingSearchDropdown`):** 
   - Bàn vẽ canvas ô Mễ đỏ nhạt, nét cọ mượt mà, hỗ trợ nút Undo và phím tắt `Alt + W`.
   - Nhận diện ký tự thời gian thực (200ms debounce), trả về 10 chữ Hán ứng viên.
 - [x] **Trung tâm Luyện tập (`/practice`):** 
-  - Mở rộng thanh điều hướng Navigation (`AppShell`).
-  - Giao diện Dashboard tổng hợp các dạng bài tập tương tác HSK 1.
+  - Mở rộng thanh điều hướng Navigation (`AppShell`), Dashboard tổng hợp 4 phân hệ luyện tập chuẩn HSK 1.
 - [x] **Game Sắp xếp ghép câu (`/practice/sentence`):**
-  - Tự động bóc tách 150 câu ví dụ HSK 1 thành các mảnh ghép từ vựng bằng `Intl.Segmenter`.
-  - Kho từ xáo trộn Fisher-Yates, tương tác bấm gỡ, hỗ trợ phím tắt `Enter` và `Backspace`.
+  - Bóc tách câu ví dụ thành token bằng `Intl.Segmenter`, xáo trộn Fisher-Yates, phím tắt `Enter` / `Backspace`.
   - **Âm thanh:** 🔊 Bấm vào từ nào phát âm từ đó.
   - **Ngữ pháp:** 💡 Hộp phân tích cấu trúc ngữ pháp tự động (bo góc nhẹ, icon bóng đèn, font sans-serif tự nhiên).
 - [x] **Trắc nghiệm Điền từ vào chỗ trống (`/practice/fill-blank`):**
-  - Câu hỏi đục lỗ trực quan `_____`, tự động điền từ chọn vào câu để đọc thử.
-  - 4 đáp án A, B, C, D (1 đúng + 3 từ gây nhiễu cùng cấp HSK).
-  - **Chống spoil đáp án:** Ẩn nghĩa tiếng Việt và Pinyin trên thẻ phương án lúc làm bài; hỗ trợ phím tắt số `1, 2, 3, 4` và `Enter`.
+  - Câu hỏi đục lỗ `_____`, 4 đáp án A, B, C, D (1 đúng + 3 nhiễu cùng cấp HSK).
+  - **Chống spoil:** Ẩn nghĩa tiếng Việt và Pinyin trên thẻ lúc làm bài, phím tắt `1, 2, 3, 4` và `Enter`.
+- [x] **Luyện tập Nghe & Nhận diện âm (`/practice/listening`):**
+  - Nút loa tròn lớn trung tâm, hỗ trợ nghe lại vô hạn (phím tắt `Space` / `R`), chỉnh tốc độ đọc `0.75x` / `1.0x`.
+  - 4 phương án Hán tự độc lập (ẩn nghĩa & pinyin lúc nghe), bung giải thích ngữ cảnh và câu ví dụ khi trả lời.
 - [x] **Hệ thống Tri thức Ngữ pháp lõi (`src/core/grammar/`):**
-  - Module độc lập quản lý 15 cấu trúc ngữ pháp HSK 1 nền tảng (câu chữ 是, câu chữ 有, 吗, 呢, 在, 很, 太...了, S-V-O...).
-  - Engine nhận diện thông minh theo Token ngữ cảnh (không dùng string includes thô thiển).
+  - Module độc lập quản lý 15 cấu trúc ngữ pháp HSK 1 nền tảng, engine nhận diện thông minh theo Token.
 
 ---
 
@@ -58,6 +57,7 @@
 | **Animation nét bút** | ❌ | ✅ | ✅ | ✅ (Có phí) | ❌ | ✅ | ✅ **Miễn phí tích hợp sẵn** |
 | **Vẽ tay tra cứu AI** | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ **Canvas vẽ tay nhận diện realtime** |
 | **Ghép câu + Ngữ pháp**| ⚠️ Nhàm | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ **Tự động nhận diện mẫu ngữ pháp** |
+| **Luyện nghe phân âm**| ⚠️ Cơ bản | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ **Tốc độ 0.75x/1.0x + Khắc sâu Hán-Việt** |
 | **Rào cản chi phí** | Freemium | ~$70/năm | ~$80/năm | Mua add-on | Quảng cáo dày | ~$100/năm | 🏆 **100% Free & Không quảng cáo** |
 | **Nền tảng** | App/Web | App-only | App-only | App-only | App-only | App/Web | 🏆 **Web-first: Mở là học, 0 cần cài đặt** |
 
@@ -65,17 +65,13 @@
 
 ## 🚀 4. Hạng mục TIẾP THEO CẦN LÀM (Next Up)
 
-### Ưu tiên 1: Luyện tập Nghe & Nhận diện âm (`/practice/listening`)
-- **Mục tiêu:** Rèn luyện đôi tai phân biệt 4 thanh điệu tiếng Trung.
-- **Cơ chế:** Phát âm thanh một từ/câu HSK 1 qua loa (Web Speech API) mà không hiện chữ ➔ Người học nghe và chọn 1 trong 4 chữ Hán tương ứng.
-
-### Ưu tiên 2: Hệ thống Gamification trên Header
+### Ưu tiên 1: Hệ thống Gamification trên Header (Streak & Daily Goal)
 - **Mục tiêu:** Tạo động lực duy trì thói quen học tập mỗi ngày (Habit Loop).
 - **Giao diện:** 2 huy hiệu nhỏ gọn ở góc phải Header:
-  - 🔥 **Chuỗi ngày học liên tục (Streak):** Ví dụ: `🔥 3 ngày`.
-  - 🎯 **Mục tiêu hôm nay:** Ví dụ: `🎯 8/10 từ`.
+  - 🔥 **Chuỗi ngày học liên tục (Streak):** Tính toán số ngày ôn tập liên tiếp từ `review_logs`.
+  - 🎯 **Mục tiêu hôm nay:** Đo lường tiến độ từ mới (ví dụ: `🎯 8/10 từ`).
 
-### Ưu tiên 3: Giai đoạn 3 — Tài khoản Cloud & Mở rộng từ vựng
+### Ưu tiên 2: Giai đoạn 3 — Tài khoản Cloud & Mở rộng từ vựng
 - **Supabase Auth Integration:** Đăng nhập Google / Email để đồng bộ lịch ôn tập FSRS xuyên suốt giữa Máy tính và Điện thoại.
 - **Mở rộng kho từ vựng HSK 2:** Nạp thêm 150 từ vựng HSK 2 kèm câu ví dụ và mở rộng catalog ngữ pháp `hsk2.ts`.
 
