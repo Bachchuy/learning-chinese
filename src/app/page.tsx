@@ -1,5 +1,6 @@
 import React, { Suspense } from "react";
 import Link from "next/link";
+import { connection } from "next/server";
 import { db } from "@/server/db";
 import { words } from "@/server/db/schema";
 import {
@@ -10,16 +11,19 @@ import {
   ArrowRight,
   Clock,
   Loader2,
+  Flame,
 } from "lucide-react";
-import { getFsrsProgress } from "@/server/actions/progress";
+import { getFsrsProgress, getGamificationStats } from "@/server/actions/progress";
 import { getSystemDecks } from "@/server/actions/decks";
 
 async function HomeDashboard() {
+  await connection();
   // Tải đồng thời tất cả dữ liệu (Parallel Promise.all) giúp trang mở tức thì
-  const [progress, allWords, systemDeck] = await Promise.all([
+  const [progress, allWords, systemDeck, gamification] = await Promise.all([
     getFsrsProgress(),
     db.select().from(words).limit(6),
     getSystemDecks(),
+    getGamificationStats(),
   ]);
 
   return (
@@ -58,9 +62,43 @@ async function HomeDashboard() {
           </div>
         </div>
 
-        {/* Thanh tiến độ tổng quan FSRS */}
-        <div className="mt-8 pt-6 border-t border-[#E2E8F0] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {/* Thẻ 1: Tổng từ */}
+        {/* Thanh tiến độ tổng quan FSRS & Chuỗi học tập */}
+        <div className="mt-8 pt-6 border-t border-[#E2E8F0] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          {/* Thẻ 1: Chuỗi ngày học (Streak) */}
+          <div className="bg-[#F8FAFC] rounded-xl p-4 border border-[#E2E8F0]">
+            <div className="text-[12px] font-medium text-[#64748B] uppercase tracking-wider flex items-center justify-between">
+              <span>Chuỗi học (Streak)</span>
+              <Flame
+                className={`w-4 h-4 ${
+                  gamification.streak.isActiveToday
+                    ? "text-[#EA580C] fill-[#EA580C]"
+                    : gamification.streak.currentStreak > 0
+                    ? "text-[#64748B]"
+                    : "text-[#94A3B8]"
+                }`}
+              />
+            </div>
+            <div
+              className={`text-2xl font-bold mt-1 ${
+                gamification.streak.isActiveToday
+                  ? "text-[#EA580C]"
+                  : gamification.streak.currentStreak > 0
+                  ? "text-[#0F172A]"
+                  : "text-[#94A3B8]"
+              }`}
+            >
+              {gamification.streak.currentStreak} ngày
+            </div>
+            <div className="text-[12px] text-[#64748B] mt-1">
+              {gamification.streak.isActiveToday
+                ? "🔥 Hôm nay đã duy trì chuỗi!"
+                : gamification.streak.currentStreak > 0
+                ? "⚡ Cần học 1 thẻ để giữ chuỗi"
+                : "Học ngay để bắt đầu chuỗi"}
+            </div>
+          </div>
+
+          {/* Thẻ 2: Tổng từ */}
           <div className="bg-[#F8FAFC] rounded-xl p-4 border border-[#E2E8F0]">
             <div className="text-[12px] font-medium text-[#64748B] uppercase tracking-wider">
               Tổng từ vựng HSK 1
@@ -73,7 +111,7 @@ async function HomeDashboard() {
             </div>
           </div>
 
-          {/* Thẻ 2: Đã học (Learned) */}
+          {/* Thẻ 3: Đã học (Learned) */}
           <div className="bg-[#F8FAFC] rounded-xl p-4 border border-[#E2E8F0]">
             <div className="text-[12px] font-medium text-[#64748B] uppercase tracking-wider">
               Đã học (Learned)
@@ -86,7 +124,7 @@ async function HomeDashboard() {
             </div>
           </div>
 
-          {/* Thẻ 3: Cần ôn tập hôm nay (Due) */}
+          {/* Thẻ 4: Cần ôn tập hôm nay (Due) */}
           <div className="bg-[#F8FAFC] rounded-xl p-4 border border-[#E2E8F0]">
             <div className="text-[12px] font-medium text-[#64748B] uppercase tracking-wider">
               Cần ôn hôm nay
@@ -100,7 +138,7 @@ async function HomeDashboard() {
             </div>
           </div>
 
-          {/* Thẻ 4: Đã thuộc (Mastered) */}
+          {/* Thẻ 5: Đã thuộc (Mastered) */}
           <div className="bg-[#F8FAFC] rounded-xl p-4 border border-[#E2E8F0]">
             <div className="text-[12px] font-medium text-[#64748B] uppercase tracking-wider">
               Đã thuộc (Mastered)

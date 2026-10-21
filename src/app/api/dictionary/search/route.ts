@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { connection } from "next/server";
 import { db } from "@/server/db";
 import { words } from "@/server/db/schema";
 import { normalizeSearchQuery } from "@/core/search-normalize";
@@ -23,6 +24,7 @@ async function getDictionaryWords(): Promise<WordRecord[]> {
 }
 
 export async function GET(request: NextRequest) {
+  await connection();
   try {
     const { searchParams } = new URL(request.url);
     const q = searchParams.get("q") || searchParams.get("query") || "";

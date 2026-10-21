@@ -1,8 +1,9 @@
 "use server";
 
 import { db } from "@/server/db";
-import { words, deckCards, cardStates } from "@/server/db/schema";
-import { eq, and, inArray, sql } from "drizzle-orm";
+import { words, deckCards, cardStates, reviewLogs } from "@/server/db/schema";
+import { eq, and, inArray, sql, gte, desc } from "drizzle-orm";
+import { calculateStreak, type StreakResult } from "@/core/streak";
 
 const GUEST_USER_ID = "guest_default_user";
 
@@ -114,3 +115,71 @@ export async function getFsrsProgress(
     };
   }
 }
+
+export interface GamificationStats {
+  streak: StreakResult;
+  todayNewCount: number; // Số từ mới nạp vào hôm nay
+  todayTotalReviews: number; // Tổng số lượt ôn tập/lật thẻ hôm nay
+}
+
+/**
+ * Lấy số liệu Gamification (Streak & Tiến độ học tập hôm nay)
+ */
+export async function getGamificationStats(
+  userId: string = GUEST_USER_ID
+): Promise<GamificationStats> {
+  try {
+    const startOfToday = new Date();
+    startOfToday.setHours(0, 0, 0, 0);
+
+    // Truy vấn song song: Lấy toàn bộ mốc reviewedAt để tính streak, và đếm hoạt động hôm nay
+    const [allLogs, todayLogs] = await Promise.all([
+      db
+        .select({ reviewedAt: reviewLogs.reviewedAt })
+        .from(reviewLogs)
+        .where(eq(reviewLogs.userId, userId))
+        .orderBy(desc(reviewLogs.reviewedAt)),
+
+      db
+        .select({
+          id: reviewLogs.id,
+          state: reviewLogs.state,
+        })
+        .from(reviewLogs)
+        .where(
+          and(
+            eq(reviewLogs.userId, userId),
+            gte(reviewLogs.reviewedAt, startOfToday)
+          )
+        ),
+    ]);
+
+    const streak = calculateStreak(
+      allLogs.map((log) => log.reviewedAt),
+      new Date()
+    );
+
+    // Từ mới nạp hôm nay là những từ có state = 0 trước khi chấm điểm
+    const todayNewCount = todayLogs.filter((log) => log.state === 0).length;
+    const todayTotalReviews = todayLogs.length;
+
+    return {
+      streak,
+      todayNewCount,
+      todayTotalReviews,
+    };
+  } catch (error) {
+    console.error("Lỗi lấy thống kê gamification:", error);
+    return {
+      streak: {
+        currentStreak: 0,
+        isActiveToday: false,
+        lastLearnedDate: null,
+        learnedDates: [],
+      },
+      todayNewCount: 0,
+      todayTotalReviews: 0,
+    };
+  }
+}
+

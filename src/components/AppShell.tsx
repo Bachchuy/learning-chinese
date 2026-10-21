@@ -14,6 +14,7 @@ import {
   User,  // Icon cho thông tin người dùng
 } from "lucide-react";  // Thư viện icon lucide-react để hiển thị các biểu tượng trong giao diện
 import { BrandLogo } from "@/components/BrandLogo";
+import { HeaderGamificationBadges } from "@/components/HeaderGamificationBadges";
 
 //interface AppShellProps dùng để định nghĩa kiểu dữ liệu cho props của component AppShell. Nó chỉ có một thuộc tính duy nhất là children, kiểu React.ReactNode, cho phép truyền bất kỳ nội dung React nào vào bên trong AppShell.
 interface AppShellProps {  // Định nghĩa kiểu props cho component AppShell
@@ -118,17 +119,29 @@ export function AppShell({ children }: AppShellProps) {
 
       {/* 2. KHU VỰC NỘI DUNG CHÍNH (MAIN WORKSPACE) */}
       <div className="flex-1 lg:pl-60 flex flex-col min-h-screen">
+        {/* Desktop Top Header (Hiện khi >= 1024px) */}
+        {!isReviewSession && (
+          <header className="hidden lg:flex h-16 bg-white border-b border-[#E2E8F0] px-8 items-center justify-between sticky top-0 z-20">
+            <div className="text-[13px] text-[#64748B] font-medium flex items-center gap-2">
+              <span>Học tiếng Trung chuẩn HSK 2.0</span>
+              <span className="text-[#CBD5E1]">•</span>
+              <span className="text-[#1D4ED8] font-semibold">Cấp độ 1</span>
+            </div>
+            <HeaderGamificationBadges />
+          </header>
+        )}
+
         {/* Mobile Header (hiện khi < 1024px) */}
-        <header className="lg:hidden h-14 bg-white border-b border-[#E2E8F0] px-4 flex items-center justify-between sticky top-0 z-20">
+        <header className="lg:hidden h-14 bg-white border-b border-[#E2E8F0] px-3 sm:px-4 flex items-center justify-between sticky top-0 z-20">
           <Link
             href="/"
-            className="flex items-center gap-2 hover:opacity-95 transition-opacity"
+            className="flex items-center gap-1.5 hover:opacity-95 transition-opacity"
           >
-            <BrandLogo size={24} showWordmark={true} />
+            <BrandLogo size={22} showWordmark={true} />
           </Link>
-          <span className="text-[12px] bg-[#EFF6FF] text-[#1D4ED8] font-semibold px-2 py-0.5 rounded-full border border-[#BFDBFE]">
-            HSK 2.0
-          </span>
+          <div className="flex items-center gap-2">
+            <HeaderGamificationBadges compact={true} />
+          </div>
         </header>
 
         {/* Main Content Viewport */}
