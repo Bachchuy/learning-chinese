@@ -9,6 +9,7 @@ interface CachedPracticeWord {
   id: number;
   hanzi: string;
   pinyin: string;
+  hanviet: string;
   meaningVi: string;
   exampleHanzi: string;
   examplePinyin: string;
@@ -32,6 +33,7 @@ async function getCachedPracticeWords(hskLevel: number = 1): Promise<CachedPract
       id: words.id,
       hanzi: words.hanzi,
       pinyin: words.pinyin,
+      hanviet: words.hanviet,
       meaningVi: words.meaningVi,
       exampleHanzi: words.exampleHanzi,
       examplePinyin: words.examplePinyin,
@@ -273,6 +275,111 @@ export async function getFillBlankExercisesAction(
     return {
       success: false,
       error: "Không thể nạp bài tập điền từ lúc này",
+    };
+  }
+}
+
+export interface ListeningOption {
+  id: number;
+  hanzi: string;
+  pinyin: string;
+  hanviet: string;
+  meaningVi: string;
+}
+
+export interface ListeningExercise {
+  id: number;
+  targetWord: ListeningOption;
+  options: ListeningOption[]; // 4 phương án A, B, C, D
+  exampleSentence?: {
+    hanzi: string;
+    pinyin: string;
+    meaningVi: string;
+  };
+}
+
+/**
+ * Lấy danh sách bài tập Luyện nghe & Nhận diện âm (Listening) từ kho HSK (xử lý siêu tốc trong RAM)
+ */
+export async function getListeningExercisesAction(
+  limit = 10,
+  hskLevel = 1
+): Promise<{
+  success: boolean;
+  exercises?: ListeningExercise[];
+  error?: string;
+}> {
+  try {
+    const allWords = await getCachedPracticeWords(hskLevel);
+
+    if (allWords.length === 0) {
+      return { success: true, exercises: [] };
+    }
+
+    // Xáo trộn danh sách ứng viên (Fisher-Yates) trong RAM
+    const shuffled = [...allWords];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+
+    const selected = shuffled.slice(0, limit);
+    const exercises: ListeningExercise[] = [];
+
+    for (const item of selected) {
+      const correctOption: ListeningOption = {
+        id: item.id,
+        hanzi: item.hanzi,
+        pinyin: item.pinyin,
+        hanviet: item.hanviet,
+        meaningVi: item.meaningVi,
+      };
+
+      // Chọn 3 từ gây nhiễu ngẫu nhiên từ kho từ còn lại
+      const otherWords = allWords.filter((w) => w.id !== item.id);
+      for (let i = otherWords.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [otherWords[i], otherWords[j]] = [otherWords[j], otherWords[i]];
+      }
+
+      const distractors = otherWords.slice(0, 3).map((w) => ({
+        id: w.id,
+        hanzi: w.hanzi,
+        pinyin: w.pinyin,
+        hanviet: w.hanviet,
+        meaningVi: w.meaningVi,
+      }));
+
+      // Gộp 1 đúng + 3 nhiễu và xáo trộn vị trí A, B, C, D
+      const options: ListeningOption[] = [correctOption, ...distractors];
+      for (let i = options.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [options[i], options[j]] = [options[j], options[i]];
+      }
+
+      exercises.push({
+        id: item.id,
+        targetWord: correctOption,
+        options,
+        exampleSentence: item.exampleHanzi
+          ? {
+              hanzi: item.exampleHanzi,
+              pinyin: item.examplePinyin || "",
+              meaningVi: item.exampleVi || "",
+            }
+          : undefined,
+      });
+    }
+
+    return {
+      success: true,
+      exercises,
+    };
+  } catch (err) {
+    console.error("Lỗi khi lấy bài tập luyện nghe:", err);
+    return {
+      success: false,
+      error: "Không thể nạp bài tập luyện nghe lúc này",
     };
   }
 }

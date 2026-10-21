@@ -36,7 +36,7 @@ export default function PracticeHubPage() {
           </h1>
 
           <p className="text-blue-100 text-[14px] sm:text-[15px] leading-relaxed">
-            Học qua các trò chơi tương tác sinh động: kéo ghép câu, xem thứ tự nét bút và giải các câu đố để biến từ vựng thành phản xạ tự nhiên.
+            Học qua các trò chơi tương tác sinh động: kéo ghép câu, xem thứ tự nét bút, đố vui điền từ và luyện tai nghe phân biệt thanh điệu.
           </p>
         </div>
 
@@ -224,44 +224,49 @@ export default function PracticeHubPage() {
             </div>
           </div>
 
-          {/* CHẾ ĐỘ 4: NGHE & NHẬN DIỆN ÂM (UPCOMING) */}
-          <div className="bg-white/60 rounded-3xl border border-dashed border-[#CBD5E1] p-6 flex flex-col justify-between opacity-85">
+          {/* CHẾ ĐỘ 4: NGHE & NHẬN DIỆN ÂM (ACTIVE) */}
+          <div className="bg-white rounded-3xl border border-[#E2E8F0] hover:border-[#BFDBFE] p-6 shadow-xs hover:shadow-md transition-all flex flex-col justify-between group">
             <div className="space-y-4">
               <div className="flex items-center justify-between">
-                <div className="w-12 h-12 rounded-2xl bg-[#F8FAFC] text-[#64748B] flex items-center justify-center border border-[#E2E8F0]">
+                <div className="w-12 h-12 rounded-2xl bg-[#EFF6FF] text-[#1D4ED8] flex items-center justify-center border border-[#BFDBFE] group-hover:scale-105 transition-transform">
                   <Headphones className="w-6 h-6" />
                 </div>
-                <span className="px-3 py-1 rounded-full text-[12px] font-medium bg-[#F1F5F9] text-[#64748B] border border-[#E2E8F0]">
-                  Sắp ra mắt
+                <span className="px-3 py-1 rounded-full text-[12px] font-semibold bg-[#DCFCE7] text-[#15803D] border border-[#BBF7D0] flex items-center gap-1">
+                  <CheckCircle2 className="w-3.5 h-3.5" />
+                  Sẵn sàng chơi
                 </span>
               </div>
 
               <div>
-                <h3 className="text-xl font-bold text-[#475569]">
-                  Nghe & Nhận diện âm (Listening & Dictation)
+                <h3 className="text-xl font-bold text-[#0F172A] group-hover:text-[#1D4ED8] transition-colors">
+                  Nghe & Nhận diện âm (Listening Practice)
                 </h3>
                 <p className="text-[14px] text-[#64748B] mt-1.5 leading-relaxed">
-                  Luyện kỹ năng nghe nhận biết thanh điệu và nhận diện chữ Hán tương ứng qua giọng đọc phát âm chuẩn.
+                  Luyện kỹ năng nghe nhận biết thanh điệu, chọn chữ Hán tương ứng, hỗ trợ nghe lại vô hạn và chỉnh tốc độ đọc 0.75x / 1.0x.
                 </p>
               </div>
 
               <div className="flex flex-wrap gap-2 pt-1">
-                <span className="px-2.5 py-1 rounded-lg bg-[#F8FAFC] text-[#94A3B8] text-[12px]">
+                <span className="px-2.5 py-1 rounded-lg bg-[#F1F5F9] text-[#475569] text-[12px] font-medium">
                   🎧 Luyện tai nghe
                 </span>
-                <span className="px-2.5 py-1 rounded-lg bg-[#F8FAFC] text-[#94A3B8] text-[12px]">
-                  🔊 Phân biệt 4 thanh điệu
+                <span className="px-2.5 py-1 rounded-lg bg-[#F1F5F9] text-[#475569] text-[12px] font-medium">
+                  🔊 Chỉnh tốc độ đọc
+                </span>
+                <span className="px-2.5 py-1 rounded-lg bg-[#F1F5F9] text-[#475569] text-[12px] font-medium">
+                  🇻🇳 Khắc sâu Hán-Việt
                 </span>
               </div>
             </div>
 
             <div className="pt-6 mt-4 border-t border-[#F1F5F9]">
-              <button
-                disabled
-                className="w-full py-3 px-5 rounded-2xl bg-[#F1F5F9] text-[#94A3B8] font-medium text-[14px] cursor-not-allowed"
+              <Link
+                href="/practice/listening"
+                className="w-full py-3.5 px-5 rounded-2xl bg-[#1D4ED8] hover:bg-[#1E40AF] text-white font-bold text-[14px] flex items-center justify-center gap-2 shadow-xs transition-colors"
               >
-                Đang phát triển
-              </button>
+                <span>Bắt đầu luyện nghe ngay</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
             </div>
           </div>
         </div>
