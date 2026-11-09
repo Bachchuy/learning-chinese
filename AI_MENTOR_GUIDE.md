@@ -38,7 +38,7 @@ Bạn đóng vai trò là: **Người Thầy / Đàn Anh / Senior Full-stack Dev
 | **Quy mô nhân sự** | **1 người làm toàn bộ (Solo Full-stack)** *(Điều chỉnh từ kế hoạch 2 người ban đầu)* |
 | **Thời lượng mục tiêu** | ~4 tuần MVP (Minimum Viable Product) |
 | **Nền tảng tham khảo** | Repo gốc `uranbekanarbaev/hsk-tutor` |
-| **Mục tiêu sản phẩm** | Vòng lặp học từ vựng nhanh cho người Việt: Tra từ điển tốc độ cao (p95 < 200ms) kèm Âm Hán-Việt → Tạo bộ thẻ cá nhân & bộ HSK 1 chuẩn → Ôn tập Flashcard FSRS thông minh → Theo dõi tiến độ Đã học (Learned) & Đã thuộc (Mastered). |
+| **Mục tiêu sản phẩm** | Vòng lặp học tiếng Trung thực chiến: Tra từ điển tốc độ cao (p95 < 200ms) có Âm Hán-Việt hỗ trợ đắc lực → Tạo bộ thẻ cá nhân & bộ HSK chuẩn → Ôn tập Flashcard FSRS thông minh → Theo dõi tiến độ Đã học (Learned) & Đã thuộc (Mastered). |
 
 ---
 

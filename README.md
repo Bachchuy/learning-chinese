@@ -1,23 +1,16 @@
-# 🇨🇳 HSK 1 Tutor — Ứng Dụng Học Tiếng Trung & Ôn Tập FSRS
+# 🇨🇳 nunepaho — Ứng Dụng Học Tiếng Trung & Ôn Tập FSRS
 
-> **Học từ vựng tiếng Trung dễ dàng hơn cho người Việt** thông qua cầu nối **Âm Hán-Việt** và thuật toán ghi nhớ lặp lại ngắt quãng thông minh **FSRS (Free Spaced Repetition Scheduler)**.
+> **Ứng dụng học từ vựng tiếng Trung thực chiến cho người Việt**, tận dụng sức mạnh **Âm Hán-Việt** giúp nạp từ siêu tốc cùng thuật toán ghi nhớ lặp lại ngắt quãng thông minh **FSRS (Free Spaced Repetition Scheduler)**.
 
 ---
 
 ## 🌟 Giới Thiệu Dự Án
 
-Người Việt Nam có một lợi thế vô cùng lớn khi học tiếng Trung: **hơn 60% từ vựng tiếng Việt là từ gốc Hán-Việt**. 
-Ví dụ: 
-- `学生 (xué sheng)` ➔ **HỌC SINH**
-- `时间 (shí jiān)` ➔ **THỜI GIAN**
-- `国家 (guó jiā)` ➔ **QUỐC GIA**
-
-Tuy nhiên, hầu hết các ứng dụng học tiếng Trung hiện nay đều dịch thẳng sang tiếng Anh hoặc dịch thô sang tiếng Việt mà bỏ quên mất chiếc **cầu nối vàng** này.
-
-**HSK 1 Tutor** ra đời để giúp người mới bắt đầu làm chủ toàn bộ **150 từ vựng cốt lõi HSK 2.0 Cấp 1** một cách tự nhiên nhất:
-1. **Hiểu bản chất qua Âm Hán-Việt** để thuộc từ ngay từ lần chạm đầu tiên.
-2. **Khắc sâu vào trí nhớ dài hạn** nhờ thuật toán khoa học hiện đại **FSRS**.
-3. **Tra cứu tốc độ cao** không lo bị xung đột với bộ gõ tiếng Việt (Telex).
+**nunepaho** được xây dựng với mục tiêu giúp người học tiếp cận và làm chủ từ vựng tiếng Trung (HSK) một cách trực tiếp, bài bản và hiệu quả:
+1. **Trực diện Chữ Hán & Phiên âm Pinyin:** Nhận diện mặt chữ, nhớ thanh điệu và phát âm chuẩn bản ngữ, kết hợp **Âm Hán-Việt** giúp người Việt ghi nhớ từ vựng dễ dàng và tự nhiên hơn nhiều.
+2. **Khắc sâu vào trí nhớ dài hạn:** Ứng dụng thuật toán khoa học hiện đại **FSRS** để tối ưu hóa tần suất ôn tập.
+3. **Thực hành đa giác quan:** Học qua Flashcard, luyện viết thứ tự nét bút, luyện nghe nhận diện thanh điệu và bài tập cấu trúc câu.
+4. **Tra cứu tốc độ cao:** Phản hồi tức thì, hỗ trợ gõ Pinyin số chống kẹt phím.
 
 ---
 

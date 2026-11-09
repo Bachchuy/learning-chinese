@@ -56,12 +56,12 @@
 
 | Tiêu chí | Duolingo | HelloChinese | SuperChinese | Pleco | Migii HSK | Skritter | **nunepaho (Chúng ta)** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Âm Hán-Việt 4 tầng** | ❌ | ❌ | ❌ | ❌ | ⚠️ Sơ sài | ❌ | 🏆 **ĐỘC QUYỀN: Hán tự ➔ Pinyin ➔ Hán-Việt ➔ Nghĩa** |
+| **Thẻ từ vựng toàn diện** | ❌ | ❌ | ❌ | ❌ | ⚠️ Sơ sài | ❌ | 🏆 **Chữ Hán ➔ Pinyin ➔ Nghĩa + Ví dụ ngữ cảnh** |
 | **Thuật toán Ghi nhớ** | Leitner ẩn | SRS riêng | AI SRS | Cơ bản | Cơ bản | SRS chữ | 🏆 **FSRS v5 (Tiên tiến nhất hiện nay)** |
 | **Animation nét bút** | ❌ | ✅ | ✅ | ✅ (Có phí) | ❌ | ✅ | ✅ **Miễn phí tích hợp sẵn** |
 | **Vẽ tay tra cứu AI** | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ **Canvas vẽ tay nhận diện realtime** |
 | **Ghép câu + Ngữ pháp**| ⚠️ Nhàm | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ **Tự động nhận diện mẫu ngữ pháp** |
-| **Luyện nghe phân âm**| ⚠️ Cơ bản | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ **Tốc độ 0.75x/1.0x + Khắc sâu Hán-Việt** |
+| **Luyện nghe phân âm**| ⚠️ Cơ bản | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ **Tốc độ 0.75x/1.0x + Phản xạ thanh điệu** |
 | **Rào cản chi phí** | Freemium | ~$70/năm | ~$80/năm | Mua add-on | Quảng cáo dày | ~$100/năm | 🏆 **100% Free & Không quảng cáo** |
 | **Nền tảng** | App/Web | App-only | App-only | App-only | App-only | App/Web | 🏆 **Web-first: Mở là học, 0 cần cài đặt** |
 
