@@ -254,7 +254,7 @@ export default function PracticeHubPage() {
                   🔊 Chỉnh tốc độ đọc
                 </span>
                 <span className="px-2.5 py-1 rounded-lg bg-[#F1F5F9] text-[#475569] text-[12px] font-medium">
-                  🇻🇳 Khắc sâu Hán-Việt
+                  🎯 Phản xạ nhận âm
                 </span>
               </div>
             </div>

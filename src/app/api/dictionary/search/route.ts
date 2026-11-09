@@ -1,5 +1,4 @@
-import { NextRequest, NextResponse } from "next/server";
-import { connection } from "next/server";
+import { NextRequest, NextResponse, connection } from "next/server";
 import { db } from "@/server/db";
 import { words } from "@/server/db/schema";
 import { normalizeSearchQuery } from "@/core/search-normalize";
@@ -26,7 +25,7 @@ async function getDictionaryWords(): Promise<WordRecord[]> {
 export async function GET(request: NextRequest) {
   await connection();
   try {
-    const { searchParams } = new URL(request.url);
+    const searchParams = request.nextUrl.searchParams;
     const q = searchParams.get("q") || searchParams.get("query") || "";
     const mode = searchParams.get("mode") || "all";
 
@@ -106,6 +105,10 @@ export async function GET(request: NextRequest) {
 
     return NextResponse.json({ results: results.slice(0, 20) });
   } catch (error) {
+    // Không nuốt tín hiệu nội bộ của Next.js (như NEXT_PRERENDER_INTERRUPTED, NEXT_REDIRECT)
+    if (error && typeof error === "object" && "digest" in error) {
+      throw error;
+    }
     console.error("Lỗi API search:", error);
     return NextResponse.json(
       { error: "Đã xảy ra lỗi khi tìm kiếm" },

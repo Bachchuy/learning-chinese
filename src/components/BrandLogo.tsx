@@ -10,7 +10,7 @@ export interface BrandLogoProps {
 
 /**
  * Biểu tượng nhận diện chính thức của nunepaho
- * Ý nghĩa: Ô Điền 4 tầng tương ứng phương pháp độc quyền (Hán tự ➔ Pinyin ➔ Hán-Việt ➔ Nghĩa)
+ * Biểu tượng học tiếng Trung nunepaho
  */
 export function BrandLogoIcon({
   size = 28,
