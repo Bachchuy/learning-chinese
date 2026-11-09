@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# AI Agents & Skills
+.agents/
+skills/
+.cursor/
+.repomix/
+repomix-output*
+*.xml
+
