@@ -1,6 +1,8 @@
 # 🇨🇳 nunepaho — Ứng Dụng Học Tiếng Trung & Ôn Tập FSRS
 
 > **Ứng dụng học từ vựng tiếng Trung thực chiến cho người Việt**, tận dụng sức mạnh **Âm Hán-Việt** giúp nạp từ siêu tốc cùng thuật toán ghi nhớ lặp lại ngắt quãng thông minh **FSRS (Free Spaced Repetition Scheduler)**.
+>
+> 🌐 **Live Demo (Production):** [https://learning-chinese-bice.vercel.app](https://learning-chinese-bice.vercel.app)
 
 ---
 
