@@ -19,7 +19,8 @@ assert.equal((await page.request.get(endpoint+"?page=19")).status(),404);
 assert.equal((await page.request.get(endpoint+"?clip=line-0",{headers:{"sec-fetch-site":"cross-site"}})).status(),404);
 assert.equal((await page.request.get(endpoint+"?clip=line-0",{headers:{Range:"bytes=99999999-"}})).status(),416);
 await page.addInitScript(()=>{window.events=[];const Native=window.Audio;window.Audio=function(...args){const a=new Native(...args);a.addEventListener("playing",()=>window.events.push({url:a.currentSrc,rate:a.playbackRate}));return a;};});
-await page.goto(base+"/learn/hanyu/2");await page.getByText("171 đoạn thu gốc · local").waitFor();
+await page.goto(base+"/learn/hanyu/2");await page.getByRole("button",{name:"Nghe cả bài khóa",exact:true}).waitFor();
+assert.equal(await page.getByText(/171 đoạn thu|ASR|Nguồn: giáo trình/).count(),0);
 async function layout(){assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1),"overflow");}
 async function play(label,id){const n=await page.evaluate(()=>window.events.length);await page.getByRole("button",{name:label,exact:true}).click();await page.waitForFunction(({n,id})=>window.events.slice(n).some(x=>x.url.endsWith("?clip="+id)),{n,id});}
 assert.equal(await page.locator('button[aria-label^="Nghe câu "]').count(),4);
@@ -38,7 +39,7 @@ await page.getByRole("button",{name:"Mở luyện viết 11 chữ"}).click();
 await page.getByRole("heading",{name:"Tập viết chữ Hán · 写汉字"}).waitFor();
 assert.equal(await page.locator('button[aria-label^="Chọn chữ "]').count(),11);
 await layout();
-await page.getByRole("button",{name:"Kiểm tra",exact:true}).click();const n=await page.evaluate(()=>window.events.length);await page.getByRole("radio").first().check();await page.waitForFunction(n=>window.events.slice(n).some(x=>x.url.includes("?clip=word-")),n);await page.getByRole("button",{name:"Kiểm tra đáp án"}).click();await page.getByRole("button",{name:"Câu tiếp theo"}).click();await page.getByText("CÂU 2/18").waitFor();await layout();
+await page.getByRole("button",{name:"Kiểm tra",exact:true}).click();const n=await page.evaluate(()=>window.events.length);await page.getByRole("radio").first().check();await page.waitForFunction(n=>window.events.slice(n).some(x=>x.url.includes("?clip=word-")),n);await page.getByRole("button",{name:"Kiểm tra đáp án"}).click();await page.getByRole("button",{name:"Câu tiếp theo"}).click();await page.getByText("CÂU 2/18").waitFor();assert.equal(await page.getByText("Đang phát…",{exact:true}).count(),0);await layout();
 for(const width of [768,1280]){await page.setViewportSize({width,height:850});for(const tab of ["Bài khóa","Từ mới","Ngữ âm","Chú thích","Luyện tập","Tập viết","Kiểm tra"]){await page.getByRole("button",{name:tab,exact:true}).click();await layout();}}
 assert.deepEqual(errors,[]);
 console.log("PASS 171 clip ranges, 6 removed scan routes, 4 reading lines, 14 words, 49 matrix cells, 8 exercise groups, writing navigation, quiz audio, 3 viewport sizes");

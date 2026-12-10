@@ -38,7 +38,8 @@ if(!["localhost","127.0.0.1"].includes(new URL(base).hostname))throw Error("Loca
  assert.ok(coords.length>1);
  await page.mouse.move(...points[0]);await page.mouse.down();for(const p of points.slice(1))await page.mouse.move(...p,{steps:3});await page.mouse.up();
  await page.getByText("Đã viết đúng 1/11 chữ",{exact:true}).waitFor({timeout:10000});
- await page.getByRole("button",{name:"Chữ tiếp theo",exact:true}).click();await ready();
+ await page.getByRole("button",{name:"Tiếp theo: 八",exact:true}).click();await ready();
+assert.equal(await page.getByRole("button",{name:"Chọn chữ 八",exact:true}).getAttribute("aria-pressed"),"true");
  await page.goto(base+"/learn/hanyu/2");await page.getByRole("button",{name:"Từ mới",exact:true}).click();await page.getByRole("button",{name:"Tập viết 妈妈",exact:true}).click();await ready();
  await page.getByRole("button",{name:"Phát âm chữ đang viết",exact:true}).isDisabled().then(x=>assert.ok(x));
  await page.getByRole("button",{name:"Đóng luyện viết từ mới"}).click();

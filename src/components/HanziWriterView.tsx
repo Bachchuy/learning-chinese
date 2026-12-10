@@ -25,12 +25,14 @@ interface HanziWriterViewProps {
   onSpeak?: (char: string) => void;
   canSpeak?: (char: string) => boolean;
   onQuizComplete?: (char: string) => void;
+  onContinue?: () => void;
+  continueLabel?: string;
 }
 
 export function HanziWriterView({
   hanzi,
   pinyin,
-  meaning, onSpeak, canSpeak, onQuizComplete,
+  meaning, onSpeak, canSpeak, onQuizComplete, onContinue, continueLabel,
 }: HanziWriterViewProps) {
   // Lọc chỉ lấy các ký tự chữ Hán (bỏ dấu cách, dấu câu)
   const chars = React.useMemo(() => {
@@ -286,7 +288,7 @@ export function HanziWriterView({
             <div className="mt-1">
               {isQuizDone ? (
                 <span className="text-[13px] font-bold text-green-600 bg-green-50 px-3 py-1 rounded-full border border-green-200">
-                  🎉 Hoàn thành xuất sắc! Số lần viết sai: {quizMistakes}
+                  {quizMistakes===0?"Viết đúng tất cả các nét!":"Đã hoàn thành chữ!"} · Sai {quizMistakes} lần
                 </span>
               ) : (
                 <span className="text-[13px] text-[#64748B]">
@@ -297,6 +299,10 @@ export function HanziWriterView({
           )}
         </div>
       </div>
+
+      {isQuizDone && mode==="quiz" && (onContinue || activeCharIndex<chars.length-1) && <div className="flex justify-center">
+        <button type="button" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-blue-700 px-6 font-semibold text-white hover:bg-blue-800 focus-visible:outline-2" onClick={()=>{if(onContinue)onContinue();else{setActiveCharIndex(i=>i+1);setMode("animate");setIsQuizDone(false);}}}>{onContinue?continueLabel??"Tiếp theo":"Tiếp theo: "+chars[activeCharIndex+1]} <SkipForward className="size-4" aria-hidden="true"/></button>
+      </div>}
 
       {/* CHUYỂN CHẾ ĐỘ: Xem nét / Từng nét / Tập viết */}
       <div className="flex items-center justify-center gap-1.5 p-1 bg-[#F1F5F9] rounded-xl border border-[#E2E8F0] max-w-sm mx-auto">
