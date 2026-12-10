@@ -51,7 +51,7 @@ if(!["localhost","127.0.0.1"].includes(new URL(base).hostname))throw Error("Loca
  await play("Nghe nü","syllable-nv");
  await play("Nghe hàng b","combine-b");
  await page.getByRole("button",{name:"Nghe vận mẫu",exact:true}).click();
- await page.getByRole("button",{name:"Bắt đầu kiểm tra"}).click();
+ await page.getByRole("button",{name:"Sang tập viết",exact:true}).click();await page.getByRole("button",{name:"Bắt đầu kiểm tra"}).click();
  await page.getByText("Luyện nghe theo giáo trình (trang 10)").click();
  await page.getByRole("button",{name:"Nghe luyện biến điệu"}).waitFor();
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1));

@@ -35,3 +35,6 @@ export const lessonOneCombinations = [
  ["h","ha he hu hai hei hao hou"],
  ["∅","yi wu yu"],
 ] as const;
+
+// Exact writing sequence from printed p. 12 (PDF p. 30).
+export const lessonOneWritingChars = ["一","八","五","不","大","口","白","女","你","好","马"] as const;

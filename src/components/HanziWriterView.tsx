@@ -8,6 +8,7 @@ interface HanziWriterInstance {
   animateStroke: (n: number, opts?: { onComplete?: () => void }) => void;
   hideCharacter: (opts?: { duration?: number }) => void;
   cancelAnimation?: () => void;
+  cancelQuiz?: () => void;
   quiz: (opts?: {
     onMistake?: () => void;
     onComplete?: () => void;
@@ -21,12 +22,15 @@ interface HanziWriterViewProps {
   hanzi: string;
   pinyin?: string;
   meaning?: string;
+  onSpeak?: (char: string) => void;
+  canSpeak?: (char: string) => boolean;
+  onQuizComplete?: (char: string) => void;
 }
 
 export function HanziWriterView({
   hanzi,
   pinyin,
-  meaning,
+  meaning, onSpeak, canSpeak, onQuizComplete,
 }: HanziWriterViewProps) {
   // Lọc chỉ lấy các ký tự chữ Hán (bỏ dấu cách, dấu câu)
   const chars = React.useMemo(() => {
@@ -47,18 +51,25 @@ export function HanziWriterView({
 
   const containerRef = useRef<HTMLDivElement | null>(null);
   const writerRef = useRef<HanziWriterInstance | null>(null);
-  const libRef = useRef<HanziWriterLib | null>(null);
+  const [lib, setLib] = useState<HanziWriterLib | null>(null);
+  const generation = useRef(0);
+  const disposeWriter=useCallback(()=>{generation.current++;writerRef.current?.cancelQuiz?.();writerRef.current?.cancelAnimation?.();writerRef.current=null;},[]);
 
   // Dynamic import hanzi-writer một lần trên client
   useEffect(() => {
+    let live = true;
     import("hanzi-writer").then((mod) => {
-      libRef.current = mod.default as unknown as HanziWriterLib;
-    });
-  }, []);
+      if (live) setLib(() => mod.default as unknown as HanziWriterLib);
+    }).catch(()=>{if(live)setError("Không tải được bộ luyện viết.");});
+    return ()=>{live=false;disposeWriter();};
+  }, [disposeWriter]);
 
   // Khởi tạo HanziWriter cho ký tự đang chọn
-  const initWriter = useCallback((char: string) => {
-    if (!libRef.current || !containerRef.current || !char) return;
+  const initWriter = useCallback((char: string, autoAnimate = true) => {
+    if (!lib || !containerRef.current || !char) return;
+    disposeWriter();
+    const version=generation.current;
+    setTotalStrokes(null);
 
     setError(null);
     setIsAnimating(false);
@@ -70,7 +81,7 @@ export function HanziWriterView({
     containerRef.current.innerHTML = "";
 
     try {
-      const writer = libRef.current.create(containerRef.current, char, {
+      const writer = lib.create(containerRef.current, char, {
         width: 240,
         height: 240,
         padding: 12,
@@ -92,15 +103,16 @@ export function HanziWriterView({
             .catch(onError);
         },
         onLoadCharDataSuccess(data: { strokes: unknown[] }) {
+          if(generation.current!==version)return;
           setTotalStrokes(data.strokes.length);
           setError(null);
-          setIsAnimating(true);
+          if(autoAnimate){setIsAnimating(true);
           writer.animateCharacter({
-            onComplete: () => setIsAnimating(false),
-          });
+            onComplete: () => {if(generation.current===version)setIsAnimating(false);},
+          });}else writer.hideCharacter({duration:0});
         },
         onLoadCharDataError() {
-          setError(`Chưa có dữ liệu nét cho chữ "${char}"`);
+          if(generation.current===version)setError(`Chưa có dữ liệu nét cho chữ "${char}"`);
         },
       });
 
@@ -108,7 +120,7 @@ export function HanziWriterView({
     } catch {
       setError("Không thể khởi tạo bộ vẽ nét.");
     }
-  }, [speed]);
+  }, [speed, lib, disposeWriter]);
 
   // Cập nhật writer khi đổi ký tự
   useEffect(() => {
@@ -116,9 +128,9 @@ export function HanziWriterView({
       const timer = setTimeout(() => {
         initWriter(selectedChar);
       }, 50);
-      return () => clearTimeout(timer);
+      return () => {clearTimeout(timer);disposeWriter();};
     }
-  }, [selectedChar, initWriter]);
+  }, [selectedChar, initWriter, disposeWriter]);
 
   // Reset index khi đổi từ vựng
   useEffect(() => {
@@ -130,7 +142,7 @@ export function HanziWriterView({
 
   // Hành động: Chạy toàn bộ animation
   const handlePlayAnimate = () => {
-    if (!writerRef.current) return;
+    if (!writerRef.current || totalStrokes===null) return;
     try {
       if (typeof writerRef.current.cancelAnimation === "function") {
         writerRef.current.cancelAnimation();
@@ -159,15 +171,17 @@ export function HanziWriterView({
     if (next === 0) {
       writerRef.current.hideCharacter({ duration: 0 });
     }
+    const version=generation.current;
+    setIsAnimating(true);
     writerRef.current.animateStroke(next, {
-      onComplete: () => setCurrentStroke((prev) => prev + 1),
+      onComplete: () => {if(generation.current===version){setCurrentStroke(next+1);setIsAnimating(false);}},
     });
     setCurrentStroke(next);
   };
 
   // Hành động: Bắt đầu bài tập luyện viết (Quiz mode)
   const handleStartQuiz = () => {
-    if (!writerRef.current) return;
+    if (!writerRef.current || totalStrokes===null) return;
     try {
       if (typeof writerRef.current.cancelAnimation === "function") {
         writerRef.current.cancelAnimation();
@@ -175,17 +189,20 @@ export function HanziWriterView({
     } catch {
       // bỏ qua
     }
+    const version=generation.current;
+    setIsAnimating(false);
     setMode("quiz");
     setQuizMistakes(0);
     setIsQuizDone(false);
     writerRef.current.quiz({
-      onMistake: () => setQuizMistakes((m) => m + 1),
-      onComplete: () => setIsQuizDone(true),
+      onMistake: () => {if(generation.current===version)setQuizMistakes((m) => m + 1);},
+      onComplete: () => {if(generation.current===version){setIsQuizDone(true);onQuizComplete?.(selectedChar);}},
     });
   };
 
   // Phát âm chữ Hán
   const handleSpeak = (text: string) => {
+    if(onSpeak){onSpeak(text);return;}
     if (typeof window !== "undefined" && "speechSynthesis" in window) {
       const utterance = new SpeechSynthesisUtterance(text);
       utterance.lang = "zh-CN";
@@ -234,7 +251,7 @@ export function HanziWriterView({
 
       {/* KHUNG VẼ CANVAS & Ô KẺ MỄ */}
       <div className="flex flex-col items-center">
-        <div className="relative w-[240px] h-[240px] rounded-2xl border-2 border-[#CBD5E1] bg-white shadow-inner flex items-center justify-center touch-none overflow-hidden select-none">
+        <div className="relative w-[240px] max-w-full h-[240px] rounded-2xl border-2 border-[#CBD5E1] bg-white shadow-inner flex items-center justify-center touch-none overflow-hidden select-none">
           {/* Lưới chữ Mễ (Mizi grid) */}
           <svg
             className="absolute inset-0 w-full h-full pointer-events-none text-[#CBD5E1]"
@@ -263,7 +280,7 @@ export function HanziWriterView({
                 <span> · Nét thứ: <strong className="text-[#1D4ED8]">{Math.min(currentStroke, totalStrokes)}</strong></span>
               )}
             </p>
-          ) : null}
+          ) : <p role="status" className="text-sm text-slate-500">Đang tải dữ liệu nét…</p>}
 
           {mode === "quiz" && (
             <div className="mt-1">
@@ -302,7 +319,7 @@ export function HanziWriterView({
           type="button"
           onClick={() => {
             setMode("step");
-            initWriter(selectedChar);
+            initWriter(selectedChar,false);
           }}
           className={`flex-1 py-1.5 rounded-lg text-[13px] font-semibold transition-all flex items-center justify-center gap-1.5 ${
             mode === "step"
@@ -316,6 +333,7 @@ export function HanziWriterView({
         <button
           type="button"
           onClick={handleStartQuiz}
+          disabled={totalStrokes===null}
           className={`flex-1 py-1.5 rounded-lg text-[13px] font-semibold transition-all flex items-center justify-center gap-1.5 ${
             mode === "quiz"
               ? "bg-white text-[#1D4ED8] shadow-2xs"
@@ -328,21 +346,24 @@ export function HanziWriterView({
       </div>
 
       {/* CÁC NÚT ĐIỀU KHIỂN HÀNH ĐỘNG */}
-      <div className="flex items-center justify-between gap-3 pt-1 max-w-md mx-auto">
+      <div className="flex flex-wrap items-center justify-between gap-3 pt-1 max-w-md mx-auto">
         <div className="flex items-center gap-2">
           <button
             type="button"
             onClick={() => handleSpeak(selectedChar)}
-            className="p-2.5 rounded-xl border border-[#E2E8F0] hover:bg-[#F8FAFC] text-[#64748B] hover:text-[#1D4ED8] transition-colors"
+            disabled={canSpeak?!canSpeak(selectedChar):false}
+            aria-label="Phát âm chữ đang viết"
+            className="p-2.5 rounded-xl border border-[#E2E8F0] hover:bg-[#F8FAFC] text-[#64748B] hover:text-[#1D4ED8] transition-colors disabled:opacity-40"
             title="Phát âm"
           >
             <Volume2 className="w-4 h-4" />
           </button>
           <button
             type="button"
-            onClick={() => initWriter(selectedChar)}
+            onClick={() => {setMode("animate");initWriter(selectedChar);}}
             className="p-2.5 rounded-xl border border-[#E2E8F0] hover:bg-[#F8FAFC] text-[#64748B] hover:text-[#0F172A] transition-colors"
             title="Vẽ lại từ đầu"
+            aria-label="Vẽ lại từ đầu"
           >
             <RotateCw className="w-4 h-4" />
           </button>
@@ -362,7 +383,7 @@ export function HanziWriterView({
             <button
               type="button"
               onClick={handlePlayAnimate}
-              disabled={isAnimating}
+              disabled={isAnimating || totalStrokes===null}
               className="h-10 px-4 rounded-xl bg-[#1D4ED8] hover:bg-[#1E40AF] text-white text-[13px] font-bold shadow-xs transition-colors flex items-center gap-1.5 disabled:opacity-50"
             >
               <Play className="w-4 h-4" />
@@ -375,6 +396,7 @@ export function HanziWriterView({
           <button
             type="button"
             onClick={handleStepStroke}
+            disabled={totalStrokes===null || isAnimating}
             className="h-10 px-5 rounded-xl bg-[#1D4ED8] hover:bg-[#1E40AF] text-white text-[13px] font-bold shadow-xs transition-colors flex items-center gap-1.5"
           >
             <SkipForward className="w-4 h-4" />

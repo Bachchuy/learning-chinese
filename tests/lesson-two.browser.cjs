@@ -33,10 +33,13 @@ await page.getByText("2. 轻声 · Thanh nhẹ",{exact:true}).click();await play
 await page.getByText("3. 半三声 · Nửa thanh ba",{exact:true}).click();await play("Nghe hěn gāo","drill-half-0");
 await page.getByText("4. 辨音辨调 · Phân biệt âm và thanh",{exact:true}).click();await play("Nghe bàngōng","drill-contrast-0");
 await page.getByText("6. 回答问题 · Trả lời câu hỏi",{exact:true}).click();await page.getByRole("textbox",{name:"Nǐ máng ma?",exact:true}).fill("很忙");await page.getByRole("button",{name:"Xem câu trả lời mẫu"}).first().click();
-await page.getByText("8. 写汉字 · Tập viết chữ Hán",{exact:true}).click();const canvas=page.locator("canvas");await canvas.scrollIntoViewIfNeeded();const box=await canvas.boundingBox();await page.mouse.move(box.x+40,box.y+40);await page.mouse.down();await page.mouse.move(box.x+100,box.y+100,{steps:5});await page.mouse.up();
-assert.ok(await canvas.evaluate(c=>c.getContext("2d").getImageData(0,0,c.width,c.height).data.some(x=>x>0)));await page.getByRole("button",{name:"Xóa nét"}).click();assert.ok(await canvas.evaluate(c=>!c.getContext("2d").getImageData(0,0,c.width,c.height).data.some(x=>x>0)));
+await page.getByText("8. 写汉字 · Tập viết chữ Hán",{exact:true}).click();
+await page.getByRole("button",{name:"Mở luyện viết 11 chữ"}).click();
+await page.getByRole("heading",{name:"Tập viết chữ Hán · 写汉字"}).waitFor();
+assert.equal(await page.locator('button[aria-label^="Chọn chữ "]').count(),11);
+await layout();
 await page.getByRole("button",{name:"Kiểm tra",exact:true}).click();const n=await page.evaluate(()=>window.events.length);await page.getByRole("radio").first().check();await page.waitForFunction(n=>window.events.slice(n).some(x=>x.url.includes("?clip=word-")),n);await page.getByRole("button",{name:"Kiểm tra đáp án"}).click();await page.getByRole("button",{name:"Câu tiếp theo"}).click();await page.getByText("CÂU 2/18").waitFor();await layout();
-for(const width of [768,1280]){await page.setViewportSize({width,height:850});for(const tab of ["Bài khóa","Từ mới","Ngữ âm","Chú thích","Luyện tập","Kiểm tra"]){await page.getByRole("button",{name:tab,exact:true}).click();await layout();}}
+for(const width of [768,1280]){await page.setViewportSize({width,height:850});for(const tab of ["Bài khóa","Từ mới","Ngữ âm","Chú thích","Luyện tập","Tập viết","Kiểm tra"]){await page.getByRole("button",{name:tab,exact:true}).click();await layout();}}
 assert.deepEqual(errors,[]);
-console.log("PASS 171 clip ranges, 6 removed scan routes, 4 reading lines, 14 words, 49 matrix cells, 8 exercise groups, canvas, quiz audio, 3 viewport sizes");
+console.log("PASS 171 clip ranges, 6 removed scan routes, 4 reading lines, 14 words, 49 matrix cells, 8 exercise groups, writing navigation, quiz audio, 3 viewport sizes");
 }finally{await browser.close();}})().catch(e=>{console.error(e.message);process.exitCode=1});

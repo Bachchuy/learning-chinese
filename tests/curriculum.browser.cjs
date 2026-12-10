@@ -20,6 +20,7 @@ await page.getByRole("button",{name:"Ẩn Pinyin"}).click();await page.getByRole
 await page.getByRole("button",{name:"Ẩn nghĩa"}).click();await page.getByRole("button",{name:"Hiện nghĩa"}).click();
 await page.getByRole("button",{name:"Tiếp tục"}).click();await page.getByRole("heading",{name:"Từ mới · 生词"}).waitFor();await layout("vocabulary");
 await page.getByRole("button",{name:"Tiếp tục"}).click();await page.getByRole("heading",{name:"Ngữ âm · 语音"}).waitFor();await layout("tones");
+await page.getByRole("button",{name:"Sang tập viết",exact:true}).click();await page.getByRole("heading",{name:"Tập viết chữ Hán · 写汉字"}).waitFor();await layout("writing");
 await page.getByRole("button",{name:"Bắt đầu kiểm tra"}).click();
 assert.equal(await page.getByRole("button",{name:"Kiểm tra đáp án"}).isDisabled(),true);
 const total=Number((await page.getByText(/CÂU 1\//).textContent()).split("/")[1]);
