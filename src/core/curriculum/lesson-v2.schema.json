@@ -1,0 +1,389 @@
+{
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "enum": [
+        2
+      ]
+    },
+    "lessonKey": {
+      "type": "string"
+    },
+    "titleHanzi": {
+      "type": "string"
+    },
+    "titleVi": {
+      "type": "string"
+    },
+    "pdfStart": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "pdfEnd": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "goals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "reading",
+              "vocabulary",
+              "grammar",
+              "wordUsage",
+              "notes",
+              "phonetics",
+              "comprehension",
+              "exercises",
+              "writing",
+              "quiz",
+              "other"
+            ]
+          },
+          "format": {
+            "type": "string",
+            "enum": [
+              "dialogue",
+              "paragraph",
+              "vocabulary",
+              "grammar-pattern",
+              "word-usage",
+              "note",
+              "tone",
+              "matrix",
+              "stress",
+              "intonation",
+              "sandhi",
+              "contrast",
+              "pronunciation",
+              "word-bank",
+              "cloze",
+              "multiple-choice",
+              "match",
+              "ordering",
+              "rewrite",
+              "dialogue-completion",
+              "comprehension",
+              "open-writing",
+              "stroke-writing",
+              "other"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "sourceHeading": {
+            "type": "string"
+          },
+          "pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "source",
+              "supplement"
+            ]
+          },
+          "instructions": {
+            "type": "string"
+          },
+          "wordBank": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "text"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "page": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "title": {
+                  "type": "string"
+                },
+                "hanzi": {
+                  "type": "string"
+                },
+                "pinyin": {
+                  "type": "string"
+                },
+                "hanViet": {
+                  "type": "string"
+                },
+                "meaning": {
+                  "type": "string"
+                },
+                "speaker": {
+                  "type": "string"
+                },
+                "wordType": {
+                  "type": "string"
+                },
+                "explanation": {
+                  "type": "string"
+                },
+                "formula": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "text": {
+                        "type": "string"
+                      },
+                      "role": {
+                        "type": "string",
+                        "enum": [
+                          "subject",
+                          "marker",
+                          "object",
+                          "verb",
+                          "complement",
+                          "adjective",
+                          "adverb",
+                          "other"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "text",
+                      "role"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "examples": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "hanzi": {
+                        "type": "string"
+                      },
+                      "pinyin": {
+                        "type": "string"
+                      },
+                      "meaning": {
+                        "type": "string"
+                      },
+                      "segments": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "text": {
+                              "type": "string"
+                            },
+                            "role": {
+                              "type": "string",
+                              "enum": [
+                                "subject",
+                                "marker",
+                                "object",
+                                "verb",
+                                "complement",
+                                "adjective",
+                                "adverb",
+                                "other"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "text",
+                            "role"
+                          ],
+                          "additionalProperties": false
+                        }
+                      }
+                    },
+                    "required": [
+                      "hanzi",
+                      "pinyin",
+                      "meaning",
+                      "segments"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "constraints": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "collocations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "prompt": {
+                  "type": "string"
+                },
+                "options": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "text": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "text"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "answer": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "answerSource": {
+                  "type": "string",
+                  "enum": [
+                    "none",
+                    "model-suggested",
+                    "source-key",
+                    "open-ended"
+                  ]
+                },
+                "answerPage": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "rows": {
+                  "type": "array",
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "columns": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "readingRef": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "page"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "format",
+          "title",
+          "sourceHeading",
+          "pages",
+          "origin",
+          "items"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "coverage": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "blockIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "unreadable": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "page",
+          "blockIds",
+          "unreadable"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "lessonKey",
+    "titleHanzi",
+    "titleVi",
+    "pdfStart",
+    "pdfEnd",
+    "goals",
+    "blocks",
+    "coverage",
+    "unresolved"
+  ],
+  "additionalProperties": false
+}
