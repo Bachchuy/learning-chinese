@@ -2,14 +2,17 @@
 
 import { useState } from "react";
 import { BookOpen, Volume2, Square } from "lucide-react";
+import {KaraokeReading} from "./KaraokeReading";
+import {greetingTokens,type ReadingCue} from "@/core/curriculum/karaoke";
 import { greetingReading } from "@/core/curriculum/catalog";
 
 const control = "inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-[#8190A6] bg-white px-3 text-sm font-medium hover:bg-[#F8FAFC] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]";
 
-export function TextbookReading({ onSpeak, playing, localAvailable }: {
+export function TextbookReading({ onSpeak, playing, localAvailable, cue }: {
   onSpeak: (target: string) => void;
   playing: string | null;
   localAvailable: boolean;
+  cue: ReadingCue|null;
 }) {
   const [pinyin, setPinyin] = useState(true);
   const [translation, setTranslation] = useState(true);
@@ -28,11 +31,10 @@ export function TextbookReading({ onSpeak, playing, localAvailable }: {
       <button className={control} aria-pressed={translation} onClick={()=>setTranslation(v=>!v)}>{translation?"Ẩn nghĩa":"Hiện nghĩa"}</button>
     </div>
     <div className="space-y-3">
-      {greetingReading.lines.map(line=><div key={line.speaker} className="flex items-start gap-3">
+      {greetingReading.lines.map((line,i)=><div key={line.speaker} className="flex items-start gap-3">
         <span className="flex size-10 shrink-0 items-center justify-center rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] font-semibold text-[var(--primary)]">{line.speaker}</span>
-        <div className={`min-w-0 flex-1 rounded-lg border p-4 ${playing===`reading-${line.speaker.toLowerCase()}`?"border-[var(--primary)] bg-[var(--primary-subtle)]":"border-[#E2E8F0] bg-[#F8FAFC]"}`}>
-          <div className="flex items-start justify-between gap-2"><p lang="zh-Hans" className="hanzi text-3xl font-semibold leading-relaxed">{line.hanzi}</p>{localAvailable&&<button className="flex size-11 shrink-0 items-center justify-center rounded-lg border border-[#8190A6] bg-white text-[var(--primary)] focus-visible:outline-2" aria-label={playing===`reading-${line.speaker.toLowerCase()}`?`Dừng vai ${line.speaker}`:`Nghe vai ${line.speaker}`} aria-pressed={playing===`reading-${line.speaker.toLowerCase()}`} onClick={()=>onSpeak(`reading-${line.speaker.toLowerCase()}`)}>{playing===`reading-${line.speaker.toLowerCase()}`?<Square aria-hidden="true" className="size-4"/>:<Volume2 aria-hidden="true" className="size-5"/>}</button>}</div>
-          {pinyin&&<p className="mt-1 text-base font-medium">{line.pinyin}</p>}
+        <div className={`min-w-0 flex-1 rounded-lg border p-4 ${cue?.line===i?"border-[var(--primary)] bg-[var(--primary-subtle)]":"border-[#E2E8F0] bg-[#F8FAFC]"}`}>
+          <div className="flex items-start justify-between gap-2"><KaraokeReading tokens={greetingTokens} cue={cue} line={i} showPinyin={pinyin} hanziClass="hanzi text-3xl font-semibold leading-relaxed"/>{localAvailable&&<button className="flex size-11 shrink-0 items-center justify-center rounded-lg border border-[#8190A6] bg-white text-[var(--primary)] focus-visible:outline-2" aria-label={playing===`reading-${line.speaker.toLowerCase()}`?`Dừng vai ${line.speaker}`:`Nghe vai ${line.speaker}`} aria-pressed={playing===`reading-${line.speaker.toLowerCase()}`} onClick={()=>onSpeak(`reading-${line.speaker.toLowerCase()}`)}>{playing===`reading-${line.speaker.toLowerCase()}`?<Square aria-hidden="true" className="size-4"/>:<Volume2 aria-hidden="true" className="size-5"/>}</button>}</div>
           {translation&&<p className="mt-1 text-sm text-[#475569]">{line.meaning}</p>}
         </div>
       </div>)}

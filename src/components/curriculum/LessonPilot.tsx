@@ -3,6 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, Check, CheckCircle2, RotateCcw, Volume2, X } from "lucide-react";
+import {useReadingCue} from "./KaraokeReading";
+import {lessonOneReadingCues} from "@/core/curriculum/karaoke";
 import { TextbookReading } from "./TextbookReading";
 import { PhoneticMatrix } from "./PhoneticMatrix";
 import { quizForAudio } from "@/core/curriculum/lesson-one-quiz";
@@ -39,6 +41,7 @@ export function LessonPilot() {
   const playerRef = useRef<HTMLAudioElement | null>(null);
   const [playing, setPlaying] = useState<string | null>(null);
   const [slow, setSlow] = useState(false);
+  const readingCue=useReadingCue(playerRef,playing,lessonOneReadingCues);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const startedRef = useRef(false);
   const questions = quizForAudio(quizLocal);
@@ -149,7 +152,7 @@ export function LessonPilot() {
         <ul className="space-y-3">{greetingPilot.goals.map(g=><li key={g} className="flex gap-2 text-sm leading-6"><Check aria-hidden="true" className="mt-1 size-4 shrink-0 text-[#0369A1]"/>{g}</li>)}</ul>
       </> : step===1 ? <>
         <h2 ref={headingRef} tabIndex={-1} className="text-xl font-semibold focus:outline-none">Bài khóa · Xin chào</h2>
-        <TextbookReading onSpeak={speak} playing={playing} localAvailable={localAvailable}/>
+        <TextbookReading onSpeak={speak} playing={playing} localAvailable={localAvailable} cue={readingCue}/>
       </> : step===3 ? <>
         <h2 ref={headingRef} tabIndex={-1} className="text-xl font-semibold focus:outline-none">Ngữ âm · 语音</h2>
         <PhoneticMatrix playing={playing} onSpeak={speak} available={localAvailable}/>

@@ -1,0 +1,50 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- local Playwright */
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||"playwright");
+const assert=require("node:assert/strict");
+const base=process.env.TEST_APP_URL||"http://127.0.0.1:3107";
+if(!["127.0.0.1","localhost"].includes(new URL(base).hostname))throw Error("Local only");
+(async()=>{const browser=await chromium.launch({headless:true});try{
+ const page=await browser.newPage({viewport:{width:360,height:850},reducedMotion:"reduce"});
+ await page.addInitScript(()=>{
+  window.__highlight=[];
+  const observer=new MutationObserver(()=>{
+   const active=[...document.querySelectorAll('[data-karaoke-line] p[lang="zh-Hans"] [data-karaoke-active="true"]')];
+   const state=active.map(e=>e.closest("[data-karaoke-line]").dataset.karaokeLine+":"+e.textContent).join("|");
+   const pinyin=[...document.querySelectorAll('[data-karaoke-line] p:not([lang]) [data-karaoke-active="true"]')].map(e=>e.textContent.trim()).join("|");
+   if(window.__highlight.at(-1)?.state!==state)window.__highlight.push({state,pinyin});
+  });observer.observe(document,{subtree:true,attributes:true,childList:true,attributeFilter:["data-karaoke-active"]});
+ });
+ await page.goto(base+"/learn/hanyu/2");
+ await page.getByRole("button",{name:"Nghe cả bài khóa",exact:true}).waitFor();
+ await page.getByRole("button",{name:"Nghe cả bài khóa",exact:true}).click();
+ await page.getByText("Đã phát xong.",{exact:true}).waitFor({timeout:20000});
+ const events=await page.evaluate(()=>window.__highlight);
+ assert.deepEqual(events.filter(x=>x.state).map(x=>x.state),["0:你","0:忙","0:吗","1:很","1:忙","2:汉","2:语","2:难","2:吗","3:不","3:太","3:难"]);
+ assert.deepEqual(events.filter(x=>x.state).map(x=>x.pinyin),["Nǐ","máng","ma","Hěn","máng","Hàn","yǔ","nán","ma","Bú","tài","nán"]);
+ assert.equal(events.at(-1).state,"");
+ assert.ok(events.filter(x=>!x.state).length>=4,"silence clears highlights");
+ await page.evaluate(()=>window.__highlight=[]);
+ await page.getByRole("button",{name:"Thường 1×",exact:true}).click();
+ await page.getByRole("button",{name:"Nghe câu 3",exact:true}).click();
+ await page.getByText("Đã phát xong.",{exact:true}).waitFor();
+ assert.deepEqual((await page.evaluate(()=>window.__highlight)).filter(x=>x.state).map(x=>x.state),["2:汉","2:语","2:难","2:吗"]);
+ await page.getByRole("button",{name:"Lặp: Tắt",exact:true}).click();
+ await page.getByRole("button",{name:"Ẩn Pinyin",exact:true}).click();
+ await page.evaluate(()=>window.__highlight=[]);
+ await page.getByRole("button",{name:"Nghe câu 1",exact:true}).click();
+ await page.waitForFunction(()=>window.__highlight.filter(x=>x.state==="0:你").length>=2);
+ assert.ok((await page.evaluate(()=>window.__highlight)).every(x=>!x.pinyin),"hidden pinyin remains hidden");
+ await page.getByRole("button",{name:"Dừng câu 1",exact:true}).click();
+ assert.equal(await page.locator('[data-karaoke-active="true"]').count(),0);
+ await page.getByRole("button",{name:"Nghe câu 1",exact:true}).click();
+ await page.locator('[data-karaoke-active="true"]').first().waitFor();
+ await page.getByRole("button",{name:"Từ mới",exact:true}).click();
+ assert.equal(await page.locator('[data-karaoke-active="true"]').count(),0);
+ await page.goto(base+"/learn/hanyu/1");
+ await page.getByRole("button",{name:"Tiếp tục",exact:true}).click();
+ await page.getByRole("button",{name:"Nghe cả bài khóa",exact:true}).click();
+ await page.getByText("Đã phát xong.",{exact:true}).waitFor();
+ const l1=await page.evaluate(()=>window.__highlight);
+ assert.deepEqual(l1.filter(x=>x.state).map(x=>x.state),["0:你|0:好","1:你|1:好"]);
+ console.log("PASS whole dialogue 12 characters + pinyin, silence, 0.75x, stop, navigation, lesson 1 phrase alignment");
+}finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
