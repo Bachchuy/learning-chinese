@@ -1,39 +1,54 @@
 /* eslint-disable @typescript-eslint/no-require-imports -- local-only Playwright verification */
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE||"playwright");
 const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const manifest=JSON.parse(fs.readFileSync("src/core/curriculum/lesson-one-audio.json","utf8"));
 const base=process.env.TEST_APP_URL||"http://127.0.0.1:3107";
 const endpoint=base+"/api/local-textbook-audio/hanyu/v1/l1";
 if(!["localhost","127.0.0.1"].includes(new URL(base).hostname))throw Error("Local app only");
 (async()=>{const browser=await chromium.launch({headless:true});try{
  const page=await browser.newPage({viewport:{width:360,height:850}});
- const range=await page.request.get(endpoint,{headers:{Range:"bytes=1000-1999"}});
- assert.equal(range.status(),206);
- assert.equal(range.headers()["content-range"],"bytes 1000-1999/9122364");
- assert.equal((await range.body()).length,1000);
- assert.equal((await page.request.get(endpoint,{headers:{"sec-fetch-site":"cross-site"}})).status(),404);
- assert.equal((await page.request.get(endpoint,{headers:{Range:"bytes=99999999-"}})).status(),416);
+ for(const [clip,span] of Object.entries(manifest)){
+  assert.ok(span.end>span.start);
+  const response=await page.request.get(endpoint+"?clip="+clip,{headers:{Range:"bytes=0-999"}});
+  assert.equal(response.status(),206,clip);assert.equal((await response.body()).length,1000);
+ }
+ assert.equal((await page.request.get(endpoint)).status(),404);
+ assert.equal((await page.request.get(endpoint+"?clip=../l1")).status(),404);
+ assert.equal((await page.request.get(endpoint+"?clip=reading",{headers:{"sec-fetch-site":"cross-site"}})).status(),404);
+ assert.equal((await page.request.get(endpoint+"?clip=reading",{headers:{Range:"bytes=99999999-"}})).status(),416);
+ await page.addInitScript(()=>{
+  window.__clips=[];
+  const Native=window.Audio;
+  window.Audio=function(...args){const a=new Native(...args);a.addEventListener("playing",()=>window.__clips.push({url:a.currentSrc,duration:a.duration,rate:a.playbackRate,loop:a.loop}));return a;};
+ });
  await page.goto(base+"/learn/hanyu/1");
  await page.getByRole("button",{name:"Tiếp tục"}).click();
  await page.getByRole("heading",{name:"Bài khóa · Xin chào"}).waitFor();
- await page.getByText("Đã nạp bản thu gốc từ thư viện local.",{exact:true}).waitFor();
- const audio=page.locator("audio");
- await page.waitForFunction(()=>{const a=document.querySelector("audio");return a&&Number.isFinite(a.duration)&&a.duration>750&&a.duration<770;});
- await audio.evaluate(a=>a.play());
- await page.waitForFunction(()=>{const a=document.querySelector("audio");return a&&!a.paused&&a.currentTime>0.2;});
- await audio.evaluate(a=>{a.currentTime=300;});
- await page.waitForFunction(()=>{const a=document.querySelector("audio");return a&&a.currentTime>=300&&!a.seeking&&!a.paused;});
- await page.getByRole("button",{name:"Tốc độ 1×",exact:true}).click();
- assert.equal(await audio.evaluate(a=>a.playbackRate),0.75);
- assert.equal(await audio.evaluate(a=>a.preservesPitch),true);
- await page.getByRole("button",{name:"Lặp: Tắt",exact:true}).click();
- assert.equal(await audio.evaluate(a=>a.loop),true);
- await page.getByRole("button",{name:"Về đầu",exact:true}).click();
- assert.ok(await audio.evaluate(a=>a.currentTime)<2);
- await page.getByRole("button",{name:"Nghe mẫu lời chào",exact:true}).click();
- assert.equal(await audio.evaluate(a=>a.paused),true);
- await page.getByText("Đã phát xong.",{exact:true}).waitFor();
+ await page.getByRole("button",{name:"Nghe cả bài khóa"}).waitFor();
+ async function play(label,clip,rate=1){
+  const count=await page.evaluate(()=>window.__clips.length);
+  await page.getByRole("button",{name:label,exact:true}).click();
+  await page.waitForFunction(({count,clip,rate})=>window.__clips.slice(count).some(x=>x.url.endsWith("?clip="+clip)&&x.rate===rate),{count,clip,rate});
+  const info=await page.evaluate(()=>window.__clips.at(-1));assert.ok(Math.abs(info.duration-(manifest[clip].end-manifest[clip].start))<.15,clip);
+  if(info.duration<8)await page.getByText("Đã phát xong.",{exact:true}).waitFor({timeout:15000});
+ }
+ await play("Nghe cả bài khóa","reading");
+ await play("Nghe vai A","reading-a");
+ await page.getByRole("button",{name:"Thường 1×"}).click();
+ await play("Nghe vai B","reading-b",.75);
+ await page.getByRole("button",{name:"Chậm 0,75×"}).click();
  await page.getByRole("button",{name:"Tiếp tục"}).click();
- await page.getByRole("heading",{name:"Bốn thanh điệu"}).waitFor();
- assert.equal(await page.locator("audio").count(),0);
- console.log("PASS original textbook media: ranges, metadata, play, seek, rate, loop, rewind, mutually exclusive playback, step cleanup");
+ await page.getByRole("heading",{name:"Từ mới · 生词"}).waitFor();
+ await play("Nghe 一","v-yi"); await play("Nghe 女","v-nv");
+ await page.getByRole("button",{name:"Tiếp tục"}).click();
+ await page.getByRole("heading",{name:"Ngữ âm · 语音"}).waitFor();
+ await play("Nghe thanh 3","original-tone3");
+ await play("Nghe b","combine-b");
+ await page.getByRole("button",{name:"Nghe vận mẫu"}).click();
+ await page.getByRole("button",{name:"Bắt đầu kiểm tra"}).click();
+ await page.getByText("Luyện nghe theo giáo trình (trang 10)").click();
+ await page.getByRole("button",{name:"Nghe luyện biến điệu"}).waitFor();
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1));
+ console.log("PASS 39 private clip ranges; reading, word, tone and combination playback; rate; traversal/cross-site/invalid range rejection; mobile layout");
 }finally{await browser.close()}})().catch(e=>{console.error(e.message);process.exitCode=1});

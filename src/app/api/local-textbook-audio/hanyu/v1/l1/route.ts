@@ -3,8 +3,7 @@ import { stat } from "node:fs/promises";
 import { join } from "node:path";
 import { Readable } from "node:stream";
 
-const expectedSize = 9_122_364;
-const path = () => join(process.cwd(), "..", "_private-curriculum", "textbook-audio", "hanyu", "v1", "l1.mp3");
+import { lessonOneAudio } from "@/core/curriculum/lesson-one";
 
 function allowed(request: Request) {
   const host = new URL(request.url).hostname;
@@ -19,10 +18,13 @@ function allowed(request: Request) {
 
 async function serve(request: Request, head = false) {
   if (!allowed(request)) return new Response(null, { status: 404 });
+  const clip = new URL(request.url).searchParams.get("clip");
+  if (!clip || !Object.hasOwn(lessonOneAudio, clip)) return new Response(null, { status: 404 });
+  const path = join(process.cwd(), "..", "_private-curriculum", "textbook-audio", "hanyu", "v1", "l1-segments", clip + ".mp3");
   let size: number;
   try {
-    const file = await stat(path());
-    if (!file.isFile() || file.size !== expectedSize) return new Response(null, { status: 404 });
+    const file = await stat(path);
+    if (!file.isFile() || file.size <= 0) return new Response(null, { status: 404 });
     size = file.size;
   } catch { return new Response(null, { status: 404 }); }
 
@@ -52,7 +54,7 @@ async function serve(request: Request, head = false) {
   }
   headers.set("Content-Length", String(end - start + 1));
   if (head) return new Response(null, { status, headers });
-  const body = Readable.toWeb(createReadStream(path(), { start, end })) as ReadableStream<Uint8Array>;
+  const body = Readable.toWeb(createReadStream(path, { start, end })) as ReadableStream<Uint8Array>;
   return new Response(body, { status, headers });
 }
 

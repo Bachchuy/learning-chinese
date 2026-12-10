@@ -1,0 +1,96 @@
+{
+  "reading": {
+    "start": 15,
+    "end": 18.25
+  },
+  "reading-a": {
+    "start": 15,
+    "end": 16.18
+  },
+  "reading-b": {
+    "start": 17.05,
+    "end": 18.25
+  },
+  "vocab-all": {
+    "start": 23.75,
+    "end": 52
+  },
+  "v-ni": {
+    "start": 23.75,
+    "end": 24.95
+  },
+  "v-hao": {
+    "start": 26.05,
+    "end": 27.45
+  },
+  "v-nihao": {
+    "start": 28.6,
+    "end": 30.55
+  },
+  "v-yi": {
+    "start": 31.65,
+    "end": 32.72
+  },
+  "v-wu": {
+    "start": 33.9,
+    "end": 35.23
+  },
+  "v-ba": {
+    "start": 36.38,
+    "end": 37.43
+  },
+  "v-da": {
+    "start": 38.6,
+    "end": 39.6
+  },
+  "v-bu": {
+    "start": 40.85,
+    "end": 41.82
+  },
+  "v-kou": {
+    "start": 42.95,
+    "end": 44.32
+  },
+  "v-bai": {
+    "start": 45.5,
+    "end": 46.63
+  },
+  "v-nv": {
+    "start": 47.75,
+    "end": 49.2
+  },
+  "v-ma": {
+    "start": 50.4,
+    "end": 51.86
+  },
+  "initials": {
+    "start": 62.6,
+    "end": 84.35
+  },
+  "finals": {
+    "start": 89.1,
+    "end": 110.2
+  },
+  "combinations": {"start": 114.4, "end": 308.75},
+  "original-tone1": {"start": 315.35, "end": 321.3},
+  "original-tone2": {"start": 325.0, "end": 330.5},
+  "original-tone3": {"start": 333.75, "end": 339.95},
+  "original-tone4": {"start": 343.8, "end": 349.25},
+  "exercise-tones": {"start": 359.6, "end": 482.5},
+  "exercise-sandhi": {"start": 487.9, "end": 509.6},
+  "exercise-initials": {"start": 518.8, "end": 572.3},
+  "exercise-finals": {"start": 578.8, "end": 655.0},
+  "exercise-contrast": {"start": 660.3, "end": 756.6},
+  "combine-b": {"start": 115.08, "end": 128.67},
+  "combine-p": {"start": 129.98, "end": 147.03},
+  "combine-m": {"start": 148.43, "end": 167.07},
+  "combine-f": {"start": 168.47, "end": 179.01},
+  "combine-d": {"start": 180.27, "end": 196.36},
+  "combine-t": {"start": 198.0, "end": 211.91},
+  "combine-n": {"start": 213.0, "end": 232.73},
+  "combine-l": {"start": 234.1, "end": 254.05},
+  "combine-g": {"start": 255.26, "end": 269.06},
+  "combine-k": {"start": 270.22, "end": 285.42},
+  "combine-h": {"start": 286.76, "end": 301.3},
+  "combine-zero": {"start": 302.52, "end": 308.6}
+}

@@ -11,6 +11,7 @@ if(!["localhost","127.0.0.1"].includes(new URL(base).hostname))throw Error("Loca
    const original=window.Audio;
    window.Audio=function(...args){const a=new original(...args);a.addEventListener("playing",()=>window.__audioEvents.push({src:a.currentSrc,rate:a.playbackRate}));return a;};
  });
+ await page.route("**/api/local-textbook-audio/**",route=>route.fulfill({status:404,body:""}));
  await page.goto(base+"/learn/hanyu/1");
  async function play(label,clip,rate=1){
    const before=await page.evaluate(()=>window.__audioEvents.length);
@@ -27,14 +28,10 @@ if(!["localhost","127.0.0.1"].includes(new URL(base).hostname))throw Error("Loca
  await page.getByRole("heading",{name:"Bài khóa · Xin chào"}).waitFor();
  await play("Nghe mẫu lời chào","nihao");
  await page.getByRole("button",{name:"Tiếp tục"}).click();
- for(let i=1;i<=4;i++)await play("Nghe thanh "+i,"tone"+i);
- await play("Nghe b / p","bp");
- for(const [label,clip] of [["d / t","dt"],["g / k","gk"]]){
-  const button=page.getByRole("button",{name:"Nghe "+label,exact:true});
-  if(await button.count()) await play("Nghe "+label,clip);
- }
- await page.getByRole("button",{name:"Tiếp tục"}).click();
  for(const [label,clip] of [["你","ni"],["好","hao"],["你好","nihao"],["白","bai"],["马","ma"]])await play("Nghe "+label,clip);
+ await page.getByRole("button",{name:"Tiếp tục"}).click();
+ for(let i=1;i<=4;i++)await play("Nghe thanh "+i,"tone"+i);
+ for(const [label,clip] of [["b / p","bp"],["d / t","dt"],["g / k","gk"]])await play("Nghe "+label,clip);
  const layout=await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1);assert.ok(layout);
  console.log("PASS all clips and slow mode");
 }finally{await browser.close()}})().catch(e=>{console.error(e.message);process.exitCode=1});
