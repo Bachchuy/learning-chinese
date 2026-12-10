@@ -48,3 +48,25 @@ skills/
 repomix-output*
 *.xml
 
+
+# Private development workspace (retained locally, not published)
+/.ai/
+/docs/
+/document/
+/AGENTS.md
+/AI_MENTOR_GUIDE.md
+/PROJECT_ARCHITECTURE.md
+/ROADMAP.md
+/.claude/
+/.codex/
+/.gemini/
+/.windsurf/
+/.opencode/
+/.vscode/
+/.idea/
+/_private-curriculum/
+/.mcp.json
+/CLAUDE.md
+/GEMINI.md
+/.envrc
+*.key
