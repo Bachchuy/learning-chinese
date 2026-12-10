@@ -1,0 +1,7 @@
+# R4 audio preview (2026-12-10)
+- Replaced lesson browser speechSynthesis dependency with static MP3 playback. 12 clips, 77,904 bytes; vocabulary, four tones using ma syllables, three aspiration contrasts. Single player, stop/replay, 0.75x / 1x, error feedback, stop on section change/unmount.
+- Clips synthesized offline with sherpa-onnx 2.0.4 and its vits-melo-tts-zh_en conversion of MeloTTS-Chinese (MIT). Model card: https://huggingface.co/myshell-ai/MeloTTS-Chinese ; conversion: https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/vits.html#vits-melo-tts-zh-en-chinese-english-1-speaker . Original textbook MP3 not redistributed.
+- Build-time generator: tools/generate_lesson_audio.py. Model and Python venv outside repo in ../_private-curriculum/tts. No runtime API, GPU or OS voice required.
+- Generated samples are draft synthetic teaching audio; some words are repeated for articulation. Native-speaker review of tone contours, third-tone sandhi and intelligibility is still required before public curriculum release.
+- Chromium tests/curriculum.audio.cjs: all 14 playback events and ended states passed on local port 3107, including slow mode. This tests delivery/decoding/playback, not linguistic quality or audible speaker output.
+- Concurrent Next.js security update left package.json and package-lock.json modified by another task; do not stage those in the audio commit. Existing dev server at port 3107 reused.
