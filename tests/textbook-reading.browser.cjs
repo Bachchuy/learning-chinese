@@ -44,11 +44,22 @@ if(!["localhost","127.0.0.1"].includes(new URL(base).hostname))throw Error("Loca
  await page.getByRole("button",{name:"Tiếp tục"}).click();
  await page.getByRole("heading",{name:"Ngữ âm · 语音"}).waitFor();
  await play("Nghe thanh 3","original-tone3");
- await play("Nghe b","combine-b");
- await page.getByRole("button",{name:"Nghe vận mẫu"}).click();
+ assert.equal(await page.locator("table tbody td button").count(),86);
+ await play("Nghe thanh mẫu b","initial-b");
+ await play("Nghe vận mẫu ü","final-v");
+ await play("Nghe ba","syllable-ba");
+ await play("Nghe nü","syllable-nv");
+ await play("Nghe hàng b","combine-b");
+ await page.getByRole("button",{name:"Nghe vận mẫu",exact:true}).click();
  await page.getByRole("button",{name:"Bắt đầu kiểm tra"}).click();
  await page.getByText("Luyện nghe theo giáo trình (trang 10)").click();
  await page.getByRole("button",{name:"Nghe luyện biến điệu"}).waitFor();
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1));
- console.log("PASS 39 private clip ranges; reading, word, tone and combination playback; rate; traversal/cross-site/invalid range rejection; mobile layout");
+ const before=await page.evaluate(()=>window.__clips.length);
+ await page.getByRole("radio").nth(1).check();
+ await page.waitForFunction(n=>window.__clips.slice(n).some(x=>x.url.endsWith("?clip=tone-2-a")),before);
+ assert.equal(await page.getByRole("radio").nth(1).isChecked(),true);
+ assert.ok(await page.getByText("CÂU 1/24",{exact:true}).count());
+
+ console.log("PASS "+Object.keys(manifest).length+" private clip ranges; reading, word, tone and combination playback; rate; traversal/cross-site/invalid range rejection; mobile layout");
 }finally{await browser.close()}})().catch(e=>{console.error(e.message);process.exitCode=1});

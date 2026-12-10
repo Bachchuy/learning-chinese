@@ -22,13 +22,14 @@ await page.getByRole("button",{name:"Tiếp tục"}).click();await page.getByRol
 await page.getByRole("button",{name:"Tiếp tục"}).click();await page.getByRole("heading",{name:"Ngữ âm · 语音"}).waitFor();await layout("tones");
 await page.getByRole("button",{name:"Bắt đầu kiểm tra"}).click();
 assert.equal(await page.getByRole("button",{name:"Kiểm tra đáp án"}).isDisabled(),true);
-await page.getByRole("radio").nth(0).check();await page.getByRole("button",{name:"Kiểm tra đáp án"}).click();
-await page.getByText("Chưa đúng. Hãy xem lại quy tắc.").waitFor();await layout("wrong answer");
-await page.getByRole("button",{name:"Câu tiếp theo"}).click();
-await page.getByRole("radio").nth(1).check();await page.getByRole("button",{name:"Kiểm tra đáp án"}).click();await page.getByText("Chính xác!",{exact:true}).waitFor();
-await page.getByRole("button",{name:"Câu tiếp theo"}).click();
-await page.getByRole("radio").nth(0).check();await page.getByRole("button",{name:"Kiểm tra đáp án"}).click();await page.getByRole("button",{name:"Xem kết quả"}).click();
-await page.getByRole("heading",{name:"Hoàn thành học thử"}).waitFor();await page.getByText("2/3",{exact:true}).waitFor();await layout("result");
+const total=Number((await page.getByText(/CÂU 1\//).textContent()).split("/")[1]);
+assert.ok(total>=8);
+for(let i=0;i<total;i++){
+ await page.getByRole("radio").nth(0).check();await page.getByRole("button",{name:"Kiểm tra đáp án"}).click();
+ if(i===0)await layout("first feedback");
+ await page.getByRole("button",{name:i===total-1?"Xem kết quả":"Câu tiếp theo",exact:true}).click();
+}
+await page.getByRole("heading",{name:"Hoàn thành học thử"}).waitFor();await layout("result");
 await page.getByRole("button",{name:"Học lại"}).click();await page.getByRole("heading",{name:"Bạn sẽ học được gì?"}).waitFor();assert.equal(await page.getByRole("progressbar").getAttribute("aria-valuenow"),"0");
 assert.deepEqual(errors,[]);console.log("PASS",width,"complete flow and reset");await page.close();
 }

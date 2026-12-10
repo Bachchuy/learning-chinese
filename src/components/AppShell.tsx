@@ -61,7 +61,7 @@ export function AppShell({ children }: AppShellProps) {
   const pathname = usePathname();
 
   // Quy chuẩn UX cốt lõi: Ẩn hoàn toàn Bottom Bar khi đang trong phiên học tập trung (/review hoặc các game con trong /practice/...)
-  const isReviewSession = pathname.startsWith("/review") || pathname.startsWith("/practice/") || pathname === "/learn/hanyu/1";
+  const isReviewSession = pathname.startsWith("/review") || pathname.startsWith("/practice/") || /^\/learn\/hanyu\/\d+$/.test(pathname);
   //return: trả về cấu trúc giao diện của AppShell, bao gồm sidebar, header, main content và bottom navigation bar. Sử dụng Tailwind CSS để tạo kiểu dáng và bố cục.
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-[#0F172A] flex flex-col lg:flex-row">

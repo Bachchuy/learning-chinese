@@ -71,26 +71,568 @@
     "start": 89.1,
     "end": 110.2
   },
-  "combinations": {"start": 114.4, "end": 308.75},
-  "original-tone1": {"start": 315.35, "end": 321.3},
-  "original-tone2": {"start": 325.0, "end": 330.5},
-  "original-tone3": {"start": 333.75, "end": 339.95},
-  "original-tone4": {"start": 343.8, "end": 349.25},
-  "exercise-tones": {"start": 359.6, "end": 482.5},
-  "exercise-sandhi": {"start": 487.9, "end": 509.6},
-  "exercise-initials": {"start": 518.8, "end": 572.3},
-  "exercise-finals": {"start": 578.8, "end": 655.0},
-  "exercise-contrast": {"start": 660.3, "end": 756.6},
-  "combine-b": {"start": 115.08, "end": 128.67},
-  "combine-p": {"start": 129.98, "end": 147.03},
-  "combine-m": {"start": 148.43, "end": 167.07},
-  "combine-f": {"start": 168.47, "end": 179.01},
-  "combine-d": {"start": 180.27, "end": 196.36},
-  "combine-t": {"start": 198.0, "end": 211.91},
-  "combine-n": {"start": 213.0, "end": 232.73},
-  "combine-l": {"start": 234.1, "end": 254.05},
-  "combine-g": {"start": 255.26, "end": 269.06},
-  "combine-k": {"start": 270.22, "end": 285.42},
-  "combine-h": {"start": 286.76, "end": 301.3},
-  "combine-zero": {"start": 302.52, "end": 308.6}
+  "combinations": {
+    "start": 114.4,
+    "end": 308.75
+  },
+  "original-tone1": {
+    "start": 315.35,
+    "end": 321.3
+  },
+  "original-tone2": {
+    "start": 325.0,
+    "end": 330.5
+  },
+  "original-tone3": {
+    "start": 333.75,
+    "end": 339.95
+  },
+  "original-tone4": {
+    "start": 343.8,
+    "end": 349.25
+  },
+  "exercise-tones": {
+    "start": 359.6,
+    "end": 482.5
+  },
+  "exercise-sandhi": {
+    "start": 487.9,
+    "end": 509.6
+  },
+  "exercise-initials": {
+    "start": 518.8,
+    "end": 572.3
+  },
+  "exercise-finals": {
+    "start": 578.8,
+    "end": 655.0
+  },
+  "exercise-contrast": {
+    "start": 660.3,
+    "end": 756.6
+  },
+  "combine-b": {
+    "start": 115.08,
+    "end": 128.67
+  },
+  "combine-p": {
+    "start": 129.98,
+    "end": 147.03
+  },
+  "combine-m": {
+    "start": 148.43,
+    "end": 167.07
+  },
+  "combine-f": {
+    "start": 168.47,
+    "end": 179.01
+  },
+  "combine-d": {
+    "start": 180.27,
+    "end": 196.36
+  },
+  "combine-t": {
+    "start": 198.0,
+    "end": 211.91
+  },
+  "combine-n": {
+    "start": 213.0,
+    "end": 232.73
+  },
+  "combine-l": {
+    "start": 234.1,
+    "end": 254.05
+  },
+  "combine-g": {
+    "start": 255.26,
+    "end": 269.06
+  },
+  "combine-k": {
+    "start": 270.22,
+    "end": 285.42
+  },
+  "combine-h": {
+    "start": 286.76,
+    "end": 301.3
+  },
+  "combine-zero": {
+    "start": 302.52,
+    "end": 308.6
+  },
+  "initial-b": {
+    "start": 62.692,
+    "end": 63.392
+  },
+  "initial-p": {
+    "start": 64.465,
+    "end": 65.266
+  },
+  "initial-m": {
+    "start": 66.507,
+    "end": 67.361
+  },
+  "initial-f": {
+    "start": 68.685,
+    "end": 69.467
+  },
+  "initial-d": {
+    "start": 70.714,
+    "end": 71.466
+  },
+  "initial-t": {
+    "start": 72.558,
+    "end": 73.387
+  },
+  "initial-n": {
+    "start": 74.443,
+    "end": 75.342
+  },
+  "initial-l": {
+    "start": 76.861,
+    "end": 77.762
+  },
+  "initial-g": {
+    "start": 79.075,
+    "end": 79.87
+  },
+  "initial-k": {
+    "start": 81.042,
+    "end": 81.919
+  },
+  "initial-h": {
+    "start": 83.316,
+    "end": 84.232
+  },
+  "final-a": {
+    "start": 89.193,
+    "end": 90.047
+  },
+  "final-o": {
+    "start": 91.172,
+    "end": 92.05
+  },
+  "final-e": {
+    "start": 93.453,
+    "end": 94.379
+  },
+  "final-i": {
+    "start": 95.664,
+    "end": 96.525
+  },
+  "final-u": {
+    "start": 97.783,
+    "end": 98.668
+  },
+  "final-v": {
+    "start": 100.059,
+    "end": 100.983
+  },
+  "final-ai": {
+    "start": 102.408,
+    "end": 103.309
+  },
+  "final-ei": {
+    "start": 105.112,
+    "end": 105.985
+  },
+  "final-ao": {
+    "start": 107.361,
+    "end": 108.242
+  },
+  "final-ou": {
+    "start": 109.504,
+    "end": 110.42
+  },
+  "syllable-ba": {
+    "start": 115.141,
+    "end": 115.896
+  },
+  "syllable-bo": {
+    "start": 117.106,
+    "end": 117.922
+  },
+  "syllable-bi": {
+    "start": 119.267,
+    "end": 120.057
+  },
+  "syllable-bu": {
+    "start": 121.339,
+    "end": 122.126
+  },
+  "syllable-bai": {
+    "start": 123.469,
+    "end": 124.272
+  },
+  "syllable-bei": {
+    "start": 125.87,
+    "end": 126.714
+  },
+  "syllable-bao": {
+    "start": 127.789,
+    "end": 128.637
+  },
+  "syllable-pa": {
+    "start": 130.041,
+    "end": 130.907
+  },
+  "syllable-po": {
+    "start": 131.98,
+    "end": 132.921
+  },
+  "syllable-pi": {
+    "start": 134.438,
+    "end": 135.311
+  },
+  "syllable-pu": {
+    "start": 136.695,
+    "end": 137.601
+  },
+  "syllable-pai": {
+    "start": 139.119,
+    "end": 139.977
+  },
+  "syllable-pei": {
+    "start": 141.589,
+    "end": 142.42
+  },
+  "syllable-pao": {
+    "start": 143.931,
+    "end": 144.808
+  },
+  "syllable-pou": {
+    "start": 146.129,
+    "end": 146.996
+  },
+  "syllable-ma": {
+    "start": 148.488,
+    "end": 149.376
+  },
+  "syllable-mo": {
+    "start": 150.573,
+    "end": 151.558
+  },
+  "syllable-me": {
+    "start": 152.864,
+    "end": 153.85
+  },
+  "syllable-mi": {
+    "start": 155.036,
+    "end": 155.954
+  },
+  "syllable-mu": {
+    "start": 157.164,
+    "end": 158.184
+  },
+  "syllable-mai": {
+    "start": 159.52,
+    "end": 160.482
+  },
+  "syllable-mei": {
+    "start": 161.573,
+    "end": 162.54
+  },
+  "syllable-mao": {
+    "start": 163.666,
+    "end": 164.676
+  },
+  "syllable-mou": {
+    "start": 166.018,
+    "end": 167.04
+  },
+  "syllable-fa": {
+    "start": 168.532,
+    "end": 169.328
+  },
+  "syllable-fo": {
+    "start": 170.524,
+    "end": 171.393
+  },
+  "syllable-fu": {
+    "start": 173.022,
+    "end": 173.918
+  },
+  "syllable-fei": {
+    "start": 175.568,
+    "end": 176.406
+  },
+  "syllable-fou": {
+    "start": 178.133,
+    "end": 178.975
+  },
+  "syllable-da": {
+    "start": 180.325,
+    "end": 181.126
+  },
+  "syllable-de": {
+    "start": 182.404,
+    "end": 183.236
+  },
+  "syllable-di": {
+    "start": 184.603,
+    "end": 185.405
+  },
+  "syllable-du": {
+    "start": 186.801,
+    "end": 187.644
+  },
+  "syllable-dai": {
+    "start": 188.884,
+    "end": 189.748
+  },
+  "syllable-dei": {
+    "start": 190.957,
+    "end": 191.799
+  },
+  "syllable-dao": {
+    "start": 193.224,
+    "end": 194.093
+  },
+  "syllable-dou": {
+    "start": 195.468,
+    "end": 196.327
+  },
+  "syllable-ta": {
+    "start": 198.061,
+    "end": 198.941
+  },
+  "syllable-te": {
+    "start": 200.241,
+    "end": 201.202
+  },
+  "syllable-ti": {
+    "start": 202.252,
+    "end": 203.184
+  },
+  "syllable-tu": {
+    "start": 204.345,
+    "end": 205.277
+  },
+  "syllable-tai": {
+    "start": 206.667,
+    "end": 207.552
+  },
+  "syllable-tao": {
+    "start": 208.849,
+    "end": 209.788
+  },
+  "syllable-tou": {
+    "start": 210.99,
+    "end": 211.871
+  },
+  "syllable-na": {
+    "start": 213.062,
+    "end": 214.012
+  },
+  "syllable-ne": {
+    "start": 215.16,
+    "end": 216.171
+  },
+  "syllable-ni": {
+    "start": 217.611,
+    "end": 218.547
+  },
+  "syllable-nu": {
+    "start": 219.732,
+    "end": 220.736
+  },
+  "syllable-nv": {
+    "start": 222.142,
+    "end": 223.179
+  },
+  "syllable-nai": {
+    "start": 224.702,
+    "end": 225.693
+  },
+  "syllable-nei": {
+    "start": 227.01,
+    "end": 228.014
+  },
+  "syllable-nao": {
+    "start": 229.539,
+    "end": 230.543
+  },
+  "syllable-nou": {
+    "start": 231.66,
+    "end": 232.701
+  },
+  "syllable-la": {
+    "start": 234.161,
+    "end": 235.053
+  },
+  "syllable-le": {
+    "start": 236.314,
+    "end": 237.264
+  },
+  "syllable-li": {
+    "start": 238.717,
+    "end": 239.643
+  },
+  "syllable-lu": {
+    "start": 241.118,
+    "end": 242.095
+  },
+  "syllable-lv": {
+    "start": 243.625,
+    "end": 244.588
+  },
+  "syllable-lai": {
+    "start": 245.955,
+    "end": 246.896
+  },
+  "syllable-lei": {
+    "start": 248.292,
+    "end": 249.233
+  },
+  "syllable-lao": {
+    "start": 250.699,
+    "end": 251.626
+  },
+  "syllable-lou": {
+    "start": 253.099,
+    "end": 254.005
+  },
+  "syllable-ga": {
+    "start": 255.323,
+    "end": 256.162
+  },
+  "syllable-ge": {
+    "start": 257.297,
+    "end": 258.163
+  },
+  "syllable-gu": {
+    "start": 259.499,
+    "end": 260.346
+  },
+  "syllable-gai": {
+    "start": 261.819,
+    "end": 262.689
+  },
+  "syllable-gei": {
+    "start": 263.894,
+    "end": 264.777
+  },
+  "syllable-gao": {
+    "start": 266.046,
+    "end": 266.937
+  },
+  "syllable-gou": {
+    "start": 268.136,
+    "end": 269.026
+  },
+  "syllable-ka": {
+    "start": 270.279,
+    "end": 271.203
+  },
+  "syllable-ke": {
+    "start": 272.517,
+    "end": 273.519
+  },
+  "syllable-ku": {
+    "start": 274.827,
+    "end": 275.823
+  },
+  "syllable-kai": {
+    "start": 277.361,
+    "end": 278.323
+  },
+  "syllable-kei": {
+    "start": 279.676,
+    "end": 280.643
+  },
+  "syllable-kao": {
+    "start": 282.025,
+    "end": 282.993
+  },
+  "syllable-kou": {
+    "start": 284.458,
+    "end": 285.381
+  },
+  "syllable-ha": {
+    "start": 286.818,
+    "end": 287.675
+  },
+  "syllable-he": {
+    "start": 288.992,
+    "end": 290.024
+  },
+  "syllable-hu": {
+    "start": 291.275,
+    "end": 292.212
+  },
+  "syllable-hai": {
+    "start": 293.635,
+    "end": 294.553
+  },
+  "syllable-hei": {
+    "start": 295.725,
+    "end": 296.712
+  },
+  "syllable-hao": {
+    "start": 298.14,
+    "end": 299.107
+  },
+  "syllable-hou": {
+    "start": 300.267,
+    "end": 301.265
+  },
+  "syllable-yi": {
+    "start": 302.591,
+    "end": 303.549
+  },
+  "syllable-wu": {
+    "start": 304.868,
+    "end": 306.008
+  },
+  "syllable-yu": {
+    "start": 307.496,
+    "end": 308.568
+  },
+  "tone-1-a": {
+    "start": 315.487,
+    "end": 316.447
+  },
+  "tone-1-i": {
+    "start": 317.552,
+    "end": 318.652
+  },
+  "tone-1-u": {
+    "start": 320.093,
+    "end": 321.195
+  },
+  "tone-2-a": {
+    "start": 325.138,
+    "end": 325.972
+  },
+  "tone-2-i": {
+    "start": 327.293,
+    "end": 328.178
+  },
+  "tone-2-u": {
+    "start": 329.552,
+    "end": 330.415
+  },
+  "tone-3-a": {
+    "start": 333.871,
+    "end": 334.999
+  },
+  "tone-3-i": {
+    "start": 336.123,
+    "end": 337.31
+  },
+  "tone-3-u": {
+    "start": 338.56,
+    "end": 339.787
+  },
+  "tone-4-a": {
+    "start": 343.894,
+    "end": 344.659
+  },
+  "tone-4-i": {
+    "start": 346.057,
+    "end": 346.889
+  },
+  "tone-4-u": {
+    "start": 348.294,
+    "end": 349.098
+  }
 }

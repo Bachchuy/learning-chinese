@@ -19,7 +19,7 @@ export default function LearnPage() {
           <div className="min-w-0 space-y-4">
             <div className="flex items-center gap-2 text-xs font-semibold text-[#0369A1]"><BookOpen aria-hidden="true" className="size-4"/> LỘ TRÌNH CHÍNH</div>
             <div><h2 className="text-2xl font-bold">Giáo trình Hán ngữ</h2><p className="mt-1 text-sm text-[#475569]">6 quyển · Từ nền tảng đến nâng cao</p></div>
-            <p className="max-w-lg text-sm leading-6 text-[#475569]">Bắt đầu với quyển 1: chào hỏi, phát âm, giao tiếp cơ bản. Mục lục 15 bài đã được đối chiếu; bài đầu tiên có bản học thử.</p>
+            <p className="max-w-lg text-sm leading-6 text-[#475569]">Bắt đầu với quyển 1: chào hỏi, phát âm, giao tiếp cơ bản. Mục lục 15 bài đã được đối chiếu; cả 15 bài có thể mở, bài 1 có ngữ âm tương tác và bài 2–15 là bản luyện tập.</p>
             <Link href="/learn/hanyu" className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-lg bg-[var(--primary)] px-5 text-sm font-semibold text-white hover:bg-[var(--primary-hover)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] sm:w-auto">Xem lộ trình <ArrowRight aria-hidden="true" className="size-4"/></Link>
           </div>
           <div className="hidden flex-col justify-between rounded-lg border-l-4 border-[var(--primary)] bg-[var(--primary-subtle)] p-5 md:flex" aria-hidden="true">
