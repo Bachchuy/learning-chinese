@@ -6,6 +6,7 @@ import React from "react";
 import Link from "next/link";  // Link từ Next.js để điều hướng giữa các trang mà không reload lại toàn bộ trang
 import { usePathname } from "next/navigation";   // Hook usePathname từ Next.js để lấy đường dẫn hiện tại, giúp xác định trang đang hiển thị và highlight menu tương ứng.
 import {
+  BookOpen,
   LayoutDashboard,  // Icon cho trang tổng quan
   Layers,  // Icon cho trang ôn tập
   Search,  // Icon cho trang từ điển
@@ -27,6 +28,11 @@ const NAV_ITEMS = [
     href: "/",
     label: "Tổng quan",
     icon: LayoutDashboard,
+  },
+  {
+    href: "/learn",
+    label: "Giáo trình",
+    icon: BookOpen,
   },
   {
     href: "/practice",
@@ -55,7 +61,7 @@ export function AppShell({ children }: AppShellProps) {
   const pathname = usePathname();
 
   // Quy chuẩn UX cốt lõi: Ẩn hoàn toàn Bottom Bar khi đang trong phiên học tập trung (/review hoặc các game con trong /practice/...)
-  const isReviewSession = pathname.startsWith("/review") || pathname.startsWith("/practice/");
+  const isReviewSession = pathname.startsWith("/review") || pathname.startsWith("/practice/") || pathname === "/learn/hanyu/1";
   //return: trả về cấu trúc giao diện của AppShell, bao gồm sidebar, header, main content và bottom navigation bar. Sử dụng Tailwind CSS để tạo kiểu dáng và bố cục.
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-[#0F172A] flex flex-col lg:flex-row">
@@ -123,9 +129,9 @@ export function AppShell({ children }: AppShellProps) {
         {!isReviewSession && (
           <header className="hidden lg:flex h-16 bg-white border-b border-[#E2E8F0] px-8 items-center justify-between sticky top-0 z-20">
             <div className="text-[13px] text-[#64748B] font-medium flex items-center gap-2">
-              <span>Học tiếng Trung chuẩn HSK 2.0</span>
+              <span>Không gian học tiếng Trung</span>
               <span className="text-[#CBD5E1]">•</span>
-              <span className="text-[#1D4ED8] font-semibold">Cấp độ 1</span>
+              <span className="text-[#1D4ED8] font-semibold">nunepaho</span>
             </div>
             <HeaderGamificationBadges />
           </header>
@@ -158,7 +164,7 @@ export function AppShell({ children }: AppShellProps) {
       {/* 3. BOTTOM NAVIGATION BAR CHO MOBILE (< 1024px) */}
       {/* TỰ ĐỘNG ẨN KHI Ở /review ĐỂ TẬP TRUNG HỌC TẬP VÀ TRÁNH CHẠM NHẦM */}
       {!isReviewSession && (
-        <nav className="lg:hidden fixed bottom-0 inset-x-0 h-16 bg-white border-t border-[#E2E8F0] z-30 flex items-center justify-around px-2 shadow-lg">
+        <nav className="lg:hidden fixed bottom-0 inset-x-0 h-16 bg-white border-t border-[#E2E8F0] z-30 flex items-center justify-around px-1 shadow-lg">
           {NAV_ITEMS.map((item) => {
             const Icon = item.icon;
             const isActive =
@@ -170,14 +176,14 @@ export function AppShell({ children }: AppShellProps) {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`flex flex-col items-center justify-center w-16 h-12 rounded-lg transition-colors ${
+                className={`flex flex-col items-center justify-center flex-1 min-w-0 h-12 rounded-lg transition-colors ${
                   isActive
                     ? "text-[#1D4ED8] font-semibold"
                     : "text-[#64748B] hover:text-[#0F172A]"
                 }`}
               >
                 <Icon className="w-5 h-5 mb-0.5" />
-                <span className="text-[11px] leading-none">{item.label}</span>
+                <span className="text-[10px] sm:text-[11px] leading-none whitespace-nowrap">{item.label}</span>
               </Link>
             );
           })}

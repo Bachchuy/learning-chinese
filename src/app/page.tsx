@@ -4,7 +4,7 @@ import { connection } from "next/server";
 import { db } from "@/server/db";
 import { words } from "@/server/db/schema";
 import {
-  Layers,
+  BookOpen,
   Search,
   CheckCircle2,
   Sparkles,
@@ -46,11 +46,11 @@ async function HomeDashboard() {
 
           <div className="flex flex-col sm:flex-row gap-3">
             <Link
-              href="/review"
+              href="/learn"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-[#1D4ED8] hover:bg-[#1E40AF] text-white font-semibold text-[15px] shadow-sm transition-colors min-h-[44px]"
             >
-              <Layers className="w-5 h-5" />
-              <span>Bắt đầu ôn tập</span>
+              <BookOpen className="w-5 h-5" />
+              <span>Học theo giáo trình</span>
             </Link>
             <Link
               href="/dictionary"
