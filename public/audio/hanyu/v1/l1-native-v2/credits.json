@@ -1,0 +1,191 @@
+{
+  "ni": {
+    "sources": [
+      {
+        "file": "Zh-nǐ.ogg",
+        "word": "你",
+        "author": "Wei Gao, Vion Nicolas",
+        "license": "CC BY 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh-n%C7%90.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Zh-n%C7%90.ogg"
+      }
+    ],
+    "edits": "MP3 conversion, -2dB gain, mono 44.1kHz; 120ms tail padding for singles or 450ms gap for pairs",
+    "seconds": 1.27,
+    "peakDb": -3.3,
+    "meanDb": -16.3,
+    "sha256": "00a06b3cdc4db5ddf7d9fc3d71e1d72295376afa1938c2204c179364c43ed763"
+  },
+  "hao": {
+    "sources": [
+      {
+        "file": "Zh-hǎo.ogg",
+        "word": "好",
+        "author": "Wei Gao, Vion Nicolas",
+        "license": "CC BY 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh-h%C7%8Eo.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Zh-h%C7%8Eo.ogg"
+      }
+    ],
+    "edits": "MP3 conversion, -2dB gain, mono 44.1kHz; 120ms tail padding for singles or 450ms gap for pairs",
+    "seconds": 1.17,
+    "peakDb": -3.4,
+    "meanDb": -21.0,
+    "sha256": "0d1d44bf2b8f941b6f7b6e8fdfd25e2a48d6243d066ab7fd6984faf247d84fda"
+  },
+  "nihao": {
+    "sources": [
+      {
+        "file": "Zh nǐ hǎo.ogg",
+        "word": "你好",
+        "author": "Sjors Provoost",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh%20n%C7%90%20h%C7%8Eo.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Zh_n%C7%90_h%C7%8Eo.ogg"
+      }
+    ],
+    "edits": "MP3 conversion, -2dB gain, mono 44.1kHz; 120ms tail padding for singles or 450ms gap for pairs",
+    "seconds": 1.177,
+    "peakDb": -2.9,
+    "meanDb": -16.3,
+    "sha256": "f39d95ddeb3b64c6f017775fd3f953e7438c8647633e18ddb813fad9ae1e93ec"
+  },
+  "bai": {
+    "sources": [
+      {
+        "file": "Zh-bái.ogg",
+        "word": "白",
+        "author": "Wei Gao, Vion Nicolas",
+        "license": "CC BY 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh-b%C3%A1i.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Zh-b%C3%A1i.ogg"
+      }
+    ],
+    "edits": "MP3 conversion, -2dB gain, mono 44.1kHz; 120ms tail padding for singles or 450ms gap for pairs",
+    "seconds": 0.97,
+    "peakDb": -3.8,
+    "meanDb": -23.5,
+    "sha256": "7384852907d76018735c7f756534dd6e822c066ff9636578e1ef8919b177d2a8"
+  },
+  "ma": {
+    "sources": [
+      {
+        "file": "Zh-mǎ.ogg",
+        "word": "马",
+        "author": "Wei Gao, Vion Nicolas",
+        "license": "CC BY 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh-m%C7%8E.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Zh-m%C7%8E.ogg"
+      }
+    ],
+    "edits": "MP3 conversion, -2dB gain, mono 44.1kHz; 120ms tail padding for singles or 450ms gap for pairs",
+    "seconds": 1.17,
+    "peakDb": -3.9,
+    "meanDb": -19.4,
+    "sha256": "5f0f75543251874133c7a942f3f21a3d6533c55f4083493faecc00ab5b681d32"
+  },
+  "tone1": {
+    "sources": [
+      {
+        "file": "Zh-jī.ogg",
+        "word": "鸡",
+        "author": "Wei Gao, Vion Nicolas",
+        "license": "CC BY 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh-j%C4%AB.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Zh-j%C4%AB.ogg"
+      }
+    ],
+    "edits": "MP3 conversion, -2dB gain, mono 44.1kHz; 120ms tail padding for singles or 450ms gap for pairs",
+    "seconds": 0.92,
+    "peakDb": -3.8,
+    "meanDb": -16.7,
+    "sha256": "6a48b3f61e64322e4a15ff08b9f0e24e69d3efc5f0d3953c15d3f80724aab7cf"
+  },
+  "tone2": {
+    "sources": [
+      {
+        "file": "Zh-jí.ogg",
+        "word": "急",
+        "author": "Wei Gao, Vion Nicolas",
+        "license": "CC BY 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh-j%C3%AD.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Zh-j%C3%AD.ogg"
+      }
+    ],
+    "edits": "MP3 conversion, -2dB gain, mono 44.1kHz; 120ms tail padding for singles or 450ms gap for pairs",
+    "seconds": 0.87,
+    "peakDb": -3.7,
+    "meanDb": -17.1,
+    "sha256": "cdb6c4b94bb994efbaf3b3bbb26397df9ca4f2d815ae4f9e753fe8beb839af53"
+  },
+  "tone3": {
+    "sources": [
+      {
+        "file": "Zh-jǐ.ogg",
+        "word": "几",
+        "author": "Wei Gao, Vion Nicolas",
+        "license": "CC BY 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh-j%C7%90.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Zh-j%C7%90.ogg"
+      }
+    ],
+    "edits": "MP3 conversion, -2dB gain, mono 44.1kHz; 120ms tail padding for singles or 450ms gap for pairs",
+    "seconds": 1.07,
+    "peakDb": -3.2,
+    "meanDb": -17.1,
+    "sha256": "1560d2561c0c1f65ffab897a7a4c4dfd1dcc904f5388300645f758dc5673a476"
+  },
+  "tone4": {
+    "sources": [
+      {
+        "file": "Zh-jì.ogg",
+        "word": "记",
+        "author": "Wei Gao, Vion Nicolas",
+        "license": "CC BY 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh-j%C3%AC.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Zh-j%C3%AC.ogg"
+      }
+    ],
+    "edits": "MP3 conversion, -2dB gain, mono 44.1kHz; 120ms tail padding for singles or 450ms gap for pairs",
+    "seconds": 0.87,
+    "peakDb": -3.6,
+    "meanDb": -19.7,
+    "sha256": "2618758c428a50d3640938b551b80255c6e125028083543389395df0058313b6"
+  },
+  "bp": {
+    "sources": [
+      {
+        "file": "Zh-bǎo.ogg",
+        "word": "饱",
+        "author": "Wei Gao, Vion Nicolas",
+        "license": "CC BY 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh-b%C7%8Eo.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Zh-b%C7%8Eo.ogg"
+      },
+      {
+        "file": "Zh-pǎo.ogg",
+        "word": "跑",
+        "author": "Wei Gao, Vion Nicolas",
+        "license": "CC BY 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh-p%C7%8Eo.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Zh-p%C7%8Eo.ogg"
+      }
+    ],
+    "edits": "MP3 conversion, -2dB gain, mono 44.1kHz; 120ms tail padding for singles or 450ms gap for pairs",
+    "seconds": 2.45,
+    "peakDb": -3.4,
+    "meanDb": -22.8,
+    "sha256": "dd639e9f8cb4356435c2630d042cb4811a5a464da046484b09a77d36dcaf79ae"
+  }
+}

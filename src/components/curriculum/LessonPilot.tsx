@@ -4,17 +4,19 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, Check, CheckCircle2, RotateCcw, Volume2, X } from "lucide-react";
 import { greetingPilot } from "@/core/curriculum/catalog";
+import audioCredits from "../../../public/audio/hanyu/v1/l1-native-v2/credits.json";
 
 const sections = ["Mục tiêu", "Phát âm", "Từ vựng", "Kiểm tra"];
 const tones = [
-  { n: 1, mark: "mā", label: "Cao, ngang", path: "M12 14 L76 14" },
-  { n: 2, mark: "má", label: "Đi lên", path: "M12 54 L76 14" },
-  { n: 3, mark: "mǎ", label: "Hạ rồi lên", path: "M12 31 Q34 68 45 58 L76 14" },
-  { n: 4, mark: "mà", label: "Rơi xuống", path: "M12 14 L76 62" },
+  { n: 1, mark: "jī", label: "Cao, ngang", path: "M12 14 L76 14" },
+  { n: 2, mark: "jí", label: "Đi lên", path: "M12 54 L76 14" },
+  { n: 3, mark: "jǐ", label: "Hạ rồi lên", path: "M12 31 Q34 68 45 58 L76 14" },
+  { n: 4, mark: "jì", label: "Rơi xuống", path: "M12 14 L76 62" },
 ];
 
 const clips: Record<string, string> = { "你":"ni", "好":"hao", "你好":"nihao", "白":"bai", "马":"ma", "tone1":"tone1", "tone2":"tone2", "tone3":"tone3", "tone4":"tone4", "b / p":"bp", "d / t":"dt", "g / k":"gk" };
-const pairs = [{label:"b / p",example:"bā / pā"},{label:"d / t",example:"dā / tā"},{label:"g / k",example:"gē / kē"}];
+function availableClip(target: string) { return Object.hasOwn(audioCredits, clips[target]); }
+const pairs = [{label:"b / p",example:"bǎo / pǎo"},{label:"d / t",example:"dài / tài"},{label:"g / k",example:"gù / kù"}];
 
 const primary = "inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-[var(--primary)] px-5 text-sm font-semibold text-white hover:bg-[var(--primary-hover)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-40";
 const secondary = "inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-[#8190A6] bg-white px-4 text-sm font-medium text-[#0F172A] hover:bg-[#F8FAFC] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]";
@@ -57,9 +59,10 @@ export function LessonPilot() {
     stopAudio();
     if (wasPlaying) return;
     const clip = clips[target];
-    if (!clip) { setAudioMessage("Chưa có âm thanh cho mục này."); return; }
-    const audio = new Audio(`/audio/hanyu/v1/l1/${clip}.mp3`);
+    if (!clip || !availableClip(target)) { setAudioMessage("Chưa có âm thanh cho mục này."); return; }
+    const audio = new Audio(`/audio/hanyu/v1/l1-native-v2/${clip}.mp3`);
     audio.playbackRate = slow ? 0.75 : 1;
+    audio.preservesPitch = true;
     playerRef.current = audio;
     setPlaying(target);
     setAudioMessage("Đang tải âm thanh…");
@@ -76,7 +79,7 @@ export function LessonPilot() {
     audio.onerror = fail;
     try {
       await audio.play();
-      if (playerRef.current === audio) setAudioMessage("Đang phát giọng đọc tiếng Trung tổng hợp.");
+      if (playerRef.current === audio) setAudioMessage("Đang phát bản thu tiếng Quan thoại.");
     } catch { fail(); }
   }
   function audioButtonLabel(target: string, label: string) {
@@ -106,7 +109,7 @@ export function LessonPilot() {
       <ol aria-label="Các phần bài học" className="grid grid-cols-4 gap-1 text-center text-[11px] sm:text-xs">{sections.map((s,i)=><li key={s} aria-current={!finished&&step===i?"step":undefined} className={`rounded-md px-1 py-2 ${finished||i<step?"bg-[#F8FAFC] text-[#475569]":i===step?"bg-[var(--primary-subtle)] font-semibold text-[var(--primary)]":"text-[#64748B]"}`}>{finished||i<step?<Check aria-hidden="true" className="mr-0.5 inline size-3"/>:null}{s}</li>)}</ol>
     </header>
     <section className="space-y-5 rounded-2xl border border-[#E2E8F0] bg-white p-5 sm:p-7">
-      {!finished&&step<3&&<div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#E2E8F0] pb-3"><span className="text-xs text-[#475569]">Giọng Quan thoại tổng hợp · MP3</span><button type="button" aria-pressed={slow} onClick={()=>{stopAudio();setSlow(v=>!v);}} className={secondary}>{slow?"Chậm 0,75×":"Thường 1×"}</button></div>}
+      {!finished&&step<3&&<div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#E2E8F0] pb-3"><span className="text-xs text-[#475569]">Bản thu Quan thoại · Người thật</span><button type="button" aria-pressed={slow} onClick={()=>{stopAudio();setSlow(v=>!v);}} className={secondary}>{slow?"Chậm 0,75×":"Thường 1×"}</button></div>}
       {finished ? <>
         <div className="space-y-2 text-center"><CheckCircle2 aria-hidden="true" className="mx-auto size-10 text-[#0369A1]"/><h2 ref={headingRef} tabIndex={-1} className="text-2xl font-bold focus:outline-none">Hoàn thành học thử</h2><p className="font-mono text-4xl font-bold tabular-nums text-[var(--primary)]">{answers.filter(Boolean).length}/{greetingPilot.checks.length}</p><p className="text-sm text-[#475569]">Câu trả lời đúng. Kết quả chỉ dùng trong phiên này, chưa lưu vào tài khoản hoặc FSRS.</p></div>
         <div className="space-y-2">{greetingPilot.checks.map((q,i)=><div key={q.id} className="flex gap-2 border-t border-[#E2E8F0] py-3 text-sm">{answers[i]?<Check aria-hidden="true" className="size-5 shrink-0 text-[#047857]"/>:<X aria-hidden="true" className="size-5 shrink-0 text-[#BE123C]"/>}<span>{answers[i]?"Đúng":"Cần ôn lại"} · {q.prompt}</span></div>)}</div>
@@ -122,7 +125,7 @@ export function LessonPilot() {
         <h2 ref={headingRef} tabIndex={-1} className="text-xl font-semibold focus:outline-none">Bốn thanh điệu</h2>
         <p className="text-sm leading-6 text-[#475569]">Đường nét biểu diễn cao độ khái quát khi đọc từng âm tiết riêng lẻ. Trong lời nói liên tục, thanh điệu có thể biến đổi.</p>
         <div className="grid grid-cols-2 gap-3">{tones.map(t=><div key={t.n} className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-3 sm:p-4"><div className="flex items-baseline justify-between"><span className="text-3xl font-semibold text-[var(--primary)]">{t.mark}</span><span className="font-mono text-xs text-[#475569]">0{t.n}</span></div><svg viewBox="0 0 88 76" className="mx-auto my-2 h-20 w-full max-w-36" aria-hidden="true"><path d="M8 14H80 M8 38H80 M8 62H80" fill="none" stroke="#E2E8F0" strokeDasharray="3 3"/><path d={t.path} fill="none" stroke="var(--primary)" strokeWidth="3" strokeLinecap="round"/></svg><p className="text-sm font-medium">Thanh {t.n} · {t.label}</p><button type="button" aria-pressed={playing===`tone${t.n}`} aria-label={audioButtonLabel(`tone${t.n}`,`thanh ${t.n}`)} onClick={()=>speak(`tone${t.n}`)} className={`${secondary} mt-3 w-full`}><Volume2 aria-hidden="true" className="size-4"/>{playing===`tone${t.n}`?"Dừng":"Nghe"}</button></div>)}</div>
-        <div className="space-y-2 border-t border-[#E2E8F0] pt-4"><h3 className="font-semibold">Thanh mẫu bật hơi</h3><p className="text-sm leading-6 text-[#475569]">Đặt bàn tay trước miệng khi tập. Trong các cặp dưới đây, âm bên phải bật hơi mạnh hơn âm bên trái.</p><div className="grid grid-cols-3 gap-2">{pairs.map(pair=><div key={pair.label} className="rounded-md bg-[var(--primary-subtle)] p-2 text-center text-[var(--primary)]"><p className="font-mono text-lg font-semibold">{pair.label}</p><p className="text-sm">{pair.example}</p><button type="button" aria-label={audioButtonLabel(pair.label,pair.label)} aria-pressed={playing===pair.label} onClick={()=>speak(pair.label)} className="mx-auto mt-1 flex size-11 items-center justify-center rounded-md hover:bg-white focus-visible:outline-2"><Volume2 aria-hidden="true" className="size-5"/></button></div>)}</div></div>
+        <div className="space-y-2 border-t border-[#E2E8F0] pt-4"><h3 className="font-semibold">Thanh mẫu bật hơi</h3><p className="text-sm leading-6 text-[#475569]">Đặt bàn tay trước miệng khi tập. Trong các cặp dưới đây, âm bên phải bật hơi mạnh hơn âm bên trái.</p><div className="grid grid-cols-3 gap-2">{pairs.map(pair=><div key={pair.label} className="rounded-md bg-[var(--primary-subtle)] p-2 text-center text-[var(--primary)]"><p className="font-mono text-lg font-semibold">{pair.label}</p><p className="text-sm">{pair.example}</p>{availableClip(pair.label)?<button type="button" aria-label={audioButtonLabel(pair.label,pair.label)} aria-pressed={playing===pair.label} onClick={()=>speak(pair.label)} className="mx-auto mt-1 flex size-11 items-center justify-center rounded-md hover:bg-white focus-visible:outline-2"><Volume2 aria-hidden="true" className="size-5"/></button>:<p className="mt-2 text-xs text-[#475569]">Chưa có bản thu</p>}</div>)}</div></div>
       </> : step===2 ? <>
         <h2 ref={headingRef} tabIndex={-1} className="text-xl font-semibold focus:outline-none">Từ vựng minh họa</h2>
         <p className="text-sm text-[#475569]">Năm ví dụ biên soạn cho bài học thử, không phải toàn bộ từ mới trong sách.</p>
@@ -138,6 +141,11 @@ export function LessonPilot() {
         <button className={`${primary} w-full sm:w-auto`} disabled={!submitted&&selected===null} onClick={submitted?nextQuestion:submit}>{submitted?(question===greetingPilot.checks.length-1?"Xem kết quả":"Câu tiếp theo"):"Kiểm tra đáp án"}<ArrowRight aria-hidden="true" className="size-4"/></button>
       </>}
       <p role="status" className="text-xs leading-5 text-[#475569]">{audioMessage}</p>
+      {!finished&&step<3&&<details className="text-xs leading-5 text-[#475569]">
+        <summary className="cursor-pointer min-h-11 flex items-center font-medium">Nguồn bản thu và giấy phép</summary>
+        <p className="mb-2">Shtooka: Wei Gao, Vion Nicolas (<a className="underline" href="https://creativecommons.org/licenses/by/2.0/fr/" target="_blank" rel="noreferrer">CC BY 2.0 FR</a>). Lời chào: Sjors Provoost (<a className="underline" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noreferrer">CC BY-SA 3.0</a>). Các bản thu được chuyển sang MP3, điều chỉnh âm lượng và ghép khoảng nghỉ cho cặp đối chiếu; giữ nguyên nội dung.</p>
+        <a className="underline text-[var(--primary)]" href="/audio/hanyu/v1/l1-native-v2/credits.json" target="_blank" rel="noreferrer">Danh mục từng bản thu, tác giả, liên kết gốc và giấy phép</a>
+      </details>}
       {!finished&&step<3&&<div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#E2E8F0] pt-4">{step>0?<button className={secondary} onClick={()=>{stopAudio();setStep(s=>s-1);}}>Quay lại</button>:<span/>}<button className={primary} onClick={()=>{stopAudio();setStep(s=>s+1);}}>{step===2?"Bắt đầu kiểm tra":"Tiếp tục"}<ArrowRight aria-hidden="true" className="size-4"/></button></div>}
     </section>
     <p className="text-xs leading-5 text-[#475569]">Nguồn tham chiếu: Giáo trình Hán ngữ, quyển 1, phần đầu bài 1 (PDF trang 19–21). Nội dung học thử và câu hỏi biên soạn riêng; chưa thay thế giáo trình đầy đủ.</p>

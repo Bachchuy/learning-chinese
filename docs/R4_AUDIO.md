@@ -1,7 +1,13 @@
-# R4 audio preview (2026-12-10)
-- Replaced lesson browser speechSynthesis dependency with static MP3 playback. 12 clips, 77,904 bytes; vocabulary, four tones using ma syllables, three aspiration contrasts. Single player, stop/replay, 0.75x / 1x, error feedback, stop on section change/unmount.
-- Clips synthesized offline with sherpa-onnx 2.0.4 and its vits-melo-tts-zh_en conversion of MeloTTS-Chinese (MIT). Model card: https://huggingface.co/myshell-ai/MeloTTS-Chinese ; conversion: https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/vits.html#vits-melo-tts-zh-en-chinese-english-1-speaker . Original textbook MP3 not redistributed.
-- Build-time generator: tools/generate_lesson_audio.py. Model and Python venv outside repo in ../_private-curriculum/tts. No runtime API, GPU or OS voice required.
-- Generated samples are draft synthetic teaching audio; some words are repeated for articulation. Native-speaker review of tone contours, third-tone sandhi and intelligibility is still required before public curriculum release.
-- Chromium tests/curriculum.audio.cjs: all 14 playback events and ended states passed on local port 3107, including slow mode. This tests delivery/decoding/playback, not linguistic quality or audible speaker output.
-- Concurrent Next.js security update left package.json and package-lock.json modified by another task; do not stage those in the audio commit. Existing dev server at port 3107 reused.
+# R4 audio recovery — 2026-12-10
+Supersedes the synthetic MeloTTS preview at commit 58015f0. The previous browser test only verified decoding/playback and missed critically low signal levels. FFmpeg audit: bai peak -36 dBFS, ma -57.8, dt -68, tone3 -73.4; tone3 mean -91 dBFS. Do not reuse these assets.
+
+## Replacement
+- 10 open-licensed human recordings (5 vocabulary, 4 tone examples, b/p contrast). All sources verified through Wikimedia Commons file metadata. Single syllable tone examples changed to ji across four tones, same Beijing speaker. b/p uses bao/pao at tone 3. Original syllables retained intact. Pairs use a 450ms pause.
+- Shtooka recordings by Wei Gao and Vion Nicolas, CC BY 2.0 France; greeting by Sjors Provoost, CC BY-SA 3.0. Full per-file attribution, source URLs, changes and license links: public/audio/hanyu/v1/l1-native-v2/credits.json, also accessible via lesson UI. These licenses apply to the respective audio assets, not application source code.
+- Original textbook file Quyển 1 Bài 1.mp3 was retrieved into the analysis environment (759.704 s, 9,122,364 bytes), not redistributed or added to the repo because redistribution rights have not been confirmed.
+- d/t and g/k clips are intentionally unavailable: Wikimedia returned HTTP 429, Retry-After 600 seconds. Download job stopped; cached verified assets processed without further requests. UI shows "Chưa có bản thu" rather than playing the broken synthetic audio. Importer supports --cached-only; run normal mode only when source rate limits permit. Never claim missing clips exist.
+- Old TTS files and generator removed from working tree. New versioned asset URL prevents cached legacy files. Playback rate 0.75x or 1x, preservesPitch true.
+## Validation
+- FFmpeg/ffprobe gates: each clip duration 0.65–6s, peak -20 to -0.1 dBFS, mean >= -40 dBFS. Actual 10 clips: 0.87–2.45s, peaks -3.9 to -2.9 dBFS. SHA256 and measurements recorded in credits.json.
+- npm run lint, typecheck, tests 13/13 PASS. Chromium 12 playback events PASS including slow mode; verifies both unavailable pairs are visibly labeled and no play control exists. Actual audible output / phonetic quality has not been independently listened to or reviewed by a native-language reviewer, so no claim of complete linguistic acceptance.
+- Reused existing local dev server on port 3107. Production not deployed. Concurrent edits to AGENTS.md/package.json/package-lock.json left untouched.

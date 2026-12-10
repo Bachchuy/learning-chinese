@@ -39,7 +39,7 @@ export default function LearnPage() {
           <div className="flex items-start gap-3 p-4 sm:p-5"><GraduationCap aria-hidden="true" className="mt-1 size-6 shrink-0 text-[#0369A1]"/><div className="min-w-0 flex-1"><h3 className="font-semibold">Giáo trình HSK</h3><p className="mt-1 text-sm text-[#475569]">Chờ tài liệu giáo trình. Bộ ôn tập HSK hiện có vẫn hoạt động độc lập.</p><Link href="/decks" className="mt-1 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-[var(--primary)] focus-visible:outline-2 focus-visible:outline-offset-2">Xem bộ thẻ HSK <ArrowRight aria-hidden="true" className="size-4"/></Link></div></div>
         </div>
       </section>
-      <aside className="flex gap-3 text-sm leading-6 text-[#475569]"><Headphones aria-hidden="true" className="mt-1 size-5 shrink-0"/><p>Âm thanh gốc đang được đối chiếu quyền sử dụng và nội dung. Bài học thử sử dụng các file MP3 giọng đọc tổng hợp, không cần cài giọng hệ điều hành.</p></aside>
+      <aside className="flex gap-3 text-sm leading-6 text-[#475569]"><Headphones aria-hidden="true" className="mt-1 size-5 shrink-0"/><p>Âm thanh gốc đang được đối chiếu quyền sử dụng và nội dung. Bài học thử sử dụng bản thu tiếng Quan thoại có giấy phép mở, không cần cài giọng hệ điều hành.</p></aside>
     </div>
   );
 }
