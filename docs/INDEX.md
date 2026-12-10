@@ -34,6 +34,7 @@ d:\code\learning-chinese\learning-chinese\
 - [R4_CURRICULUM_DESIGN.md](R4_CURRICULUM_DESIGN.md): thiết kế chương trình học (cập nhật nguồn ở R4_SOURCE_INGESTION).
 - [R4_SOURCE_INGESTION.md](R4_SOURCE_INGESTION.md): kiểm kê Drive, mục lục đã xác minh, catalog và bài mẫu nháp.
 - [R4_UI_ACCEPTANCE.md](R4_UI_ACCEPTANCE.md): giao diện học thử, Taste Gate và kiểm thử trình duyệt.
+- [R4_TEXTBOOK_READING.md](R4_TEXTBOOK_READING.md): bài khóa, phát MP3 giáo trình local và nghiệm thu.
 
 ## 📌 Nguyên tắc tra cứu
 1. Cần hiểu vai trò & phong cách code: đọc `AGENTS.md` + `AI_MENTOR_GUIDE.md`.

@@ -86,3 +86,15 @@ export const greetingPilot = {
     { id: "greeting-1", prompt: "Chọn cách chào một người khi mới gặp.", choices: ["你好", "马", "白"], answer: 0, explanation: "你好 là lời chào thông dụng." },
   ],
 } as const;
+
+// Verified against the supplied book's printed p. 1 (PDF p. 19).
+// A conventional two-turn greeting, with learner-facing glosses.
+export const greetingReading = {
+  lessonKey: "hanyu/v1/l1",
+  sourcePdfPage: 19,
+  printedPage: 1,
+  lines: [
+    { speaker: "A", hanzi: "你好！", pinyin: "Nǐ hǎo!", meaning: "Xin chào!" },
+    { speaker: "B", hanzi: "你好！", pinyin: "Nǐ hǎo!", meaning: "Xin chào!" },
+  ],
+} as const;

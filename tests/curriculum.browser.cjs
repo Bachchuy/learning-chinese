@@ -15,6 +15,9 @@ await page.getByRole("heading",{name:"Mục lục quyển 1"}).waitFor();assert.
 await page.getByRole("link",{name:"Học thử bài 1",exact:true}).first().click();await page.waitForURL("**/learn/hanyu/1");
 await page.getByRole("heading",{name:"Bạn sẽ học được gì?"}).waitFor();await layout("intro");
 await page.getByRole("button",{name:"Nghe phát âm"}).click();
+await page.getByRole("button",{name:"Tiếp tục"}).click();await page.getByRole("heading",{name:"Bài khóa · Xin chào"}).waitFor();await layout("reading");
+await page.getByRole("button",{name:"Ẩn Pinyin"}).click();await page.getByRole("button",{name:"Hiện Pinyin"}).click();
+await page.getByRole("button",{name:"Ẩn nghĩa"}).click();await page.getByRole("button",{name:"Hiện nghĩa"}).click();
 await page.getByRole("button",{name:"Tiếp tục"}).click();await page.getByRole("heading",{name:"Bốn thanh điệu"}).waitFor();await layout("tones");
 await page.getByRole("button",{name:"Tiếp tục"}).click();await page.getByRole("heading",{name:"Từ vựng minh họa"}).waitFor();await layout("vocabulary");
 await page.getByRole("button",{name:"Bắt đầu kiểm tra"}).click();

@@ -187,5 +187,59 @@
     "peakDb": -3.4,
     "meanDb": -22.8,
     "sha256": "dd639e9f8cb4356435c2630d042cb4811a5a464da046484b09a77d36dcaf79ae"
+  },
+  "dt": {
+    "sources": [
+      {
+        "file": "Zh-dài.ogg",
+        "word": "带",
+        "author": "Wei Gao, Vion Nicolas",
+        "license": "CC BY 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0i.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Zh-d%C3%A0i.ogg"
+      },
+      {
+        "file": "Zh-tài.ogg",
+        "word": "太",
+        "author": "Wei Gao, Vion Nicolas",
+        "license": "CC BY 2.0 fr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh-t%C3%A0i.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Zh-t%C3%A0i.ogg"
+      }
+    ],
+    "edits": "MP3 conversion, -2dB gain, mono 44.1kHz; 120ms tail padding for singles or 450ms gap for pairs",
+    "seconds": 1.9,
+    "peakDb": -3.5,
+    "meanDb": -24.3,
+    "sha256": "0629b4395955e64583f3389141358cc4da6091e8f12826233d39308bf17d4831"
+  },
+  "gk": {
+    "sources": [
+      {
+        "file": "Zh-gù.ogg",
+        "word": "故",
+        "author": "Yue Tan",
+        "license": "CC BY-SA 3.0 us",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh-g%C3%B9.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Zh-g%C3%B9.ogg"
+      },
+      {
+        "file": "Zh-kù.ogg",
+        "word": "库",
+        "author": "Yue Tan",
+        "license": "CC BY-SA 3.0 us",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+        "source": "https://commons.wikimedia.org/wiki/File:Zh-k%C3%B9.ogg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Zh-k%C3%B9.ogg"
+      }
+    ],
+    "edits": "MP3 conversion, -2dB gain, mono 44.1kHz; 120ms tail padding for singles or 450ms gap for pairs",
+    "seconds": 2.2,
+    "peakDb": -3.3,
+    "meanDb": -20.2,
+    "sha256": "93fed876d1de5d95281b7e69c93279d6ef270b4b8a8bf7f74d33209b1301b080"
   }
 }
