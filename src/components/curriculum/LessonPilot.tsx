@@ -1,4 +1,5 @@
 "use client";
+import {useLessonField,useLessonVisit} from "./CurriculumProgress";
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
@@ -29,15 +30,16 @@ const primary = "inline-flex min-h-12 items-center justify-center gap-2 rounded-
 const secondary = "inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-[#8190A6] bg-white px-4 text-sm font-medium text-[#0F172A] hover:bg-[#F8FAFC] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]";
 
 export function LessonPilot() {
-  const [step, setStep] = useState(0);
-  const [writingWord,setWritingWord]=useState<string|null>(null);
-  const [written,setWritten]=useState<string[]>([]);
-  const [question, setQuestion] = useState(0);
-  const [quizLocal, setQuizLocal] = useState(false);
-  const [selected, setSelected] = useState<number | null>(null);
-  const [submitted, setSubmitted] = useState(false);
-  const [answers, setAnswers] = useState<boolean[]>([]);
-  const [finished, setFinished] = useState(false);
+  const key="hanyu/v1/l1";useLessonVisit(key);
+  const [step, setStep] = useLessonField(key,"step",0);
+  const [writingWord,setWritingWord]=useLessonField<string|null>(key,"writingWord",null);
+  const [written,setWritten]=useLessonField<string[]>(key,"written",[]);
+  const [question, setQuestion] = useLessonField(key,"question",0);
+  const [quizLocal, setQuizLocal] = useLessonField(key,"quizLocal",false);
+  const [selected, setSelected] = useLessonField<number | null>(key,"selected",null);
+  const [submitted, setSubmitted] = useLessonField(key,"submitted",false);
+  const [answers, setAnswers] = useLessonField<boolean[]>(key,"answers",[]);
+  const [finished, setFinished] = useLessonField(key,"finished",false);
   const [audioMessage, setAudioMessage] = useState("");
   const [localAvailable, setLocalAvailable] = useState(false);
   const [repeat, setRepeat] = useState(false);
