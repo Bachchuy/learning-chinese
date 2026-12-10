@@ -1,4 +1,5 @@
 "use client";
+import {PronunciationTable} from "./PronunciationTable";
 import { Volume2, Square } from "lucide-react";
 import { lessonOneInitials, lessonOneFinals, lessonOneCombinations } from "@/core/curriculum/lesson-one";
 
@@ -23,15 +24,7 @@ export function PhoneticMatrix({playing,onSpeak,available}:{playing:string|null;
   </section>
   <section className="space-y-3 rounded-xl border border-slate-200 p-3 sm:p-4">
    <div className="flex flex-wrap items-center justify-between gap-2"><h3 className="font-semibold">Bảng ghép âm · 拼音</h3>{groupPlay("combinations","Nghe cả bảng")}</div>
-   <p className="text-xs leading-5 text-slate-600">Hàng là thanh mẫu, cột là vận mẫu. Bấm từng ô để nghe chính âm tiết đó. Ô trống là tổ hợp không có trong bảng của bài này, không có nghĩa mọi tổ hợp đó đều bất hợp pháp trong tiếng Quan thoại.</p>
-   <div className="flex flex-wrap gap-2">{Object.entries(colors).map(([g,c])=><span key={g} className={`rounded-md border px-2 py-1 text-xs ${c}`}>{g}</span>)}</div>
-   <div className="max-w-full overflow-x-auto rounded-lg border border-slate-200" tabIndex={0} aria-label="Bảng ghép âm có thể cuộn ngang">
-    <table className="w-full min-w-[720px] table-fixed border-separate border-spacing-1 text-center"><caption className="sr-only">Bảng 86 âm tiết theo thanh mẫu và vận mẫu</caption>
-     <thead><tr><th scope="col" className="sticky left-0 z-10 bg-white text-xs text-slate-600">声母 / 韵母</th>{lessonOneFinals.map(v=><th scope="col" key={v} className="text-sm font-semibold text-violet-800">{v}</th>)}</tr></thead>
-     <tbody>{lessonOneCombinations.map(([initial,values])=>{const syllables=values.split(" ");return <tr key={initial}><th scope="row" className="sticky left-0 z-10 bg-white"><button disabled={!available} type="button" className="min-h-12 w-full rounded-md border border-slate-200 text-sm hover:bg-slate-100 focus-visible:outline-2" onClick={()=>onSpeak("combine-"+(initial==="∅"?"zero":initial))} aria-label={"Nghe hàng "+initial} aria-pressed={playing==="combine-"+(initial==="∅"?"zero":initial)}>{initial}<Volume2 className="mx-auto size-3" aria-hidden="true"/></button></th>{lessonOneFinals.map(final=>{const candidate=initial==="∅"?({i:"yi",u:"wu","ü":"yu"} as Record<string,string>)[final]:initial+final;return <td key={final} className="align-middle">{candidate&&syllables.includes(candidate)?cell(audioKey("syllable",candidate),candidate,colors[group(initial)],candidate):<span className="block min-h-12 rounded-md bg-slate-50" aria-label="Không có trong bài"/>}</td>;})}</tr>;})}</tbody>
-    </table>
-   </div>
-   <p className="text-xs text-slate-500">Trên điện thoại, vuốt ngang bảng. Nút ở đầu mỗi hàng phát cả nhóm.</p>
+   <PronunciationTable finals={lessonOneFinals} rows={lessonOneCombinations} playing={playing} onSpeak={onSpeak} canSpeak={()=>available}/>
   </section>
  </div>
 }

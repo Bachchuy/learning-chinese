@@ -1,0 +1,356 @@
+{
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "enum": [
+        1
+      ]
+    },
+    "lessonKey": {
+      "type": "string"
+    },
+    "titleHanzi": {
+      "type": "string"
+    },
+    "titleVi": {
+      "type": "string"
+    },
+    "pdfStart": {
+      "type": "integer"
+    },
+    "pdfEnd": {
+      "type": "integer"
+    },
+    "coverage": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "pdfPage": {
+            "type": "integer"
+          },
+          "sections": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "unreadable": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "pdfPage",
+          "sections",
+          "unreadable"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "goals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reading": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "speaker": {
+            "type": "string"
+          },
+          "hanzi": {
+            "type": "string"
+          },
+          "pinyin": {
+            "type": "string"
+          },
+          "meaning": {
+            "type": "string"
+          },
+          "pdfPage": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "speaker",
+          "hanzi",
+          "pinyin",
+          "meaning",
+          "pdfPage"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "vocabulary": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "hanzi": {
+            "type": "string"
+          },
+          "pinyin": {
+            "type": "string"
+          },
+          "hanViet": {
+            "type": "string"
+          },
+          "wordType": {
+            "type": "string"
+          },
+          "meaning": {
+            "type": "string"
+          },
+          "pdfPage": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "hanzi",
+          "pinyin",
+          "hanViet",
+          "wordType",
+          "meaning",
+          "pdfPage"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "phonetics": {
+      "type": "object",
+      "properties": {
+        "initials": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "finals": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "initial": {
+                "type": "string"
+              },
+              "syllables": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "initial",
+              "syllables"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "pdfPages": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        }
+      },
+      "required": [
+        "initials",
+        "finals",
+        "rows",
+        "pdfPages"
+      ],
+      "additionalProperties": false
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "explanation": {
+            "type": "string"
+          },
+          "example": {
+            "type": "string"
+          },
+          "pdfPage": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "title",
+          "explanation",
+          "example",
+          "pdfPage"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "exercises": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "tone",
+              "pronunciation",
+              "contrast",
+              "read",
+              "answer",
+              "complete",
+              "write",
+              "other"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "instructions": {
+            "type": "string"
+          },
+          "pdfPage": {
+            "type": "integer"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "prompt": {
+                  "type": "string"
+                },
+                "examples": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "prompt",
+                "examples"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "title",
+          "instructions",
+          "pdfPage",
+          "items"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "writing": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "hanzi": {
+            "type": "string"
+          },
+          "pdfPage": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "hanzi",
+          "pdfPage"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "quiz": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "choices": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "answer": {
+            "type": "integer"
+          },
+          "explanation": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "prompt",
+          "choices",
+          "answer",
+          "explanation"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "lessonKey",
+    "titleHanzi",
+    "titleVi",
+    "pdfStart",
+    "pdfEnd",
+    "coverage",
+    "goals",
+    "reading",
+    "vocabulary",
+    "phonetics",
+    "notes",
+    "exercises",
+    "writing",
+    "quiz",
+    "unresolved"
+  ],
+  "additionalProperties": false
+}
