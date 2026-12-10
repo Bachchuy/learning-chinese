@@ -4,10 +4,13 @@ import { db } from "@/server/db";
 import { words, decks, deckCards, cardStates, reviewLogs } from "@/server/db/schema";
 import { eq, and, gte } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
-import { f, toFsrsCard, type Grade, type DbCardState } from "@/core/fsrs";
+import { type Grade, type DbCardState } from "@/core/fsrs";
 import { buildReviewQueue } from "@/core/review-queue";
 
-const GUEST_USER_ID = "guest_default_user";
+import { requireUserId } from "@/server/auth/session";
+import { findReadableDeck } from "@/server/auth/deck-access";
+import { startOfStudyDay } from "@/core/study-day";
+import { persistReview } from "@/server/services/review-write";
 
 // Bộ nhớ đệm bộ thẻ hệ thống HSK 1 (tiết kiệm 1 truy vấn roundtrip 150ms mỗi lần ôn)
 let cachedSystemDeck: { id: string; name: string } | null = null;
@@ -27,10 +30,10 @@ export interface GetReviewQueueOptions {
  */
 export async function getReviewQueueAction(
   deckId?: string,
-  userId: string = GUEST_USER_ID,
   options?: GetReviewQueueOptions
 ) {
   try {
+    const userId = await requireUserId();
     // 1. Xác định bộ thẻ cần học (Nếu không truyền deckId thì lấy bộ HSK 1 hệ thống)
     let targetDeckId = deckId;
     let targetDeckName = "HSK 2.0 Cấp độ 1";
@@ -51,19 +54,15 @@ export async function getReviewQueueAction(
       targetDeckId = cachedSystemDeck.id;
       targetDeckName = cachedSystemDeck.name;
     } else {
-      const [customDeck] = await db
-        .select({ name: decks.name })
-        .from(decks)
-        .where(eq(decks.id, targetDeckId))
-        .limit(1);
+      const customDeck = await findReadableDeck(targetDeckId, userId);
+      if (!customDeck) return { success: false, error: "Không có quyền truy cập bộ thẻ", queue: [] };
       if (customDeck) {
         targetDeckName = customDeck.name;
       }
     }
 
     // 2. Chạy song song: (1) Lấy từ vựng + trạng thái FSRS qua LEFT JOIN, và (2) Lấy số từ mới đã học hôm nay
-    const startOfToday = new Date();
-    startOfToday.setHours(0, 0, 0, 0);
+    const startOfToday = startOfStudyDay();
 
     const [deckRows, todayNewLogs] = await Promise.all([
       db
@@ -121,12 +120,12 @@ export async function getReviewQueueAction(
 
     // 3. Tính toán hạn mức từ mới
     const todayNewCount = todayNewLogs.length;
-    let baseLimit = options?.dailyNewLimit ?? 10;
-    if (baseLimit < 1) baseLimit = 10;
+    const requested = options?.dailyNewLimit ?? 10;
+    const baseLimit = Number.isInteger(requested) && requested >= 1 && requested <= 100 ? requested : 10;
 
     const effectiveLimit =
       options?.extraNewCards && options.extraNewCards > 0
-        ? Math.max(baseLimit, todayNewCount + options.extraNewCards)
+        ? Math.max(baseLimit, todayNewCount + Math.min(100, Math.floor(options.extraNewCards)))
         : baseLimit;
 
     // 4. Kết hợp từ vựng và trạng thái thành các QueueItem trực tiếp từ kết quả JOIN
@@ -156,7 +155,7 @@ export async function getReviewQueueAction(
     };
   } catch (error) {
     console.error("Lỗi khi tải hàng đợi ôn tập:", error);
-    return { success: false, error: "Không thể tải hàng đợi ôn tập", queue: [] };
+    return { success: false, error: "Vui lòng đăng nhập hoặc thử tải lại hàng đợi ôn tập", queue: [] };
   }
 }
 
@@ -167,11 +166,10 @@ export async function submitReviewGradeAction(params: {
   wordId: number;
   grade: number; // 1: Again, 2: Hard, 3: Good, 4: Easy
   deckId?: string;
-  userId?: string;
+  requestId: string;
 }) {
   const { wordId, grade, deckId } = params;
-  const userId = params.userId || GUEST_USER_ID;
-  const now = new Date();
+  const { requestId } = params;
 
   try {
     // Kiểm tra điểm số hợp lệ bằng Type Guard (loại bỏ giá trị ngoài 1..4)
@@ -179,75 +177,18 @@ export async function submitReviewGradeAction(params: {
       return { success: false, error: "Điểm đánh giá không hợp lệ" };
     }
 
-    // 1. Lấy trạng thái hiện tại của thẻ
-    const [currentState] = await db
-      .select()
-      .from(cardStates)
-      .where(
-        and(
-          eq(cardStates.userId, userId),
-          eq(cardStates.wordId, wordId)
-        )
-      )
-      .limit(1);
-
-    // 2. Chuyển đổi sang format Card của FSRS và tính toán
-    const fsrsCard = toFsrsCard(currentState as DbCardState | undefined);
-    const scheduling = f.repeat(fsrsCard, now);
-    
-    // Ở đây grade đã tự động mang kiểu Grade (1 | 2 | 3 | 4) nên không cần dùng "as" nữa!
-    const nextItem = scheduling[grade];
-    const nextCard = nextItem.card;
-    const logItem = nextItem.log;
-
-    // 3. Upsert vào bảng card_states (nếu chưa có thì insert, có rồi thì update)
-    await db
-      .insert(cardStates)
-      .values({
-        userId,
-        wordId,
-        state: nextCard.state,
-        due: nextCard.due,
-        stability: nextCard.stability,
-        difficulty: nextCard.difficulty,
-        elapsedDays: nextCard.elapsed_days,
-        scheduledDays: nextCard.scheduled_days,
-        reps: nextCard.reps,
-        lapses: nextCard.lapses,
-        lastReview: nextCard.last_review ?? now,
-        updatedAt: now,
-      })
-      .onConflictDoUpdate({
-        target: [cardStates.userId, cardStates.wordId],
-        set: {
-          state: nextCard.state,
-          due: nextCard.due,
-          stability: nextCard.stability,
-          difficulty: nextCard.difficulty,
-          elapsedDays: nextCard.elapsed_days,
-          scheduledDays: nextCard.scheduled_days,
-          reps: nextCard.reps,
-          lapses: nextCard.lapses,
-          lastReview: nextCard.last_review ?? now,
-          updatedAt: now,
-        },
-      });
-
-    // 4. Ghi nhận 1 dòng lịch sử vào review_logs
-    await db.insert(reviewLogs).values({
-      userId,
-      wordId,
-      deckId: deckId || null,
-      grade,
-      state: logItem.state,
-      due: logItem.due,
-      stability: logItem.stability,
-      difficulty: logItem.difficulty,
-      elapsedDays: logItem.elapsed_days,
-      lastElapsedDays: logItem.last_elapsed_days ?? 0,
-      scheduledDays: logItem.scheduled_days,
-      reviewedAt: now,
-    });
+    const userId = await requireUserId();
+    if (!Number.isInteger(wordId) || wordId <= 0 || typeof requestId !== "string" || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(requestId)) return { success: false, error: "Yêu cầu không hợp lệ" };
+    if (deckId) {
+      const deck = await findReadableDeck(deckId, userId);
+      if (!deck) return { success: false, error: "Không có quyền truy cập bộ thẻ" };
+      const [membership] = await db.select({ id: deckCards.id }).from(deckCards).where(and(eq(deckCards.deckId, deckId), eq(deckCards.wordId, wordId))).limit(1);
+      if (!membership) return { success: false, error: "Từ không thuộc bộ thẻ" };
+    } else {
+      const [membership] = await db.select({ id: deckCards.id }).from(deckCards).innerJoin(decks, eq(decks.id, deckCards.deckId)).where(and(eq(decks.isSystem, true), eq(deckCards.wordId, wordId))).limit(1);
+      if (!membership) return { success: false, error: "Từ không thuộc bộ thẻ hệ thống" };
+    }
+    const saved = await persistReview(userId, { wordId, grade, deckId, requestId });
 
     // Làm mới cache cho các trang liên quan
     revalidatePath("/review");
@@ -259,8 +200,9 @@ export async function submitReviewGradeAction(params: {
 
     return {
       success: true,
-      nextDue: nextCard.due,
-      state: nextCard.state,
+      nextDue: saved.due,
+      state: saved.state,
+      cardState: saved,
     };
   } catch (error) {
     console.error("Lỗi khi lưu điểm ôn tập:", error);

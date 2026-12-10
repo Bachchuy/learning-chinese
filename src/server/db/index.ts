@@ -17,6 +17,6 @@ if (!rawConnectionString) {
 const connectionString = rawConnectionString.trim().replace(/^["']|["']$/g, "");
 
 // Đối với Supabase transaction pooler, tắt prefetch (prepare: false)
-const client = postgres(connectionString, { prepare: false });
+const client = postgres(connectionString, { prepare: false, connect_timeout: 8, max: 5 });
 
 export const db = drizzle(client, { schema });  // Tạo đối tượng db từ Drizzle ORM, sử dụng client và schema đã định nghĩa

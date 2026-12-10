@@ -4,6 +4,8 @@
 import { db } from "@/server/db";
 import { decks, deckCards, words } from "@/server/db/schema";
 import { eq, desc, and, inArray, sql } from "drizzle-orm";
+import { getAuthenticatedUserId, requireUserId } from "@/server/auth/session";
+import { findReadableDeck, ownedDeck } from "@/server/auth/deck-access";
 import { revalidatePath } from "next/cache";
 
 let cachedSystemDeckSummary: typeof decks.$inferSelect | null = null;
@@ -29,12 +31,14 @@ export async function getSystemDecks() {
     }
 }
 
-export async function getUserDecks(userId?: string) {  // Thêm tham số userId để lọc theo người dùng, nếu không có userId thì trả về tất cả các bộ thẻ người dùng
+export async function getUserDecks() {
     try {
+        const userId = await getAuthenticatedUserId();
+        if (!userId) return [];
         const userDecks = await db
             .select()
             .from(decks)
-            .where(userId ? eq(decks.userId, userId) : eq(decks.isSystem, false))
+            .where(and(eq(decks.userId, userId), eq(decks.isSystem, false)))
             .orderBy(desc(decks.createdAt));    
         
         if (userDecks.length === 0) {
@@ -67,7 +71,9 @@ export async function getUserDecks(userId?: string) {  // Thêm tham số userId
 // Thêm một thẻ mới vào bộ thẻ
 export async function createDeck(name: string, description?: string) {
     try {
+        const userId = await requireUserId();
         const trimmedName = name.trim();
+        if ((description?.length ?? 0) > 500) return { success: false, error: "Mô tả quá dài" };
         if (trimmedName.length === 0) {
             return { success: false, error: "Tên bộ thẻ không được để trống" };
         }
@@ -82,7 +88,7 @@ export async function createDeck(name: string, description?: string) {
                 name: trimmedName,
                 description: description?.trim() || null,
                 isSystem: false, // Bộ thẻ do người dùng tạo nên không phải là bộ thẻ hệ thống
-                userId: null, // userId sẽ được gán sau khi người dùng đăng nhập và Ở giai đoạn MVP chưa bắt buộc Auth, để null cho Guest
+                userId,
             })
             .returning();
 
@@ -91,7 +97,7 @@ export async function createDeck(name: string, description?: string) {
         return { success: true, deck: newDeck };
     } catch (error) {
         console.error("Lỗi tạo bộ thẻ:", error);
-        return { success: false, error: "Không thể tạo bộ thẻ lúc này" };
+        return { success: false, error: "Cần đăng nhập hoặc không thể tạo bộ thẻ lúc này" };
     }
 }
 
@@ -99,10 +105,11 @@ export async function createDeck(name: string, description?: string) {
 export async function deleteDeck(deckId: string) {
     try {
         // Không cho xóa bộ thẻ hệ thống
+        const userId = await requireUserId();
         const deck = await db
             .select()
             .from(decks)
-            .where(eq(decks.id, deckId))  // Lọc theo id của bộ thẻ
+            .where(ownedDeck(userId, deckId))  // Chỉ chủ sở hữu
             .limit(1);  // Limit 1 để chỉ lấy một bản ghi duy nhất vì id là duy nhất
         if (deck.length > 0 && deck[0].isSystem) {
             return { success: false, error: "Không thể xóa bộ thẻ hệ thống" };
@@ -110,7 +117,7 @@ export async function deleteDeck(deckId: string) {
         if (deck.length === 0 ) {
             return { success: false, error: "Bộ thẻ không tồn tại" };
         }
-        await db.delete(decks).where(eq(decks.id, deckId));
+        await db.delete(decks).where(ownedDeck(userId, deckId));
         revalidatePath("/decks");
         return { success: true };
     } catch (error) {
@@ -121,12 +128,9 @@ export async function deleteDeck(deckId: string) {
 
 export async function getDeckDetails(deckId: string) {
   try {
-    const deck = await db
-      .select()
-      .from(decks)
-      .where(eq(decks.id, deckId))
-      .limit(1);
-    if (deck.length === 0) return null;
+    const userId = await getAuthenticatedUserId();
+    const deck = await findReadableDeck(deckId, userId);
+    if (!deck) return null;
     // Lấy danh sách từ vựng thuộc bộ thẻ này qua bảng liên kết deckCards
     const deckWords = await db
       .select({
@@ -149,7 +153,7 @@ export async function getDeckDetails(deckId: string) {
       .where(eq(deckCards.deckId, deckId))
       .orderBy(words.id);
     return {
-      deck: deck[0],
+      deck,
       words: deckWords,
     };
   } catch (error) {
@@ -162,10 +166,11 @@ export async function getDeckDetails(deckId: string) {
 export async function addWordToDeck(deckId: string, wordId: number) {
     try{
         // Kiểm tra xem từ vựng đã có trong bộ thẻ chưa và có phải là bộ thẻ hệ thống không
+        const userId = await requireUserId();
         const targetDeck = await db
             .select()
             .from(decks)
-            .where(eq(decks.id, deckId))
+            .where(ownedDeck(userId, deckId))
             .limit(1); // Lấy thông tin bộ thẻ để kiểm tra isSystem. 1 vì mỗi deckId là duy nhất nên chỉ cần lấy 1 bản ghi
         
         if(targetDeck.length === 0){
@@ -207,10 +212,11 @@ export async function addWordToDeck(deckId: string, wordId: number) {
 export async function removeWordFromDeck(deckId: string, wordId: number) {
   try {
     // 1. Kiểm tra bộ thẻ có phải là bộ hệ thống không
-    const targetDeck = await db
+    const userId = await requireUserId();
+        const targetDeck = await db
       .select()
       .from(decks)
-      .where(eq(decks.id, deckId))
+      .where(ownedDeck(userId, deckId))
       .limit(1);
 
     if (targetDeck.length === 0) {

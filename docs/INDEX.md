@@ -27,6 +27,12 @@ d:\code\learning-chinese\learning-chinese\
 
 ---
 
+## Hồ sơ phục hồi và phát triển
+- [RECOVERY_R0_R3.md](RECOVERY_R0_R3.md): phục hồi hạ tầng, bảo mật và FSRS.
+- [R3_1_ACCEPTANCE.md](R3_1_ACCEPTANCE.md): bằng chứng nghiệm thu tích hợp và các release gate còn mở.
+- [R3_2_AUTH_RELEASE.md](R3_2_AUTH_RELEASE.md): nghiệm thu Auth, kiểm thử phân quyền thực tế và cửa phát hành.
+- [R4_CURRICULUM_DESIGN.md](R4_CURRICULUM_DESIGN.md): thiết kế đề xuất chương trình học, chưa triển khai.
+
 ## 📌 Nguyên tắc tra cứu
 1. Cần hiểu vai trò & phong cách code: đọc `AGENTS.md` + `AI_MENTOR_GUIDE.md`.
 2. Cần xem cấu trúc schema, table, RPC: đọc `PROJECT_ARCHITECTURE.md` và `src/server/db/schema.ts`.

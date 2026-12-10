@@ -53,6 +53,7 @@ export function buildReviewQueue<TWord>(
   const acceptedNewItems = newItems.slice(0, remainingNewSlots);
 
   // Thứ tự ưu tiên: Ôn từ cũ đến hạn trước -> Sau đó mới học từ mới
+  dueItems.sort((a, b) => new Date(a.cardState!.due).getTime() - new Date(b.cardState!.due).getTime());
   const queue = [...dueItems, ...acceptedNewItems];
 
   return {

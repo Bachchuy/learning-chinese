@@ -21,7 +21,7 @@ async function HomeDashboard() {
   // Tải đồng thời tất cả dữ liệu (Parallel Promise.all) giúp trang mở tức thì
   const [progress, allWords, systemDeck, gamification] = await Promise.all([
     getFsrsProgress(),
-    db.select().from(words).limit(6),
+    db.select().from(words).limit(6).catch(() => []),
     getSystemDecks(),
     getGamificationStats(),
   ]);

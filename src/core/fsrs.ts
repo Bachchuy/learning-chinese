@@ -19,6 +19,7 @@ export interface DbCardState {
     difficulty: number;  //độ khó của thẻ học tập
     elapsedDays: number;  
     scheduledDays: number;  //số ngày được lên lịch để học lại thẻ học tập
+    learningSteps: number;
     lastElapsedDays?: number;  //số ngày đã trôi qua kể từ lần học trước
     reps: number;  //tổng số lần học lại thẻ học tập 
     lapses: number;  //số lần học lại thẻ học tập khi bị quên
@@ -27,9 +28,9 @@ export interface DbCardState {
 }
 
 //chuyển đổi từ dữ liệu DB sang Object Card của ts-fsrs 
-export function toFsrsCard(dbState?: DbCardState | null): Card {
+export function toFsrsCard(dbState?: DbCardState | null, now = new Date()): Card {
     if (!dbState) {  //nếu không có dữ liệu DB thì tạo thẻ học tập mới
-        return createEmptyCard(new Date());
+        return createEmptyCard(now);
     }
     return {
         due: new Date(dbState.due),
@@ -41,13 +42,13 @@ export function toFsrsCard(dbState?: DbCardState | null): Card {
         lapses: dbState.lapses,
         state: dbState.state as State,
         last_review: dbState.lastReview ? new Date(dbState.lastReview) : undefined,
-        learning_steps: 0,  //số bước học tập hiện tại (không được lưu trong DB, nên mặc định là 0)
+        learning_steps: dbState.learningSteps,  //số bước học tập được lưu trong DB
     };
 }
 
 // 3. Tính toán trước lịch ôn tập cho cả 4 nút (Again, Hard, Good, Easy)
 export function getNextReviewScheduling(dbState?: DbCardState | null, now: Date = new Date()) {
-  const card = toFsrsCard(dbState);
+  const card = toFsrsCard(dbState, now);
   // f.repeat(card, now) trả về record kết quả tương ứng với 4 rating: 1, 2, 3, 4
   const scheduling = f.repeat(card, now);
   return scheduling;

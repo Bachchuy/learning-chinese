@@ -5,7 +5,9 @@ import { words, deckCards, cardStates, reviewLogs } from "@/server/db/schema";
 import { eq, and, inArray, sql, gte, desc } from "drizzle-orm";
 import { calculateStreak, type StreakResult } from "@/core/streak";
 
-const GUEST_USER_ID = "guest_default_user";
+import { getAuthenticatedUserId } from "@/server/auth/session";
+import { findReadableDeck } from "@/server/auth/deck-access";
+import { startOfStudyDay } from "@/core/study-day";
 
 // Bộ nhớ đệm tổng số lượng từ vựng hệ thống
 let cachedTotalWordsCount: number | null = null;
@@ -22,10 +24,11 @@ export interface FsrsProgress {
 
 // Hàm lấy tiến độ học tập FSRS của người dùng (Đã tối ưu truy vấn)
 export async function getFsrsProgress(
-  deckId?: string,  // Nếu không truyền deckId thì lấy tiến độ toàn bộ từ vựng HSK 1
-  userId: string = GUEST_USER_ID  // Mặc định là user khách
+  deckId?: string
 ): Promise<FsrsProgress> {
   try {
+    const userId = await getAuthenticatedUserId();
+    if (deckId && !(await findReadableDeck(deckId, userId))) throw new Error("Không có quyền truy cập bộ thẻ");
     let targetWordIds: number[] = [];
     let totalWords = 0;
 
@@ -63,7 +66,7 @@ export async function getFsrsProgress(
     }
 
     // 2. Lấy trạng thái FSRS của người dùng
-    const states = await db
+    const states = userId ? await db
       .select()
       .from(cardStates)
       .where(
@@ -73,7 +76,7 @@ export async function getFsrsProgress(
               inArray(cardStates.wordId, targetWordIds)
             )
           : eq(cardStates.userId, userId)
-      );
+      ) : [];
 
     const now = new Date();
 
@@ -125,12 +128,11 @@ export interface GamificationStats {
 /**
  * Lấy số liệu Gamification (Streak & Tiến độ học tập hôm nay)
  */
-export async function getGamificationStats(
-  userId: string = GUEST_USER_ID
-): Promise<GamificationStats> {
+export async function getGamificationStats(): Promise<GamificationStats> {
   try {
-    const startOfToday = new Date();
-    startOfToday.setHours(0, 0, 0, 0);
+    const userId = await getAuthenticatedUserId();
+    if (!userId) return { streak: calculateStreak([]), todayNewCount: 0, todayTotalReviews: 0 };
+    const startOfToday = startOfStudyDay();
 
     // Truy vấn song song: Lấy toàn bộ mốc reviewedAt để tính streak, và đếm hoạt động hôm nay
     const [allLogs, todayLogs] = await Promise.all([

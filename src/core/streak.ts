@@ -1,3 +1,5 @@
+import { studyDayKey } from "./study-day";
+
 /**
  * Pure functions xử lý chuỗi ngày học liên tục (Streak)
  * Tuân thủ quy chuẩn AI_MENTOR_GUIDE: 100% Pure Logic, không import DB hay Server.
@@ -24,10 +26,7 @@ export interface StreakResult {
  * Định dạng một Date object thành chuỗi "YYYY-MM-DD" theo giờ local
  */
 export function formatDateKey(date: Date): string {
-  const year = date.getFullYear();
-  const month = String(date.getMonth() + 1).padStart(2, "0");
-  const day = String(date.getDate()).padStart(2, "0");
-  return `${year}-${month}-${day}`;
+  return studyDayKey(date);
 }
 
 /**
@@ -35,7 +34,7 @@ export function formatDateKey(date: Date): string {
  */
 export function subtractDays(date: Date, days: number): Date {
   const result = new Date(date);
-  result.setDate(result.getDate() - days);
+  result.setUTCDate(result.getUTCDate() - days);
   return result;
 }
 
@@ -44,7 +43,7 @@ export function subtractDays(date: Date, days: number): Date {
  */
 export function addDays(date: Date, days: number): Date {
   const result = new Date(date);
-  result.setDate(result.getDate() + days);
+  result.setUTCDate(result.getUTCDate() + days);
   return result;
 }
 
@@ -52,7 +51,7 @@ export function addDays(date: Date, days: number): Date {
  * Lấy nhãn thứ viết tắt tiếng Việt ("T2", "T3", ..., "CN")
  */
 export function getVietnameseDayLabel(date: Date): string {
-  const day = date.getDay(); // 0: CN, 1: T2, ..., 6: T7
+  const day = new Date(studyDayKey(date) + "T00:00:00Z").getUTCDay(); // 0: CN, 1: T2, ..., 6: T7
   switch (day) {
     case 0:
       return "CN";
@@ -85,18 +84,17 @@ export function getWeeklyStreakDays(
   const todayKey = formatDateKey(currentDate);
 
   // Xác định ngày Thứ Hai của tuần hiện tại (Monday as first day of week)
-  const currentDayOfWeek = currentDate.getDay(); // 0 = CN, 1 = T2, ..., 6 = T7
+  const currentDayOfWeek = new Date(todayKey + "T00:00:00Z").getUTCDay(); // 0 = CN, 1 = T2, ..., 6 = T7
   const diffToMonday = currentDayOfWeek === 0 ? -6 : 1 - currentDayOfWeek;
 
-  const monday = new Date(currentDate);
-  monday.setDate(currentDate.getDate() + diffToMonday);
-  monday.setHours(0, 0, 0, 0);
+  const monday = new Date(Date.parse(todayKey + "T00:00:00Z") - 7 * 3600000);
+  monday.setUTCDate(monday.getUTCDate() + diffToMonday);
 
   const days: StreakDayItem[] = [];
 
   for (let i = 0; i < 7; i++) {
     const d = new Date(monday);
-    d.setDate(monday.getDate() + i);
+    d.setUTCDate(monday.getUTCDate() + i);
     const dateKey = formatDateKey(d);
 
     const isToday = dateKey === todayKey;
@@ -107,7 +105,7 @@ export function getWeeklyStreakDays(
       date: d,
       dateKey,
       dayLabel: getVietnameseDayLabel(d),
-      dayNumber: d.getDate(),
+      dayNumber: Number(dateKey.slice(-2)),
       isLearned,
       isToday,
       isFuture,

@@ -101,19 +101,19 @@ export function AppShell({ children }: AppShellProps) {
 
         {/* Footer info / User Account area */}
         <div className="p-3 border-t border-[#E2E8F0]">
-          <div className="flex items-center gap-3 p-2 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0]">
+          <Link href="/account" className="flex items-center gap-3 p-2 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0]">
             <div className="w-8 h-8 rounded-full bg-[#E2E8F0] flex items-center justify-center text-[#64748B]">
               <User className="w-4 h-4" />
             </div>
             <div className="flex-1 min-w-0">
               <div className="text-[13px] font-medium text-[#0F172A] truncate">
-                Khách vãng lai
+                Tài khoản
               </div>
               <div className="text-[11px] text-[#64748B] truncate">
-                Tra cứu tự do
+                Đăng nhập / quản lý
               </div>
             </div>
-          </div>
+          </Link>
         </div>
       </aside>
 
@@ -141,6 +141,7 @@ export function AppShell({ children }: AppShellProps) {
           </Link>
           <div className="flex items-center gap-2">
             <HeaderGamificationBadges compact={true} />
+            <Link href="/account" aria-label="Tài khoản" className="p-2"><User className="w-5 h-5"/></Link>
           </div>
         </header>
 

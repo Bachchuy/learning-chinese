@@ -12,7 +12,7 @@ if (!connectionString) {
   process.exit(1);
 }
 
-const client = postgres(connectionString, { max: 1 });
+const client = postgres(connectionString, { max: 1, prepare: false, connect_timeout: 8 });
 const db = drizzle(client);
 
 async function runMigration() {

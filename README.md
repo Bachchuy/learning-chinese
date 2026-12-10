@@ -110,8 +110,8 @@ npm install
 # Cấu hình DATABASE_URL trỏ tới cơ sở dữ liệu PostgreSQL của bạn:
 echo "DATABASE_URL=postgresql://postgres:[PASSWORD]@[HOST]:5432/postgres" > .env.local
 
-# 4. Đẩy cấu trúc Database lên Supabase
-npm run db:push
+# 4. Áp dụng migration (chỉ sau khi kiểm tra/backup DB hiện có)
+npm run db:migrate
 
 # 5. Nạp dữ liệu từ vựng HSK 1 ban đầu
 npm run db:seed
@@ -123,6 +123,10 @@ npm run dev
 Mở trình duyệt tại: **`http://localhost:3000`** để bắt đầu trải nghiệm!
 
 ---
+
+## Kiểm tra chất lượng và khôi phục hạ tầng
+
+Xem [RECOVERY_R0_R3.md](docs/RECOVERY_R0_R3.md). Cần cấu hình DATABASE_URL, NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY trước khi chạy. Dùng npm run db:health, npm run lint, npm run typecheck, npm test và npm run build.
 
 ## 🌿 Quy Trình Phát Triển (Git Flow & Standards)
 
