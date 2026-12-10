@@ -1,5 +1,5 @@
 # R4 — Curriculum Engine: design proposal
-Status: DESIGN ONLY, not approved for schema/content implementation until R3.1 release gates close.
+Status: R4.0 source inventory and draft catalog started; R4.1 schema and R4.2 learning UI pending. See R4_SOURCE_INGESTION.md. The new textbook-based track is independent of HSK; the original 12-unit proposal below is illustrative, not the canonical Hanyu sequence.
 
 ## Product intent
 nunepaho becomes a guided self-study course for Vietnamese beginners, not a collection of disconnected games. Keep HSK 2.0 level 1 as the repository's existing curriculum baseline. The 151 entries in seed are a candidate learning pool, not a verified official syllabus (150 vs 151 discrepancy). Do not advertise exam coverage until source reconciliation. HSK version is explicit; do not conflate newer HSK standards.

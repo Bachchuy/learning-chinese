@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-10",
+  "series": [
+    {
+      "id": "hanyu",
+      "edition": null,
+      "review": "inventory-only",
+      "volumes": [
+        {
+          "volume": 1,
+          "pdfCount": 1,
+          "audioCount": 15,
+          "sourceLessonLabels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "verifiedLessons": 0
+        },
+        {
+          "volume": 2,
+          "pdfCount": 1,
+          "audioCount": 15,
+          "sourceLessonLabels": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "verifiedLessons": 0
+        },
+        {
+          "volume": 3,
+          "pdfCount": 1,
+          "audioCount": 10,
+          "sourceLessonLabels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "verifiedLessons": 0
+        },
+        {
+          "volume": 4,
+          "pdfCount": 1,
+          "audioCount": 10,
+          "sourceLessonLabels": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "verifiedLessons": 0
+        },
+        {
+          "volume": 5,
+          "pdfCount": 1,
+          "audioCount": 13,
+          "sourceLessonLabels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "verifiedLessons": 0
+        },
+        {
+          "volume": 6,
+          "pdfCount": 1,
+          "audioCount": 13,
+          "sourceLessonLabels": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "verifiedLessons": 0
+        }
+      ]
+    },
+    {
+      "id": "spoken",
+      "edition": null,
+      "review": "inventory-only",
+      "volumes": [
+        {
+          "volume": 1,
+          "pdfCount": 1,
+          "audioCount": 0,
+          "sourceLessonLabels": [],
+          "verifiedLessons": 0
+        },
+        {
+          "volume": 2,
+          "pdfCount": 1,
+          "audioCount": 0,
+          "sourceLessonLabels": [],
+          "verifiedLessons": 0
+        },
+        {
+          "volume": 3,
+          "pdfCount": 1,
+          "audioCount": 0,
+          "sourceLessonLabels": [],
+          "verifiedLessons": 0
+        },
+        {
+          "volume": 4,
+          "pdfCount": 1,
+          "audioCount": 0,
+          "sourceLessonLabels": [],
+          "verifiedLessons": 0
+        },
+        {
+          "volume": 5,
+          "pdfCount": 1,
+          "audioCount": 0,
+          "sourceLessonLabels": [],
+          "verifiedLessons": 0
+        }
+      ]
+    }
+  ]
+}
