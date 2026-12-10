@@ -13,7 +13,7 @@ for(const clip of clips){
  const r=await page.request.get(endpoint+"?clip="+clip,{headers:{Range:"bytes=0-999"}});
  assert.equal(r.status(),206,clip);assert.equal((await r.body()).length,1000,clip);
 }
-for(let n=13;n<=18;n++){const r=await page.request.get(endpoint+"?page="+n);assert.equal(r.status(),200);assert.equal(r.headers()["content-type"],"image/jpeg");assert.equal((await r.body())[0],255);}
+for(let n=13;n<=18;n++)assert.equal((await page.request.get(endpoint+"?page="+n)).status(),404);
 assert.equal((await page.request.get(endpoint+"?clip=../l1")).status(),404);
 assert.equal((await page.request.get(endpoint+"?page=19")).status(),404);
 assert.equal((await page.request.get(endpoint+"?clip=line-0",{headers:{"sec-fetch-site":"cross-site"}})).status(),404);
@@ -24,7 +24,7 @@ async function layout(){assert.ok(await page.evaluate(()=>document.documentEleme
 async function play(label,id){const n=await page.evaluate(()=>window.events.length);await page.getByRole("button",{name:label,exact:true}).click();await page.waitForFunction(({n,id})=>window.events.slice(n).some(x=>x.url.endsWith("?clip="+id)),{n,id});}
 assert.equal(await page.locator('button[aria-label^="Nghe câu "]').count(),4);
 await play("Nghe câu 1","line-0");await page.getByRole("button",{name:"Ẩn Pinyin",exact:true}).click();await page.getByRole("button",{name:"Hiện Pinyin",exact:true}).click();
-await page.getByText("Ảnh giáo trình · Trang 13",{exact:true}).first().click();await page.locator('img[alt*="trang 13"]').first().waitFor({state:"visible"});await page.waitForFunction(()=>Array.from(document.images).some(i=>i.alt.includes("trang 13")&&i.complete&&i.naturalWidth>0));await layout();
+assert.equal(await page.getByText(/Ảnh giáo trình|Toàn bộ 6 trang giáo trình/).count(),0);await layout();
 await page.getByRole("button",{name:"Từ mới",exact:true}).click();assert.equal(await page.locator('button[aria-label^="Nghe "]').count(),15);await play("Nghe 妈妈","word-7");await layout();
 await page.getByRole("button",{name:"Ngữ âm",exact:true}).click();assert.equal(await page.locator("table tbody td button").count(),49);await play("Nghe ang","final-ang");await play("Nghe dong","syllable-dong");await layout();
 await page.getByRole("button",{name:"Chú thích",exact:true}).click();await page.getByRole("heading",{name:"Nửa thanh ba · 半三声"}).waitFor();await layout();
@@ -38,5 +38,5 @@ assert.ok(await canvas.evaluate(c=>c.getContext("2d").getImageData(0,0,c.width,c
 await page.getByRole("button",{name:"Kiểm tra",exact:true}).click();const n=await page.evaluate(()=>window.events.length);await page.getByRole("radio").first().check();await page.waitForFunction(n=>window.events.slice(n).some(x=>x.url.includes("?clip=word-")),n);await page.getByRole("button",{name:"Kiểm tra đáp án"}).click();await page.getByRole("button",{name:"Câu tiếp theo"}).click();await page.getByText("CÂU 2/18").waitFor();await layout();
 for(const width of [768,1280]){await page.setViewportSize({width,height:850});for(const tab of ["Bài khóa","Từ mới","Ngữ âm","Chú thích","Luyện tập","Kiểm tra"]){await page.getByRole("button",{name:tab,exact:true}).click();await layout();}}
 assert.deepEqual(errors,[]);
-console.log("PASS 171 clip ranges, 6 scans, 4 reading lines, 14 words, 49 matrix cells, 8 exercise groups, canvas, quiz audio, 3 viewport sizes");
+console.log("PASS 171 clip ranges, 6 removed scan routes, 4 reading lines, 14 words, 49 matrix cells, 8 exercise groups, canvas, quiz audio, 3 viewport sizes");
 }finally{await browser.close();}})().catch(e=>{console.error(e.message);process.exitCode=1});

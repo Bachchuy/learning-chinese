@@ -16,17 +16,12 @@ async function serve(request:Request,head=false){
  const headers=new Headers({"Cache-Control":"private, no-store","Cross-Origin-Resource-Policy":"same-origin","X-Content-Type-Options":"nosniff"});
  try{
   if(url.searchParams.get("content")==="exercises"&&clip===null&&page===null){const data=JSON.parse(await readFile(join(root,"l2-exercises.json"),"utf8"));return Response.json(data,{headers});}
-  let path:string;
-  if(page!==null){
-   if(!/^(13|14|15|16|17|18)$/.test(page)||clip!==null)return new Response(null,{status:404});
-   path=join(root,"l2-pages","p"+page+".jpg");headers.set("Content-Type","image/jpeg");
-  }else{
+  if(page!==null)return new Response(null,{status:404});
    const manifest=JSON.parse(await readFile(join(dir,"manifest.json"),"utf8")) as Record<string,{start:number;end:number}>;
    const valid=Object.keys(manifest).filter(k=>keys.has(k)&&manifest[k].end>manifest[k].start);
    if(clip===null)return Response.json(valid,{headers});
    if(!valid.includes(clip))return new Response(null,{status:404});
-   path=join(dir,clip+".mp3");headers.set("Content-Type","audio/mpeg");
-  }
+   const path=join(dir,clip+".mp3");headers.set("Content-Type","audio/mpeg");
   const file=await stat(path);if(!file.isFile()||file.size<=0)return new Response(null,{status:404});
   const size=file.size;let start=0,end=size-1,status=200;const range=request.headers.get("range");
   headers.set("Accept-Ranges","bytes");
