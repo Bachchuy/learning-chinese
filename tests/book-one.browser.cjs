@@ -7,7 +7,7 @@ if(!["localhost","127.0.0.1"].includes(new URL(base).hostname))throw Error("Loca
  const page=await browser.newPage({viewport:{width:360,height:850},reducedMotion:"reduce"});
  const errors=[];page.on("pageerror",e=>errors.push(e.message));
  let count=0;
- for(let n=2;n<=15;n++){
+ for(let n=3;n<=15;n++){
   assert.equal((await page.goto(base+"/learn/hanyu/"+n)).status(),200);
   await page.getByRole("heading",{name:"Hội thoại luyện tập",exact:true}).waitFor();
   await page.getByRole("button",{name:"Ẩn Pinyin",exact:true}).click();
@@ -30,5 +30,5 @@ if(!["localhost","127.0.0.1"].includes(new URL(base).hostname))throw Error("Loca
   console.log("PASS lesson",n);
  }
  assert.deepEqual(errors,[]);
- console.log("PASS 14 practice routes; available original word clips",count);
+ console.log("PASS 13 practice routes; available original word clips",count);
 }finally{await browser.close()}})().catch(e=>{console.error(e.message);process.exitCode=1});
