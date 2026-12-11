@@ -32,6 +32,7 @@ export default function LearnPage() {
           {[["06","Quyển sách"],[String(hanyuVolumeOne.lessons.length),"Mục lục đã kiểm"],[String(hanyu.volumes.reduce((n,v)=>n+v.audioCount,0)),"MP3 nguồn"]].map(([n,label])=><div key={label} className="p-3 sm:p-5"><p className="font-mono text-xl font-semibold tabular-nums sm:text-2xl">{n}</p><p className="text-xs text-[#475569]">{label}</p></div>)}
         </div>
       </section>
+      <Link href="/learn/studio" className="flex items-center gap-4 rounded-2xl border border-violet-200 bg-violet-50 p-5 text-violet-900 focus-visible:outline-2"><GraduationCap className="size-8 shrink-0"/><span className="flex-1"><span className="block text-lg font-bold">Active Learning Studio</span><span className="text-sm">Thực hành Pinyin, viết tay và nói · Bài 2 thử nghiệm</span></span><ArrowRight className="size-5"/></Link>
       <section aria-labelledby="supplements" className="space-y-3">
         <h2 id="supplements" className="text-lg font-semibold">Lộ trình bổ trợ</h2>
         <div className="divide-y divide-[#E2E8F0] rounded-xl border border-[#E2E8F0] bg-white">
