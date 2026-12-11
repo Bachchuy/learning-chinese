@@ -70,11 +70,17 @@ def align(aligner,x,text):
     phones=validate_intervals(read(result.tiers[0]),len(x)/16000)
     if not phones:raise ValueError("No phone intervals")
     return {"stage":"candidate","method":"sherpa-onnx-mfa-gmm","model":MODEL_NAME,"runtime":"2.0.2","target":target,"duration":len(x)/16000,"words":words,"phones":phones,"elapsedSeconds":round(elapsed,4),"contentVerified":False,"humanReviewed":False,"scoringAllowed":False}
+# Restricted orthographic equivalences for the pilot prompt inventory only.
+# Never equate distinct homophones; do not infer a pronunciation from these forms.
+PILOT_VARIANTS=str.maketrans({"嗎":"吗","難":"难","漢":"汉","語":"语","馬":"马","個":"个","媽":"妈","罵":"骂"})
+def normalize_content(text):
+    return hanzi(text).translate(PILOT_VARIANTS)
 def recognize_content(recognizer,x,target):
     # Separate, unconstrained ASR pass: never seed it with the expected text.
     segments,_=recognizer.transcribe(x,language="zh",beam_size=2,condition_on_previous_text=False,vad_filter=False)
-    text=hanzi("".join(seg.text for seg in segments))
-    return {"status":"match" if text and text==hanzi(target) else "different" if text else "unavailable","transcript":text,"provesPronunciation":False}
+    raw="".join(seg.text for seg in segments)
+    text=normalize_content(raw)
+    return {"status":"match" if text and text==normalize_content(target) else "different" if text else "unavailable","transcript":raw,"normalizedTranscript":text,"provesPronunciation":False}
 
 def benchmark(aligner,source,recognizer=None):
     rows=[];errors=[]

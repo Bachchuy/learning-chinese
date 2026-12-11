@@ -1,5 +1,5 @@
 import unittest
-from pronunciation_alignment import validate_intervals,hanzi,signal_gate
+from pronunciation_alignment import validate_intervals,hanzi,signal_gate,normalize_content
 import numpy as np
 class AlignmentTests(unittest.TestCase):
  def test_exact_order_and_intervals(self):
@@ -17,4 +17,8 @@ class AlignmentTests(unittest.TestCase):
   signal_gate(.1*np.sin(np.arange(16000)*.1))
  def test_hanzi(self):
   self.assertEqual(hanzi("你 好！"),"你好")
+ def test_script_variants_not_homophones(self):
+  self.assertEqual(normalize_content("你忙嗎？"),"你忙吗")
+  self.assertEqual(normalize_content("漢語不太難"),"汉语不太难")
+  self.assertNotEqual(normalize_content("媽"),normalize_content("馬"))
 if __name__=="__main__":unittest.main()
