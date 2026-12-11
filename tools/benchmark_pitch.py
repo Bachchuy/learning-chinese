@@ -9,7 +9,7 @@ import parselmouth
 ROOT=Path(__file__).resolve().parents[1]
 def main():
     source=Path(sys.argv[1]).resolve()
-    rows=json.loads(subprocess.check_output(["node",str(ROOT/"node_modules/tsx/dist/cli.mjs"),str(ROOT/"tools/pitch-reference.ts"),str(source)],cwd=ROOT))
+    rows=json.loads(subprocess.check_output(["node",str(ROOT/"node_modules/tsx/dist/cli.mjs"),str(ROOT/"tools/pitch-reference.ts"),str(source),*sys.argv[2:]],cwd=ROOT))
     allerr=[]; gross=0; matched=0; ref_count=0; disagreement=0; total=0
     for row in rows:
         pcm=subprocess.check_output(["ffmpeg","-v","error","-i",str(source/(row["clip"]+".mp3")),"-ac","1","-ar","16000","-f","f32le","pipe:1"])
