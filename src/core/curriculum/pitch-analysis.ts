@@ -13,7 +13,7 @@ export function signalQuality(samples:Float32Array,rate:number):SignalQuality{
  if(!Number.isFinite(rate)||rate<8000||rate>192000)issues.push("invalid");
  return {rmsDb,peak,clippedFraction,duration,issues};
 }
-export function estimatePitch(samples:Float32Array,rate:number):PitchTrace{
+export function estimatePitchYin(samples:Float32Array,rate:number):PitchTrace{
  const valid=Number.isFinite(rate)&&rate>=8000&&rate<=192000;
  const raw=valid?samples.subarray(0,Math.floor(rate*8)):new Float32Array();
  const quality=signalQuality(raw,rate),duration=quality.duration;
@@ -54,3 +54,71 @@ export function estimatePitch(samples:Float32Array,rate:number):PitchTrace{
  return {points,duration,median:values.length>=5?values[Math.floor(values.length/2)]:null,voiced:points.length?values.length/points.length:0,quality};
 }
 export function relativePitch(trace:PitchTrace){return trace.points.map(p=>({time:p.time,value:p.hz&&trace.median?12*Math.log2(p.hz/trace.median):null}));}
+
+// Multi-candidate normalized cross correlation and temporal path decoding.
+// Inspired by general pitch-tracking literature; not a port of Praat or pYIN.
+type Candidate={hz:number|null;confidence:number;cost:number};
+export function trackCandidates(frames:readonly Candidate[][]):Candidate[]{
+ if(!frames.length)return [];
+ const back:number[][]=[];let costs=frames[0].map(c=>c.cost);back.push([]);
+ for(let i=1;i<frames.length;i++){
+  const prev=frames[i-1],row=frames[i],links:number[]=[];
+  costs=row.map(c=>{let best=Infinity,index=0;
+   for(let j=0;j<prev.length;j++){
+    const p=prev[j];const transition=c.hz&&p.hz?Math.min(1.5,.36*Math.abs(Math.log2(c.hz/p.hz))):c.hz===p.hz?0:.12;
+    const v=costs[j]+transition;if(v<best){best=v;index=j;}
+   }links.push(index);return best+c.cost;
+  });back.push(links);
+ }
+ let index=costs.indexOf(Math.min(...costs));const chosen:Candidate[]=[];
+ for(let i=frames.length-1;i>=0;i--){chosen.push(frames[i][index]);index=back[i][index];}
+ return chosen.reverse();
+}
+export function estimatePitch(samples:Float32Array,rate:number):PitchTrace{
+ const valid=Number.isFinite(rate)&&rate>=8000&&rate<=192000;
+ const raw=valid?samples.subarray(0,Math.floor(rate*8)):new Float32Array();
+ const quality=signalQuality(raw,rate),duration=quality.duration;
+ if(!raw.length||quality.issues.includes("invalid"))return {points:[],duration,median:null,voiced:0,quality};
+ const stride=Math.max(1,Math.floor(rate/12000)),sr=rate/stride,n=Math.floor(raw.length/stride),x=new Float32Array(n);
+ // Zero-phase low pass (two cascaded one-pole passes in opposing directions).
+ const alpha=1-Math.exp(-2*Math.PI*1000/rate);
+ const filtered=new Float32Array(raw.length);let a=0;
+ for(let i=0;i<raw.length;i++){a+=alpha*(raw[i]-a);filtered[i]=a;}
+ a=0;for(let i=raw.length-1;i>=0;i--){a+=alpha*(filtered[i]-a);if(i%stride===0&&i/stride<n)x[i/stride]=a;}
+ const minLag=Math.floor(sr/650),maxLag=Math.ceil(sr/55),hop=Math.round(sr*.01),width=Math.round(sr*.035),span=width+maxLag+2;
+ const rows:Candidate[][]=[],times:number[]=[];
+ const corr=new Float64Array(maxLag+2);
+ for(let start=0;start+span<=n;start+=hop){
+  const center=start+span/2;times.push(center/sr);
+  let energy=0,mean=0;const central=Math.floor(center-width/2);for(let j=0;j<width;j++){const v=x[central+j];energy+=v*v;mean+=v;}
+  const rms=Math.sqrt(Math.max(0,energy/width-(mean/width)**2));
+  const candidates:Candidate[]=[{hz:null,confidence:0,cost:0}];
+  if(rms>=.003){
+   // Correlation is invariant to changing signal amplitude; compare centered
+   // windows and shorten them for faster pitch changes without filling gaps.
+   for(const w of [width,Math.round(sr*.022)]){
+    const limit=w===width?maxLag:Math.floor(sr/90);
+    for(let lag=Math.max(1,minLag-1);lag<=limit+1;lag++){
+     const begin=Math.floor(center-(w+lag)/2);let aa=0,bb=0,ab=0,sa=0,sb=0;
+     for(let j=0;j<w;j++){const u=x[begin+j],v=x[begin+j+lag];aa+=u*u;bb+=v*v;ab+=u*v;sa+=u;sb+=v;}
+     aa-=sa*sa/w;bb-=sb*sb/w;ab-=sa*sb/w;corr[lag]=aa>1e-10&&bb>1e-10?ab/Math.sqrt(aa*bb):0;
+    }
+    for(let lag=Math.max(2,minLag);lag<=limit;lag++){
+     const l=corr[lag-1],m=corr[lag],r=corr[lag+1];
+     if(m<.68||m<l||m<=r)continue;
+     const den=l-2*m+r,delta=den< -1e-12?Math.max(-.5,Math.min(.5,.5*(l-r)/den)):0,hz=sr/(lag+delta);
+     if(hz<55||hz>650)continue;
+     const confidence=Math.min(1,m-.25*(l-r)*delta);
+     const cost=.72-confidence+.035*Math.log2(650/hz)+(w===width?0:.025);
+     const c={hz,confidence,cost};const idx=candidates.findIndex(v=>v.hz!==null&&Math.abs(Math.log2(v.hz/hz))<.035);
+     if(idx<0)candidates.push(c);else if(cost<candidates[idx].cost)candidates[idx]=c;
+    }
+   }
+  }
+  rows.push([candidates[0],...candidates.slice(1).sort((a,b)=>a.cost-b.cost).slice(0,8)]);
+ }
+ const path=trackCandidates(rows);
+ const points=path.map((p,i)=>({time:times[i],hz:p.hz,confidence:p.confidence}));
+ const values=points.flatMap(p=>p.hz===null?[]:[p.hz]).sort((a,b)=>a-b);
+ return {points,duration,median:values.length>=5?values[Math.floor(values.length/2)]:null,voiced:points.length?values.length/points.length:0,quality};
+}
