@@ -25,7 +25,7 @@ function Workspace({lesson}:{lesson:PracticeLesson}){
  function choose(id:string){stop();setPositions(old=>({...old,[mode]:id}));}
  function update(v:string){setDrafts(old=>({...old,[k]:v}));}
  function showHint(){setHints(old=>old.includes(k)?old:[...old,k]);}
- function record(ok:boolean,assisted=false){if(!id)return;setEvents(old=>[...old,{id:crypto.randomUUID(),taskId:id,mode,result:ok?(hint||assisted?"assisted":"independent"):"retry",at:Date.now()}]);}
+ function record(ok:boolean,assisted=false){if(!id)return;setPositions(old=>({...old,[mode]:id}));setEvents(old=>[...old,{id:crypto.randomUUID(),taskId:id,mode,result:ok?(hint||assisted?"assisted":"independent"):"retry",at:Date.now()}]);}
  function play(){if(!w?.audio)return;stop();const a=new Audio(w.audio);audio.current=a;setAudioState("Đang phát…");a.onended=()=>{if(audio.current===a){setAudioState("Đã nghe bản thu.");setHeard(old=>old.includes(k)?old:[...old,k]);}};a.onerror=()=>{if(audio.current===a)setAudioState("Bản thu chưa khả dụng trên thiết bị.");};void a.play().catch(()=>{if(audio.current===a)setAudioState("Không phát được bản thu.");});}
  const answer=mode==="pinyin"?w?.pinyin:mode==="ordering"?sentence?.hanzi:w?.hanzi;
  const canCheck=mode==="ordering"?!!sentence&&selection.length===sentence.parts.length:!!value.trim()&&(mode!=="dictation"||heard.includes(k));
