@@ -1,0 +1,3 @@
+import test from "node:test";import assert from "node:assert/strict";import {validateAlignment} from "../src/core/curriculum/alignment-candidate";
+const raw={ok:true,duration:1,elapsedMs:25,totalMs:300,tiers:[{name:"words",intervals:[{text:"你",start:.1,end:.4},{text:"好",start:.5,end:.9}]},{name:"phones",intervals:[{text:"n",start:.1,end:.2}]}]};
+test("candidate boundaries preserve source order and never authorize scoring",()=>{assert.equal(validateAlignment(raw,"你好",1).scoringAllowed,false);assert.throws(()=>validateAlignment(raw,"好你",1));assert.throws(()=>validateAlignment(raw,"你好",2));const bad=structuredClone(raw);bad.tiers[0].intervals[1].start=.3;assert.throws(()=>validateAlignment(bad,"你好",1));});
