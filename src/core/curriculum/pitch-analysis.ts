@@ -105,11 +105,11 @@ export function estimatePitch(samples:Float32Array,rate:number):PitchTrace{
     }
     for(let lag=Math.max(2,minLag);lag<=limit;lag++){
      const l=corr[lag-1],m=corr[lag],r=corr[lag+1];
-     if(m<.68||m<l||m<=r)continue;
+     if(m<(w===width?.52:.64)||m<l||m<=r)continue;
      const den=l-2*m+r,delta=den< -1e-12?Math.max(-.5,Math.min(.5,.5*(l-r)/den)):0,hz=sr/(lag+delta);
      if(hz<55||hz>650)continue;
      const confidence=Math.min(1,m-.25*(l-r)*delta);
-     const cost=.72-confidence+.035*Math.log2(650/hz)+(w===width?0:.025);
+     const cost=.58-confidence+.035*Math.log2(650/hz)+(w===width?0:.085);
      const c={hz,confidence,cost};const idx=candidates.findIndex(v=>v.hz!==null&&Math.abs(Math.log2(v.hz/hz))<.035);
      if(idx<0)candidates.push(c);else if(cost<candidates[idx].cost)candidates[idx]=c;
     }
