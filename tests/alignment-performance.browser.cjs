@@ -8,7 +8,7 @@ const assert=require("node:assert/strict");
  assert.equal(assets.length,0,"no model download before explicit request");
  await page.getByRole("button",{name:"Chuẩn bị bộ phân tích"}).click();await page.getByText("Bộ phân tích sẵn sàng",{exact:true}).waitFor({timeout:90000});
  const loaded=assets.length;assert.ok(loaded>=4);
- await page.getByRole("button",{name:"很忙",exact:true}).click();await page.getByText("Bộ phân tích sẵn sàng",{exact:true}).waitFor();assert.equal(assets.length,loaded,"switching prompt retains prepared worker");
+ await page.getByRole("button",{name:/^很忙[。.!！]?$/}).click();await page.getByText("Bộ phân tích sẵn sàng",{exact:true}).waitFor();assert.equal(assets.length,loaded,"switching prompt retains prepared worker");
  await page.getByRole("button",{name:"Giải phóng mô hình"}).click();await page.getByText("Chưa nạp bộ phân tích",{exact:true}).waitFor();
  const runs=await page.evaluate(async()=>{
   const ctx=new AudioContext(),w=new Worker("/audio/local-alignment.worker.js");
