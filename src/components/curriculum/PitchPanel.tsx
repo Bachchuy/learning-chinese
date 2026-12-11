@@ -1,13 +1,13 @@
 "use client";
 import {useState} from "react";
 import {estimatePitch,relativePitch,type PitchTrace} from "@/core/curriculum/speaking-studio";
-export function PitchPanel({recording,reference}:{recording:string;reference?:string}){
+export function PitchPanel({recording,reference,pcm}:{recording:string;reference?:string;pcm?:{samples:Float32Array;rate:number}}){
  const [data,setData]=useState<{user:PitchTrace;sample?:PitchTrace}|null>(null),[status,setStatus]=useState(""),[busy,setBusy]=useState(false),[absolute,setAbsolute]=useState(false);
  async function analyze(){
   setBusy(true);setStatus("");setData(null);
   let ctx:AudioContext|undefined;
   try{ctx=new AudioContext();const decode=async(url:string)=>{const r=await fetch(url);if(!r.ok)throw Error("Audio unavailable");const a=await ctx!.decodeAudioData(await r.arrayBuffer());return estimatePitch(a.getChannelData(0),a.sampleRate);};
-   const user=await decode(recording);let sample:PitchTrace|undefined;if(reference)try{sample=await decode(reference);}catch{}
+   const user=pcm?estimatePitch(pcm.samples,pcm.rate):await decode(recording);let sample:PitchTrace|undefined;if(reference)try{sample=await decode(reference);}catch{}
    setData({user,sample});if(user.quality.issues.includes("clipped"))setStatus("Bản thu có dấu hiệu vỡ âm. Giảm âm lượng hoặc lùi xa microphone rồi thu lại.");else if(user.quality.issues.length||!user.median||user.voiced<.2)setStatus("Chưa đủ đoạn hữu thanh rõ. Thử đọc một âm tiết trong môi trường yên tĩnh.");else if(!sample?.median)setStatus("Chưa có đường cao độ mẫu đủ rõ.");
   }catch{setStatus("Không phân tích được định dạng âm thanh này.");}finally{if(ctx)await ctx.close().catch(()=>{});setBusy(false);}
  }
