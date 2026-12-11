@@ -1,0 +1,14 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {evaluateExercise,exercisePlan,exerciseFingerprint,type Approval} from "../src/core/curriculum/exercise-policy";
+import type {LessonBlock,LessonItem} from "../src/core/curriculum/lesson-v2";
+const block=(format:LessonBlock["format"]):LessonBlock=>({id:"b",kind:"exercises",format,title:"test",sourceHeading:"test",origin:"source",pages:[1],items:[]});
+const item=(p:Partial<LessonItem>={}):LessonItem=>({id:"i",page:1,prompt:"填____。",answer:["甲"],answerSource:"source-key",answerPage:9,...p});
+test("source key alone never marks a response correct or wrong",()=>{const b=block("cloze"),i=item();assert.equal(evaluateExercise(b,i,["甲"]).status,"reference");assert.equal(evaluateExercise(b,i,["乙"]).status,"reference");});
+test("nonofficial and open-ended answers cannot be promoted by approval",()=>{const b=block("cloze");for(const source of ["open-ended","model-suggested"] as const){const i=item({answerSource:source});const a:Approval={itemId:i.id,mode:"slots",sourcePage:9,expected:[["甲"]],fingerprint:exerciseFingerprint(b,i)};assert.equal(evaluateExercise(b,i,["甲"],a).status,"reference");}});
+test("withheld answer never leaks or scores",()=>{assert.deepEqual(evaluateExercise(block("cloze"),item({answerSource:"none"}),["甲"]),{status:"saved",reference:[]});});
+test("two blanks require two nonempty responses",()=>{const b=block("cloze"),i=item({prompt:"____和____",answer:["甲","乙"]});assert.equal(exercisePlan(b,i).slots,2);assert.equal(evaluateExercise(b,i,["甲"]).status,"incomplete");assert.equal(evaluateExercise(b,i,["甲","乙"]).status,"reference");});
+test("approved exact slot alternatives and stale approval",()=>{const b=block("cloze"),i=item();const a:Approval={itemId:i.id,mode:"slots",sourcePage:9,expected:[["甲","乙"]],fingerprint:exerciseFingerprint(b,i)};assert.equal(evaluateExercise(b,i,["乙"],a).status,"correct");assert.equal(evaluateExercise(b,i,["丙"],a).status,"incorrect");assert.equal(evaluateExercise(b,{...i,prompt:"改____"},["乙"],a).status,"reference");});
+test("ordering rejects repeated or unknown IDs",()=>{const b=block("ordering"),i=item({options:[{id:"A",text:"甲"},{id:"B",text:"乙"}],answer:["B","A"]});assert.equal(evaluateExercise(b,i,["A","A"]).status,"incomplete");assert.equal(evaluateExercise(b,i,["C","A"]).status,"incomplete");assert.equal(evaluateExercise(b,i,["B","A"]).status,"reference");});
+test("multiple-choice repeated blank positions have independent slots",()=>{const b=block("multiple-choice"),i=item({prompt:"____和____",options:[{id:"A",text:"甲"},{id:"B",text:"乙"}],answer:["A","B"]});assert.equal(exercisePlan(b,i).slots,2);assert.equal(evaluateExercise(b,i,["A","B"]).status,"reference");});
+test("rewrite stays free response despite source key",()=>{const b=block("rewrite"),i=item();assert.equal(exercisePlan(b,i).mode,"free");assert.equal(evaluateExercise(b,i,["甲"]).status,"reference");});

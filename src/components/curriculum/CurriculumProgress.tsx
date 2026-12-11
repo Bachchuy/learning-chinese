@@ -20,6 +20,7 @@ export function CurriculumProgressProvider({children}:{children:ReactNode}){
  if(!scope)return <div className="rounded-2xl border border-slate-200 bg-white p-5 text-sm text-slate-600" role="status">{authError?"Chưa xác định được phiên học. Hãy tải lại khi có kết nối; không ghi đè tiến độ cũ.":"Đang mở không gian học…"}</div>;
  return <Scope.Provider value={scope}><div key={scope}>{error&&<div role="alert" className="mb-4 rounded-xl border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900">Không lưu được tiến độ trên thiết bị. Hãy giải phóng dung lượng hoặc kiểm tra quyền lưu trữ trước khi tiếp tục. Dữ liệu cũ không bị xóa.</div>}{children}</div></Scope.Provider>;
 }
+export function PrivatePreviewProgressProvider({children}:{children:ReactNode}){return <Scope.Provider value="private-preview">{children}</Scope.Provider>;}
 export function useLessonVisit(lesson:string){
  const scope=useContext(Scope);
  useEffect(()=>{
