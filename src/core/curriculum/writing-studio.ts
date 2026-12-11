@@ -2,7 +2,7 @@ import {lessonOneWords,lessonOneWritingChars} from "./lesson-one";
 import {lessonTwoWords,lessonTwoReading,writingChars} from "./lesson-two";
 import {normalizePinyin} from "./active-learning";
 import type {LessonV2} from "./lesson-v2";
-export type PracticeWord={id:string;hanzi:string;pinyin:string;syllables:readonly string[];meaning:string;hanViet?:string;audio?:string;write:boolean};
+export type PracticeWord={id:string;hanzi:string;pinyin:string;syllables:readonly string[];meaning:string;hanViet?:string;audio?:string;write:boolean;writingOnly?:boolean};
 export type Sentence={id:string;hanzi:string;meaning:string;parts:readonly string[]};
 export type PracticeLesson={key:string;title:string;words:PracticeWord[];sentences:Sentence[]};
 export const modes=["pinyin","typing","handwriting","dictation","ordering"] as const;
@@ -11,8 +11,15 @@ export const modeLabels:Record<Mode,string>={pinyin:"Nhập Pinyin",typing:"Gõ 
 export type WritingEvent={id:string;taskId:string;mode:Mode;result:"independent"|"assisted"|"retry";at:number};
 const one=lessonOneWords.map((w,i)=>({...w,id:"w"+i,syllables:w.pinyin.split(" "),audio:"/api/local-textbook-audio/hanyu/v1/l1?clip="+w.clip,write:Array.from(w.hanzi).length===1&&lessonOneWritingChars.some(c=>c===w.hanzi)}));
 const twoSyllables=[["máng"],["ma"],["hěn"],["hàn","yǔ"],["nán"],["tài"],["bà","ba"],["mā","ma"],["tā"],["tā"],["nán"],["gē","ge"],["dì","di"],["mèi","mei"]] as const;
-const two=lessonTwoWords.map(([hanzi,pinyin,hanViet,,meaning],i)=>({id:"w"+i,hanzi,pinyin,hanViet,meaning,syllables:twoSyllables[i],write:Array.from(hanzi).length===1&&writingChars.some(c=>c===hanzi),audio:"/api/local-textbook-audio/hanyu/v1/l2?clip=word-"+i}));
-export const pilotLessons:PracticeLesson[]=[{key:"hanyu/v1/l1",title:"你好 · Xin chào",words:one,sentences:[{id:"s0",hanzi:"你好",meaning:"Xin chào",parts:["你","好"]}]},{key:"hanyu/v1/l2",title:"汉语不太难 · Tiếng Hán không khó lắm",words:two,sentences:lessonTwoReading.map(([,hanzi,,meaning],i)=>({id:"s"+i,hanzi,meaning,parts:[...hanzi.replace(/[。？]/g,"")]}))}];
+const two:PracticeWord[]=lessonTwoWords.map(([hanzi,pinyin,hanViet,,meaning],i)=>({id:"w"+i,hanzi,pinyin,hanViet,meaning,syllables:twoSyllables[i],write:Array.from(hanzi).length===1&&writingChars.some(c=>c===hanzi),audio:"/api/local-textbook-audio/hanyu/v1/l2?clip=word-"+i}));
+// Extra writing targets from the printed writing list, with concise editorial prompts.
+two.push(...[
+ ["汉","hàn","Hán; chỉ tiếng Hán hoặc người Hán"],
+ ["语","yǔ","Ngôn ngữ"],
+ ["妈","mā","Mẹ"],
+ ["爸","bà","Bố"]
+].map(([hanzi,pinyin,meaning])=>({id:"char-"+hanzi,hanzi,pinyin,meaning,syllables:[pinyin],write:true,writingOnly:true})));
+export const pilotLessons:PracticeLesson[]=[{key:"hanyu/v1/l1",title:"你好 · Xin chào",words:one,sentences:[{id:"s0",hanzi:"你好",meaning:"Xin chào",parts:["你","好"]}]},{key:"hanyu/v1/l2",title:"汉语不太难 · Tiếng Hán không khó lắm",words:two,sentences:lessonTwoReading.map(([,hanzi,,meaning],i)=>({id:"s"+i,hanzi,meaning,parts:[["你","忙","吗"],["很","忙"],["汉语","难","吗"],["不太","难"]][i]}))}];
 // Adapter accepts only an externally reviewed lesson; never infer approval from schema validity.
 export function fromReviewedLesson(lesson:LessonV2,stage:"extracted"|"source-reviewed"|"audio-reviewed"|"accepted"):PracticeLesson|null{
  if(stage!=="accepted"||lesson.unresolved.length||lesson.coverage.some(c=>c.unreadable.length))return null;
@@ -56,7 +63,9 @@ export function candidates(query:string,words:readonly PracticeWord[]){
 }
 export function tasksFor(lesson:PracticeLesson,mode:Mode){
  if(mode==="ordering")return lesson.sentences.map(s=>s.id);
- return lesson.words.filter(w=>mode==="handwriting"?w.write:mode==="dictation"?!!w.audio:mode==="pinyin"?w.syllables.length>0:true).map(w=>w.id);
+ const pronunciation=(w:PracticeWord)=>w.syllables.map(s=>normalizePinyin(s)).join(" ");
+ const lexicon=[...pilotLessons.flatMap(l=>l.words),...lesson.words].filter(w=>!w.writingOnly);
+ return lesson.words.filter(w=>mode==="handwriting"?w.write:!w.writingOnly&&(mode==="dictation"?!!w.audio&&w.syllables.length>0&&!lexicon.some(other=>other.hanzi!==w.hanzi&&pronunciation(other)===pronunciation(w)):mode==="pinyin"?w.syllables.length>0:true)).map(w=>w.id);
 }
 export function nextTask(ids:readonly string[],events:readonly WritingEvent[],mode:Mode){
  const last=new Map(events.filter(e=>e.mode===mode).map(e=>[e.taskId,e.result]));

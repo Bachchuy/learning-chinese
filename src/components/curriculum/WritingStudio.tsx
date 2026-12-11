@@ -44,7 +44,7 @@ function Workspace({lesson}:{lesson:PracticeLesson}){
  {hint&&answer&&<p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">Mẫu: {answer} · Lượt luyện có hỗ trợ.</p>}
  {last&&<div role="status" className={"flex items-center gap-2 rounded-xl p-3 text-sm "+(wrong?"bg-amber-50 text-amber-900":last.result==="independent"?"bg-emerald-50 text-emerald-800":"bg-slate-100 text-slate-700")}>{!wrong&&<CheckCircle2 className="size-5"/>}{wrong?"Chưa khớp, hãy thử lại.":last.result==="independent"?"Đã khớp đáp án không dùng gợi ý.":"Đã khớp đáp án có hỗ trợ."}</div>}
  <div className="flex flex-wrap gap-2 border-t border-slate-200 pt-3"><button className={btn} onClick={()=>next&&choose(next)}>Nhiệm vụ tiếp theo <ArrowRight className="size-4"/></button>{suggest&&suggest!==id&&<button className={btn} onClick={()=>choose(suggest)}>Luyện mục đề xuất</button>}</div>
- </div>}</div><p className="text-xs text-slate-600">Bộ gõ giới hạn từ vựng hai bài thử nghiệm; luyện câu là đối chiếu cấu trúc mục tiêu. Tiến độ cục bộ theo tài khoản, chưa đồng bộ đa thiết bị. Âm thanh nguồn chỉ khả dụng ở môi trường có quyền truy cập.</p></div>;
+ </div>}</div><p className="text-xs text-slate-600">Bộ gõ giới hạn từ vựng hai bài thử nghiệm; luyện câu là đối chiếu cấu trúc mục tiêu. Tiến độ cục bộ theo tài khoản, chưa đồng bộ đa thiết bị. Âm thanh nguồn chỉ khả dụng ở môi trường có quyền truy cập. Chính tả từ đơn loại bỏ các từ đồng âm đã biết trong vốn từ thử nghiệm.</p></div>;
 }
 export function WritingStudio(){
  const [lessonKey,setLessonKey]=useLessonField("writing-studio","lesson",pilotLessons[0].key);const lesson=pilotLessons.find(l=>l.key===lessonKey)??pilotLessons[0];
