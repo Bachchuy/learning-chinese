@@ -29,12 +29,25 @@ export function completeResponse(plan:ExercisePlan,response:readonly string[]){
  }
  return true;
 }
+// An approval cannot add alternatives absent from the checked source key.
+function matchesOfficialKey(plan:ExercisePlan,key:string[],expected:string[][]){
+ if(key.length!==plan.slots)return false;
+ const ids=new Set(plan.choices.map(c=>c.id));
+ if(plan.mode==="ordering"&&(new Set(key).size!==key.length||key.some(k=>!ids.has(k))))return false;
+ return key.every((k,n)=>{
+  const allowed=(plan.mode==="slots"?k.split(/[\/／]/):[k]).map(norm).filter(Boolean);
+  if(!allowed.length)return false;
+  const approved=expected[n].map(norm);
+  if(plan.mode!=="slots"&&(approved.length!==1||approved.some(x=>!ids.has(x))))return false;
+  return allowed.every(x=>approved.includes(x))&&approved.every(x=>allowed.includes(x));
+ });
+}
 export function evaluateExercise(b:LessonBlock,i:LessonItem,response:readonly string[],approval?:Approval):ExerciseResult{
  const plan=exercisePlan(b,i);
  const reference=i.answerSource!=="none"?(i.answer??[]).filter(x=>norm(x)):[];
  if(!completeResponse(plan,response))return {status:"incomplete",reference:[]};
  if(!reference.length)return {status:"saved",reference:[]};
- const valid=approval&&i.answerSource==="source-key"&&i.answerPage===approval.sourcePage&&i.id===approval.itemId&&approval.fingerprint===exerciseFingerprint(b,i)&&approval.mode===plan.mode&&Array.isArray(approval.expected)&&approval.expected.length===plan.slots&&approval.expected.every(a=>Array.isArray(a)&&a.length>0&&a.every(x=>typeof x==="string"&&norm(x)));
+ const valid=approval&&plan.mode!=="free"&&i.answerSource==="source-key"&&Number.isInteger(i.answerPage)&&i.answerPage===approval.sourcePage&&i.id===approval.itemId&&approval.fingerprint===exerciseFingerprint(b,i)&&approval.mode===plan.mode&&Array.isArray(approval.expected)&&approval.expected.length===plan.slots&&approval.expected.every(a=>Array.isArray(a)&&a.length>0&&a.every(x=>typeof x==="string"&&norm(x)))&&matchesOfficialKey(plan,reference,approval.expected);
  if(!valid)return {status:"reference",reference};
  const correct=response.every((x,n)=>approval.expected[n].some(a=>norm(a)===norm(x)));
  return {status:correct?"correct":"incorrect",reference};
