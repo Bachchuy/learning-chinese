@@ -13,7 +13,7 @@ export type Task=typeof tasks[number][0];
 export type Outcome="independent"|"assisted"|"retry"|"self-review";
 export type Attempt={id:string;task:Task;outcome:Outcome;at:number};
 export function evidence(attempts:readonly Attempt[]){return tasks.map(([id,phase,label])=>{const a=attempts.filter(x=>x.task===id);return {id,phase,label,latest:a.at(-1)?.outcome??null,independent:a.some(x=>x.outcome==="independent")};});}
-export function recommend(attempts:readonly Attempt[]){const rows=evidence(attempts);return rows.find(r=>r.latest==="retry")??rows.find(r=>!r.latest)??rows.find(r=>r.latest==="assisted"&&!r.independent)??rows[rows.length-1];}
+export function recommend(attempts:readonly Attempt[]){const rows=evidence(attempts);return rows.find(r=>r.latest==="retry")??rows.find(r=>!r.latest)??rows.find(r=>r.latest==="assisted"&&!r.independent&&r.id!=="analysis")??rows[rows.length-1];}
 // Pilot: single syllable. Tone must match; accept marked vowels or tone numbers.
 export function normalizePinyin(value:string){
  const s=value.trim().toLowerCase().replace(/u:/g,"ü").replace(/v/g,"ü").normalize("NFD");
