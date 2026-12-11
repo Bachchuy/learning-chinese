@@ -70,14 +70,29 @@ def align(aligner,x,text):
     phones=validate_intervals(read(result.tiers[0]),len(x)/16000)
     if not phones:raise ValueError("No phone intervals")
     return {"stage":"candidate","method":"sherpa-onnx-mfa-gmm","model":MODEL_NAME,"runtime":"2.0.2","target":target,"duration":len(x)/16000,"words":words,"phones":phones,"elapsedSeconds":round(elapsed,4),"contentVerified":False,"humanReviewed":False,"scoringAllowed":False}
-def benchmark(aligner,source):
+def recognize_content(recognizer,x,target):
+    # Separate, unconstrained ASR pass: never seed it with the expected text.
+    segments,_=recognizer.transcribe(x,language="zh",beam_size=2,condition_on_previous_text=False,vad_filter=False)
+    text=hanzi("".join(seg.text for seg in segments))
+    return {"status":"match" if text and text==hanzi(target) else "different" if text else "unavailable","transcript":text,"provesPronunciation":False}
+
+def benchmark(aligner,source,recognizer=None):
     rows=[];errors=[]
     for key,a,b,asr in REFERENCE_CASES:
-        result=align(aligner,decode(source,a,b),PROMPTS[key])
+        x=decode(source,a,b)
+        result=align(aligner,x,PROMPTS[key])
+        content=recognize_content(recognizer,x,PROMPTS[key]) if recognizer else None
         err=[abs(r[k]-t)*1000 for r,pair in zip(result["words"],asr) for k,t in zip(("start","end"),pair)]
         errors.extend(err)
-        rows.append({"prompt":key,"words":len(result["words"]),"phones":len(result["phones"]),"duration":result["duration"],"elapsedSeconds":result["elapsedSeconds"],"medianAsrDisagreementMs":round(float(np.median(err)),1),"intervals":result["words"]})
-    return {"cases":rows,"boundaryCount":len(errors),"medianAsrDisagreementMs":round(float(np.median(errors)),1),"p90AsrDisagreementMs":round(float(np.quantile(errors,.9)),1),"reference":"existing ASR estimates; not ground truth","scoringAllowed":False}
+        rows.append({"prompt":key,"words":len(result["words"]),"phones":len(result["phones"]),"duration":result["duration"],"elapsedSeconds":result["elapsedSeconds"],"medianAsrDisagreementMs":round(float(np.median(err)),1),"intervals":result["words"],"contentCheck":content})
+    negative=None
+    if recognizer:
+        x=decode(source,REFERENCE_CASES[0][1],REFERENCE_CASES[0][2]);wrong=PROMPTS["l2-b2"]
+        content=recognize_content(recognizer,x,wrong)
+        try:
+            forced=align(aligner,x,wrong);negative={"forcedIntervals":len(forced["words"]),"target":wrong,"contentCheck":content,"scoringAllowed":False}
+        except ValueError as e:negative={"forcedIntervals":0,"error":str(e),"contentCheck":content,"scoringAllowed":False}
+    return {"negativeControl":negative,"cases":rows,"boundaryCount":len(errors),"medianAsrDisagreementMs":round(float(np.median(errors)),1),"p90AsrDisagreementMs":round(float(np.quantile(errors,.9)),1),"reference":"existing ASR estimates; not ground truth","scoringAllowed":False}
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     p=argparse.ArgumentParser(description=__doc__)
@@ -86,14 +101,21 @@ def main():
     p.add_argument("--benchmark-l2",type=Path)
     p.add_argument("--audio",type=Path);p.add_argument("--prompt",choices=PROMPTS)
     p.add_argument("--output",type=Path,help="Explicit local output file; never use tracked repository for learner data")
+    p.add_argument("--content-check",action="store_true",help="Use cached faster-whisper small CPU model, offline only")
     args=p.parse_args()
     if args.archive and hashlib.sha256(args.archive.read_bytes()).hexdigest()!=MODEL_ARCHIVE_SHA:raise ValueError("Model archive hash mismatch")
     if bool(args.benchmark_l2)==bool(args.audio):p.error("Select exactly one of --benchmark-l2 or --audio")
     if args.audio and not args.prompt:p.error("--audio requires --prompt")
     aligner=make_aligner(args.model.resolve())
-    if args.benchmark_l2:result=benchmark(aligner,args.benchmark_l2)
+    recognizer=None
+    if args.content_check:
+        from faster_whisper import WhisperModel
+        recognizer=WhisperModel("small",device="cpu",compute_type="int8",cpu_threads=2,local_files_only=True)
+    if args.benchmark_l2:result=benchmark(aligner,args.benchmark_l2,recognizer)
     else:
-        result=align(aligner,decode(args.audio),PROMPTS[args.prompt])
+        x=decode(args.audio)
+        result=align(aligner,x,PROMPTS[args.prompt])
+        if recognizer:result["contentCheck"]=recognize_content(recognizer,x,PROMPTS[args.prompt])
         result["promptId"]=args.prompt;result["audioSha256"]=hashlib.sha256(args.audio.read_bytes()).hexdigest()
     if args.output:
         out=args.output.resolve()
