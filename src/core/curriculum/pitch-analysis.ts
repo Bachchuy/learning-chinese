@@ -39,8 +39,8 @@ export function estimatePitch(samples:Float32Array,rate:number):PitchTrace{
    if(!best){let low=.23;for(let lag=Math.max(2,minLag);lag<=maxLag;lag++){if(cmnd[lag]<low&&cmnd[lag]<=cmnd[lag-1]&&cmnd[lag]<cmnd[lag+1]){best=lag;low=cmnd[lag];}}}
    if(best){const l=cmnd[best-1],m=cmnd[best],r=cmnd[best+1],den=l-2*m+r;const offset=den>1e-12?Math.max(-.5,Math.min(.5,.5*(l-r)/den)):0;const candidate=sr/(best+offset);if(candidate>=55&&candidate<=650){hz=candidate;confidence=1-m;}}
   }
-  // Center timestamp of the compared windows, not an assumed syllable boundary.
-  points.push({time:(start+(window+(hz?sr/hz:maxLag))/2)/sr,hz,confidence});
+  // Fixed frame-center timestamps are monotonic even when voicing changes.
+  points.push({time:(start+span/2)/sr,hz,confidence});
  }
  // Suppress isolated jumps or voiced points, never bridge unvoiced gaps.
  const copy=points.map(p=>({...p}));

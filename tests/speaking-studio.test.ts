@@ -15,3 +15,5 @@ test("YIN tracks harmonic-rich signals and glides, refuses clipping and quiet au
  const quiet=estimatePitch(Float32Array.from({length:rate},(_,i)=>.0001*Math.sin(2*Math.PI*200*i/rate)),rate);assert.ok(quiet.quality.issues.includes("quiet"));
 });
 test("YIN rejects deterministic broadband noise",()=>{let seed=123;const s=Float32Array.from({length:16000},()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return .15*(seed/4294967296*2-1);});const p=estimatePitch(s,16000);assert.ok(p.voiced<.05,String(p.voiced));});
+
+test("pitch timestamps remain monotonic across changes in voicing",()=>{const rate=16000,s=Float32Array.from({length:rate},(_,i)=>i<5000||i>11000?0:.2*Math.sin(2*Math.PI*600*i/rate));const p=estimatePitch(s,rate);assert.ok(p.points.every((x,i)=>i===0||x.time>p.points[i-1].time));});
