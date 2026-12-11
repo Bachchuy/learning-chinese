@@ -14,3 +14,8 @@ Targets: median <=0.1 semitones, p90 <=0.5, gross <=1%, recall >=97%. Both sets 
 Next: inspect octave errors and creaky voice, compare alternative estimators on training data, validate speaker-disjoint native and Vietnamese learner recordings with expert annotations; include mobile mic conditions and context-specific tone sandhi. Pre-register sample splits and thresholds. No automatic scoring until validity, reliability and failure-abstention tested; automatic ASR text match is not a pronunciation score.
 
 Run tools/benchmark_pitch.py PRIVATE_CLIP_DIR [clip ids...] --gate with local ffmpeg, numpy, praat-parselmouth and npm dependencies. Exit 2 means target missed; omit --gate for exploratory reporting.
+
+## Multi-candidate NCCF revision
+The new default estimates candidates using centered normalized cross-correlation, two analysis window sizes and forward/backward low-pass filtering. Dynamic programming selects a temporally consistent path, with an explicit unvoiced state. It is not a faithful implementation of pYIN or Praat. Original adaptive YIN remains as a reproducible baseline (--yin).
+Development: 672/688 matched (97.67%), median 0.056 st, p90 0.243 st, gross 0%. All four original aggregate targets pass. Prior 12 tone clips (now regression set, not independent): 664/694 matched (95.68%), median 0.040 st, p90 0.223 st, gross 0.15%. Recall gate still fails. Some frame center differences relative to the old estimator mean comparison-time counts differ. NO-GO for automatic scoring. No user voice data used.
+Benchmark also reports false voiced rate and voiced precision; these supplement the original gates. Do not treat agreement with raw autocorrelation as ground truth.
