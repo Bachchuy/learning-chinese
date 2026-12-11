@@ -9,7 +9,9 @@ import parselmouth
 ROOT=Path(__file__).resolve().parents[1]
 def main():
     source=Path(sys.argv[1]).resolve()
-    rows=json.loads(subprocess.check_output(["node",str(ROOT/"node_modules/tsx/dist/cli.mjs"),str(ROOT/"tools/pitch-reference.ts"),str(source),*sys.argv[2:]],cwd=ROOT))
+    clips=[arg for arg in sys.argv[2:] if arg!="--gate"]
+    gate="--gate" in sys.argv[2:]
+    rows=json.loads(subprocess.check_output(["node",str(ROOT/"node_modules/tsx/dist/cli.mjs"),str(ROOT/"tools/pitch-reference.ts"),str(source),*clips],cwd=ROOT))
     allerr=[]; gross=0; matched=0; ref_count=0; disagreement=0; total=0
     for row in rows:
         pcm=subprocess.check_output(["ffmpeg","-v","error","-i",str(source/(row["clip"]+".mp3")),"-ac","1","-ar","16000","-f","f32le","pipe:1"])
@@ -26,5 +28,12 @@ def main():
                 err=abs(12*np.log2(actual/truth));errors.append(float(err));allerr.append(float(err));m+=1;matched+=1
                 gross+=int(abs(actual/truth-1)>.2)
         print(row["clip"],"reference_voiced",r,"matched",m,"voicing_disagreement",v,"median_error_st",round(float(np.median(errors)),3) if errors else None)
-    print(json.dumps({"clips":len(rows),"matched_frames":matched,"reference_voiced_frames":ref_count,"compared_frames":total,"median_abs_semitones":round(float(np.median(allerr)),3) if allerr else None,"p90_abs_semitones":round(float(np.quantile(allerr,.9)),3) if allerr else None,"gross_error_pct":round(100*gross/max(1,matched),2),"voicing_disagreement_pct":round(100*disagreement/max(1,total),2),"praat_version":parselmouth.PRAAT_VERSION}))
+    summary={"clips":len(rows),"matched_frames":matched,"reference_voiced_frames":ref_count,"compared_frames":total,"median_abs_semitones":round(float(np.median(allerr)),3) if allerr else None,"p90_abs_semitones":round(float(np.quantile(allerr,.9)),3) if allerr else None,"gross_error_pct":round(100*gross/max(1,matched),2),"voicing_disagreement_pct":round(100*disagreement/max(1,total),2),"praat_version":parselmouth.PRAAT_VERSION}
+    summary["reference_voiced_recall_pct"]=round(100*matched/max(1,ref_count),2)
+    # Proposed engineering targets, not clinical or pedagogical certification.
+    checks={"median":bool(allerr) and float(np.median(allerr))<=.1,"p90":bool(allerr) and float(np.quantile(allerr,.9))<=.5,"gross":matched>0 and gross/matched<=.01,"recall":ref_count>0 and matched/ref_count>=.97}
+    summary["gate_checks"]=checks
+    summary["gate_pass"]=all(checks.values())
+    print(json.dumps(summary))
+    if gate and not summary["gate_pass"]:sys.exit(2)
 if __name__=="__main__":main()
