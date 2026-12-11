@@ -31,13 +31,18 @@ export function estimatePitch(samples:Float32Array,rate:number):PitchTrace{
   const rms=Math.sqrt(Math.max(0,energy/window-(sum/window)**2));
   let hz:number|null=null,confidence=0;
   if(rms>=.004){
-   diff[0]=0;cmnd[0]=1;let running=0;
-   for(let lag=1;lag<=maxLag+1;lag++){let d=0;for(let j=0;j<window;j++){const delta=x[start+j]-x[start+j+lag];d+=delta*delta;}diff[lag]=d;running+=d;cmnd[lag]=running>1e-16?d*lag/running:1;}
-   let best=0;
-   // First deep minimum; refuse weak/noisy periodic candidates rather than invent a contour.
-   for(let lag=Math.max(2,minLag);lag<=maxLag;lag++){if(cmnd[lag]<.15){while(lag<maxLag&&cmnd[lag+1]<cmnd[lag])lag++;best=lag;break;}}
-   if(!best){let low=.23;for(let lag=Math.max(2,minLag);lag<=maxLag;lag++){if(cmnd[lag]<low&&cmnd[lag]<=cmnd[lag-1]&&cmnd[lag]<cmnd[lag+1]){best=lag;low=cmnd[lag];}}}
-   if(best){const l=cmnd[best-1],m=cmnd[best],r=cmnd[best+1],den=l-2*m+r;const offset=den>1e-12?Math.max(-.5,Math.min(.5,.5*(l-r)/den)):0;const candidate=sr/(best+offset);if(candidate>=55&&candidate<=650){hz=candidate;confidence=1-m;}}
+   function search(width:number,limit:number,threshold:number,fallback:number){
+    diff[0]=0;cmnd[0]=1;let running=0;
+    for(let lag=1;lag<=limit+1;lag++){const base=start+Math.floor((span-width-lag)/2);let d=0;for(let j=0;j<width;j++){const delta=x[base+j]-x[base+j+lag];d+=delta*delta;}diff[lag]=d;running+=d;cmnd[lag]=running>1e-16?d*lag/running:1;}
+    let best=0;
+    for(let lag=Math.max(2,minLag);lag<=limit;lag++){if(cmnd[lag]<threshold){while(lag<limit&&cmnd[lag+1]<cmnd[lag])lag++;best=lag;break;}}
+    if(!best){let low=fallback;for(let lag=Math.max(2,minLag);lag<=limit;lag++){if(cmnd[lag]<low&&cmnd[lag]<=cmnd[lag-1]&&cmnd[lag]<cmnd[lag+1]){best=lag;low=cmnd[lag];}}}
+    if(best){const l=cmnd[best-1],m=cmnd[best],r=cmnd[best+1],den=l-2*m+r;const offset=den>1e-12?Math.max(-.5,Math.min(.5,.5*(l-r)/den)):0;const candidate=sr/(best+offset);if(candidate>=55&&candidate<=650){hz=candidate;confidence=1-m;}}
+   }
+   search(window,maxLag,.15,.23);
+   // Rapid pitch motion can decorrelate a long frame. A shorter, centered pass
+   // is permitted only above 100 Hz and with stricter periodicity.
+   if(hz===null)search(Math.round(sr*.024),Math.floor(sr/100),.12,.18);
   }
   // Fixed frame-center timestamps are monotonic even when voicing changes.
   points.push({time:(start+span/2)/sr,hz,confidence});
