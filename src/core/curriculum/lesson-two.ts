@@ -1,7 +1,7 @@
 // Lesson 2: verified printed pages 13–18 of the user's book (PDF 31–36).
 // Explanations and additional assessment are independently authored.
 export const lessonTwoWords=[
- ["忙","máng","mang","Tính từ","bận"],["吗","ma","ma","Trợ từ","trợ từ nghi vấn cuối câu"],["很","hěn","ngận","Phó từ","rất"],["汉语","Hànyǔ","Hán ngữ","Danh từ","tiếng Hán"],["难","nán","nan","Tính từ","khó"],["太","tài","thái","Phó từ","quá; lắm"],["爸爸","bàba","bá bá","Danh từ","bố"],["妈妈","māma","ma ma","Danh từ","mẹ"],["他","tā","tha","Đại từ","anh ấy; ông ấy"],["她","tā","tha","Đại từ","cô ấy; bà ấy"],["男","nán","nam","Tính từ","nam; con trai"],["哥哥","gēge","ca ca","Danh từ","anh trai"],["弟弟","dìdi","đệ đệ","Danh từ","em trai"],["妹妹","mèimei","muội muội","Danh từ","em gái"]
+ ["忙","máng","mang","Tính từ","bận"],["吗","ma","ma","Trợ từ","trợ từ nghi vấn cuối câu"],["很","hěn","ngận, hấn","Phó từ","rất"],["汉语","Hànyǔ","Hán ngữ","Danh từ","tiếng Hán"],["难","nán","nan","Tính từ","khó"],["太","tài","thái","Phó từ","quá; lắm"],["爸爸","bàba","bả bả","Danh từ","bố"],["妈妈","māma","ma ma","Danh từ","mẹ"],["他","tā","tha","Đại từ","anh ấy; ông ấy"],["她","tā","tha","Đại từ","cô ấy; bà ấy"],["男","nán","nam","Tính từ","nam; con trai"],["哥哥","gēge","ca ca","Danh từ","anh trai"],["弟弟","dìdi","đệ đệ","Danh từ","em trai"],["妹妹","mèimei","muội muội","Danh từ","em gái"]
 ] as const;
 export const lessonTwoReading=[
  ["A","你忙吗？","Nǐ máng ma?","Bạn có bận không?"],["B","很忙。","Hěn máng.","Rất bận."],["A","汉语难吗？","Hànyǔ nán ma?","Tiếng Hán khó không?"],["B","不太难。","Bú tài nán.","Không khó lắm."]
@@ -18,7 +18,7 @@ export const exerciseGroups=[
  {id:"contrast",title:"辨音辨调 · Phân biệt âm và thanh",page:17,description:"So sánh vận mẫu mũi, phụ âm và cao độ."},
  {id:"read",title:"认读 · Nhận mặt chữ và đọc",page:17,description:"Nhận biết các từ, cụm và đọc hội thoại."},
  {id:"answer",title:"回答问题 · Trả lời câu hỏi",page:17,description:"Tự trả lời bốn câu hỏi; có thể nói hoặc nhập chữ."},
- {id:"complete",title:"完成会话 · Hoàn thành hội thoại",page:18,description:"Điền lượt lời còn thiếu vào ba hội thoại."},
+ {id:"complete",title:"完成会话 · Hoàn thành hội thoại",page:17,description:"Điền lượt lời còn thiếu vào ba hội thoại."},
  {id:"write",title:"写汉字 · Tập viết chữ Hán",page:18,description:"Luyện 11 chữ trong bảng mẫu của sách."}
 ] as const;
 export const lessonTwoNotes=[

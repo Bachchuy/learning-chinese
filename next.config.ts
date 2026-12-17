@@ -1,7 +1,15 @@
 import type { NextConfig } from "next";
+import {realpathSync} from "node:fs";
+import path from "node:path";
 
+// Only expand the local Turbopack root for a sibling worktree's linked dependencies.
+const cwd=process.cwd();
+const modulesPath=path.resolve(cwd,"node_modules");
+const realModulesPath=realpathSync(modulesPath);
+const sharedRoot=path.dirname(cwd);
+const rel=path.relative(sharedRoot,realModulesPath);
+const linkedInsideWorkspace=path.relative(modulesPath,realModulesPath)!==""&&!rel.startsWith("..")&&!path.isAbsolute(rel);
 const nextConfig: NextConfig = {
-  /* config options here */
   devIndicators: false,
   experimental: {
     agentFeedback: true,
@@ -10,6 +18,7 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
+    ...(linkedInsideWorkspace?{root:sharedRoot}:{}),
     rules: {
       "*.css": {
         loaders: ["@tailwindcss/turbopack"],

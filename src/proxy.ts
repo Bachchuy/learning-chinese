@@ -16,6 +16,11 @@ export async function proxy(request: NextRequest) {
     catch { return denied(); }
     return NextResponse.next({headers:{'Cache-Control':'no-store'}});
   }
+  // Private audio route enforces its own loopback and development-only policy.
+  if (request.nextUrl.pathname.startsWith('/api/private-lesson-track/')) {
+    if (process.env.NODE_ENV !== 'development' || !process.env.CURRICULUM_PREVIEW_DIR || !['127.0.0.1','localhost'].includes(request.nextUrl.hostname)) return new NextResponse(null,{status:404});
+    return NextResponse.next();
+  }
   return await updateSession(request)
 }
 export const config = {
