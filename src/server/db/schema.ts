@@ -18,7 +18,7 @@ export const users = pgTable("users", {
   fullName: text("full_name"),
   avatarUrl: text("avatar_url"),
   createdAt: timestamp("created_at").defaultNow().notNull(),
-});
+}).enableRLS();
 
 // *2. BẢNG WORDS (Kho từ vựng HSK & Từ điển)
 export const words = pgTable(
@@ -45,7 +45,7 @@ export const words = pgTable(
     index("words_hanviet_idx").on(table.hanviet),
     index("words_hsk_level_idx").on(table.hskLevel),
   ]
-);
+).enableRLS();
 
 // 3. BẢNG DECKS (Bộ thẻ học tập)
 export const decks = pgTable("decks", {
@@ -56,7 +56,7 @@ export const decks = pgTable("decks", {
   isSystem: boolean("is_system").default(false).notNull(), // true: Bộ chỉ đọc của hệ thống
   createdAt: timestamp("created_at").defaultNow().notNull(), // Thời điểm tạo bộ thẻ
   updatedAt: timestamp("updated_at").defaultNow().notNull(), // Thời điểm cập nhật bộ thẻ gần nhất
-});
+}).enableRLS();
 
 // 4. BẢNG DECK_CARDS (Liên kết từ vựng vào bộ thẻ)
 //tại sao cần deck_cards? Vì một từ vựng có thể xuất hiện trong nhiều bộ thẻ khác nhau, và một bộ thẻ có thể chứa nhiều từ vựng. Do đó, chúng ta cần một bảng trung gian để quản lý mối quan hệ nhiều-nhiều này giữa từ vựng và bộ thẻ.
@@ -75,7 +75,7 @@ export const deckCards = pgTable(
   (table) => [
     uniqueIndex("deck_cards_deck_word_idx").on(table.deckId, table.wordId),
   ]
-);
+).enableRLS();
 
 // 5. BẢNG CARD_STATES (Trạng thái trí nhớ FSRS của từng người dùng với từng từ)
 //tại sao cần card_states? Vì mỗi người dùng sẽ có trạng thái học tập khác nhau cho cùng một từ vựng. Bảng này giúp lưu trữ thông tin về tiến trình học tập của từng người dùng với từng từ, bao gồm trạng thái hiện tại, thời điểm ôn tập tiếp theo, độ bền trí nhớ, độ khó của từ, số lần ôn tập, số lần quên, và các thông tin liên quan khác.
@@ -93,6 +93,7 @@ export const cardStates = pgTable(
     stability: real("stability").default(0).notNull(), // Độ bền trí nhớ (FSRS S)
     difficulty: real("difficulty").default(0).notNull(), // Độ khó của từ (FSRS D)
     elapsedDays: integer("elapsed_days").default(0).notNull(),  // Số ngày đã trôi qua kể từ lần ôn tập trước
+    learningSteps: integer("learning_steps").default(0).notNull(),
     scheduledDays: integer("scheduled_days").default(0).notNull(),  // Số ngày được lên lịch ôn tập tiếp theo
     reps: integer("reps").default(0).notNull(), // Số lần đã ôn
     lapses: integer("lapses").default(0).notNull(), // Số lần quên
@@ -104,7 +105,7 @@ export const cardStates = pgTable(
     uniqueIndex("card_states_user_word_idx").on(table.userId, table.wordId),  // Mỗi người dùng chỉ có một trạng thái duy nhất cho mỗi từ vựng
     index("card_states_due_idx").on(table.userId, table.due), // Tạo chỉ mục trên cột due để tìm kiếm nhanh các từ đến hạn ôn tập cho từng người dùng
   ]
-);
+).enableRLS();
 
 // 6. BẢNG REVIEW_LOGS (Lịch sử ôn tập chi tiết của FSRS)
 export const reviewLogs = pgTable("review_logs", {
@@ -114,6 +115,7 @@ export const reviewLogs = pgTable("review_logs", {
     .references(() => words.id, { onDelete: "cascade" })
     .notNull(),
   deckId: uuid("deck_id").references(() => decks.id, { onDelete: "set null" }),
+  requestId: uuid("request_id"),
   grade: integer("grade").notNull(), // 1: Again (Lại), 2: Hard (Khó), 3: Good (Tốt), 4: Easy (Dễ)
   state: integer("state").notNull(), // Trạng thái trước khi chấm
   due: timestamp("due").notNull(), // Hạn cũ
@@ -123,4 +125,4 @@ export const reviewLogs = pgTable("review_logs", {
   lastElapsedDays: integer("last_elapsed_days").notNull(),
   scheduledDays: integer("scheduled_days").notNull(),
   reviewedAt: timestamp("reviewed_at").defaultNow().notNull(),
-});
+}, (table) => [uniqueIndex("review_logs_user_request_idx").on(table.userId, table.requestId), index("review_logs_user_date_idx").on(table.userId, table.reviewedAt)]).enableRLS();

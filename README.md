@@ -1,23 +1,18 @@
-# 🇨🇳 HSK 1 Tutor — Ứng Dụng Học Tiếng Trung & Ôn Tập FSRS
+# 🇨🇳 nunepaho — Ứng Dụng Học Tiếng Trung & Ôn Tập FSRS
 
-> **Học từ vựng tiếng Trung dễ dàng hơn cho người Việt** thông qua cầu nối **Âm Hán-Việt** và thuật toán ghi nhớ lặp lại ngắt quãng thông minh **FSRS (Free Spaced Repetition Scheduler)**.
+> **Ứng dụng học từ vựng tiếng Trung thực chiến cho người Việt**, tận dụng sức mạnh **Âm Hán-Việt** giúp nạp từ siêu tốc cùng thuật toán ghi nhớ lặp lại ngắt quãng thông minh **FSRS (Free Spaced Repetition Scheduler)**.
+>
+> 🌐 **Live Demo (Production):** [https://learning-chinese-bice.vercel.app](https://learning-chinese-bice.vercel.app)
 
 ---
 
 ## 🌟 Giới Thiệu Dự Án
 
-Người Việt Nam có một lợi thế vô cùng lớn khi học tiếng Trung: **hơn 60% từ vựng tiếng Việt là từ gốc Hán-Việt**. 
-Ví dụ: 
-- `学生 (xué sheng)` ➔ **HỌC SINH**
-- `时间 (shí jiān)` ➔ **THỜI GIAN**
-- `国家 (guó jiā)` ➔ **QUỐC GIA**
-
-Tuy nhiên, hầu hết các ứng dụng học tiếng Trung hiện nay đều dịch thẳng sang tiếng Anh hoặc dịch thô sang tiếng Việt mà bỏ quên mất chiếc **cầu nối vàng** này.
-
-**HSK 1 Tutor** ra đời để giúp người mới bắt đầu làm chủ toàn bộ **150 từ vựng cốt lõi HSK 2.0 Cấp 1** một cách tự nhiên nhất:
-1. **Hiểu bản chất qua Âm Hán-Việt** để thuộc từ ngay từ lần chạm đầu tiên.
-2. **Khắc sâu vào trí nhớ dài hạn** nhờ thuật toán khoa học hiện đại **FSRS**.
-3. **Tra cứu tốc độ cao** không lo bị xung đột với bộ gõ tiếng Việt (Telex).
+**nunepaho** được xây dựng với mục tiêu giúp người học tiếp cận và làm chủ từ vựng tiếng Trung (HSK) một cách trực tiếp, bài bản và hiệu quả:
+1. **Trực diện Chữ Hán & Phiên âm Pinyin:** Nhận diện mặt chữ, nhớ thanh điệu và phát âm chuẩn bản ngữ, kết hợp **Âm Hán-Việt** giúp người Việt ghi nhớ từ vựng dễ dàng và tự nhiên hơn nhiều.
+2. **Khắc sâu vào trí nhớ dài hạn:** Ứng dụng thuật toán khoa học hiện đại **FSRS** để tối ưu hóa tần suất ôn tập.
+3. **Thực hành đa giác quan:** Học qua Flashcard, luyện viết thứ tự nét bút, luyện nghe nhận diện thanh điệu và bài tập cấu trúc câu.
+4. **Tra cứu tốc độ cao:** Phản hồi tức thì, hỗ trợ gõ Pinyin số chống kẹt phím.
 
 ---
 
@@ -44,7 +39,13 @@ Tuy nhiên, hầu hết các ứng dụng học tiếng Trung hiện nay đều 
 - Tạo bộ thẻ cá nhân: Người học tự tạo các chủ đề yêu thích (Đi du lịch, Mua sắm, Đồ ăn...).
 - Thêm từ nhanh: Tra từ điển và lưu thẳng vào bộ thẻ chỉ với 1 click.
 
-### 4. 🎨 Trải Nghiệm Người Dùng Tinh Tế (Focused Studio UI)
+### 4. 📚 Học theo giáo trình
+- Lộ trình Hán ngữ, mục lục quyển 1 và bài học thử đầu tiên.
+- Bài khóa, phát âm, từ vựng và kiểm tra; có bản thu mẫu được ghi công.
+- MP3 giáo trình cá nhân có thể chọn trực tiếp từ thiết bị mà không tải lên máy chủ.
+- Nội dung bài học thử và tiến độ giáo trình còn đang phát triển.
+
+### 5. 🎨 Trải Nghiệm Người Dùng Tinh Tế (Focused Studio UI)
 - **Chuẩn hóa chữ Hán:** Cỡ chữ Hán luôn từ 18px trở lên, chữ Flashcard 56px, hạn chế tối đa bết nét khi học.
 - **Bảo toàn tiếng Việt:** Thiết lập `line-height >= 1.5` chống tuyệt đối lỗi cụt dấu mũ/móc/nặng (`ể`, `ự`).
 - **Phím tắt tiện lợi:** Nhấn phím `/` ở bất kỳ đâu để nhảy nhanh vào ô tìm kiếm.
@@ -55,11 +56,11 @@ Tuy nhiên, hầu hết các ứng dụng học tiếng Trung hiện nay đều 
 
 | Thành phần | Công nghệ | Chi tiết sử dụng |
 |---|---|---|
-| **Core Framework** | **Next.js 16.4 (App Router)** | React 19, Server Components, Turbopack |
+| **Core Framework** | **Next.js 16 (App Router)** | React 19, Server Components, Turbopack |
 | **Styling** | **Tailwind CSS v4** | Theme *Focused Studio*, tối ưu responsive Mobile & Desktop |
 | **Database & ORM** | **Supabase (PostgreSQL) + Drizzle ORM** | Hệ thống 6 bảng quan hệ chặt chẽ, type-safe toàn diện |
 | **Algorithm** | **`ts-fsrs`** | Thuật toán Spaced Repetition mã nguồn mở hàng đầu |
-| **Icons & Audio** | **Lucide React + Web Speech API** | Hệ thống icon tối giản và giọng đọc tiếng Trung bản xứ |
+| **Icons & Audio** | **Lucide React + Web Speech API / MP3** | Icon, giọng đọc hệ điều hành và bản thu được cấp phép |
 | **Language** | **TypeScript 5** | Strict mode 100%, 0 warning, 0 error |
 
 ---
@@ -106,7 +107,7 @@ src/
 ```bash
 # 1. Clone mã nguồn về máy
 git clone https://github.com/Bachchuy/learning-chinese.git
-cd learning-chinese/learning-chinese
+cd learning-chinese
 
 # 2. Cài đặt các dependencies
 npm install
@@ -115,8 +116,8 @@ npm install
 # Cấu hình DATABASE_URL trỏ tới cơ sở dữ liệu PostgreSQL của bạn:
 echo "DATABASE_URL=postgresql://postgres:[PASSWORD]@[HOST]:5432/postgres" > .env.local
 
-# 4. Đẩy cấu trúc Database lên Supabase
-npm run db:push
+# 4. Áp dụng migration (chỉ sau khi kiểm tra/backup DB hiện có)
+npm run db:migrate
 
 # 5. Nạp dữ liệu từ vựng HSK 1 ban đầu
 npm run db:seed
@@ -128,6 +129,10 @@ npm run dev
 Mở trình duyệt tại: **`http://localhost:3000`** để bắt đầu trải nghiệm!
 
 ---
+
+## Kiểm tra chất lượng và khôi phục hạ tầng
+
+Cần cấu hình `DATABASE_URL`, `NEXT_PUBLIC_SUPABASE_URL` và `NEXT_PUBLIC_SUPABASE_ANON_KEY` trong `.env.local` trước khi chạy. Kiểm tra kết nối bằng `npm run db:health`; chạy `npm run lint`, `npm run typecheck`, `npm test` và `npm run build` để kiểm tra chất lượng.
 
 ## 🌿 Quy Trình Phát Triển (Git Flow & Standards)
 
@@ -147,5 +152,5 @@ Dự án áp dụng chặt chẽ quy chuẩn phát triển phần mềm trong do
 ## 👤 Tác Giả & Bản Quyền
 
 - **Phát triển bởi:** [Bạch Chuy](https://github.com/Bachchuy)
-- **Đồng hành & Định hướng kỹ thuật:** AI Senior Tech Lead & Mentor
-- **Giấy phép (License):** [MIT License](LICENSE) — Tự do học tập và phát triển phi thương mại.
+- Mã nguồn: chưa có tệp LICENSE chính thức.
+- Các bản thu phát âm có giấy phép riêng; xem [nguồn và ghi công](public/audio/hanyu/v1/l1-native-v2/credits.json). Không phân phối PDF hoặc MP3 giáo trình gốc.

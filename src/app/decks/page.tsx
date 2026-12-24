@@ -145,7 +145,7 @@ export default function DecksPage() {
                 {systemDeck.name}
               </h2>
               <p className="text-[14px] text-[#64748B] mt-1">
-                {systemDeck.description || "150 từ vựng cốt lõi tiếng Trung HSK cấp 1 kèm âm Hán-Việt."}
+                {systemDeck.description || "150 từ vựng cốt lõi tiếng Trung HSK cấp 1 chuẩn quốc tế."}
               </p>
             </div>
 

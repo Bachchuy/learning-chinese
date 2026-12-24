@@ -8,6 +8,20 @@
       "when": 1792163759536,
       "tag": "0000_dry_naoko",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796911071846,
+      "tag": "0001_mean_ink",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796911112302,
+      "tag": "0002_restrict_data_api",
+      "breakpoints": true
     }
   ]
 }

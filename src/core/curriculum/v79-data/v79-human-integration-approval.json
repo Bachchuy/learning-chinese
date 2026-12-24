@@ -1,0 +1,114 @@
+{
+  "kind": "v79-human-integration-approval",
+  "version": 1,
+  "source": "User chat instruction 2026-12-23: \"Tốt tốt, duyệt! triển khai tích hợp vào nào!\"",
+  "approvedAt": "2026-12-23T17:00:13Z",
+  "approvalScope": "Approved corrected cue text, corrected boundaries/audio windows, and integration into the curriculum preview; human approval of karaoke per-character timing is not claimed. Tokens remain provisional.",
+  "correctionManifestSha256": "4052fb3185fe3e511f8ef9003432f12003a7bede3a552ca9f7b56441c90a1e0c",
+  "items": [
+    {
+      "tag": "v1-l11",
+      "itemId": "b01-i10",
+      "decision": "APPROVE",
+      "decidedAt": "2026-12-23T17:00:13Z",
+      "approvalScope": "Approved corrected text/window and curriculum preview integration; per-character timing remains PROVISIONAL, not timing-gold.",
+      "previousUserDecision": "REJECT",
+      "correctedHanzi": "不，他们俩不是留学生。他们都是中国学生。",
+      "correctedWindowMs": [
+        59935,
+        67645
+      ]
+    },
+    {
+      "tag": "v2-l26",
+      "itemId": "b02-i13",
+      "decision": "APPROVE",
+      "decidedAt": "2026-12-23T17:00:13Z",
+      "approvalScope": "Approved corrected text/window and curriculum preview integration; per-character timing remains PROVISIONAL, not timing-gold.",
+      "previousUserDecision": "REJECT",
+      "correctedHanzi": "几比几？",
+      "correctedWindowMs": [
+        134175,
+        135425
+      ]
+    },
+    {
+      "tag": "v2-l29",
+      "itemId": "b01-i09",
+      "decision": "APPROVE",
+      "decidedAt": "2026-12-23T17:00:13Z",
+      "approvalScope": "Approved corrected text/window and curriculum preview integration; per-character timing remains PROVISIONAL, not timing-gold.",
+      "previousUserDecision": "REJECT",
+      "correctedHanzi": "我没看见你的词典。你找词典干什么？",
+      "correctedWindowMs": [
+        55485,
+        60850
+      ]
+    },
+    {
+      "tag": "v2-l29",
+      "itemId": "b01-i14",
+      "decision": "APPROVE",
+      "decidedAt": "2026-12-23T17:00:13Z",
+      "approvalScope": "Approved corrected text/window and curriculum preview integration; per-character timing remains PROVISIONAL, not timing-gold.",
+      "previousUserDecision": "REJECT",
+      "correctedHanzi": "别查了，休息休息吧。快打开电脑，看看你买的电影光盘吧。",
+      "correctedWindowMs": [
+        77345,
+        86130
+      ]
+    },
+    {
+      "tag": "v3-l10",
+      "itemId": "b01-i09",
+      "decision": "APPROVE",
+      "decidedAt": "2026-12-23T17:00:13Z",
+      "approvalScope": "Approved corrected text/window and curriculum preview integration; per-character timing remains PROVISIONAL, not timing-gold.",
+      "previousUserDecision": "REJECT",
+      "correctedHanzi": "里边 正 开着 会 呢 吗？",
+      "correctedWindowMs": [
+        65455,
+        67515
+      ]
+    },
+    {
+      "tag": "v4-l14",
+      "itemId": "b02-i05",
+      "decision": "APPROVE",
+      "decidedAt": "2026-12-23T17:00:13Z",
+      "approvalScope": "Approved corrected text/window and curriculum preview integration; per-character timing remains PROVISIONAL, not timing-gold.",
+      "previousUserDecision": "REJECT",
+      "correctedHanzi": "钱不多，才几十块钱。但我最近遇到好几件倒霉事了。",
+      "correctedWindowMs": [
+        112075,
+        119685
+      ]
+    },
+    {
+      "tag": "v4-l19",
+      "itemId": "b01-i05",
+      "decision": "APPROVE",
+      "decidedAt": "2026-12-23T17:00:13Z",
+      "approvalScope": "Approved corrected text/window and curriculum preview integration; per-character timing remains PROVISIONAL, not timing-gold.",
+      "previousUserDecision": "REJECT",
+      "correctedHanzi": "在一个十字路口，我看见一对老夫妻，看样子是从农村来的。他们要过马路，但是看到来往的车那么多，等了半天，也没敢过来。这时，一个交通警察看见了",
+      "correctedWindowMs": [
+        33325,
+        60735
+      ]
+    },
+    {
+      "tag": "v5-l10",
+      "itemId": "b01-i05",
+      "decision": "APPROVE",
+      "decidedAt": "2026-12-23T17:00:13Z",
+      "approvalScope": "Approved corrected text/window and curriculum preview integration; per-character timing remains PROVISIONAL, not timing-gold.",
+      "previousUserDecision": "REJECT",
+      "correctedHanzi": "那人听从了朋友的建议，从此刻苦学习，甚至下班之后，仍然留在办公室加班，还常常开夜车练习写各种商业文件。",
+      "correctedWindowMs": [
+        100205,
+        117535
+      ]
+    }
+  ]
+}

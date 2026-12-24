@@ -1,0 +1,17 @@
+# PL-03B — Lightweight ASR local research checkpoint
+
+## Model and runtime
+Pinned repository: https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-zh-14M-2023-02-23/tree/204ad334e2e683fd295359930cc16fc0432a23ac .
+Fetched only three INT8 ONNX files and tokens (25,354,625 bytes) using tools/fetch_zipformer_int8.py; manifest stored privately. No weights/audio in Git. Model card lists Apache-2.0; training-source/distribution review still open. GitHub partial archive not required. Windows System32 ORT 1.17.1 collided with requested API 28; process-only explicit DLL preload in run_zipformer_native.py resolved it using installed ORT 1.32.0. No system DLL or global PATH changes.
+
+## Native benchmark
+Python 3.13, private sherpa-onnx 2.0.2, 2 CPU threads. Four lesson-2 clips repeated 5 times: 20/20 transcript matches (not independent examples or accuracy estimate); init 1495.3 ms, first decode 69.7 ms, warm n=19 p50 63.0 ms / p95 92.5 ms; final RSS and peak working set 109.5 MiB. Wrong expected text differs; silence abstained. Compare with previous Whisper Small CPU 4.25–4.58 s/clip and peak 707.6 MiB, not a controlled identical-load experiment. No learner speech or phones evaluated.
+
+## Local same-take pilot
+Run tools\start_local_asr.cmd from Windows repo (requires existing private runtime and model). The UI is development-only at http://127.0.0.1:3107/learn/studio/pronunciation . Companion process binds 127.0.0.1:3108 only; exact local origins and Host, required custom header, canonical 16 kHz mono WAV <= 8 s, model hashes, no forwarded request, no cookies, no storage or payload logging. Single-request server; idle exit after 600s. Explicit click converts existing take to 16 kHz WAV in RAM and posts only to loopback. No target passed to model. Restricted traditional-form comparison on client; if transcript differs, hide target-forced alignment for that take until an independent match or new take. ASR may misrecognize; no pronunciation verdict. No automatic cloud fallback. Browser abort stops waiting; native inference may finish. This is not a security boundary against other local processes or compromised trusted dev origin; no proxy/tunnel/public binding. Do not deploy companion or model weights. No new database or auth changes.
+
+## Acceptance
+55 unit tests, lint, typecheck, production build 41/41; real Chromium same-take test with virtual textbook microphone: match total 123 ms (native 100 ms); wrong target total 120 ms (native 96 ms). Prior run 186/124 ms total. Verified opt-in, 16 kHz WAV, no target payload, mismatch hides alignment, deletion, request origin/header/proxy/format/size guards, silence refusal, unavailable service handling, 360/768/1280 no overflow. Existing Lab and local-content regression passed. Native service startup working set peak 111.3 MiB in current job; not full browser combined RAM. Browser runtime/mic on physical phone, noisy speech/homophone/accent performance, learner validation, independent expert annotation and licensing remain open. Browser-only WASM ASR is not implemented; local companion requires a separate Windows process. No automated score or release.
+
+## Next gates
+Repeat real-device and same-take tests with varied noise and speech under authorized consent; establish false-match and false-mismatch rates; review licenses, then evaluate a browser-only engine. No need to recruit or collect data automatically.

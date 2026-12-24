@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useCallback, Suspense } from "react";
+import React, { useState, useEffect, useCallback, useRef, Suspense } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import {
@@ -14,21 +14,27 @@ import {
   Target,
   BookOpen,
   Search,
+  PenTool,
 } from "lucide-react";
+
 import {
   getReviewQueueAction,
   submitReviewGradeAction,
 } from "@/server/actions/reviews";
+
 import {
   getNextReviewScheduling,
   formatReviewInterval,
   type DbCardState,
 } from "@/core/fsrs";
+
 import {
   DailyTargetModal,
   DAILY_LIMIT_STORAGE_KEY,
   DEFAULT_DAILY_LIMIT,
 } from "@/components/DailyTargetModal";
+
+import { HanziWriterView } from "@/components/HanziWriterView";
 
 interface WordItem {
   id: number;
@@ -61,9 +67,20 @@ function ReviewSessionContent() {
   const [isRevealed, setIsRevealed] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const pending = useRef<{ wordId: number; grade: number; requestId: string } | null>(null);
+  const inFlight = useRef(false);
   const [reviewedCount, setReviewedCount] = useState(0);
   const [initialTotal, setInitialTotal] = useState(0);
   const [totalWordsInDeck, setTotalWordsInDeck] = useState<number | null>(null); // Tổng số từ trong bộ thẻ (để hiển thị thông tin tiến độ)
+
+  const [todayNewCount, setTodayNewCount] = useState(0);
+  const [reviewedWordIds, setReviewedWordIds] = useState<Set<number>>(new Set());
+  const [hasMoreNewWords, setHasMoreNewWords] = useState(false);
+  const [isTargetModalOpen, setIsTargetModalOpen] = useState(false); // Trạng thái mở Modal chỉnh mục tiêu từ mới hàng ngày
+  const [isAddingMore, setIsAddingMore] = useState(false); // Trạng thái đang nạp thêm 5 từ mới
+
+  const [isWritingActive, setIsWritingActive] = useState(false); // Trạng thái mở inline Hanzi Writer (nét bút & tập viết)
 
   // Quản lý mục tiêu ngày & học thêm (lazy initialization từ localStorage)
   const [dailyLimit, setDailyLimit] = useState<number>(() => {
@@ -77,33 +94,31 @@ function ReviewSessionContent() {
     return DEFAULT_DAILY_LIMIT;
   });
 
-  const [todayNewCount, setTodayNewCount] = useState(0);
-  const [reviewedWordIds, setReviewedWordIds] = useState<Set<number>>(new Set());
-  const [hasMoreNewWords, setHasMoreNewWords] = useState(false);
-  const [isTargetModalOpen, setIsTargetModalOpen] = useState(false);
-  const [isAddingMore, setIsAddingMore] = useState(false);
-
+  
   // Tải danh sách hàng đợi
   useEffect(() => {
     let ignore = false;
+    pending.current = null;
 
-    getReviewQueueAction(deckIdFromUrl, undefined, {
+    getReviewQueueAction(deckIdFromUrl, {
       dailyNewLimit: dailyLimit,
     })
       .then((res) => {
         if (!ignore && res.success && res.queue) {
+          setError(null);
           setDeckName(res.deckName || "HSK 2.0 Cấp độ 1");
           setQueue(res.queue as QueueCardItem[]);
           setInitialTotal(res.queue.length);
           setCurrentIndex(0);
           setIsRevealed(false);
+        setIsWritingActive(false);
           setTodayNewCount(res.todayNewCount ?? 0);
           setHasMoreNewWords(res.hasMoreNewWords ?? false); // Cập nhật trạng thái còn từ mới hay không
           setTotalWordsInDeck(res.totalWordsInDeck ?? 0); // Cập nhật tổng số từ trong bộ thẻ để hiển thị tiến độ
-        }
+        } else if (!ignore) setError(res.error || "Không thể tải hàng đợi");
       })
       .catch((err) => {
-        if (!ignore) console.error("Lỗi khi tải hàng đợi ôn tập:", err);
+        if (!ignore) { console.error("Lỗi khi tải hàng đợi ôn tập:", err); setError("Không thể tải hàng đợi"); }
       })
       .finally(() => {
         if (!ignore) setIsLoading(false);
@@ -130,18 +145,23 @@ function ReviewSessionContent() {
   // Xử lý chấm điểm FSRS
   const handleGrade = useCallback(
     async (grade: 1 | 2 | 3 | 4) => {
-      if (!currentItem || isSubmitting) return;
+      if (!currentItem || isSubmitting || inFlight.current) return;
+      inFlight.current = true;
 
       setIsSubmitting(true);
       const wordId = currentItem.word.id;
       const isNew = !currentItem.cardState || currentItem.cardState.state === 0;
 
       try {
-        await submitReviewGradeAction({
-          wordId,
-          grade,
+        if (!pending.current || pending.current.wordId !== wordId) pending.current = { wordId, grade, requestId: crypto.randomUUID() };
+        const result = await submitReviewGradeAction({
+          ...pending.current,
           deckId: deckIdFromUrl,
         });
+        if (!result.success || !result.cardState) { setError(result.error || "Không thể lưu kết quả. Hãy thử lại."); return; }
+        const savedGrade = pending.current.grade;
+        pending.current = null;
+        setError(null);
 
         // Tăng số lượt lật/chấm điểm
         setReviewedCount((prev) => prev + 1);
@@ -160,17 +180,20 @@ function ReviewSessionContent() {
         });
 
         // Nếu bấm Again (1), đưa thẻ này về cuối hàng đợi để lát ôn lại
-        if (grade === 1) {
-          setQueue((prevQueue) => [...prevQueue, currentItem]);
+        if (savedGrade === 1) {
+          setQueue((prevQueue) => [...prevQueue, { ...currentItem, cardState: result.cardState! }]);
         }
 
         // Chuyển sang thẻ tiếp theo
         setIsRevealed(false);
+        setIsWritingActive(false);
         setCurrentIndex((prev) => prev + 1);
       } catch (error) {
         console.error("Lỗi chấm điểm:", error);
+        setError("Không thể lưu kết quả. Hãy thử lại.");
       } finally {
-        setTimeout(() => setIsSubmitting(false), 150);
+        inFlight.current = false;
+        setIsSubmitting(false);
       }
     },
     [currentItem, isSubmitting, deckIdFromUrl]
@@ -180,7 +203,7 @@ function ReviewSessionContent() {
   const handleLearnMore = async () => {
     setIsAddingMore(true);
     try {
-      const res = await getReviewQueueAction(deckIdFromUrl, undefined, {
+      const res = await getReviewQueueAction(deckIdFromUrl, {
         dailyNewLimit: dailyLimit,
         extraNewCards: 5,
       });
@@ -190,6 +213,7 @@ function ReviewSessionContent() {
         setInitialTotal(res.queue.length);
         setCurrentIndex(0);
         setIsRevealed(false);
+        setIsWritingActive(false);
         setHasMoreNewWords(res.hasMoreNewWords ?? false);
       }
     } catch (err) {
@@ -208,6 +232,8 @@ function ReviewSessionContent() {
   // Lắng nghe phím tắt (Space, 1, 2, 3, 4, R)
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
+
+      if (isWritingActive || isTargetModalOpen) return; // Khóa phím tắt khi đang mở chế độ tập viết hoặc modal chỉnh mục tiêu
       if (
         e.target instanceof HTMLInputElement ||
         e.target instanceof HTMLTextAreaElement
@@ -234,7 +260,7 @@ function ReviewSessionContent() {
 
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [isRevealed, isSubmitting, currentItem, handleGrade, handleSpeak]);
+  }, [isRevealed, isSubmitting, currentItem, handleGrade, handleSpeak, isWritingActive, isTargetModalOpen]);
 
   // Tính toán trước nhãn interval cho 4 nút bấm
   const nextIntervals = React.useMemo(() => {
@@ -260,6 +286,8 @@ function ReviewSessionContent() {
     );
   }
   
+  if (error && !currentItem) return <div role="alert" className="p-6 space-y-3"><p>{error}</p><Link href="/account" className="text-[#1D4ED8] underline">Đăng nhập</Link><button onClick={() => window.location.reload()} className="block underline">Thử lại</button></div>;
+
   // TRẠNG THÁI: BỘ THẺ RỖNG (CHƯA CÓ TỪ NÀO)
   if (totalWordsInDeck === 0) {
     return (
@@ -321,7 +349,7 @@ function ReviewSessionContent() {
                 ({reviewedCount} lượt ôn)
               </span>
             )}{" "}
-            trong bộ thẻ <strong>{deckName}</strong>. Bạn đã đạt chỉ tiêu{" "}
+            trong bộ thẻ <strong>{deckName}</strong>. Tiến độ mục tiêu{" "}
             <strong>
               {Math.min(todayNewCount, dailyLimit)}/{dailyLimit}
             </strong>{" "}
@@ -394,6 +422,7 @@ function ReviewSessionContent() {
 
   return (
     <div className="max-w-2xl mx-auto space-y-6 pb-12">
+      {error && <p role="alert" className="text-red-700">{error} Hãy thử lại để xác nhận kết quả.</p>}
       {/* 1. THANH TIẾN ĐỘ & HEADER */}
       <div className="flex items-center justify-between gap-3 sm:gap-4 flex-wrap sm:flex-nowrap">
         <Link
@@ -474,7 +503,35 @@ function ReviewSessionContent() {
               <span className="text-[15px] font-semibold text-[#0369A1] uppercase tracking-wider bg-[#E0F2FE] px-3 py-1 rounded-lg">
                 Hán-Việt: {currentItem.word.hanviet}
               </span>
+              {/* Nút bật/tắt inline tập viết chữ Hán */}
+              <button
+                type="button"
+                onClick={() => setIsWritingActive((prev) => !prev)}
+                className={`px-3 py-1 rounded-lg text-[13px] font-semibold flex items-center gap-1.5 shadow-2xs transition-all cursor-pointer ${
+                  isWritingActive
+                    ? "bg-[#1D4ED8] text-white border border-[#1D4ED8]"
+                    : "bg-white hover:bg-[#EFF6FF] text-[#1D4ED8] border border-[#BFDBFE]"
+                }`}
+                title="Mở khu vực xem nét bút và tập viết trực tiếp"
+              >
+                <PenTool className="w-3.5 h-3.5" />
+                <span>{isWritingActive ? "Đóng nét bút" : "Nét bút & Tập viết"}</span>
+              </button>
             </div>
+
+            {/* KHU VỰC TẬP VIẾT INLINE TRỰC TIẾP TRÊN THẺ */}
+            {isWritingActive && (
+              <div className="bg-white p-4 sm:p-6 rounded-2xl border border-[#CBD5E1] shadow-2xs animate-in fade-in duration-200">
+                <HanziWriterView
+                  key={currentItem.word.id}
+                  hanzi={currentItem.word.hanzi}
+                  pinyin={currentItem.word.pinyin}
+                  meaning={currentItem.word.meaningVi}
+                />
+              </div>
+            )}
+
+            
 
             {/* Nghĩa Tiếng Việt */}
             <div className="bg-white p-5 rounded-2xl border border-[#E2E8F0] text-center shadow-2xs">
@@ -591,6 +648,7 @@ function ReviewSessionContent() {
         currentLimit={dailyLimit}
         onSave={handleSaveTarget}
       />
+
     </div>
   );
 }
