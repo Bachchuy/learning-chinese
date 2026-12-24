@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v3/l4",
+  "sourceSha256": "a8414a1cdf1a007bb7b0eccfc0b1c55ef8244bd9fd1c3e6dfbfef704f2d10e54",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 215395,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 16275,
+      "endMs": 19115,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 20545,
+      "endMs": 28155,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 29385,
+      "endMs": 40565,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 41785,
+      "endMs": 44460,
+      "tokens": [
+        {
+          "text": "是",
+          "pinyin": "Shì",
+          "startMs": 41785,
+          "endMs": 42070
+        },
+        {
+          "text": "吗",
+          "pinyin": "ma",
+          "startMs": 42070,
+          "endMs": 42350
+        },
+        {
+          "text": "小",
+          "pinyin": "Xiǎo",
+          "startMs": 43250,
+          "endMs": 43590
+        },
+        {
+          "text": "赵",
+          "pinyin": "Zhào",
+          "startMs": 43590,
+          "endMs": 43790
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "startMs": 43790,
+          "endMs": 44090
+        },
+        {
+          "text": "吗",
+          "pinyin": "ma",
+          "startMs": 44090,
+          "endMs": 44330
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 45705,
+      "endMs": 56035,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 57045,
+      "endMs": 58195,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 59085,
+      "endMs": 66880,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 68225,
+      "endMs": 70610,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 71475,
+      "endMs": 78490,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 79165,
+      "endMs": 87435,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i11",
+      "startMs": 88255,
+      "endMs": 89250,
+      "tokens": [
+        {
+          "text": "我",
+          "pinyin": "Wǒ",
+          "startMs": 88255,
+          "endMs": 88450
+        },
+        {
+          "text": "送",
+          "pinyin": "sòng",
+          "startMs": 88450,
+          "endMs": 88690
+        },
+        {
+          "text": "送",
+          "pinyin": "sòng",
+          "startMs": 88690,
+          "endMs": 88850
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "startMs": 88850,
+          "endMs": 89090
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i12",
+      "startMs": 90255,
+      "endMs": 93160,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i13",
+      "startMs": 94135,
+      "endMs": 94760,
+      "tokens": [
+        {
+          "text": "慢",
+          "pinyin": "Màn",
+          "startMs": 94135,
+          "endMs": 94330
+        },
+        {
+          "text": "走",
+          "pinyin": "zǒu",
+          "startMs": 94330,
+          "endMs": 94590
+        }
+      ]
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 101385,
+      "endMs": 105825,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 107185,
+      "endMs": 116535,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 117235,
+      "endMs": 121260,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 122205,
+      "endMs": 136125,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 137205,
+      "endMs": 139405,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 140195,
+      "endMs": 144310,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 145385,
+      "endMs": 175515,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i08",
+      "startMs": 176935,
+      "endMs": 178270,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i09",
+      "startMs": 179305,
+      "endMs": 187990,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i10",
+      "startMs": 188985,
+      "endMs": 191680,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i11",
+      "startMs": 192935,
+      "endMs": 198085,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i12",
+      "startMs": 199065,
+      "endMs": 208320,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i13",
+      "startMs": 209305,
+      "endMs": 210090,
+      "tokens": []
+    }
+  ]
+}

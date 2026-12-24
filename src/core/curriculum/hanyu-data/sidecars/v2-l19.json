@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v2/l19",
+  "sourceSha256": "8362dafa265ef72d9a4d064530e10081944d64d6046a9740be4c5c65177c162d",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 100315,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 14805,
+      "endMs": 16765,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 18105,
+      "endMs": 24295,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 25415,
+      "endMs": 29930,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 31425,
+      "endMs": 36640,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 37775,
+      "endMs": 42080,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 43295,
+      "endMs": 44450,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 45555,
+      "endMs": 50390,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 51695,
+      "endMs": 54230,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 55255,
+      "endMs": 62520,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 69215,
+      "endMs": 71705,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 73085,
+      "endMs": 75145,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 76075,
+      "endMs": 81205,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 82445,
+      "endMs": 89945,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 91095,
+      "endMs": 92930,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 94035,
+      "endMs": 94740,
+      "tokens": [
+        {
+          "text": "给",
+          "pinyin": "Gěi",
+          "startMs": 94035,
+          "endMs": 94220
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "startMs": 94220,
+          "endMs": 94380
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba",
+          "startMs": 94380,
+          "endMs": 94700
+        }
+      ]
+    }
+  ]
+}

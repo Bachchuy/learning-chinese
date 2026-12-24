@@ -1,0 +1,3853 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v6/l20",
+    "titleHanzi": "第二十课 什么最重要",
+    "titleVi": "Bài 20: Cái gì quan trọng nhất",
+    "pdfStart": 99,
+    "pdfEnd": 114,
+    "goals": [
+      "Luyện đọc hiểu đoạn văn dài",
+      "Mở rộng từ vựng liên quan đến phỏng vấn, xin việc, khoa học và đạo đức"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Bài khóa",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "items": [
+          {
+            "page": 99,
+            "hanzi": "彭艺云是在英国留学的中国学生。一天，她去牛津大学面试，穿得很朴素，也没戴什么首饰。朋友劝她说：“去考牛津这所世界上最有名的贵族大学，而且还要接受世界著名的阿加尔教授的面试，你这副样子怎么能给人家良好的第一印象呢？”",
+            "pinyin": "Péng Yìyún shì zài Yīngguó liúxué de Zhōngguó xuéshēng. Yītiān, tā qù Niújīn Dàxué miànshì, chuān de hěn pǔsù, yě méi dài shénme shǒushì. Péngyǒu quàn tā shuō: “Qù kǎo Niújīn zhè suǒ shìjièshang zuì yǒumíng de guìzú dàxué, érqiě hái yào jiēshòu shìjiè zhùmíng de Ājiā'ěr jiàoshòu de miànshì, nǐ zhè fù yàngzi zěnme néng gěi rénjiā liánghǎo de dì-yī yìnxiàng ne?”",
+            "meaning": "Bành Nghệ Vân là lưu học sinh Trung Quốc tại Anh. Một hôm, cô đến Đại học Oxford phỏng vấn, ăn mặc rất giản dị, cũng không đeo trang sức gì. Bạn khuyên cô rằng: 'Đi thi vào Oxford, trường đại học quý tộc nổi tiếng nhất thế giới này, lại còn phải nhận sự phỏng vấn của Giáo sư Archer nổi tiếng thế giới, dáng vẻ này của cô sao có thể để lại ấn tượng đầu tiên tốt đẹp cho người ta chứ?'",
+            "id": "b01-i01"
+          },
+          {
+            "page": 99,
+            "hanzi": "“我本来也不是什么贵族，何必要装出贵族的样子呢？再说，考上考不上，凭的是知识和才能，不是衣服。”她的自信使朋友觉得很有道理。然而，让人吃惊的是，面试时她竟然跟阿加尔教授争论了起来，教授很生气。",
+            "pinyin": "“Wǒ běnlái yě bú shì shénme guìzú, hébì yào zhuāng chū guìzú de yàngzi ne? Zàishuō, kǎo shàng kǎo bú shàng, píng de shì zhīshi hé cáinéng, bú shì yīfu.” Tā de zìxìn shǐ péngyǒu juéde hěn yǒu dàolǐ. Rán'ér, ràng rén chījīng de shì, miànshì shí tā jìngrán gēn Ājiā'ěr jiàoshòu zhēnglùn le qǐlái, jiàoshòu hěn shēngqì.",
+            "meaning": "\"Tôi vốn dĩ cũng chẳng phải quý tộc gì, hà tất phải giả dạng quý tộc chứ? Hơn nữa, thi đỗ hay không, dựa vào tri thức và tài năng, chứ không phải quần áo.\" Sự tự tin của cô khiến bạn thấy rất có lý. Thế nhưng, điều khiến người ta kinh ngạc là, khi phỏng vấn cô lại tranh luận với Giáo sư Archer, giáo sư rất tức giận.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 100,
+            "hanzi": "“你以为你可以说服我吗？”教授大声地说。",
+            "pinyin": "“Nǐ yǐwéi nǐ kěyǐ shuōfú wǒ ma?” Jiàoshòu dàshēng de shuō.",
+            "meaning": "\"Cô nghĩ cô có thể thuyết phục tôi sao?\" Giáo sư lớn tiếng nói.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 100,
+            "hanzi": "“当然不一定，因为我还没出生时，您已经是心理医生了。”彭艺云毫不示弱地回答，“但是实验可以。不过要是没有人做这些实验，那就永远也不会有人知道您和我谁对谁错了。”",
+            "pinyin": "“Dāngrán bù yīdìng, yīnwèi wǒ hái méi chūshēng shí, nín yǐjīng shì xīnlǐ yīshēng le.” Péng Yìyún háobù shìruò de huídá, “dànshì shíyàn kěyǐ. Búguò yàoshi méi yǒu rén zuò zhèxiē shíyàn, nà jiù yǒngyuǎn yě bú huì yǒu rén zhīdào nín hé wǒ shuí duì shuí cuò le.”",
+            "meaning": "“Tất nhiên chưa chắc, vì khi tôi còn chưa ra đời, ngài đã là bác sĩ tâm lý rồi.” Bành Nghệ Vân không hề tỏ ra yếu thế đáp, “Nhưng thí nghiệm thì có thể. Tuy nhiên, nếu không ai làm những thí nghiệm này, sẽ mãi chẳng ai biết ngài và tôi ai đúng ai sai.”",
+            "id": "b01-i04"
+          },
+          {
+            "page": 100,
+            "hanzi": "“这就是你的实验方案吗？我马上可以指出它的好几个错误。”",
+            "pinyin": "“Zhè jiù shì nǐ de shíyàn fāng'àn ma? Wǒ mǎshàng kěyǐ zhǐchū tā de hǎojǐ gè cuòwù.”",
+            "meaning": "\"Đây chính là phương án thí nghiệm của cô sao? Tôi có thể chỉ ra ngay mấy lỗi sai của nó.\"",
+            "id": "b01-i05"
+          },
+          {
+            "page": 100,
+            "hanzi": "“这只能说明实验方案还不成熟。要是您收我当您的学生，自然可以把它改得更好。”",
+            "pinyin": "“Zhè zhǐ néng shuōmíng shíyàn fāng'àn hái bù chéngshú. Yàoshi nín shōu wǒ dāng nín de xuéshēng, zìrán kěyǐ bǎ tā gǎi de gèng hǎo.”",
+            "meaning": "\"Điều này chỉ có thể chứng minh phương án thí nghiệm vẫn chưa chín muồi. Nếu ngài nhận tôi làm học trò của ngài, tự nhiên có thể sửa nó tốt hơn.\"",
+            "id": "b01-i06"
+          },
+          {
+            "page": 100,
+            "hanzi": "“你想让我指导一个反对我的研究生吗？”",
+            "pinyin": "“Nǐ xiǎng ràng wǒ zhǐdǎo yī gè fǎnduì wǒ de yánjiūshēng ma?”",
+            "meaning": "\"Cô muốn tôi hướng dẫn một nghiên cứu sinh phản đối tôi sao?\"",
+            "id": "b01-i07"
+          },
+          {
+            "page": 100,
+            "hanzi": "“是的，我是这样想的。”她笑了笑，“可是跟您争过以后，我知道牛津大学是不可能录取我了。”",
+            "pinyin": "“Shì de, wǒ shì zhèyàng xiǎng de.” Tā xiào le xiào, “kěshì gēn nín zhēng guò yǐhòu, wǒ zhīdào Niújīn Dàxué shì bù kěnéng lùqǔ wǒ le.”",
+            "meaning": "\"Vâng, tôi nghĩ thế đấy.\" Cô cười cười, \"Nhưng sau khi tranh luận với ngài, tôi biết Đại học Oxford không thể nhận tôi rồi.\"",
+            "id": "b01-i08"
+          },
+          {
+            "page": 100,
+            "hanzi": "“你为什么选择‘行为治疗’这门课程？又为什么选择我作你的导师呢？”",
+            "pinyin": "“Nǐ wèishénme xuǎnzé 'xíngwéi zhìliáo' zhè mén kèchéng? Yòu wèishénme xuǎnzé wǒ zuò nǐ de dǎoshī ne?”",
+            "meaning": "\"Tại sao cô chọn môn học 'trị liệu hành vi'? Lại tại sao chọn tôi làm người hướng dẫn của cô?\"",
+            "id": "b01-i09"
+          },
+          {
+            "page": 100,
+            "hanzi": "“您在书里曾写道：‘行为治疗的目的，是使那些心灵痛苦的人能够回到正常生活中去，从而享受正常人都拥有的幸福和权利。’老实说，您书里的理论我并不都赞成，可我同意这句话。我想我们的分歧只是怎样才能做得更好些，怎样才能更好地治疗病人。”",
+            "pinyin": "“Nín zài shū lǐ céng xiě dào: 'Xíngwéi zhìliáo de mùdì, shì shǐ nàxiē xīnlíng tòngkǔ de rén nénggòu huí dào zhèngcháng shēnghuó zhōng qù, cóng'ér xiǎngshòu zhèngcháng rén dōu yǒngyǒu de xìngfú hé quánlì.' Lǎoshí shuō, nín shū lǐ de lǐlùn wǒ bìng bù dōu zànchéng, kě wǒ tóngyì zhè jù huà. Wǒ xiǎng wǒmen de fēnqí zhǐ shì zěnyàng cáinéng zuò de gèng hǎoxiē, zěnyàng cáinéng gèng hǎo de zhìliáo bìngrén.”",
+            "meaning": "\"Ngài từng viết trong sách: 'Mục đích của trị liệu hành vi là khiến những người đau khổ trong tâm hồn có thể trở lại cuộc sống bình thường, từ đó hưởng thụ hạnh phúc và quyền lợi mà người bình thường đều có.' Nói thật lòng, lý luận trong sách của ngài tôi không phải đều tán thành, nhưng tôi đồng ý câu nói này. Tôi nghĩ sự bất đồng của chúng ta chỉ là làm thế nào mới có thể làm tốt hơn một chút, làm thế nào mới có thể trị liệu bệnh nhân tốt hơn.\"",
+            "id": "b01-i10"
+          },
+          {
+            "page": 100,
+            "hanzi": "“谢谢你，彭小姐，你可以走了。”",
+            "pinyin": "“Xièxie nǐ, Péng xiǎojiě, nǐ kěyǐ zǒu le.”",
+            "meaning": "\"Cảm ơn cô, cô Bành, cô có thể đi rồi.\"",
+            "id": "b01-i11"
+          },
+          {
+            "page": 100,
+            "hanzi": "“谢谢您，阿加尔教授，再见！”",
+            "pinyin": "“Xièxie nín, Ājiā'ěr jiàoshòu, zàijiàn!”",
+            "meaning": "\"Cảm ơn ngài, Giáo sư Archer, tạm biệt!\"",
+            "id": "b01-i12"
+          },
+          {
+            "page": 100,
+            "hanzi": "彭艺云非常希望做阿加尔教授的研究生。因为阿加尔不仅是国际著名的心理学教授，而且他的研究生都有奖学金。彭艺云付不起几千英镑的学费，必须争取得到奖学金，不然她就没办法再继续学下去了。不过阿加尔对学生的要求很严格，总是挑了又挑，选了又选，四五年才收一两名。朋友为她担心，批评她不该跟教授争论，“既然奖学金对你那么重要，你又明明知道阿加尔教授非常严格，为什么还要跟他争论呢？”",
+            "pinyin": "Péng Yìyún fēicháng xīwàng zuò Ājiā'ěr jiàoshòu de yánjiūshēng. Yīnwei Ājiā'ěr bùjǐn shì guójì zhùmíng de xīnlǐxué jiàoshòu, érqiě tā de yánjiūshēng dōu yǒu jiǎngxuéjīn. Péng Yìyún fù bù qǐ jǐ qiān yīngbàng de xuéfèi, bìxū zhēngqǔ dédào jiǎngxuéjīn, bùrán tā jiù méi bànfǎ zài jìxù xué xiàqù le. Bùguò Ājiā'ěr duì xuéshēng de yàoqiú hěn yángé, zǒngshì tiāo le yòu tiāo, xuǎn le yòu xuǎn, sì wǔ nián cái shōu yī liǎng míng. Péngyǒu wèi tā dānxīn, pīpíng tā bù gāi gēn jiàoshòu zhēnglùn, “jìrán jiǎngxuéjīn duì nǐ nàme zhòngyào, nǐ yòu míngmíng zhīdào Ājiā'ěr jiàoshòu fēicháng yángé, wèishénme hái yào gēn tā zhēnglùn ne?”",
+            "meaning": "Bành Nghệ Vân vô cùng hy vọng làm nghiên cứu sinh của Giáo sư Archer. Bởi vì Archer không chỉ là giáo sư tâm lý học nổi tiếng quốc tế, mà nghiên cứu sinh của ông đều có học bổng. Bành Nghệ Vân không trả nổi học phí mấy nghìn bảng Anh, bắt buộc phải tranh thủ giành được học bổng, nếu không cô không có cách nào tiếp tục học tiếp. Tuy nhiên yêu cầu của Archer đối với học trò rất nghiêm khắc, luôn chọn đi chọn lại, bốn năm năm mới nhận một hai người. Bạn lo lắng cho cô, phê bình cô không nên tranh luận với giáo sư: \"Đã biết học bổng quan trọng với cậu như vậy, cậu lại rõ ràng biết Giáo sư Archer rất nghiêm khắc, tại sao còn muốn tranh luận với ông ấy chứ?\"",
+            "id": "b01-i13"
+          },
+          {
+            "page": 100,
+            "hanzi": "她笑了笑说：“如果你不爱一个姑娘，你能为钱而说爱她吗？”",
+            "pinyin": "Tā xiào le xiào shuō: “Rúguǒ nǐ bú ài yī gè gūniáng, nǐ néng wéi qián ér shuō ài tā ma?”",
+            "meaning": "Cô cười cười nói: \"Nếu anh không yêu một cô nương, anh có thể vì tiền mà nói yêu cô ấy không?\"",
+            "id": "b01-i14"
+          },
+          {
+            "page": 100,
+            "hanzi": "“那当然很难！”朋友承认说，“可你……”",
+            "pinyin": "“Nà dāngrán hěn nán!” Péngyǒu chéngrèn shuō, “kě nǐ……”",
+            "meaning": "\"Cái đó đương nhiên rất khó!\" Bạn công nhận nói, \"Nhưng cậu...\"",
+            "id": "b01-i15"
+          },
+          {
+            "page": 101,
+            "hanzi": "“那么在科学上，违心地赞成自己以为错误的理论，那就更难。假如你在爱情上欺骗，受骗的只是一个人；可在科学上欺骗，只是为了钱而不坚持正确的观点，受害的将是成千上万的病人。我想，如果我那样做了，我这一生都会受到良心的谴责。”她说，“一个搞科学研究的人，最重要的就是要敢于坚持真理，敢于坚持自己的观点。当然也要敢于修正错误。”",
+            "pinyin": "“Nàme zài kēxué shàng, wéixīnde zànchéng zìjǐ yǐwéi cuòwù de lǐlùn, nà jiù gèng nán. Jiǎrú nǐ zài àiqíng shàng qīpiàn, shòupiàn de zhǐ shì yī gè rén; kě zài kēxué shàng qīpiàn, zhǐ shì wèile qián ér bù jiànchí zhèngquè de guāndiǎn, shòuhài de jiāng shì chéngqiān shàngwàn de bìngrén. Wǒ xiǎng, rúguǒ wǒ nàyàng zuò le, wǒ zhè yīshēng dōu huì shòudào liángxīn de qiǎnzé.” Tā shuō, “yī gè gǎo kēxué yánjiū de rén, zuì zhòngyào de jiù shì yào gǎnyú jiànchí zhēnlǐ, gǎnyú jiànchí zìjǐ de guāndiǎn. Dāngrán yě yào gǎnyú xiūzhèng cuòwù.”",
+            "meaning": "\"Vậy thì trong khoa học, trái lòng mà tán thành lý luận mà mình cho là sai, điều đó còn khó hơn. Giả như bạn lừa dối trong tình yêu, người bị lừa chỉ là một người; nhưng lừa dối trong khoa học, chỉ vì tiền mà không kiên trì quan điểm đúng đắn, người bị hại sẽ là hàng ngàn hàng vạn bệnh nhân. Tôi nghĩ, nếu tôi làm như thế, cả đời này tôi đều sẽ chịu sự lên án của lương tâm.\" Cô nói, \"Một người làm nghiên cứu khoa học, quan trọng nhất chính là phải dám kiên trì chân lý, dám kiên trì quan điểm của mình. Đương nhiên cũng phải dám sửa chữa sai lầm.\"",
+            "id": "b01-i16"
+          },
+          {
+            "page": 101,
+            "hanzi": "面试结果出来了。",
+            "pinyin": "Miànshì jiéguǒ chūlái le.",
+            "meaning": "Kết quả phỏng vấn đã ra rồi.",
+            "id": "b01-i17"
+          },
+          {
+            "page": 101,
+            "hanzi": "大厅里挤满了人。秘书宣布：“获得阿尔教授博士研究生资格的是来自中国的伦敦大学学生彭艺云小姐！”",
+            "pinyin": "Dàtīng lǐ jǐ mǎn le rén. Mìshū xuānbù: “Huòdé Ā'ěr jiàoshòu bóshì yánjiūshēng zīgé de shì láizì Zhōngguó de Lúndūn Dàxué xuéshēng Péng Yìyún xiǎojiě!”",
+            "meaning": "Đại sảnh chật ních người. Thư ký tuyên bố: \"Người đạt được tư cách nghiên cứu sinh tiến sĩ của Giáo sư Archer là tiểu thư Bành Nghệ Vân, sinh viên Đại học Luân Đôn đến từ Trung Quốc!\"",
+            "id": "b01-i18"
+          },
+          {
+            "page": 101,
+            "hanzi": "阿尔教授站起来，他走到彭艺云的跟前，当众对她说：“你看，我的孩子，我跟你争论了两个小时，我还是决定要录取你。你知道为什么吗？我喜欢你的真诚和坦白，也欣赏你的勇气。我要你做我的研究生，是让你在我的支持下，尽情地反对我的理论。如果事实证明你是错的，我当然会高兴；要是我们俩都对，我更高兴；要是你是对的，我是错的，哈！你想不到我将会多么高兴！不错，你还没有出生时，我就是一个心理学家了，可我希望到我死的时候，你能成为比我更好的、更优秀的心理学家。只有这样，世界才有希望。”",
+            "pinyin": "Ā'ěr jiàoshòu zhàn qǐlái, tā zǒu dào Péng Yìyún de gēnqián, dāngzhòng duì tā shuō: “Nǐ kàn, wǒ de háizi, wǒ gēn nǐ zhēnglùn le liǎng gè xiǎoshí, wǒ háishi juédìng yào lùqǔ nǐ. Nǐ zhīdào wèishénme ma? Wǒ xǐhuan nǐ de zhēnchéng hé tǎnbái, yě xīnshǎng nǐ de yǒngqì. Wǒ yào nǐ zuò wǒ de yánjiūshēng, shì ràng nǐ zài wǒ de zhīchí xià, jìnqíng de fǎnduì wǒ de lǐlùn. Rúguǒ shìshí zhèngmíng nǐ shì cuò de, wǒ dāngrán huì gāoxìng; yàoshi wǒmen liǎ dōu duì, wǒ gèng gāoxìng; yàoshi nǐ shì duì de, wǒ shì cuò de, hā! Nǐ xiǎng bú dào wǒ jiāng huì duōme gāoxìng! Búcuò, nǐ hái méi yǒu chūshēng shí, wǒ jiù shì yī gè xīnlǐxuéjiā le, kě wǒ xīwàng dào wǒ sǐ de shíhòu, nǐ néng chéngwéi bǐ wǒ gèng hǎo de, gèng yōuxiù de xīnlǐxuéjiā. Zhǐyǒu zhèyàng, shìjiè cái yǒu xīwàng.”",
+            "meaning": "Giáo sư Archer đứng dậy, ông đi đến trước mặt Bành Nghệ Vân, trước mặt mọi người nói với cô: \"Em xem, đứa con của ta, ta đã tranh luận với em hai tiếng đồng hồ, ta vẫn quyết định nhận em. Em có biết tại sao không? Ta thích sự chân thành và thẳng thắn của em, cũng đánh giá cao dũng khí của em. Ta muốn em làm nghiên cứu sinh của ta, là để em dưới sự ủng hộ của ta, thỏa thích phản đối lý luận của ta. Nếu sự thật chứng minh em sai, ta đương nhiên sẽ vui mừng; nếu hai chúng ta đều đúng, ta càng vui hơn; nếu em đúng, ta sai, ha! Em không thể ngờ ta sẽ vui mừng đến mức nào đâu! Không sai, khi em còn chưa ra đời, ta đã là một nhà tâm lý học rồi, nhưng ta hy vọng đến lúc ta chết, em có thể trở thành nhà tâm lý học tốt hơn, xuất sắc hơn ta. Chỉ có như vậy, thế giới mới có hy vọng.\"",
+            "id": "b01-i19"
+          },
+          {
+            "page": 101,
+            "hanzi": "彭艺云被深深地感动了。",
+            "pinyin": "Péng Yìyún bèi shēnshēn de gǎndòng le.",
+            "meaning": "Bành Nghệ Vân bị cảm động sâu sắc.",
+            "id": "b01-i20"
+          },
+          {
+            "page": 101,
+            "hanzi": "她终于实现了自己的愿望，作为阿尔教授的博士研究生，走进了她向往已久的牛津大学。",
+            "pinyin": "Tā zhōngyú shíxiàn le zìjǐ de yuànwàng, zuòwéi Ā'ěr jiàoshòu de bóshì yánjiūshēng, zǒu jìn le tā xiàngwǎng yǐjiǔ de Niújīn Dàxué.",
+            "meaning": "Cô cuối cùng đã thực hiện được nguyện vọng của mình, với tư cách là nghiên cứu sinh tiến sĩ của Giáo sư Archer, bước vào Đại học Oxford mà cô hằng mong ước.",
+            "id": "b01-i21"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          99,
+          100,
+          101
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "comprehension",
+        "title": "Trả lời câu hỏi bài khóa",
+        "sourceHeading": "回答课文问题 Answer the questions according to the text",
+        "origin": "source",
+        "instructions": "Trả lời câu hỏi bài khóa",
+        "items": [
+          {
+            "page": 101,
+            "prompt": "(1) 彭艺云为什么穿着朴素的衣服去参加面试？",
+            "answerSource": "model-suggested",
+            "id": "b02-i01",
+            "answer": [
+              "因为她认为自己不是贵族，没有必要装成贵族，录取应该凭知识和才能，而不是衣服。"
+            ]
+          },
+          {
+            "page": 101,
+            "prompt": "(2) 她为什么和阿尔教授争论？",
+            "answerSource": "model-suggested",
+            "id": "b02-i02",
+            "answer": [
+              "因为她不赞成教授书里的部分理论，认为应通过实验验证谁对谁错，而不愿违心赞同。"
+            ]
+          },
+          {
+            "page": 101,
+            "prompt": "(3) 她为什么希望成为阿尔教授的研究生？",
+            "answerSource": "model-suggested",
+            "id": "b02-i03",
+            "answer": [
+              "因为阿尔教授是国际著名的心理学教授，她希望得到他的指导，而且他的研究生有奖学金，她付不起学费。"
+            ]
+          },
+          {
+            "page": 101,
+            "prompt": "(4) 她的朋友为什么批评她？",
+            "answerSource": "model-suggested",
+            "id": "b02-i04",
+            "answer": [
+              "因为奖学金对她很重要，教授要求又严格，朋友担心她跟教授争论会失去录取机会。"
+            ]
+          },
+          {
+            "page": 101,
+            "prompt": "(5) 阿尔教授为什么要收她作自己的研究生？",
+            "answerSource": "model-suggested",
+            "id": "b02-i05",
+            "answer": [
+              "因为教授欣赏她的真诚、坦白和勇气，希望她在科学研究中敢于质疑、检验并超越自己的理论。"
+            ]
+          },
+          {
+            "page": 102,
+            "prompt": "(6) 用彭艺云或阿尔的身份讲述这个故事。",
+            "answerSource": "model-suggested",
+            "id": "b02-i06",
+            "answer": [
+              "我去牛津大学参加阿尔教授的面试，没有特意打扮。面试时我不同意他的某些理论，便提出用实验来验证。虽然我很需要奖学金，但我不愿违心赞成自己认为错误的观点。最后教授因为欣赏我的真诚和勇气而录取了我，我终于实现了愿望。"
+            ]
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          101,
+          102
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "二 生词 Shēngcí New Words",
+        "origin": "source",
+        "items": [
+          {
+            "page": 102,
+            "hanzi": "面试",
+            "pinyin": "miànshì",
+            "hanViet": "diện thí",
+            "wordType": "động từ",
+            "meaning": "phỏng vấn; thi vấn đáp",
+            "id": "b03-i01"
+          },
+          {
+            "page": 102,
+            "hanzi": "朴素",
+            "pinyin": "pǔsù",
+            "hanViet": "phác tố",
+            "wordType": "tính từ",
+            "meaning": "mộc mạc, giản dị",
+            "id": "b03-i02"
+          },
+          {
+            "page": 102,
+            "hanzi": "首饰",
+            "pinyin": "shǒushì",
+            "hanViet": "thủ sức",
+            "wordType": "danh từ",
+            "meaning": "đồ trang sức",
+            "id": "b03-i03"
+          },
+          {
+            "page": 102,
+            "hanzi": "劝",
+            "pinyin": "quàn",
+            "hanViet": "khuyến",
+            "wordType": "động từ",
+            "meaning": "khuyên bảo",
+            "id": "b03-i04"
+          },
+          {
+            "page": 102,
+            "hanzi": "贵族",
+            "pinyin": "guìzú",
+            "hanViet": "quý tộc",
+            "wordType": "danh từ",
+            "meaning": "quý tộc",
+            "id": "b03-i05"
+          },
+          {
+            "page": 102,
+            "hanzi": "接受",
+            "pinyin": "jiēshòu",
+            "hanViet": "tiếp thu",
+            "wordType": "động từ",
+            "meaning": "chấp nhận, nhận",
+            "id": "b03-i06"
+          },
+          {
+            "page": 102,
+            "hanzi": "良好",
+            "pinyin": "liánghǎo",
+            "hanViet": "lương hảo",
+            "wordType": "tính từ",
+            "meaning": "tốt đẹp",
+            "id": "b03-i07"
+          },
+          {
+            "page": 102,
+            "hanzi": "何必",
+            "pinyin": "hébì",
+            "hanViet": "hà tất",
+            "wordType": "phó từ",
+            "meaning": "hà tất, việc gì phải",
+            "id": "b03-i08"
+          },
+          {
+            "page": 102,
+            "hanzi": "凭",
+            "pinyin": "píng",
+            "hanViet": "bằng, bình",
+            "wordType": "động từ",
+            "meaning": "dựa vào, căn cứ vào",
+            "id": "b03-i09"
+          },
+          {
+            "page": 102,
+            "hanzi": "知识",
+            "pinyin": "zhīshi",
+            "hanViet": "tri thức",
+            "wordType": "danh từ",
+            "meaning": "tri thức, kiến thức",
+            "id": "b03-i10"
+          },
+          {
+            "page": 102,
+            "hanzi": "才能",
+            "pinyin": "cáinéng",
+            "hanViet": "tài năng",
+            "wordType": "danh từ",
+            "meaning": "tài năng",
+            "id": "b03-i11"
+          },
+          {
+            "page": 102,
+            "hanzi": "道理",
+            "pinyin": "dàolǐ",
+            "hanViet": "đạo lý",
+            "wordType": "danh từ",
+            "meaning": "đạo lý, lý lẽ",
+            "id": "b03-i12"
+          },
+          {
+            "page": 102,
+            "hanzi": "然而",
+            "pinyin": "rán'ér",
+            "hanViet": "nhiên nhi",
+            "wordType": "liên từ",
+            "meaning": "nhưng mà, vậy mà",
+            "id": "b03-i13"
+          },
+          {
+            "page": 102,
+            "hanzi": "争论",
+            "pinyin": "zhēnglùn",
+            "hanViet": "tranh luận",
+            "wordType": "động từ",
+            "meaning": "tranh luận",
+            "id": "b03-i14"
+          },
+          {
+            "page": 102,
+            "hanzi": "心理",
+            "pinyin": "xīnlǐ",
+            "hanViet": "tâm lý",
+            "wordType": "danh từ",
+            "meaning": "tâm lý",
+            "id": "b03-i15"
+          },
+          {
+            "page": 102,
+            "hanzi": "医生",
+            "pinyin": "yīshēng",
+            "hanViet": "y sinh",
+            "wordType": "danh từ",
+            "meaning": "bác sĩ",
+            "id": "b03-i16"
+          },
+          {
+            "page": 102,
+            "hanzi": "示弱",
+            "pinyin": "shìruò",
+            "hanViet": "thị nhược",
+            "wordType": "động từ",
+            "meaning": "tỏ ra yếu kém",
+            "id": "b03-i17"
+          },
+          {
+            "page": 102,
+            "hanzi": "实验",
+            "pinyin": "shíyàn",
+            "hanViet": "thực nghiệm",
+            "wordType": "động từ, danh từ",
+            "meaning": "thực nghiệm, thí nghiệm",
+            "id": "b03-i18"
+          },
+          {
+            "page": 102,
+            "hanzi": "方案",
+            "pinyin": "fāng'àn",
+            "hanViet": "phương án",
+            "wordType": "danh từ",
+            "meaning": "phương án",
+            "id": "b03-i19"
+          },
+          {
+            "page": 102,
+            "hanzi": "指出",
+            "pinyin": "zhǐchū",
+            "hanViet": "chỉ xuất",
+            "wordType": "động từ",
+            "meaning": "chỉ ra",
+            "id": "b03-i20"
+          },
+          {
+            "page": 102,
+            "hanzi": "成熟",
+            "pinyin": "chéngshú",
+            "hanViet": "thành thục",
+            "wordType": "tính từ",
+            "meaning": "thành thục, chín muồi, già dặn",
+            "id": "b03-i21"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          102
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ vựng",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 103,
+            "hanzi": "指导",
+            "pinyin": "zhǐdǎo",
+            "hanViet": "chỉ đạo",
+            "wordType": "动",
+            "meaning": "chỉ đạo, hướng dẫn",
+            "id": "b04-i01"
+          },
+          {
+            "page": 103,
+            "hanzi": "改",
+            "pinyin": "gǎi",
+            "hanViet": "cải",
+            "wordType": "动",
+            "meaning": "sửa, thay đổi",
+            "id": "b04-i02"
+          },
+          {
+            "page": 103,
+            "hanzi": "反对",
+            "pinyin": "fǎnduì",
+            "hanViet": "phản đối",
+            "wordType": "动",
+            "meaning": "phản đối",
+            "id": "b04-i03"
+          },
+          {
+            "page": 103,
+            "hanzi": "课程",
+            "pinyin": "kèchéng",
+            "hanViet": "khóa trình",
+            "wordType": "名",
+            "meaning": "khóa trình, chương trình",
+            "id": "b04-i04"
+          },
+          {
+            "page": 103,
+            "hanzi": "导师",
+            "pinyin": "dǎoshī",
+            "hanViet": "đạo sư",
+            "wordType": "名",
+            "meaning": "giáo viên hướng dẫn",
+            "id": "b04-i05"
+          },
+          {
+            "page": 103,
+            "hanzi": "目的",
+            "pinyin": "mùdì",
+            "hanViet": "mục đích",
+            "wordType": "名",
+            "meaning": "mục đích",
+            "id": "b04-i06"
+          },
+          {
+            "page": 103,
+            "hanzi": "心灵",
+            "pinyin": "xīnlíng",
+            "hanViet": "tâm linh",
+            "wordType": "名",
+            "meaning": "tâm linh, tâm hồn",
+            "id": "b04-i07"
+          },
+          {
+            "page": 103,
+            "hanzi": "从而",
+            "pinyin": "cóng'ér",
+            "hanViet": "tòng nhi",
+            "wordType": "连",
+            "meaning": "từ đó, do đó",
+            "id": "b04-i08"
+          },
+          {
+            "page": 103,
+            "hanzi": "享受",
+            "pinyin": "xiǎngshòu",
+            "hanViet": "hưởng thụ",
+            "wordType": "动",
+            "meaning": "hưởng thụ",
+            "id": "b04-i09"
+          },
+          {
+            "page": 103,
+            "hanzi": "权利",
+            "pinyin": "quánlì",
+            "hanViet": "quyền lợi",
+            "wordType": "名",
+            "meaning": "quyền lợi",
+            "id": "b04-i10"
+          },
+          {
+            "page": 103,
+            "hanzi": "老实",
+            "pinyin": "lǎoshi",
+            "hanViet": "lão thực",
+            "wordType": "形",
+            "meaning": "thật thà, trung thành",
+            "id": "b04-i11"
+          },
+          {
+            "page": 103,
+            "hanzi": "理论",
+            "pinyin": "lǐlùn",
+            "hanViet": "lí luận",
+            "wordType": "名",
+            "meaning": "lí luận",
+            "id": "b04-i12"
+          },
+          {
+            "page": 103,
+            "hanzi": "分歧",
+            "pinyin": "fēnqí",
+            "hanViet": "phân kỳ",
+            "wordType": "名",
+            "meaning": "sự chia rẽ, sự bất đồng",
+            "id": "b04-i13"
+          },
+          {
+            "page": 103,
+            "hanzi": "心理学",
+            "pinyin": "xīnlǐxué",
+            "hanViet": "tâm lí học",
+            "wordType": "名",
+            "meaning": "tâm lí học",
+            "id": "b04-i14"
+          },
+          {
+            "page": 103,
+            "hanzi": "奖学金",
+            "pinyin": "jiǎngxuéjīn",
+            "hanViet": "tưởng học kim",
+            "wordType": "名",
+            "meaning": "học bổng",
+            "id": "b04-i15"
+          },
+          {
+            "page": 103,
+            "hanzi": "英镑",
+            "pinyin": "yīngbàng",
+            "hanViet": "anh bảng",
+            "wordType": "名",
+            "meaning": "bảng Anh",
+            "id": "b04-i16"
+          },
+          {
+            "page": 103,
+            "hanzi": "学费",
+            "pinyin": "xuéfèi",
+            "hanViet": "học phí",
+            "wordType": "名",
+            "meaning": "học phí",
+            "id": "b04-i17"
+          },
+          {
+            "page": 103,
+            "hanzi": "不然",
+            "pinyin": "bùrán",
+            "hanViet": "bất nhiên",
+            "wordType": "连",
+            "meaning": "nếu, không như vậy (kẻo)",
+            "id": "b04-i18"
+          },
+          {
+            "page": 103,
+            "hanzi": "严格",
+            "pinyin": "yángé",
+            "hanViet": "nghiêm cách",
+            "wordType": "形",
+            "meaning": "nghiêm ngặt, nghiêm túc",
+            "id": "b04-i19"
+          },
+          {
+            "page": 103,
+            "hanzi": "批评",
+            "pinyin": "pīpíng",
+            "hanViet": "phê bình",
+            "wordType": "动",
+            "meaning": "phê bình",
+            "id": "b04-i20"
+          },
+          {
+            "page": 103,
+            "hanzi": "科学",
+            "pinyin": "kēxué",
+            "hanViet": "khoa học",
+            "wordType": "名",
+            "meaning": "khoa học",
+            "id": "b04-i21"
+          },
+          {
+            "page": 103,
+            "hanzi": "违心",
+            "pinyin": "wéixīn",
+            "hanViet": "vi tâm",
+            "wordType": "动",
+            "meaning": "trái với lương tâm",
+            "id": "b04-i22"
+          },
+          {
+            "page": 103,
+            "hanzi": "假如",
+            "pinyin": "jiǎrú",
+            "hanViet": "giả như",
+            "wordType": "连",
+            "meaning": "nếu như (giả)",
+            "id": "b04-i23"
+          },
+          {
+            "page": 103,
+            "hanzi": "欺骗",
+            "pinyin": "qīpiàn",
+            "hanViet": "khi phiến",
+            "wordType": "动",
+            "meaning": "lừa dối, lừa gạt",
+            "id": "b04-i24"
+          },
+          {
+            "page": 103,
+            "hanzi": "正确",
+            "pinyin": "zhèngquè",
+            "hanViet": "chính xác",
+            "wordType": "形",
+            "meaning": "chính xác",
+            "id": "b04-i25"
+          },
+          {
+            "page": 103,
+            "hanzi": "观点",
+            "pinyin": "guāndiǎn",
+            "hanViet": "quan điểm",
+            "wordType": "名",
+            "meaning": "quan điểm",
+            "id": "b04-i26"
+          },
+          {
+            "page": 103,
+            "hanzi": "受害",
+            "pinyin": "shòuhài",
+            "hanViet": "thụ hại",
+            "wordType": "动",
+            "meaning": "bị hại",
+            "id": "b04-i27"
+          },
+          {
+            "page": 104,
+            "hanzi": "将",
+            "pinyin": "jiāng",
+            "hanViet": "tương",
+            "wordType": "副",
+            "meaning": "sẽ",
+            "id": "b04-i28"
+          },
+          {
+            "page": 104,
+            "hanzi": "成千上万",
+            "pinyin": "chéngqiān shàngwàn",
+            "hanViet": "thành thiên thượng vạn",
+            "wordType": "",
+            "meaning": "hàng ngàn, hàng vạn",
+            "id": "b04-i29"
+          },
+          {
+            "page": 104,
+            "hanzi": "良心",
+            "pinyin": "liángxīn",
+            "hanViet": "lương tâm",
+            "wordType": "名",
+            "meaning": "lương tâm",
+            "id": "b04-i30"
+          },
+          {
+            "page": 104,
+            "hanzi": "谴责",
+            "pinyin": "qiǎnzé",
+            "hanViet": "khiển trách",
+            "wordType": "动",
+            "meaning": "khiển trách",
+            "id": "b04-i31"
+          },
+          {
+            "page": 104,
+            "hanzi": "敢于",
+            "pinyin": "gǎnyú",
+            "hanViet": "cảm vu",
+            "wordType": "动",
+            "meaning": "dám (làm gì đó)",
+            "id": "b04-i32"
+          },
+          {
+            "page": 104,
+            "hanzi": "真理",
+            "pinyin": "zhēnlǐ",
+            "hanViet": "chân lý",
+            "wordType": "名",
+            "meaning": "chân lý",
+            "id": "b04-i33"
+          },
+          {
+            "page": 104,
+            "hanzi": "修正",
+            "pinyin": "xiūzhèng",
+            "hanViet": "tu chính",
+            "wordType": "动",
+            "meaning": "sửa cho đúng",
+            "id": "b04-i34"
+          },
+          {
+            "page": 104,
+            "hanzi": "大厅",
+            "pinyin": "dàtīng",
+            "hanViet": "đại sảnh",
+            "wordType": "名",
+            "meaning": "nơi đặt bàn lễ tân trong khách sạn; đại sảnh",
+            "id": "b04-i35"
+          },
+          {
+            "page": 104,
+            "hanzi": "宣布",
+            "pinyin": "xuānbù",
+            "hanViet": "tuyên bố",
+            "wordType": "动",
+            "meaning": "tuyên bố",
+            "id": "b04-i36"
+          },
+          {
+            "page": 104,
+            "hanzi": "获得",
+            "pinyin": "huòdé",
+            "hanViet": "hoạch đắc",
+            "wordType": "动",
+            "meaning": "giành được, thu được",
+            "id": "b04-i37"
+          },
+          {
+            "page": 104,
+            "hanzi": "资格",
+            "pinyin": "zīgé",
+            "hanViet": "tư cách",
+            "wordType": "名",
+            "meaning": "tư cách",
+            "id": "b04-i38"
+          },
+          {
+            "page": 104,
+            "hanzi": "当",
+            "pinyin": "dāng",
+            "hanViet": "đương",
+            "wordType": "介",
+            "meaning": "lúc, khi",
+            "id": "b04-i39"
+          },
+          {
+            "page": 104,
+            "hanzi": "众人",
+            "pinyin": "zhòngrén",
+            "hanViet": "chúng nhân",
+            "wordType": "名",
+            "meaning": "tất cả mọi người",
+            "id": "b04-i40"
+          },
+          {
+            "page": 104,
+            "hanzi": "坦白",
+            "pinyin": "tǎnbái",
+            "hanViet": "thản bạch",
+            "wordType": "形",
+            "meaning": "nói ra sự thật; thẳng thắn",
+            "id": "b04-i41"
+          },
+          {
+            "page": 104,
+            "hanzi": "欣赏",
+            "pinyin": "xīnshǎng",
+            "hanViet": "thưởng thức",
+            "wordType": "动",
+            "meaning": "thưởng thức",
+            "id": "b04-i42"
+          },
+          {
+            "page": 104,
+            "hanzi": "支持",
+            "pinyin": "zhīchí",
+            "hanViet": "chi trì",
+            "wordType": "动",
+            "meaning": "ủng hộ, giúp đỡ",
+            "id": "b04-i43"
+          },
+          {
+            "page": 104,
+            "hanzi": "尽情",
+            "pinyin": "jìnqíng",
+            "hanViet": "tận tình",
+            "wordType": "副",
+            "meaning": "hết mình",
+            "id": "b04-i44"
+          },
+          {
+            "page": 104,
+            "hanzi": "事实",
+            "pinyin": "shìshí",
+            "hanViet": "sự thực",
+            "wordType": "名",
+            "meaning": "sự thực",
+            "id": "b04-i45"
+          },
+          {
+            "page": 104,
+            "hanzi": "证明",
+            "pinyin": "zhèngmíng",
+            "hanViet": "chứng minh",
+            "wordType": "动",
+            "meaning": "chứng minh",
+            "id": "b04-i46"
+          },
+          {
+            "page": 104,
+            "hanzi": "想象",
+            "pinyin": "xiǎngxiàng",
+            "hanViet": "tưởng tượng",
+            "wordType": "动",
+            "meaning": "tưởng tượng",
+            "id": "b04-i47"
+          },
+          {
+            "page": 104,
+            "hanzi": "死",
+            "pinyin": "sǐ",
+            "hanViet": "tử",
+            "wordType": "动",
+            "meaning": "chết",
+            "id": "b04-i48"
+          },
+          {
+            "page": 104,
+            "hanzi": "成为",
+            "pinyin": "chéngwéi",
+            "hanViet": "thành vi",
+            "wordType": "动",
+            "meaning": "trở thành",
+            "id": "b04-i49"
+          },
+          {
+            "page": 104,
+            "hanzi": "学家",
+            "pinyin": "xuéjiā",
+            "hanViet": "học gia",
+            "wordType": "尾",
+            "meaning": "nhà... học",
+            "id": "b04-i50"
+          },
+          {
+            "page": 104,
+            "hanzi": "优秀",
+            "pinyin": "yōuxiù",
+            "hanViet": "ưu tú",
+            "wordType": "形",
+            "meaning": "ưu tú, xuất sắc",
+            "id": "b04-i51"
+          },
+          {
+            "page": 104,
+            "hanzi": "久",
+            "pinyin": "jiǔ",
+            "hanViet": "cửu",
+            "wordType": "形",
+            "meaning": "lâu",
+            "id": "b04-i52"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          103,
+          104
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Tên riêng",
+        "sourceHeading": "专名 Proper Names",
+        "origin": "source",
+        "items": [
+          {
+            "page": 105,
+            "hanzi": "彭艺云",
+            "pinyin": "Péng Yìyún",
+            "meaning": "Bành Nghệ Vân",
+            "id": "b05-i01"
+          },
+          {
+            "page": 105,
+            "hanzi": "阿加尔",
+            "pinyin": "Ājiā'ěr",
+            "hanViet": "A gia nhĩ",
+            "meaning": "Archer (tên riêng)",
+            "id": "b05-i02"
+          },
+          {
+            "page": 105,
+            "hanzi": "牛津大学",
+            "pinyin": "Niújīn Dàxué",
+            "hanViet": "Ngưu Tân đại học",
+            "meaning": "Đại học Oxford",
+            "id": "b05-i03"
+          },
+          {
+            "page": 105,
+            "hanzi": "伦敦大学",
+            "pinyin": "Lúndūn Dàxué",
+            "hanViet": "Luân Đôn đại học",
+            "meaning": "Đại học Luân Đôn",
+            "id": "b05-i04"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          105
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 105,
+            "title": "您在书里曾写道：“行为治疗的目的……”",
+            "explanation": "You wrote in your book; \"The purpose of the behavioral therapy is...\"\nTrong sách của ngài đã từng viết: “Mục đích của trị liệu hành vi…”\n道: 说。用于书面。\n“道” means the same as “说 (say)”, but it is used in the written language.\n“道”: nói. Dùng trong văn viết.",
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          105
+        ]
+      },
+      {
+        "kind": "wordUsage",
+        "format": "word-usage",
+        "title": "Cách sử dụng từ ngữ",
+        "sourceHeading": "词语用法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 105,
+            "title": "凭",
+            "explanation": "depend on; rely on; by / Dựa vào\nA. (动) 依靠，可带名词、动词、小句宾语。\nWhen used as a verb, “依靠” means to rely on. It can take a noun, a verb or a clause as its object.\n(Động từ) “依靠” (dựa vào) có thể mang tân ngữ là danh từ, động từ.\nB. (介) 根据，凭借。Căn cứ, dựa vào\n(prep.) according to, by means of / (giới từ) căn cứ",
+            "examples": [
+              {
+                "hanzi": "考上考不上，凭的是知识和才能，不是衣服。",
+                "pinyin": "Kǎo shàng kǎo bù shàng, píng de shì zhīshi hé cáinéng, bú shì yīfu.",
+                "meaning": "(1) Thi đỗ hay không, dựa vào kiến thức và tài năng, chứ không phải quần áo.",
+                "segments": [
+                  {
+                    "text": "考上考不上",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "凭",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "知识和才能",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "衣服",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这次汉语节目表演的成功，全凭大家的努力。",
+                "pinyin": "Zhè cì hànyǔ jiémù biǎoyǎn de chénggōng, quán píng dàjiā de nǔlì.",
+                "meaning": "(2) Sự thành công của tiết mục biểu diễn tiếng Trung lần này, hoàn toàn dựa vào sự nỗ lực của mọi người.",
+                "segments": [
+                  {
+                    "text": "这次汉语节目表演的成功",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "全",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "凭",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "大家的努力",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "要想学好外语，全凭刻苦记忆和反复练习，没有别的方法。",
+                "pinyin": "Yào xiǎng xué hǎo wàiyǔ, quán píng kèkǔ jìyì hé fǎnfù liànxí, méiyǒu bié de fāngfǎ.",
+                "meaning": "(3) Muốn học tốt ngoại ngữ, hoàn toàn dựa vào việc ghi nhớ chăm chỉ và luyện tập lặp đi lặp lại, không có cách nào khác.",
+                "segments": [
+                  {
+                    "text": "要想学好外语",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "全",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "凭",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "刻苦记忆和反复练习",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "没有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "别的方法",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "要得第一名，不能凭运气。",
+                "pinyin": "Yào dé dì yī míng, bù néng píng yùnqi.",
+                "meaning": "(4) Muốn đạt giải nhất, không thể dựa vào vận may.",
+                "segments": [
+                  {
+                    "text": "要得第一名",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不能",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "凭",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "运气",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "凭着几年的刻苦努力，他终于考上了大学。",
+                "pinyin": "Píngzhe jǐ nián de kèkǔ nǔlì, tā zhōngyú kǎo shàng le dàxué.",
+                "meaning": "(5) Dựa vào mấy năm nỗ lực chăm chỉ, cuối cùng anh ấy đã thi đỗ đại học.",
+                "segments": [
+                  {
+                    "text": "凭着",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "几年的刻苦努力",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "终于",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "考上了",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "大学",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你凭什么让他进去，不让我进去？",
+                "pinyin": "Nǐ píng shénme ràng tā jìnqù, bú ràng wǒ jìnqù?",
+                "meaning": "(6) Bạn dựa vào cái gì mà cho anh ta đi vào, không cho tôi đi vào?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "凭什么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "让",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "他",
+                    "role": "object"
+                  },
+                  {
+                    "text": "进去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "让",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "object"
+                  },
+                  {
+                    "text": "进去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "请大家把票拿出来，凭票入场。",
+                "pinyin": "Qǐng dàjiā bǎ piào ná chūlái, píng piào rùchǎng.",
+                "meaning": "(7) Xin mọi người hãy lấy vé ra, dựa vào vé để vào hội trường.",
+                "segments": [
+                  {
+                    "text": "请",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "大家",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "票",
+                    "role": "object"
+                  },
+                  {
+                    "text": "拿出来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "凭",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "票",
+                    "role": "object"
+                  },
+                  {
+                    "text": "入场",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          },
+          {
+            "page": 106,
+            "title": "何必",
+            "explanation": "why; what's the need of / Hà tất, việc gì phải\n不必，没有必要。用于反问。\n“何必” means not necessary. It is used in rhetorical questions.\n“何必”: không cần, không nhất thiết. Dùng trong câu phản vấn.",
+            "examples": [
+              {
+                "hanzi": "我本来也不是什么贵族，何必要装出贵族的样子呢？",
+                "pinyin": "Wǒ běnlái yě bú shì shénme guìzú, hébì yào zhuāng chū guìzú de yàngzi ne?",
+                "meaning": "(1) Tôi vốn dĩ cũng chẳng phải quý tộc gì, hà tất phải ra vẻ quý tộc chứ?",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "本来",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "也",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "什么",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "贵族",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "何必",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "装出",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "贵族的样子",
+                    "role": "object"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "就在这儿买吧，何必跑那么远呢？",
+                "pinyin": "Jiù zài zhè'er mǎi ba, hébì pǎo nàme yuǎn ne?",
+                "meaning": "(2) Mua ở đây đi, việc gì phải chạy ra xa thế chứ?",
+                "segments": [
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "在这儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "买",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "何必",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "跑",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "那么远",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们都是老朋友了，何必那么客气呢？",
+                "pinyin": "Wǒmen dōu shì lǎo péngyou le, hébì nàme kèqi ne?",
+                "meaning": "(3) Chúng ta đều là bạn cũ cả rồi, việc gì phải khách sáo thế chứ?",
+                "segments": [
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "老朋友",
+                    "role": "object"
+                  },
+                  {
+                    "text": "了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "何必",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "那么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "客气",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们两个就可以了，何必要那么多人呢？",
+                "pinyin": "Wǒmen liǎng gè jiù kěyǐ le, hébì yào nàme duō rén ne?",
+                "meaning": "(4) Hai chúng ta là được rồi, hà tất phải cần nhiều người thế chứ?",
+                "segments": [
+                  {
+                    "text": "我们两个",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "可以",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "何必",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "那么多人",
+                    "role": "object"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "为这点儿小事生气，何必呢？",
+                "pinyin": "Wèi zhè diǎnr xiǎoshì shēngqì, hébì ne?",
+                "meaning": "(5) Vì chút chuyện nhỏ này mà nổi giận, việc gì phải thế chứ?",
+                "segments": [
+                  {
+                    "text": "为这点儿小事",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "生气",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "何必",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i02"
+          },
+          {
+            "page": 106,
+            "title": "然而",
+            "explanation": "however / Nhưng mà, thế nhưng mà\n意思与“但是”相同，多用于书面。\nIts meaning is the same as “但是” but it is mostly used in the written language.\nÝ nghĩa tương đương với “但是” thường dùng trong văn viết.",
+            "examples": [
+              {
+                "hanzi": "她的自信使朋友觉得很有道理。然而，让人惊异的是，面试时她竟然跟教授争了起来。",
+                "pinyin": "Tā de zìxìn shǐ péngyou juéde hěn yǒu dàolǐ. Rán'ér, ràng rén jīngyì de shì, miànshì shí tā jìngrán gēn jiàoshòu zhēng le qǐlái.",
+                "meaning": "(1) Sự tự tin của cô ấy khiến bạn bè cảm thấy rất có lý. Thế nhưng, điều khiến mọi người kinh ngạc là, lúc phỏng vấn cô ấy lại tranh cãi với giáo sư.",
+                "segments": [
+                  {
+                    "text": "她的自信",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "使",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "朋友",
+                    "role": "object"
+                  },
+                  {
+                    "text": "觉得很有道理",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  },
+                  {
+                    "text": "然而",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "让人惊异的是",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "面试时",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "竟然",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "跟",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "教授",
+                    "role": "object"
+                  },
+                  {
+                    "text": "争了起来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "虽然我们已经学了快一年的汉语了，然而要听懂中国人谈话还有困难。",
+                "pinyin": "Suīrán wǒmen yǐjīng xué le kuài yì nián de hànyǔ le, rán'ér yào tīng dǒng zhōngguó rén tánhuà hái yǒu kùnnan.",
+                "meaning": "(2) Mặc dù chúng ta đã học tiếng Trung gần một năm rồi, thế nhưng muốn nghe hiểu người Trung Quốc nói chuyện vẫn còn khó khăn.",
+                "segments": [
+                  {
+                    "text": "虽然",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "已经",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "学了快一年的汉语了",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "然而",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "要听懂中国人谈话",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "还有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "困难",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "虽然病了一个多星期，然而他的精神还不错。",
+                "pinyin": "Suīrán bìng le yí gè duō xīngqī, rán'ér tā de jīngshén hái bú cuò.",
+                "meaning": "(3) Mặc dù ốm hơn một tuần, thế nhưng tinh thần của anh ấy vẫn không tệ.",
+                "segments": [
+                  {
+                    "text": "虽然",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "病了",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一个多星期",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "然而",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "他的精神",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "还",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不错",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "身体健康当然很重要，然而心理健康可能更重要。",
+                "pinyin": "Shēntǐ jiànkāng dāngrán hěn zhòngyào, rán'ér xīnlǐ jiànkāng kěnéng gèng zhòngyào.",
+                "meaning": "(4) Sức khỏe thể chất đương nhiên rất quan trọng, thế nhưng sức khỏe tâm lý có lẽ còn quan trọng hơn.",
+                "segments": [
+                  {
+                    "text": "身体健康",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "当然",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "重要",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "然而",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "心理健康",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "可能",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "更",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "重要",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i03"
+          },
+          {
+            "page": 106,
+            "title": "从而",
+            "explanation": "therefore; consequently / Từ đó, do đó\n用在复句的后一小句，表示结果或进一步的行动。用于书面。\n“从而” is used in the second clause of a complex sentence to indicate the result, consequence or further actions. It is used in the written language.\n“从而” dùng ở phần câu sau của câu phức, biểu thị kết quả hoặc hành vi tiến thêm một bước. Dùng trong văn viết.",
+            "examples": [
+              {
+                "hanzi": "行为治疗的目的，是使那些心灵痛苦的人能够回到正常生活中去，从而享受正常人都拥有的幸福和权利。",
+                "pinyin": "Xíngwéi zhìliáo de mùdì, shì shǐ nàxiē xīnlíng tòngkǔ de rén nénggòu huí dào zhèngcháng shēnghuó zhōng qù, cóng'ér xiǎngshòu zhèngcháng rén dōu yǒngyǒu de xìngfú hé quánlì.",
+                "meaning": "(1) Mục đích của trị liệu hành vi, là khiến cho những người đau khổ về tâm hồn có thể trở về cuộc sống bình thường, từ đó hưởng thụ hạnh phúc và quyền lợi mà người bình thường đều có.",
+                "segments": [
+                  {
+                    "text": "行为治疗的目的",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "使那些心灵痛苦的人",
+                    "role": "object"
+                  },
+                  {
+                    "text": "能够",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "回到正常生活中去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "从而",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "享受",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "正常人都拥有的幸福和权利",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "由于电脑网络的普及，人们获得信息更加方便了，从而也使人们之间的交往更方便了。",
+                "pinyin": "Yóuyú diànnǎo wǎngluò de pǔjí, rénmen huòdé xìnxī gèngjiā fāngbiàn le, cóng'ér yě shǐ rénmen zhījiān de jiāowǎng gèng fāngbiàn le.",
+                "meaning": "(2) Do sự phổ biến của mạng máy tính, việc mọi người thu thập thông tin càng trở nên thuận tiện hơn, từ đó cũng khiến cho việc giao tiếp giữa mọi người với nhau càng thuận tiện hơn.",
+                "segments": [
+                  {
+                    "text": "由于电脑网络的普及",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "人们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "获得信息",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "更加",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "方便了",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "从而",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "也",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "使",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "人们之间的交往",
+                    "role": "object"
+                  },
+                  {
+                    "text": "更",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "方便了",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "最近半年来，我每天都坚持锻炼，从而使身体慢慢好了起来。",
+                "pinyin": "Zuìjìn bàn nián lái, wǒ měitiān dōu jiānchí duànliàn, cóng'ér shǐ shēntǐ mànmàn hǎo le qǐlái.",
+                "meaning": "(3) Nửa năm gần đây, ngày nào tôi cũng kiên trì rèn luyện, từ đó giúp cơ thể dần khỏe lên.",
+                "segments": [
+                  {
+                    "text": "最近半年来",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "每天都坚持锻炼",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "从而",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "使",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "身体",
+                    "role": "object"
+                  },
+                  {
+                    "text": "慢慢好了起来",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "通过一年的努力，我的汉语水平已经达到了 HSK 中级，从而为以后的专业学习打下了基础。",
+                "pinyin": "Tōngguò yī nián de nǔlì, wǒ de Hànyǔ shuǐpíng yǐjīng dádào le HSK zhōngjí, cóng'ér wèi yǐhòu de zhuānyè xuéxí dǎxià le jīchǔ.",
+                "meaning": "(4) Qua một năm nỗ lực, trình độ tiếng Hán của tôi đã đạt đến HSK trung cấp, từ đó đặt nền móng cho việc học chuyên ngành sau này.",
+                "segments": [
+                  {
+                    "text": "通过一年的努力",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我的汉语水平",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "已经达到了",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "HSK 中级",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "从而",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "为以后的专业学习",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "打下了基础",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i04"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          105,
+          106,
+          107
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Động từ + 不起",
+        "sourceHeading": "(五) 动词 + 不起",
+        "origin": "source",
+        "instructions": "Biểu thị giá tiền quá đắt hoặc không có thực lực kinh tế. Có thể nói: không trả nổi, không mặc được, không ăn được...",
+        "items": [
+          {
+            "page": 107,
+            "title": "V + 不起",
+            "explanation": "means unable to afford sth. or to do sth. economicability",
+            "examples": [
+              {
+                "hanzi": "彭艺云付不起几千英镑的学费，必须争取到奖学金。",
+                "pinyin": "Péng Yìyún fù bù qǐ jǐ qiān yīngbàng de xuéfèi, bìxū zhēngqǔ dào jiǎngxuéjīn.",
+                "meaning": "Bành Nghệ Vân không trả nổi học phí mấy nghìn bảng Anh, bắt buộc phải tranh thủ lấy được học bổng.",
+                "segments": [
+                  {
+                    "text": "彭艺云",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "付不起",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "几千英镑的学费",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "必须",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "争取到",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "奖学金",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "一般的中国家庭还买不起汽车。",
+                "pinyin": "Yībān de Zhōngguó jiātíng hái mǎi bù qǐ qìchē.",
+                "meaning": "Gia đình Trung Quốc bình thường vẫn chưa mua nổi ô tô.",
+                "segments": [
+                  {
+                    "text": "一般的中国家庭",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "还",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "买不起",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "汽车",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "房租每天一百元，他住不起。",
+                "pinyin": "Fángzū měitiān yībǎi yuán, tā zhù bù qǐ.",
+                "meaning": "Tiền nhà một trăm tệ mỗi ngày, anh ấy ở không nổi.",
+                "segments": [
+                  {
+                    "text": "房租",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "每天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "一百元",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "住不起",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          107
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "假如",
+        "sourceHeading": "(六) 假如",
+        "origin": "source",
+        "instructions": "意思和“如果”相同，用于书面。“假如”ý nghĩa giống với “如果”. Dùng trong văn viết.",
+        "items": [
+          {
+            "page": 107,
+            "title": "假如",
+            "explanation": "means the same as “如果” but it is used in the written language.",
+            "examples": [
+              {
+                "hanzi": "假如你在爱情上欺骗，受骗的只是一个人；可在科学上欺骗，受害的将是成千上万的病人。",
+                "pinyin": "Jiǎrú nǐ zài àiqíng shàng qīpiàn, shòupiàn de zhǐ shì yī gè rén; kě zài kēxué shàng qīpiàn, shòuhài de jiāng shì chéngqiānshàngwàn de bìngrén.",
+                "meaning": "Giả như bạn lừa dối trong tình yêu, người bị lừa chỉ là một người; nhưng lừa dối trong khoa học, người bị hại sẽ là hàng ngàn hàng vạn bệnh nhân.",
+                "segments": [
+                  {
+                    "text": "假如",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "你在爱情上欺骗，受骗的只是一个人；",
+                    "role": "other"
+                  },
+                  {
+                    "text": "可",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "在科学上欺骗，受害的将是成千上万的病人。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "假如得不到奖学金，我可能就学不下去了。",
+                "pinyin": "Jiǎrú dé bù dào jiǎngxuéjīn, wǒ kěnéng jiù xué bù xià qù le.",
+                "meaning": "Giả như không đạt được học bổng, tôi có lẽ liền học không nổi nữa rồi.",
+                "segments": [
+                  {
+                    "text": "假如",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "得不到奖学金",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "可能",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "学不下去了",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "假如你有时间就和我们一起去吧。",
+                "pinyin": "Jiǎrú nǐ yǒu shíjiān jiù hé wǒmen yīqǐ qù ba.",
+                "meaning": "Giả như bạn có thời gian thì cùng đi với chúng tôi nhé.",
+                "segments": [
+                  {
+                    "text": "假如",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "你有时间",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "和我们一起去吧",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "假如考不上研究生，你打算怎么办呢？",
+                "pinyin": "Jiǎrú kǎo bù shàng yánjiūshēng, nǐ dǎsuàn zěnme bàn ne?",
+                "meaning": "Giả như thi không đậu nghiên cứu sinh, bạn dự tính làm thế nào đây?",
+                "segments": [
+                  {
+                    "text": "假如",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "考不上研究生，你打算怎么办呢？",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i01"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          107
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "尽情",
+        "sourceHeading": "(七) 尽情",
+        "origin": "source",
+        "instructions": "尽量按照自己的想法或由着自己的情感去做，不受拘束。Do as one wishes; not restrained. Cố gắng làm theo cách nghĩ của mình hoặc chiều theo tình cảm của mình để làm, không bị trói buộc.",
+        "items": [
+          {
+            "page": 107,
+            "title": "尽情",
+            "examples": [
+              {
+                "hanzi": "我要你做我的研究生，是让你在我的支持下，尽情地反对我的理论。",
+                "pinyin": "Wǒ yào nǐ zuò wǒ de yánjiūshēng, shì ràng nǐ zài wǒ de zhīchí xià, jìnqíng de fǎnduì wǒ de lǐlùn.",
+                "meaning": "Tôi muốn cậu làm nghiên cứu sinh của tôi, là để cậu dưới sự ủng hộ của tôi, thoải mái phản đối lý luận của tôi.",
+                "segments": [
+                  {
+                    "text": "我要你做我的研究生",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "让你在我的支持下",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "尽情地",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "反对",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我的理论",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "同学们，让我们尽情地唱歌吧、跳吧！",
+                "pinyin": "Tóngxuémen, ràng wǒmen jìnqíng de chànggē ba, tiào ba!",
+                "meaning": "Các bạn học ơi, hãy để chúng ta thỏa sức ca hát, nhảy múa đi!",
+                "segments": [
+                  {
+                    "text": "同学们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "让",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "object"
+                  },
+                  {
+                    "text": "尽情地",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "唱歌吧",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "跳吧",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "要是你高兴就尽情地唱吧。",
+                "pinyin": "Yàoshi nǐ gāoxìng jiù jìnqíng de chàng ba.",
+                "meaning": "Nếu như bạn vui thì cứ thỏa sức mà hát đi.",
+                "segments": [
+                  {
+                    "text": "要是你高兴",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "尽情地",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "唱吧",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "趁这几天放假，我们尽情地玩几天。",
+                "pinyin": "Chèn zhè jǐ tiān fàngjià, wǒmen jìnqíng de wán jǐ tiān.",
+                "meaning": "Nhân mấy ngày nghỉ lễ này, chúng ta thỏa sức chơi mấy ngày.",
+                "segments": [
+                  {
+                    "text": "趁这几天放假",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "尽情地",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "玩几天",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b10-i01"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          107,
+          108
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Phonetics Exercises Ngữ âm",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "items": [
+          {
+            "page": 108,
+            "prompt": "1 语音 Phonetics Exercises Ngữ âm - (1) 辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu",
+            "columns": [
+              "A",
+              "B"
+            ],
+            "rows": [
+              [
+                "著名 zhùmíng",
+                "出名 chūmíng"
+              ],
+              [
+                "何必 hébì",
+                "可比 kěbǐ"
+              ],
+              [
+                "心理 xīnlǐ",
+                "行李 xíngli"
+              ],
+              [
+                "医生 yīshēng",
+                "一生 yīshēng"
+              ],
+              [
+                "指出 zhǐchū",
+                "支出 zhīchū"
+              ],
+              [
+                "指导 zhǐdǎo",
+                "迟到 chídào"
+              ]
+            ],
+            "id": "b11-i01"
+          },
+          {
+            "page": 108,
+            "prompt": "1 语音 Phonetics Exercises Ngữ âm - (2) 朗读 Read out the following sayings Đọc thành tiếng",
+            "rows": [
+              [
+                "名师出高徒。",
+                "Míng shī chū gāo tú."
+              ],
+              [
+                "物以稀为贵。",
+                "Wù yǐ xī wéi guì."
+              ],
+              [
+                "长江后浪推前浪。",
+                "Cháng Jiāng hòu làng tuī qián làng."
+              ],
+              [
+                "世上新人换旧人。",
+                "Shì shàng xīn rén huàn jiù rén."
+              ]
+            ],
+            "id": "b11-i02"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          108
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Read out the following phrases Từ ngữ",
+        "sourceHeading": "2 词语 Read out the following phrases Từ ngữ",
+        "origin": "source",
+        "items": [
+          {
+            "page": 108,
+            "hanzi": "博士生资格",
+            "meaning": "tư cách nghiên cứu sinh tiến sĩ",
+            "id": "b12-i01",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "bóshìshēng zīgé"
+          },
+          {
+            "page": 108,
+            "hanzi": "教授资格",
+            "meaning": "tư cách giáo sư",
+            "id": "b12-i02",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "jiàoshòu zīgé"
+          },
+          {
+            "page": 108,
+            "hanzi": "没有资格",
+            "meaning": "không có tư cách",
+            "id": "b12-i03",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "méiyǒu zīgé"
+          },
+          {
+            "page": 108,
+            "hanzi": "指导学习",
+            "meaning": "hướng dẫn học tập",
+            "id": "b12-i04",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "zhǐdǎo xuéxí"
+          },
+          {
+            "page": 108,
+            "hanzi": "指导研究生",
+            "meaning": "hướng dẫn nghiên cứu sinh",
+            "id": "b12-i05",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "zhǐdǎo yánjiūshēng"
+          },
+          {
+            "page": 108,
+            "hanzi": "接受指导",
+            "meaning": "tiếp nhận hướng dẫn",
+            "id": "b12-i06",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "jiēshòu zhǐdǎo"
+          },
+          {
+            "page": 108,
+            "hanzi": "研究生",
+            "meaning": "nghiên cứu sinh",
+            "id": "b12-i07",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "yánjiūshēng"
+          },
+          {
+            "page": 108,
+            "hanzi": "博士生",
+            "meaning": "nghiên cứu sinh tiến sĩ",
+            "id": "b12-i08",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "bóshìshēng"
+          },
+          {
+            "page": 108,
+            "hanzi": "博士生导师",
+            "meaning": "giảng viên hướng dẫn tiến sĩ",
+            "id": "b12-i09",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "bóshìshēng dǎoshī"
+          },
+          {
+            "page": 108,
+            "hanzi": "毫不示弱",
+            "meaning": "không chút chịu kém",
+            "id": "b12-i10",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "háobù shìruò"
+          },
+          {
+            "page": 108,
+            "hanzi": "毫不犹豫",
+            "meaning": "không chút do dự",
+            "id": "b12-i11",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "háobù yóuyù"
+          },
+          {
+            "page": 108,
+            "hanzi": "毫无表情",
+            "meaning": "hoàn toàn không có biểu cảm",
+            "id": "b12-i12",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "háowú biǎoqíng"
+          },
+          {
+            "page": 109,
+            "hanzi": "严格选择",
+            "meaning": "lựa chọn nghiêm ngặt",
+            "id": "b12-i13",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "yángé xuǎnzé"
+          },
+          {
+            "page": 109,
+            "hanzi": "严格要求",
+            "meaning": "yêu cầu nghiêm ngặt",
+            "id": "b12-i14",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "yángé yāoqiú"
+          },
+          {
+            "page": 109,
+            "hanzi": "严格管理",
+            "meaning": "quản lý nghiêm ngặt",
+            "id": "b12-i15",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "yángé guǎnlǐ"
+          },
+          {
+            "page": 109,
+            "hanzi": "工作方案",
+            "meaning": "phương án công tác",
+            "id": "b12-i16",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "gōngzuò fāng'àn"
+          },
+          {
+            "page": 109,
+            "hanzi": "实验方案",
+            "meaning": "phương án thí nghiệm",
+            "id": "b12-i17",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "shíyàn fāng'àn"
+          },
+          {
+            "page": 109,
+            "hanzi": "教学方案",
+            "meaning": "phương án giảng dạy",
+            "id": "b12-i18",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "jiàoxué fāng'àn"
+          },
+          {
+            "page": 109,
+            "hanzi": "坚持真理",
+            "meaning": "kiên trì chân lý",
+            "id": "b12-i19",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "jiānchí zhēnlǐ"
+          },
+          {
+            "page": 109,
+            "hanzi": "坚持错误",
+            "meaning": "kiên trì sai lầm",
+            "id": "b12-i20",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "jiānchí cuòwù"
+          },
+          {
+            "page": 109,
+            "hanzi": "坚持实验",
+            "meaning": "kiên trì thí nghiệm",
+            "id": "b12-i21",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "jiānchí shíyàn"
+          },
+          {
+            "page": 109,
+            "hanzi": "正确的理论",
+            "meaning": "lý luận chính xác",
+            "id": "b12-i22",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "zhèngquè de lǐlùn"
+          },
+          {
+            "page": 109,
+            "hanzi": "错误的观点",
+            "meaning": "quan điểm sai lầm",
+            "id": "b12-i23",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "cuòwù de guāndiǎn"
+          },
+          {
+            "page": 109,
+            "hanzi": "成熟的方案",
+            "meaning": "phương án chín muồi",
+            "id": "b12-i24",
+            "hanViet": "cụm từ mở rộng",
+            "pinyin": "chéngshú de fāng'àn"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          108,
+          109
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền vào chỗ trống",
+        "sourceHeading": "3 选词填空 Choose from the following words to fill in the blanks Chọn từ điền vào chỗ trống",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "赞成"
+          },
+          {
+            "id": "2",
+            "text": "观点"
+          },
+          {
+            "id": "3",
+            "text": "真理"
+          },
+          {
+            "id": "4",
+            "text": "著名"
+          },
+          {
+            "id": "5",
+            "text": "错误"
+          },
+          {
+            "id": "6",
+            "text": "何必"
+          },
+          {
+            "id": "7",
+            "text": "良心"
+          },
+          {
+            "id": "8",
+            "text": "奖学金"
+          },
+          {
+            "id": "9",
+            "text": "然而"
+          },
+          {
+            "id": "10",
+            "text": "严格"
+          },
+          {
+            "id": "11",
+            "text": "心理"
+          },
+          {
+            "id": "12",
+            "text": "老实"
+          }
+        ],
+        "items": [
+          {
+            "page": 109,
+            "prompt": "(1) 他是中国一位________的科学家。",
+            "answer": [
+              "著名"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i01"
+          },
+          {
+            "page": 109,
+            "prompt": "(2) 附近的商店就可以买到，________要进城去呢？",
+            "answer": [
+              "何必"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i02"
+          },
+          {
+            "page": 109,
+            "prompt": "(3) 虽然她需要得到奖学金，________她不能因此违心地赞成自己认为错误的理论。",
+            "answer": [
+              "然而"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i03"
+          },
+          {
+            "page": 109,
+            "prompt": "(4) 以后，________医生的工作会显得越来越重要。",
+            "answer": [
+              "心理"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i04"
+          },
+          {
+            "page": 109,
+            "prompt": "(5) 老师常常指出我的发音和声调的________。",
+            "answer": [
+              "错误"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i05"
+          },
+          {
+            "page": 109,
+            "prompt": "(6) 科学要求科学家要做________人，不是________人当不了科学家。",
+            "answer": [
+              "老实",
+              "老实"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i06"
+          },
+          {
+            "page": 109,
+            "prompt": "(7) 我是靠中国政府的________来中国留学的。",
+            "answer": [
+              "奖学金"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i07"
+          },
+          {
+            "page": 109,
+            "prompt": "(8) 我们的老师很________，他虽然很少批评我，但我还是有点儿怕他。",
+            "answer": [
+              "严格"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i08"
+          },
+          {
+            "page": 109,
+            "prompt": "(9) 做人做事要凭________，如果只是为了金钱或权力，那肯定会受到社会的批评。",
+            "answer": [
+              "良心"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i09"
+          },
+          {
+            "page": 109,
+            "prompt": "(10) 我知道一个人应该坚持________，可是，要坚持________并没有你想象得那么容易。",
+            "answer": [
+              "真理",
+              "真理"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i10"
+          },
+          {
+            "page": 109,
+            "prompt": "(11) 正确的________一开始不容易被人们接受，坚持真理的人必然是很痛苦的。历史上，有不少伟大的人，为了真理甚至献出了自己的生命，但是，他们并不因此而违心地同意错误的________，因为他们相信，真理一定会胜利的。",
+            "answer": [
+              "观点",
+              "观点"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i11"
+          },
+          {
+            "page": 110,
+            "prompt": "(12) 我不________这样的观点，好像为了真理就一定要献出生命。",
+            "answer": [
+              "赞成"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i12"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          109,
+          110
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "multiple-choice",
+        "title": "Chọn từ điền vào chỗ trống",
+        "sourceHeading": "3 选词填空 (B)",
+        "origin": "source",
+        "items": [
+          {
+            "page": 110,
+            "prompt": "(1) 我还住在________的地方，有空去那儿玩吧。",
+            "options": [
+              {
+                "id": "A",
+                "text": "本来"
+              },
+              {
+                "id": "B",
+                "text": "原来"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i01"
+          },
+          {
+            "page": 110,
+            "prompt": "(2) ________是你啊，我还以为是小张呢。",
+            "options": [
+              {
+                "id": "A",
+                "text": "本来"
+              },
+              {
+                "id": "B",
+                "text": "原来"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i02"
+          },
+          {
+            "page": 110,
+            "prompt": "(3) 她只是跟你开个玩笑，你________生气呢？",
+            "options": [
+              {
+                "id": "A",
+                "text": "何必"
+              },
+              {
+                "id": "B",
+                "text": "不必"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i03"
+          },
+          {
+            "page": 110,
+            "prompt": "(4) 我可以帮你的忙，________去麻烦别人了。",
+            "options": [
+              {
+                "id": "A",
+                "text": "何必"
+              },
+              {
+                "id": "B",
+                "text": "不必"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i04"
+          },
+          {
+            "page": 110,
+            "prompt": "(5) 去图书馆借书要________借书证，你最好也办一张吧。",
+            "options": [
+              {
+                "id": "A",
+                "text": "凭"
+              },
+              {
+                "id": "B",
+                "text": "靠"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i05"
+          },
+          {
+            "page": 110,
+            "prompt": "(6) 我的家乡南边是一条小河，北边________着一座山。",
+            "options": [
+              {
+                "id": "A",
+                "text": "凭"
+              },
+              {
+                "id": "B",
+                "text": "靠"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i06"
+          },
+          {
+            "page": 110,
+            "prompt": "(7) 她的表演很________，发音也很正确。",
+            "options": [
+              {
+                "id": "A",
+                "text": "自然"
+              },
+              {
+                "id": "B",
+                "text": "当然"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i07"
+          },
+          {
+            "page": 110,
+            "prompt": "(8) 拿不到奖学金她就学不________了。",
+            "options": [
+              {
+                "id": "A",
+                "text": "下去"
+              },
+              {
+                "id": "B",
+                "text": "下来"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i08"
+          },
+          {
+            "page": 110,
+            "prompt": "(9) 我________跟他开了个玩笑，没想到，他认真了。你说怎么办呢？",
+            "options": [
+              {
+                "id": "A",
+                "text": "只是"
+              },
+              {
+                "id": "B",
+                "text": "只有"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i09"
+          },
+          {
+            "page": 110,
+            "prompt": "(10) 这件事________他才能解决，别人都没有办法。",
+            "options": [
+              {
+                "id": "A",
+                "text": "只是"
+              },
+              {
+                "id": "B",
+                "text": "只有"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i10"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          110
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Complete the following sentences Hoàn thành câu",
+        "sourceHeading": "4 完成句子 Complete the following sentences Hoàn thành câu",
+        "origin": "source",
+        "items": [
+          {
+            "page": 110,
+            "prompt": "(1) 坐火车去不是很好吗？________？(何必)",
+            "answerSource": "model-suggested",
+            "id": "b15-i01",
+            "answer": [
+              "何必坐飞机去呢"
+            ]
+          },
+          {
+            "page": 110,
+            "prompt": "(2) 买便宜的不是也可以穿吗？________？(何必)",
+            "answerSource": "model-suggested",
+            "id": "b15-i02",
+            "answer": [
+              "何必买那么贵的呢"
+            ]
+          },
+          {
+            "page": 110,
+            "prompt": "(3) 你们去吧，我不太喜欢看足球比赛，________。(再说)",
+            "answerSource": "model-suggested",
+            "id": "b15-i03",
+            "answer": [
+              "再说我还有很多作业没做"
+            ]
+          },
+          {
+            "page": 110,
+            "prompt": "(4) 老师指出学生发音的错误，目的是让学生改正，________。(从而)",
+            "answerSource": "model-suggested",
+            "id": "b15-i04",
+            "answer": [
+              "从而提高学生的发音水平"
+            ]
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          110
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Hoàn thành câu",
+        "sourceHeading": "完成句子",
+        "origin": "source",
+        "instructions": "Hoàn thành câu bằng từ gợi ý. Đáp án chỉ là ví dụ tham khảo.",
+        "items": [
+          {
+            "page": 111,
+            "prompt": "(5) _________，你就应该早点儿告诉她，不然，你不是在欺骗人家吗？ (假如)",
+            "answer": [
+              "假如你早知道这件事"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i01"
+          },
+          {
+            "page": 111,
+            "prompt": "(6) _________，你就给我来个电话，这样我们就不等你了。 (假如)",
+            "answer": [
+              "假如你不能来"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i02"
+          },
+          {
+            "page": 111,
+            "prompt": "(7) _________，你必须要想想以后怎么办。 (假如)",
+            "answer": [
+              "假如发生了这样的事"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i03"
+          },
+          {
+            "page": 111,
+            "prompt": "(8) _________，为什么现在又说不去了呢？ (既然)",
+            "answer": [
+              "既然你已经答应了"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i04"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          111
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "完成会话",
+        "origin": "source",
+        "instructions": "Hoàn thành hội thoại bằng từ gợi ý. Đáp án chỉ là ví dụ tham khảo.",
+        "items": [
+          {
+            "page": 111,
+            "prompt": "(1) A: 我们现在就去银行吧。\nB: 银行九点才开门呢，_________。 (何必)",
+            "answer": [
+              "何必去得那么早"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i05"
+          },
+          {
+            "page": 111,
+            "prompt": "(2) A: 你为什么要选择张教授作你的导师呢？\nB: _________。 (因为……不仅……而且……)",
+            "answer": [
+              "因为张教授不仅学识渊博，而且为人热情"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i06"
+          },
+          {
+            "page": 111,
+            "prompt": "(3) A: 你怎么选择了法律专业呢？\nB: _________。 (愿望/向往已久)",
+            "answer": [
+              "这是我向往已久的专业"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i07"
+          },
+          {
+            "page": 111,
+            "prompt": "(4) A: 你赞成他书中的观点吗？\nB: _________。 (老实说)",
+            "answer": [
+              "老实说，我不太赞成"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i08"
+          },
+          {
+            "page": 111,
+            "prompt": "(5) A: _________？ (假如)\nB: 我会毫不犹豫地站在真理一边。",
+            "answer": [
+              "假如友情与真理发生冲突，你会站在哪一边"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i09"
+          },
+          {
+            "page": 111,
+            "prompt": "(6) A: _________？ (假如)\nB: 他一定会毫不犹豫地回国代表国家参加奥运会。",
+            "answer": [
+              "假如祖国邀请他回国参加奥运会，他会怎么做"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i10"
+          }
+        ],
+        "id": "b16-dialogue",
+        "pages": [
+          111
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "ordering",
+        "title": "Sắp xếp câu thành đoạn văn",
+        "sourceHeading": "连句成段",
+        "origin": "source",
+        "instructions": "Link the following sentences into paragraphs",
+        "items": [
+          {
+            "page": 111,
+            "prompt": "(1) A. 难道她也会成功吗？当然是不可能的\nB. 彭艺云真够自信，真够幸运的\nC. 假如这次考试，她遇到的教授不是阿加尔，而是另外一个人，结果又会怎样呢？\nD. 因此可以说，她的成功虽然在于她的自信，但是更在于她遇了阿加尔这样的教授。",
+            "options": [
+              {
+                "id": "A",
+                "text": "难道她也会成功吗？当然是不可能的"
+              },
+              {
+                "id": "B",
+                "text": "彭艺云真够自信，真够幸运的"
+              },
+              {
+                "id": "C",
+                "text": "假如这次考试，她遇到的教授不是阿加尔，而是另外一个人，结果又会怎样呢？"
+              },
+              {
+                "id": "D",
+                "text": "因此可以说，她的成功虽然在于她的自信，但是更在于她遇了阿加尔这样的教授。"
+              }
+            ],
+            "answer": [
+              "B",
+              "C",
+              "A",
+              "D"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 213,
+            "id": "b17-i01"
+          },
+          {
+            "page": 112,
+            "prompt": "(2) A. 当然，自信并不一定就成功，但自信者也不怕失败\nB. 所以，要成功，首先要自信，要有不怕失败的积极态度\nC. 如果这次她失败了，她可能读不成研究生了，但是我相信，她也会抓住别的机会获得成功\nD. 自信是成功的首要条件",
+            "options": [
+              {
+                "id": "A",
+                "text": "当然，自信并不一定就成功，但自信者也不怕失败"
+              },
+              {
+                "id": "B",
+                "text": "所以，要成功，首先要自信，要有不怕失败的积极态度"
+              },
+              {
+                "id": "C",
+                "text": "如果这次她失败了，她可能读不成研究生了，但是我相信，她也会抓住别的机会获得成功"
+              },
+              {
+                "id": "D",
+                "text": "自信是成功的首要条件"
+              }
+            ],
+            "answer": [
+              "D",
+              "C",
+              "A",
+              "B"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 213,
+            "id": "b17-i02"
+          },
+          {
+            "page": 112,
+            "prompt": "(3) A. 我有几位非常好的朋友\nB. 这几年不论我生活中遇到什么问题\nC. 都是以前在工厂一起工作的同事，交往几十年了\nD. 节假日我们常在一起跳舞、钓鱼、打球、野游\nE. 我的这些朋友总能想到我，给我出主意想办法",
+            "options": [
+              {
+                "id": "A",
+                "text": "我有几位非常好的朋友"
+              },
+              {
+                "id": "B",
+                "text": "这几年不论我生活中遇到什么问题"
+              },
+              {
+                "id": "C",
+                "text": "都是以前在工厂一起工作的同事，交往几十年了"
+              },
+              {
+                "id": "D",
+                "text": "节假日我们常在一起跳舞、钓鱼、打球、野游"
+              },
+              {
+                "id": "E",
+                "text": "我的这些朋友总能想到我，给我出主意想办法"
+              }
+            ],
+            "answer": [
+              "A",
+              "C",
+              "D",
+              "B",
+              "E"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 213,
+            "id": "b17-i03"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          111,
+          112
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句",
+        "origin": "source",
+        "instructions": "Correct the sentences",
+        "items": [
+          {
+            "page": 112,
+            "prompt": "(1) 我汉字写得很马马虎虎。",
+            "answer": [
+              "我汉字写得马马虎虎。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 213,
+            "id": "b18-i01"
+          },
+          {
+            "page": 112,
+            "prompt": "(2) 我们大家一齐把圣诞树装饰。",
+            "answer": [
+              "我们大家一起把圣诞树装饰一下吧。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 213,
+            "id": "b18-i02"
+          },
+          {
+            "page": 112,
+            "prompt": "(3) 到晚上十二点，我把功课还没有预习完。",
+            "answer": [
+              "到晚上十二点，我还没有把功课预习完"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 213,
+            "id": "b18-i03"
+          },
+          {
+            "page": 112,
+            "prompt": "(4) 我看见他们两个人在摩托车上骑。",
+            "answer": [
+              "我看见他们两个人骑在摩托车上……"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 214,
+            "id": "b18-i04"
+          },
+          {
+            "page": 113,
+            "prompt": "(5) 我们又唱歌又跳舞，玩得很尽情。",
+            "answer": [
+              "我们又唱歌又跳舞，玩得很高兴。",
+              "我们又唱歌又跳舞，玩得很尽兴。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 214,
+            "id": "b18-i05"
+          },
+          {
+            "page": 113,
+            "prompt": "(6) 我今天一支也没有抽烟。",
+            "answer": [
+              "我今天一支烟也没有抽。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 214,
+            "id": "b18-i06"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          112,
+          113
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Diễn đạt theo tình huống dưới đây",
+        "sourceHeading": "情景表达",
+        "origin": "source",
+        "instructions": "Language and context",
+        "items": [
+          {
+            "page": 113,
+            "prompt": "A. 下列句子你会在什么情况下说？\n(1) 我本来也不懂，何必要装出懂的样子呢？\n(2) 行不行凭的是知识和才能，又不是漂亮。\n(3) 假如我那样做了，我这一生都会受到良心的谴责。",
+            "answer": [
+              "别人要求自己假装懂某件事时。",
+              "有人用外貌而非知识和能力判断一个人时。",
+              "面对可能违背良心的选择时。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b19-i01"
+          },
+          {
+            "page": 113,
+            "prompt": "B. 你遇到下列情景怎么说？\n(1) 一个朋友来看你，你要请他去大饭店吃饭，他不同意，用“何必”怎么说？\n(2) 有人说，地球总有一天会毁灭 (huǐmiè: destroy)，无论你赞成不赞成这种观点，都说出你的理由。\n(3) 假如你的好朋友要跟一个人结婚，他/她结婚的理由是，那人很有钱，他/她希望听听你的意见，请说出你的观点。",
+            "answer": [
+              "何必去大饭店呢？我们在家吃点儿家常菜就好了。",
+              "我认为应该重视地球环境的变化，但不能断言具体什么时候会发生灾难。",
+              "我认为结婚不应该只看对方有没有钱，还应该考虑感情和彼此是否合适。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b19-i02"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          113
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "cloze",
+        "title": "Điền từ vào chỗ trống",
+        "sourceHeading": "综合填空",
+        "origin": "source",
+        "instructions": "Fill in the blanks",
+        "wordBank": [],
+        "items": [
+          {
+            "page": 113,
+            "hanzi": "考试是单独面试。我一走①_________小会客厅，坐在正中沙发上的一个老外便站了起来，我认②_________了，他就是贝克先生，公司招聘广告上有他的照片。",
+            "answer": [
+              "进",
+              "出来"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 214,
+            "id": "b20-i01"
+          },
+          {
+            "page": 114,
+            "hanzi": "“是你？！你就是……”贝克先生用流利的中文说出了我的名字，并且快步走到我的面前，紧紧握③_________我的手。\n“原来是你！我找你找④_________很长时间了。”贝克先生一脸的惊喜，激动地转过身对在座的另几位考官说道：“先生们，我给你们介绍一下，这就是救我女儿的那位年轻人。”",
+            "answer": [
+              "住",
+              "了"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 214,
+            "id": "b20-i02"
+          },
+          {
+            "page": 114,
+            "hanzi": "我的心狂跳起来，还没等我说话，贝克先生就把我拉到他旁边的沙发上坐下，说道：“我划船的技术太差了，不小心⑤_________女儿掉进了昆明湖里，要不是你就麻烦了。真抱歉，当时我只顾看女儿，也没来得及向你道谢。”我努力抑制住心跳，认真地说：“贝克先生，您是不是搞错了。⑥_________以前从未见过您，更没救过您的女儿。”",
+            "answer": [
+              "把",
+              "我"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 214,
+            "id": "b20-i03"
+          },
+          {
+            "page": 114,
+            "hanzi": "贝克先生又拉住我说：“你忘记了？四月二日，颐和园昆明湖上……肯定是你！我记得你脸上这颗痣。年轻人，你骗不⑦_________我的。”贝克先生一脸的得意。\n我站起来：“贝克先生，我想您肯定认错人了，我真的没救过您女儿。”",
+            "answer": [
+              "了"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 214,
+            "id": "b20-i04"
+          },
+          {
+            "page": 114,
+            "hanzi": "我说得很坚决，贝克先生一时愣住了。忽然，他又笑了，“年轻人，我欣赏你的诚实，好，你被录取了。”\n这时，我站⑧_________说：“谢谢您的赏识。不过，对不起，我不欣赏您这样的面试，因为这显然是在蒙人。所以，我不想到贵公司工作了。”\n说完，我走出了会客厅。",
+            "answer": [
+              "起来"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 214,
+            "id": "b20-i05"
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          113,
+          114
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 99,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 100,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 101,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 102,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 103,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 104,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 105,
+        "blockIds": [
+          "b05",
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 106,
+        "blockIds": [
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 107,
+        "blockIds": [
+          "b07",
+          "b08",
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 108,
+        "blockIds": [
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 109,
+        "blockIds": [
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 110,
+        "blockIds": [
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 111,
+        "blockIds": [
+          "b16",
+          "b16-dialogue",
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 112,
+        "blockIds": [
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 113,
+        "blockIds": [
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 114,
+        "blockIds": [
+          "b20"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v6/l20",
+    "sourceSha256": "84b1bf986242f1d9ef2be4a808d22d2e948f492068e11b6675344b6f99e2d438",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 440535,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 9275,
+        "endMs": 46935,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 48735,
+        "endMs": 82450,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 83355,
+        "endMs": 88850,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 90005,
+        "endMs": 114210,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 115685,
+        "endMs": 122700,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 123775,
+        "endMs": 134735,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 136175,
+        "endMs": 140305,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 141695,
+        "endMs": 155070,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 156325,
+        "endMs": 164570,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 165415,
+        "endMs": 200065,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 201315,
+        "endMs": 204540,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i12",
+        "startMs": 205485,
+        "endMs": 208560,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i13",
+        "startMs": 209675,
+        "endMs": 266305,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i14",
+        "startMs": 267415,
+        "endMs": 275785,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i15",
+        "startMs": 277305,
+        "endMs": 282295,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i16",
+        "startMs": 283355,
+        "endMs": 331245,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i17",
+        "startMs": 332505,
+        "endMs": 334045,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i18",
+        "startMs": 334715,
+        "endMs": 348685,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i19",
+        "startMs": 350055,
+        "endMs": 419865,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i20",
+        "startMs": 421075,
+        "endMs": 423710,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i21",
+        "startMs": 424735,
+        "endMs": 435785,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {},
+  "notes": {},
+  "approvals": {
+    "b17-i01": {
+      "itemId": "b17-i01",
+      "mode": "ordering",
+      "sourcePage": 213,
+      "expected": [
+        [
+          "B"
+        ],
+        [
+          "C"
+        ],
+        [
+          "A"
+        ],
+        [
+          "D"
+        ]
+      ],
+      "fingerprint": "[\"b17\",\"ordering\",\"b17-i01\",111,\"(1) A. 难道她也会成功吗？当然是不可能的\\nB. 彭艺云真够自信，真够幸运的\\nC. 假如这次考试，她遇到的教授不是阿加尔，而是另外一个人，结果又会怎样呢？\\nD. 因此可以说，她的成功虽然在于她的自信，但是更在于她遇了阿加尔这样的教授。\",null,[{\"id\":\"A\",\"text\":\"难道她也会成功吗？当然是不可能的\"},{\"id\":\"B\",\"text\":\"彭艺云真够自信，真够幸运的\"},{\"id\":\"C\",\"text\":\"假如这次考试，她遇到的教授不是阿加尔，而是另外一个人，结果又会怎样呢？\"},{\"id\":\"D\",\"text\":\"因此可以说，她的成功虽然在于她的自信，但是更在于她遇了阿加尔这样的教授。\"}],null,[\"B\",\"C\",\"A\",\"D\"],\"source-key\",213]"
+    },
+    "b17-i02": {
+      "itemId": "b17-i02",
+      "mode": "ordering",
+      "sourcePage": 213,
+      "expected": [
+        [
+          "D"
+        ],
+        [
+          "C"
+        ],
+        [
+          "A"
+        ],
+        [
+          "B"
+        ]
+      ],
+      "fingerprint": "[\"b17\",\"ordering\",\"b17-i02\",112,\"(2) A. 当然，自信并不一定就成功，但自信者也不怕失败\\nB. 所以，要成功，首先要自信，要有不怕失败的积极态度\\nC. 如果这次她失败了，她可能读不成研究生了，但是我相信，她也会抓住别的机会获得成功\\nD. 自信是成功的首要条件\",null,[{\"id\":\"A\",\"text\":\"当然，自信并不一定就成功，但自信者也不怕失败\"},{\"id\":\"B\",\"text\":\"所以，要成功，首先要自信，要有不怕失败的积极态度\"},{\"id\":\"C\",\"text\":\"如果这次她失败了，她可能读不成研究生了，但是我相信，她也会抓住别的机会获得成功\"},{\"id\":\"D\",\"text\":\"自信是成功的首要条件\"}],null,[\"D\",\"C\",\"A\",\"B\"],\"source-key\",213]"
+    },
+    "b17-i03": {
+      "itemId": "b17-i03",
+      "mode": "ordering",
+      "sourcePage": 213,
+      "expected": [
+        [
+          "A"
+        ],
+        [
+          "C"
+        ],
+        [
+          "D"
+        ],
+        [
+          "B"
+        ],
+        [
+          "E"
+        ]
+      ],
+      "fingerprint": "[\"b17\",\"ordering\",\"b17-i03\",112,\"(3) A. 我有几位非常好的朋友\\nB. 这几年不论我生活中遇到什么问题\\nC. 都是以前在工厂一起工作的同事，交往几十年了\\nD. 节假日我们常在一起跳舞、钓鱼、打球、野游\\nE. 我的这些朋友总能想到我，给我出主意想办法\",null,[{\"id\":\"A\",\"text\":\"我有几位非常好的朋友\"},{\"id\":\"B\",\"text\":\"这几年不论我生活中遇到什么问题\"},{\"id\":\"C\",\"text\":\"都是以前在工厂一起工作的同事，交往几十年了\"},{\"id\":\"D\",\"text\":\"节假日我们常在一起跳舞、钓鱼、打球、野游\"},{\"id\":\"E\",\"text\":\"我的这些朋友总能想到我，给我出主意想办法\"}],null,[\"A\",\"C\",\"D\",\"B\",\"E\"],\"source-key\",213]"
+    }
+  }
+}

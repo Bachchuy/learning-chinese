@@ -1,0 +1,3911 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v6/l26",
+    "titleHanzi": "第二十六课 梁山伯与祝英台",
+    "titleVi": "Bài 26: Lương Sơn Bá - Chúc Anh Đài",
+    "pdfStart": 193,
+    "pdfEnd": 209,
+    "goals": [
+      "Đọc hiểu nội dung bài khóa về truyền thuyết Lương Sơn Bá - Chúc Anh Đài",
+      "Học từ vựng mới liên quan đến câu chuyện và ngữ cảnh giao tiếp",
+      "Làm các bài tập củng cố kiến thức ngữ pháp và từ vựng"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Bài khóa - (一) 结拜",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Đọc bài khóa",
+        "items": [
+          {
+            "page": 193,
+            "hanzi": "梁山伯与祝英台的故事在中国家喻户晓。",
+            "pinyin": "Liáng Shānbo yǔ Zhù Yīngtái de gùshì zài Zhōngguó jiāyùhùxiǎo.",
+            "meaning": "Câu chuyện Lương Sơn Bá và Chúc Anh Đài nhà nhà đều biết ở Trung Quốc.",
+            "id": "b01-i01"
+          },
+          {
+            "page": 193,
+            "hanzi": "古时候，祝家有个女儿叫祝英台，小名九妹，不仅长得美丽，而且聪明好学。",
+            "pinyin": "Gǔ shíhòu, Zhù jiā yǒu gè nǚ'ér jiào Zhù Yīngtái, xiǎo míng Jiǔmèi, bùjǐn zhǎng de měilì, érqiě cōngmíng hàoxué.",
+            "meaning": "Thời cổ đại, nhà họ Chúc có một cô con gái tên là Chúc Anh Đài, tên nhũ danh là Cửu Muội, không những xinh đẹp mà còn thông minh ham học.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 193,
+            "hanzi": "那时候女人不能上学读书，祝英台常常站在窗前，望着大街上背着书包来来往往的读书人，心里非常羡慕！",
+            "pinyin": "Nà shíhòu nǚrén bùnéng shàngxué dúshū, Zhù Yīngtái chángcháng zhàn zài chuāng qián, wàngzhe dàjiē shàng bēizhe shūbāo láiláiwǎngwǎng de dúshū rén, xīnlǐ fēicháng xiànmù!",
+            "meaning": "Khi đó phụ nữ không được đi học, Chúc Anh Đài thường đứng trước cửa sổ, nhìn những người đi học đeo cặp sách tấp nập trên đường lớn, trong lòng vô cùng ngưỡng mộ!",
+            "id": "b01-i03"
+          },
+          {
+            "page": 193,
+            "hanzi": "难道女人只能在家里绣花吗？",
+            "pinyin": "Nándào nǚrén zhǐ néng zài jiālǐ xiùhuā ma?",
+            "meaning": "Lẽ nào phụ nữ chỉ có thể thêu thùa ở nhà sao?",
+            "id": "b01-i04"
+          },
+          {
+            "page": 193,
+            "hanzi": "为什么我不能去上学？",
+            "pinyin": "Wèishénme wǒ bùnéng qù shàngxué?",
+            "meaning": "Tại sao tôi không thể đi học?",
+            "id": "b01-i05"
+          },
+          {
+            "page": 193,
+            "hanzi": "想到这儿，祝英台来到父母的房间，对父母说：“爸，妈，我也要到杭州去读书。",
+            "pinyin": "Xiǎngdào zhè'er, Zhù Yīngtái láidào fùmǔ de fángjiān, duì fùmǔ shuō: “Bà, mā, wǒ yě yào dào Hángzhōu qù dúshū.",
+            "meaning": "Nghĩ đến đây, Chúc Anh Đài đến phòng của bố mẹ, nói với bố mẹ rằng: \"Bố, mẹ, con cũng muốn đến Hàng Châu đi học.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 193,
+            "hanzi": "我可以女扮男装，一定不让别人看出来，你们就答应我吧！”",
+            "pinyin": "Wǒ kěyǐ nǚbànnánzhuāng, yīdìng bù ràng biérén kàn chūlái, nǐmen jiù dāyìng wǒ ba!”",
+            "meaning": "Con có thể cải trang thành nam giới, nhất định không để người khác nhìn ra, bố mẹ hãy đồng ý với con đi!\"",
+            "id": "b01-i07"
+          },
+          {
+            "page": 193,
+            "hanzi": "开始，她父母不同意，但经不住女儿苦苦哀求，就只好答应了。",
+            "pinyin": "Kāishǐ, tā fùmǔ bù tóngyì, dàn jīng bù zhù nǚ'ér kǔkǔ āiqiú, jiù zhǐhǎo dāyìng le.",
+            "meaning": "Ban đầu, bố mẹ cô không đồng ý, nhưng chịu không nổi sự nài nỉ khổ sở của con gái, đành phải đồng ý.",
+            "id": "b01-i08"
+          },
+          {
+            "page": 193,
+            "hanzi": "这样祝英台就女扮男装，高高兴兴地来到了杭州万松书院。",
+            "pinyin": "Zhèyàng Zhù Yīngtái jiù nǚbànnánzhuāng, gāogāoxìngxìng de láidào Hángzhōu Wànsōng Shūyuàn.",
+            "meaning": "Thế là Chúc Anh Đài cải trang thành nam giới, vui vẻ đến thư viện Vạn Tùng Hàng Châu.",
+            "id": "b01-i09"
+          },
+          {
+            "page": 193,
+            "hanzi": "到学校的第一天，祝英台就认识了一个叫梁山伯的男生，他学问出众，人品优秀。",
+            "pinyin": "Dào xuéxiào de dì yī tiān, Zhù Yīngtái jiù rènshì le yī gè jiào Liáng Shānbo de nánshēng, tā xuéwèn chūzhòng, rénpǐn yōuxiù.",
+            "meaning": "Ngày đầu tiên đến trường, Chúc Anh Đài đã quen một nam sinh tên là Lương Sơn Bá, học thức xuất chúng, phẩm chất ưu tú.",
+            "id": "b01-i10"
+          },
+          {
+            "page": 194,
+            "hanzi": "祝英台想：这么好的人，要是能天天和他在一起，一定会非常开心。",
+            "pinyin": "Zhù Yīngtái xiǎng: Zhème hǎo de rén, yàoshi néng tiāntiān hé tā zài yīqǐ, yīdìng huì fēicháng kāixīn.",
+            "meaning": "Chúc Anh Đài nghĩ: Người tốt thế này, nếu có thể ngày ngày ở cùng anh ấy, nhất định sẽ vô cùng vui vẻ.",
+            "id": "b01-i11"
+          },
+          {
+            "page": 194,
+            "hanzi": "而梁山伯也对祝英台有一种一见如故的感觉。",
+            "pinyin": "Ér Liáng Shānbo yě duì Zhù Yīngtái yǒu yīzhǒng yījiànrúgù de gǎnjué.",
+            "meaning": "Mà Lương Sơn Bá đối với Chúc Anh Đài cũng có cảm giác vừa nhìn đã như quen biết từ lâu.",
+            "id": "b01-i12"
+          },
+          {
+            "page": 194,
+            "hanzi": "从此，两人学习上互相帮助，生活上互相关心。",
+            "pinyin": "Cóngcǐ, liǎng rén xuéxí shàng hùxiāng bāngzhù, shēnghuó shàng hùxiāng guānxīn.",
+            "meaning": "Từ đó, hai người học tập giúp đỡ lẫn nhau, sinh hoạt quan tâm lẫn nhau.",
+            "id": "b01-i13"
+          },
+          {
+            "page": 194,
+            "hanzi": "后来，他们结拜为兄弟。",
+            "pinyin": "Hòulái, tāmen jiébài wéi xiōngdì.",
+            "meaning": "Sau đó, họ kết nghĩa anh em.",
+            "id": "b01-i14"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          193,
+          194
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Bài khóa - (二) 送别",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Đọc bài khóa",
+        "items": [
+          {
+            "page": 194,
+            "hanzi": "一转眼三年过去了。",
+            "pinyin": "Yī zhuǎnyǎn sān nián guòqù le.",
+            "meaning": "Thoắt cái ba năm đã trôi qua.",
+            "id": "b02-i01"
+          },
+          {
+            "page": 194,
+            "hanzi": "三年间，他们俩一起读书，互相帮助，结下了深厚的情谊。",
+            "pinyin": "Sān nián jiān, tāmen liǎ yīqǐ dúshū, hùxiāng bāngzhù, jié xià le shēnhòu de qíngyì.",
+            "meaning": "Trong ba năm, hai người cùng đọc sách, giúp đỡ lẫn nhau, kết sâu tình nghĩa đậm sâu.",
+            "id": "b02-i02"
+          },
+          {
+            "page": 194,
+            "hanzi": "英台早已深深爱上了山伯，而山伯始终不知英台是个女孩子。",
+            "pinyin": "Yīngtái zǎoyǐ shēnshēn àishàng le Shānbo, ér Shānbo shǐzhōng bù zhī Yīngtái shì gè nǚ háizi.",
+            "meaning": "Anh Đài từ lâu đã yêu sâu sắc Sơn Bá, mà Sơn Bá trước sau không biết Anh Đài là một cô gái.",
+            "id": "b02-i03"
+          },
+          {
+            "page": 194,
+            "hanzi": "一天，英台突然接到家里来的一封信，要她赶快回家。",
+            "pinyin": "Yītiān, Yīngtái tūrán jiēdào jiālǐ lái de yī fēng xìn, yào tā gǎnkuài huí jiā.",
+            "meaning": "Một hôm, Anh Đài bất ngờ nhận được một bức thư từ nhà gửi đến, giục cô mau chóng về nhà.",
+            "id": "b02-i04"
+          },
+          {
+            "page": 194,
+            "hanzi": "可是她不愿意离开山伯，又不便对山伯说，只好向师母说出了自己的心思，并把一个白玉手镯作为爱情的信物交给师母，拜托师母转交给梁山伯。",
+            "pinyin": "Kěshì tā bù yuànyì líkāi Shānbo, yòu bùbiàn duì Shānbo shuō, zhǐhǎo xiàng shīmǔ shuō chū le zìjǐ de xīnsī, bìng bǎ yī gè báiyù shǒuzhuó zuòwéi àiqíng de xìnwù jiāogěi shīmǔ, bàituō shīmǔ zhuǎnjiāogěi Liáng Shānbo.",
+            "meaning": "Nhưng cô không nỡ rời xa Sơn Bá, lại không tiện nói với Sơn Bá, đành nói tâm tư của mình với sư mẫu, đồng thời đưa một chiếc vòng tay ngọc trắng làm tín vật tình yêu cho sư mẫu, nhờ sư mẫu chuyển giao cho Lương Sơn Bá.",
+            "id": "b02-i05"
+          },
+          {
+            "page": 194,
+            "hanzi": "英台要走了，梁山伯给她送行，一路上英台多次暗示山伯，自己是个女孩子，表达对山伯恋恋不舍的感情，但山伯始终没有听出来。",
+            "pinyin": "Yīngtái yào zǒu le, Liáng Shānbo gěi tā sòngxíng, yī lùshàng Yīngtái duōcì ànshì Shānbo, zìjǐ shì gè nǚ háizi, biǎodá duì Shānbo liànliànbùshě de gǎnqíng, dàn Shānbo shǐzhōng méiyǒu tīng chūlái.",
+            "meaning": "Anh Đài sắp đi rồi, Lương Sơn Bá tiễn cô ấy, dọc đường Anh Đài nhiều lần ám chỉ Sơn Bá, bản thân là một con gái, biểu đạt tình cảm lưu luyến không nỡ rời xa Sơn Bá, nhưng Sơn Bá trước sau vẫn không nghe ra.",
+            "id": "b02-i06"
+          },
+          {
+            "page": 194,
+            "hanzi": "山伯一直把英台送出十八里，分别时，英台说，她家有一个小九妹，又聪明又美丽，如果山伯愿意，她可以给山伯做媒，希望山伯能早日来祝家相亲。",
+            "pinyin": "Shānbo yīzhí bǎ Yīngtái sòng chū shíbā lǐ, fēnbié shí, Yīngtái shuō, tā jiā yǒu yī gè xiǎo jiǔmèi, yòu cōngmíng yòu měilì, rúguǒ Shānbo yuànyì, tā kěyǐ gěi Shānbo zuò méi, xīwàng Shānbo néng zǎorì lái Zhù jiā xiāngqīn.",
+            "meaning": "Sơn Bá vẫn luôn tiễn Anh Đài ra mười tám dặm, khi chia tay, Anh Đài nói, nhà cô có một Tiểu Cửu Muội, vừa thông minh vừa xinh đẹp, nếu Sơn Bá bằng lòng, cô có thể làm mối cho Sơn Bá, hy vọng Sơn Bá sớm ngày đến nhà họ Chúc xem mặt.",
+            "id": "b02-i07"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          194
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Bài khóa - (三) 相会",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Đọc bài khóa",
+        "items": [
+          {
+            "page": 194,
+            "hanzi": "山伯从师母那里得到英台赠送给他的白玉镯，才恍然大悟。",
+            "pinyin": "Shānbo cóng shīmǔ nàlǐ dédào Yīngtái zèngsòng gěi tā de báiyù zhuó, cái huǎngrándàwù.",
+            "meaning": "Sơn Bá từ chỗ sư mẫu nhận được chiếc vòng ngọc trắng do Anh Đài tặng, mới chợt hiểu ra.",
+            "id": "b03-i01"
+          },
+          {
+            "page": 194,
+            "hanzi": "原来，与自己一起生活了三年的祝英台是个姑娘，英台所说的小九妹就是她自己。",
+            "pinyin": "Yuánlái, yǔ zìjǐ yīqǐ shēnghuó le sān nián de Zhù Yīngtái shì gè gūniáng, Yīngtái suǒ shuō de xiǎo jiǔmèi jiùshì tā zìjǐ.",
+            "meaning": "Hóa ra, Chúc Anh Đài người đã sống cùng mình ba năm là một cô nương, Tiểu Cửu Muội mà Anh Đài nói chính là bản thân cô ấy.",
+            "id": "b03-i02"
+          },
+          {
+            "page": 194,
+            "hanzi": "于是山伯急忙赶到祝家庄去见英台。",
+            "pinyin": "Yúshì Shānbo jímáng gǎn dào Zhùjiāzhuāng qù jiàn Yīngtái.",
+            "meaning": "Thế là Sơn Bá vội vàng đến Chúc Gia Trang để gặp Anh Đài.",
+            "id": "b03-i03"
+          },
+          {
+            "page": 195,
+            "hanzi": "到了祝家庄，他才知道，英台父亲写信要她回家，是要把她嫁给一个大官的儿子马文才。",
+            "pinyin": "Dào le Zhùjiāzhuāng, tā cái zhīdào, Yīngtái fùqīn xiě xìn yào tā huí jiā, shì yào bǎ tā jià gěi yī gè dà guān de érzi Mǎ Wéncái.",
+            "meaning": "Đến Chúc Gia Trang, anh mới biết, bố Anh Đài viết thư gọi cô về nhà, là muốn gả cô cho con trai của một vị quan lớn Mã Văn Tài.",
+            "id": "b03-i04"
+          },
+          {
+            "page": 195,
+            "hanzi": "祝英台当然不愿意，并与梁山伯在楼台上相会，向山伯表明了自己的爱情。",
+            "pinyin": "Zhù Yīngtái dāngrán bù yuànyì, bìng yǔ Liáng Shānbo zài lóutái shàng xiānghuì, xiàng Shānbo biǎomíng le zìjǐ de àiqíng.",
+            "meaning": "Chúc Anh Đài đương nhiên không đồng ý, đồng thời hội ngộ với Sơn Bá trên lầu đài, bày tỏ tình yêu của mình với Sơn Bá.",
+            "id": "b03-i05"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          194,
+          195
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Bài khóa - (四) 化蝶",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Đọc bài khóa",
+        "items": [
+          {
+            "page": 195,
+            "hanzi": "山伯请人到祝家去求婚。",
+            "pinyin": "Shānbo qǐng rén dào Zhù jiā qù qiúhūn.",
+            "meaning": "Sơn Bá nhờ người đến nhà họ Chúc cầu hôn.",
+            "id": "b04-i01"
+          },
+          {
+            "page": 195,
+            "hanzi": "可英台的父亲认为梁家太穷，不同意女儿嫁给山伯，非逼英台嫁给马文才不可。",
+            "pinyin": "Kě Yīngtái de fùqīn rènwéi Liáng jiā tài qióng, bù tóngyì nǚ'ér jià gěi Shānbo, fēi bī Yīngtái jià gěi Mǎ Wéncái bù kě.",
+            "meaning": "Nhưng bố của Anh Đài cho rằng nhà họ Lương quá nghèo, không đồng ý cho con gái gả cho Sơn Bá, nhất quyết ép Anh Đài gả cho Mã Văn Tài.",
+            "id": "b04-i02"
+          },
+          {
+            "page": 195,
+            "hanzi": "山伯觉得没有了希望，得了一场大病，不久就死了。",
+            "pinyin": "Shānbo juéde méiyǒu le xīwàng, dé le yī chǎng dà bìng, bùjiǔ jiù sǐ le.",
+            "meaning": "Sơn Bá cảm thấy không còn hy vọng, mắc một trận bệnh nặng, không lâu sau liền chết.",
+            "id": "b04-i03"
+          },
+          {
+            "page": 195,
+            "hanzi": "英台听到山伯去世的消息，请求到梁家去吊孝。",
+            "pinyin": "Yīngtái tīngdào Shānbo qùshì de xiāoxī, qǐngqiú dào Liáng jiā qù diàoxiào.",
+            "meaning": "Anh Đài nghe tin Sơn Bá qua đời, xin đến nhà họ Lương để viếng tang.",
+            "id": "b04-i04"
+          },
+          {
+            "page": 195,
+            "hanzi": "但她父亲坚决不答应。",
+            "pinyin": "Dàn tā fùqīn jiānjué bù dāyìng.",
+            "meaning": "Nhưng bố cô kiên quyết không đồng ý.",
+            "id": "b04-i05"
+          },
+          {
+            "page": 195,
+            "hanzi": "后来，马家前来接新娘，英台要求迎亲的花轿一定要路过梁山伯的坟墓，她要向山伯做最后的告别。",
+            "pinyin": "Hòulái, Mǎ jiā qián lái jiē xīnniáng, Yīngtái yàoqiú yíngqīn de huājiào yīdìng yào lùguò Liáng Shānbo de fénmù, tā yào xiàng Shānbo zuò zuìhòu de gàobié.",
+            "meaning": "Sau đó, nhà họ Mã đến đón dâu, Anh Đài yêu cầu kiệu hoa đón dâu nhất định phải đi qua mộ của Lương Sơn Bá, cô muốn từ biệt lần cuối với Sơn Bá.",
+            "id": "b04-i06"
+          },
+          {
+            "page": 195,
+            "hanzi": "不然，宁可死也不进马家的门。",
+            "pinyin": "Bùrán, nìngkě sǐ yě bù jìn Mǎ jiā de mén.",
+            "meaning": "Nếu không, thà chết chứ không vào cửa nhà họ Mã.",
+            "id": "b04-i07"
+          },
+          {
+            "page": 195,
+            "hanzi": "她父亲无奈，只好答应。",
+            "pinyin": "Tā fùqīn wúnài, zhǐhǎo dāyìng.",
+            "meaning": "Bố cô bất đắc dĩ, đành phải đồng ý.",
+            "id": "b04-i08"
+          },
+          {
+            "page": 195,
+            "hanzi": "花轿来到了梁山伯的坟墓前。",
+            "pinyin": "Huājiào láidào le Liáng Shānbo de fénmù qián.",
+            "meaning": "Kiệu hoa đã đến trước mộ Lương Sơn Bá.",
+            "id": "b04-i09"
+          },
+          {
+            "page": 195,
+            "hanzi": "英台从轿上下来，跪在墓前，大声痛哭，一边哭一边诉说自己愿与山伯生死在一起的心愿。",
+            "pinyin": "Yīngtái cóng jiào shàng xià lái, guì zài mù qián, dàshēng tòngkū, yībiān kū yībiān sùshuō zìjǐ yuàn yǔ Shānbo shēngsǐ zài yīqǐ de xīnyuàn.",
+            "meaning": "Anh Đài từ trên kiệu bước xuống, quỳ trước mộ, khóc lớn đau đớn, vừa khóc vừa kể lể tâm nguyện muốn sống chết bên Sơn Bá.",
+            "id": "b04-i10"
+          },
+          {
+            "page": 195,
+            "hanzi": "这时，突然间，天空乌云翻滚，远处雷声隆隆，刮起了大风，下起了大雨，一声霹雳之后，梁山伯的坟墓一下子裂开了，祝英台向前一跃，跳入墓中，坟墓又立刻合上了。",
+            "pinyin": "Zhè shí, tūrán jiān, tiānkōng wūyún fāngǔn, yuǎnchù léishēng lónglóng, guā qǐ le dà fēng, xià qǐ le dà yǔ, yī shēng pīlì zhīhòu, Liáng Shānbo de fénmù yīxiàzi liè kāi le, Zhù Yīngtái xiàng qián yī yuè, tiào rù mù zhōng, fénmù yòu lìkè hé shàng le.",
+            "meaning": "Lúc này, đột nhiên, bầu trời mây đen cuồn cuộn, đằng xa tiếng sấm ầm ầm, nổi gió lớn, mưa lớn trút xuống, sau một tiếng sét, ngôi mộ của Lương Sơn Bá bỗng chốc nứt ra, Chúc Anh Đài lao về phía trước một bước, nhảy vào trong mộ, ngôi mộ lập tức khép lại.",
+            "id": "b04-i11"
+          },
+          {
+            "page": 195,
+            "hanzi": "一会儿，乌云散去，雨过天晴，空中出现了一道彩虹，坟墓里飞出了一对蝴蝶，这对美丽的蝴蝶，在空中翩翩起舞，自由飞翔。",
+            "pinyin": "Yīhuǐ'er, wūyún sàn qù, yǔ guò tiān qíng, kōngzhōng chūxiàn le yī dào cǎihóng, fénmù lǐ fēi chū le yī duì húdié, zhè duì měilì de húdié, zài kōngzhōng piānpiān qǐwǔ, zìyóu fēixiáng.",
+            "meaning": "Chẳng mấy chốc, mây đen tan đi, mưa tạnh trời quang, trên không trung xuất hiện một dải cầu vồng, từ trong mộ bay ra một đôi bướm, đôi bướm xinh đẹp này, tung tăng nhảy múa trên bầu trời, tự do bay lượn.",
+            "id": "b04-i12"
+          },
+          {
+            "page": 195,
+            "hanzi": "从此，梁山伯与祝英台的故事，就在中国代代流传。",
+            "pinyin": "Cóngcǐ, Liáng Shānbo yǔ Zhù Yīngtái de gùshì, jiù zài Zhōngguó dàidài liúchuán.",
+            "meaning": "Từ đó, câu chuyện Lương Sơn Bá và Chúc Anh Đài được lưu truyền qua nhiều đời ở Trung Quốc.",
+            "id": "b04-i13"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          195
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới - 生词",
+        "sourceHeading": "生词 Shēngcí",
+        "origin": "source",
+        "instructions": "Học từ mới",
+        "items": [
+          {
+            "page": 196,
+            "hanzi": "结拜",
+            "pinyin": "jiébài",
+            "hanViet": "kết bái",
+            "wordType": "动",
+            "meaning": "kết bái",
+            "id": "b05-i01"
+          },
+          {
+            "page": 196,
+            "hanzi": "传说",
+            "pinyin": "chuánshuō",
+            "hanViet": "truyền thuyết",
+            "wordType": "名",
+            "meaning": "truyền thuyết",
+            "id": "b05-i02"
+          },
+          {
+            "page": 196,
+            "hanzi": "家喻户晓",
+            "pinyin": "jiāyùhùxiǎo",
+            "hanViet": "gia dụ hộ hiểu",
+            "wordType": "",
+            "meaning": "ai nấy đều biết",
+            "id": "b05-i03"
+          },
+          {
+            "page": 196,
+            "hanzi": "好学",
+            "pinyin": "hàoxué",
+            "hanViet": "hiếu học",
+            "wordType": "动",
+            "meaning": "ham học",
+            "id": "b05-i04"
+          },
+          {
+            "page": 196,
+            "hanzi": "绣花",
+            "pinyin": "xiùhuā",
+            "hanViet": "tú hoa",
+            "wordType": "",
+            "meaning": "thêu hoa",
+            "id": "b05-i05"
+          },
+          {
+            "page": 196,
+            "hanzi": "女扮男装",
+            "pinyin": "nǚbànnánzhuāng",
+            "hanViet": "nữ phán nam trang",
+            "wordType": "",
+            "meaning": "gái giả trai; nữ đóng giả nam",
+            "id": "b05-i06"
+          },
+          {
+            "page": 196,
+            "hanzi": "经不住",
+            "pinyin": "jīng bu zhù",
+            "hanViet": "kinh bất trụ",
+            "wordType": "",
+            "meaning": "không chịu được",
+            "id": "b05-i07"
+          },
+          {
+            "page": 196,
+            "hanzi": "苦苦",
+            "pinyin": "kǔkǔ",
+            "hanViet": "khổ khổ",
+            "wordType": "副",
+            "meaning": "khổ sở",
+            "id": "b05-i08"
+          },
+          {
+            "page": 196,
+            "hanzi": "哀求",
+            "pinyin": "āiqiú",
+            "hanViet": "ai cầu",
+            "wordType": "动",
+            "meaning": "van xin, van nài",
+            "id": "b05-i09"
+          },
+          {
+            "page": 196,
+            "hanzi": "男生",
+            "pinyin": "nánshēng",
+            "hanViet": "nam sinh",
+            "wordType": "名",
+            "meaning": "học sinh nam",
+            "id": "b05-i10"
+          },
+          {
+            "page": 196,
+            "hanzi": "学问",
+            "pinyin": "xuéwen",
+            "hanViet": "học vấn",
+            "wordType": "名",
+            "meaning": "học vấn",
+            "id": "b05-i11"
+          },
+          {
+            "page": 196,
+            "hanzi": "出众",
+            "pinyin": "chūzhòng",
+            "hanViet": "xuất chúng",
+            "wordType": "形",
+            "meaning": "xuất chúng",
+            "id": "b05-i12"
+          },
+          {
+            "page": 196,
+            "hanzi": "人品",
+            "pinyin": "rénpǐn",
+            "hanViet": "nhân phẩm",
+            "wordType": "名",
+            "meaning": "phẩm chất (con người)",
+            "id": "b05-i13"
+          },
+          {
+            "page": 196,
+            "hanzi": "一见如故",
+            "pinyin": "yí jiàn rú gù",
+            "hanViet": "nhất kiến như cố",
+            "wordType": "",
+            "meaning": "vừa nhìn thấy đã như là tri kỉ",
+            "id": "b05-i14"
+          },
+          {
+            "page": 196,
+            "hanzi": "结",
+            "pinyin": "jié",
+            "hanViet": "kết",
+            "wordType": "动",
+            "meaning": "kết giao",
+            "id": "b05-i15"
+          },
+          {
+            "page": 197,
+            "hanzi": "兄弟",
+            "pinyin": "xiōngdì",
+            "hanViet": "huynh đệ",
+            "wordType": "名",
+            "meaning": "anh em",
+            "id": "b05-i16"
+          },
+          {
+            "page": 197,
+            "hanzi": "深厚",
+            "pinyin": "shēnhòu",
+            "hanViet": "thâm hậu",
+            "wordType": "形",
+            "meaning": "sâu sắc",
+            "id": "b05-i17"
+          },
+          {
+            "page": 197,
+            "hanzi": "情谊",
+            "pinyin": "qíngyì",
+            "hanViet": "tình nghị",
+            "wordType": "名",
+            "meaning": "tình bạn bè",
+            "id": "b05-i18"
+          },
+          {
+            "page": 197,
+            "hanzi": "送行",
+            "pinyin": "sòngxíng",
+            "hanViet": "tống hành",
+            "wordType": "动",
+            "meaning": "tiễn biệt",
+            "id": "b05-i19"
+          },
+          {
+            "page": 197,
+            "hanzi": "始终",
+            "pinyin": "shǐzhōng",
+            "hanViet": "thủy chung",
+            "wordType": "副",
+            "meaning": "luôn, trước sau",
+            "id": "b05-i20"
+          },
+          {
+            "page": 197,
+            "hanzi": "明言",
+            "pinyin": "míngyán",
+            "hanViet": "minh ngôn",
+            "wordType": "动",
+            "meaning": "nói rõ ràng",
+            "id": "b05-i21"
+          },
+          {
+            "page": 197,
+            "hanzi": "师母",
+            "pinyin": "shīmǔ",
+            "hanViet": "sư mẫu",
+            "wordType": "名",
+            "meaning": "sư mẫu, vợ thầy giáo",
+            "id": "b05-i22"
+          },
+          {
+            "page": 197,
+            "hanzi": "心思",
+            "pinyin": "xīnsi",
+            "hanViet": "tâm ý",
+            "wordType": "名",
+            "meaning": "tâm ý, tâm tư",
+            "id": "b05-i23"
+          },
+          {
+            "page": 197,
+            "hanzi": "玉",
+            "pinyin": "yù",
+            "hanViet": "ngọc",
+            "wordType": "名",
+            "meaning": "ngọc",
+            "id": "b05-i24"
+          },
+          {
+            "page": 197,
+            "hanzi": "手镯",
+            "pinyin": "shǒuzhuó",
+            "hanViet": "thủ trạc",
+            "wordType": "名",
+            "meaning": "vòng tay",
+            "id": "b05-i25"
+          },
+          {
+            "page": 197,
+            "hanzi": "拜托",
+            "pinyin": "bàituō",
+            "hanViet": "bái thác",
+            "wordType": "动",
+            "meaning": "nhờ vả, trông cậy",
+            "id": "b05-i26"
+          },
+          {
+            "page": 197,
+            "hanzi": "转交",
+            "pinyin": "zhuǎnjiāo",
+            "hanViet": "chuyển giao",
+            "wordType": "动",
+            "meaning": "chuyển giao",
+            "id": "b05-i27"
+          },
+          {
+            "page": 197,
+            "hanzi": "信物",
+            "pinyin": "xìnwù",
+            "hanViet": "tín vật",
+            "wordType": "名",
+            "meaning": "tín vật, ngầm ra hiệu",
+            "id": "b05-i28"
+          },
+          {
+            "page": 197,
+            "hanzi": "暗示",
+            "pinyin": "ànshì",
+            "hanViet": "ám thị",
+            "wordType": "动",
+            "meaning": "ám thị",
+            "id": "b05-i29"
+          },
+          {
+            "page": 197,
+            "hanzi": "做媒",
+            "pinyin": "zuòméi",
+            "hanViet": "tác môi",
+            "wordType": "",
+            "meaning": "làm mối",
+            "id": "b05-i30"
+          },
+          {
+            "page": 197,
+            "hanzi": "相亲",
+            "pinyin": "xiāng qīn",
+            "hanViet": "tương thân",
+            "wordType": "",
+            "meaning": "xem mặt",
+            "id": "b05-i31"
+          },
+          {
+            "page": 197,
+            "hanzi": "赠送",
+            "pinyin": "zèngsòng",
+            "hanViet": "tặng tống",
+            "wordType": "动",
+            "meaning": "tặng",
+            "id": "b05-i32"
+          },
+          {
+            "page": 197,
+            "hanzi": "嫁",
+            "pinyin": "jià",
+            "hanViet": "giá",
+            "wordType": "动",
+            "meaning": "gả",
+            "id": "b05-i33"
+          },
+          {
+            "page": 197,
+            "hanzi": "官",
+            "pinyin": "guān",
+            "hanViet": "quan",
+            "wordType": "名",
+            "meaning": "quan (chức)",
+            "id": "b05-i34"
+          },
+          {
+            "page": 197,
+            "hanzi": "楼台",
+            "pinyin": "lóutái",
+            "hanViet": "lâu đài",
+            "wordType": "名",
+            "meaning": "ban công, lầu đài",
+            "id": "b05-i35"
+          },
+          {
+            "page": 197,
+            "hanzi": "相会",
+            "pinyin": "xiānghuì",
+            "hanViet": "tương hội",
+            "wordType": "动",
+            "meaning": "gặp gỡ",
+            "id": "b05-i36"
+          },
+          {
+            "page": 197,
+            "hanzi": "表明",
+            "pinyin": "biǎomíng",
+            "hanViet": "biểu minh",
+            "wordType": "动",
+            "meaning": "tỏ rõ",
+            "id": "b05-i37"
+          },
+          {
+            "page": 197,
+            "hanzi": "化",
+            "pinyin": "huà",
+            "hanViet": "hóa",
+            "wordType": "动",
+            "meaning": "thay đổi, biến hóa",
+            "id": "b05-i38"
+          },
+          {
+            "page": 197,
+            "hanzi": "蝶",
+            "pinyin": "dié",
+            "hanViet": "điệp",
+            "wordType": "名",
+            "meaning": "bướm",
+            "id": "b05-i39"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          196,
+          197
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "comprehension",
+        "title": "Trả lời câu hỏi bài khóa",
+        "sourceHeading": "回答课文问题 Questions about the text",
+        "origin": "source",
+        "instructions": "Trả lời câu hỏi theo bài khóa",
+        "items": [
+          {
+            "page": 196,
+            "prompt": "(1) 祝英台是个什么样的女孩子？她为什么要女扮男装？",
+            "id": "b06-i01",
+            "answer": [
+              "祝英台美丽、聪明好学。因为当时女子不能上学，她为了到杭州读书而女扮男装。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 196,
+            "prompt": "(2) 祝英台为什么多次向梁山伯暗示自己是个女孩子？",
+            "id": "b06-i02",
+            "answer": [
+              "因为她早已爱上梁山伯，不愿与他分别，希望他明白自己的身份和心意。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 196,
+            "prompt": "(3) 梁山伯是怎么知道祝英台是个姑娘的？知道以后他去祝家干什么？",
+            "id": "b06-i03",
+            "answer": [
+              "师母把祝英台留下的白玉手镯交给他，他才明白祝英台是个姑娘，便急忙到祝家见她，后来请人求婚。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 196,
+            "prompt": "(4) 梁山伯为什么感到没有了希望？",
+            "id": "b06-i04",
+            "answer": [
+              "因为祝英台的父亲嫌梁家穷，坚持把女儿嫁给马文才，不同意他们的婚事。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 196,
+            "prompt": "(5) 祝英台为什么要求花轿从梁山伯坟墓前经过？",
+            "id": "b06-i05",
+            "answer": [
+              "因为她想在出嫁前到梁山伯的墓前向他做最后的告别。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 196,
+            "prompt": "(6) 到了梁山伯坟墓前，发生了什么事情？",
+            "id": "b06-i06",
+            "answer": [
+              "按照传说，祝英台在墓前痛哭，突然风雨交加，坟墓裂开，她跳了进去，坟墓合上。后来雨过天晴，墓中飞出一对蝴蝶。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          196
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ vựng (tiếp theo)",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 198,
+            "hanzi": "求婚",
+            "pinyin": "qiúhūn",
+            "hanViet": "cầu hôn",
+            "wordType": "động từ",
+            "meaning": "cầu hôn",
+            "id": "b07-i01"
+          },
+          {
+            "page": 198,
+            "hanzi": "逼",
+            "pinyin": "bī",
+            "hanViet": "bức",
+            "wordType": "động từ",
+            "meaning": "ép, bắt buộc",
+            "id": "b07-i02"
+          },
+          {
+            "page": 198,
+            "hanzi": "请求",
+            "pinyin": "qǐngqiú",
+            "hanViet": "thỉnh cầu",
+            "wordType": "động từ",
+            "meaning": "thỉnh cầu",
+            "id": "b07-i03"
+          },
+          {
+            "page": 198,
+            "hanzi": "吊孝",
+            "pinyin": "diàoxiào",
+            "hanViet": "điếu hiếu",
+            "wordType": "động từ",
+            "meaning": "viếng đám tang, phúng viếng",
+            "id": "b07-i04"
+          },
+          {
+            "page": 198,
+            "hanzi": "坚决",
+            "pinyin": "jiānjué",
+            "hanViet": "kiên quyết",
+            "wordType": "tính từ",
+            "meaning": "kiên quyết",
+            "id": "b07-i05"
+          },
+          {
+            "page": 198,
+            "hanzi": "路过",
+            "pinyin": "lùguò",
+            "hanViet": "lộ quá",
+            "wordType": "động từ",
+            "meaning": "đi qua",
+            "id": "b07-i06"
+          },
+          {
+            "page": 198,
+            "hanzi": "坟墓",
+            "pinyin": "fénmù",
+            "hanViet": "phần mộ",
+            "wordType": "danh từ",
+            "meaning": "phần mộ",
+            "id": "b07-i07"
+          },
+          {
+            "page": 198,
+            "hanzi": "墓",
+            "pinyin": "mù",
+            "hanViet": "mộ",
+            "wordType": "danh từ",
+            "meaning": "mộ",
+            "id": "b07-i08"
+          },
+          {
+            "page": 198,
+            "hanzi": "告别",
+            "pinyin": "gàobié",
+            "hanViet": "cáo biệt",
+            "wordType": "động từ",
+            "meaning": "cáo biệt",
+            "id": "b07-i09"
+          },
+          {
+            "page": 198,
+            "hanzi": "宁可",
+            "pinyin": "nìngkě",
+            "hanViet": "ninh khả",
+            "wordType": "phó từ",
+            "meaning": "thà rằng",
+            "id": "b07-i10"
+          },
+          {
+            "page": 198,
+            "hanzi": "迎亲",
+            "pinyin": "yíng qīn",
+            "hanViet": "nghênh thân",
+            "wordType": "động từ",
+            "meaning": "đón dâu",
+            "id": "b07-i11"
+          },
+          {
+            "page": 198,
+            "hanzi": "花轿",
+            "pinyin": "huājiào",
+            "hanViet": "hoa kiệu",
+            "wordType": "danh từ",
+            "meaning": "kiệu hoa, rước dâu",
+            "id": "b07-i12"
+          },
+          {
+            "page": 198,
+            "hanzi": "跪",
+            "pinyin": "guì",
+            "hanViet": "quỳ",
+            "wordType": "động từ",
+            "meaning": "quỳ",
+            "id": "b07-i13"
+          },
+          {
+            "page": 198,
+            "hanzi": "痛哭",
+            "pinyin": "tòngkū",
+            "hanViet": "thống khóc",
+            "wordType": "động từ",
+            "meaning": "khóc lóc thảm thiết",
+            "id": "b07-i14"
+          },
+          {
+            "page": 198,
+            "hanzi": "诉说",
+            "pinyin": "sùshuō",
+            "hanViet": "tố thuyết",
+            "wordType": "động từ",
+            "meaning": "nói, kể lể",
+            "id": "b07-i15"
+          },
+          {
+            "page": 198,
+            "hanzi": "心愿",
+            "pinyin": "xīnyuàn",
+            "hanViet": "tâm nguyện",
+            "wordType": "danh từ",
+            "meaning": "tâm nguyện",
+            "id": "b07-i16"
+          },
+          {
+            "page": 198,
+            "hanzi": "乌云",
+            "pinyin": "wūyún",
+            "hanViet": "ô vân",
+            "wordType": "danh từ",
+            "meaning": "đám mây đen",
+            "id": "b07-i17"
+          },
+          {
+            "page": 198,
+            "hanzi": "翻滚",
+            "pinyin": "fāngǔn",
+            "hanViet": "phiên cổn",
+            "wordType": "động từ",
+            "meaning": "lăn lộn, cuồn cuộn",
+            "id": "b07-i18"
+          },
+          {
+            "page": 198,
+            "hanzi": "雷",
+            "pinyin": "léi",
+            "hanViet": "lôi",
+            "wordType": "danh từ",
+            "meaning": "sấm",
+            "id": "b07-i19"
+          },
+          {
+            "page": 198,
+            "hanzi": "隆隆",
+            "pinyin": "lónglóng",
+            "hanViet": "long long",
+            "wordType": "tượng thanh",
+            "meaning": "ầm ầm, ình ình",
+            "id": "b07-i20"
+          },
+          {
+            "page": 198,
+            "hanzi": "霹雳",
+            "pinyin": "pīlì",
+            "hanViet": "tịch lịch",
+            "wordType": "danh từ",
+            "meaning": "sét",
+            "id": "b07-i21"
+          },
+          {
+            "page": 199,
+            "hanzi": "裂",
+            "pinyin": "liè",
+            "hanViet": "liệt",
+            "wordType": "động từ",
+            "meaning": "vỡ, nứt",
+            "id": "b07-i22"
+          },
+          {
+            "page": 199,
+            "hanzi": "跃",
+            "pinyin": "yuè",
+            "hanViet": "dược",
+            "wordType": "động từ",
+            "meaning": "nhảy",
+            "id": "b07-i23"
+          },
+          {
+            "page": 199,
+            "hanzi": "散",
+            "pinyin": "sàn",
+            "hanViet": "tán",
+            "wordType": "động từ",
+            "meaning": "(mây) tan",
+            "id": "b07-i24"
+          },
+          {
+            "page": 199,
+            "hanzi": "蝴蝶",
+            "pinyin": "húdié",
+            "hanViet": "hồ điệp",
+            "wordType": "danh từ",
+            "meaning": "bướm",
+            "id": "b07-i25"
+          },
+          {
+            "page": 199,
+            "hanzi": "翩翩起舞",
+            "pinyin": "piānpiān qǐwǔ",
+            "hanViet": "phiên phiên khởi vũ",
+            "wordType": "động từ",
+            "meaning": "nhảy múa uyển chuyển",
+            "id": "b07-i26"
+          },
+          {
+            "page": 199,
+            "hanzi": "飞翔",
+            "pinyin": "fēixiáng",
+            "hanViet": "phi tường",
+            "wordType": "động từ",
+            "meaning": "bay, bay lượn",
+            "id": "b07-i27"
+          },
+          {
+            "page": 199,
+            "hanzi": "流传",
+            "pinyin": "liúchuán",
+            "hanViet": "lưu truyền",
+            "wordType": "động từ",
+            "meaning": "lưu truyền",
+            "id": "b07-i28"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          198,
+          199
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Tên riêng",
+        "sourceHeading": "专名",
+        "origin": "source",
+        "items": [
+          {
+            "page": 199,
+            "hanzi": "祝家庄",
+            "pinyin": "Zhùjiāzhuāng",
+            "hanViet": "Chúc Gia Trang",
+            "meaning": "Chúc gia trang",
+            "id": "b08-i01"
+          },
+          {
+            "page": 199,
+            "hanzi": "马文才",
+            "pinyin": "Mǎ Wéncái",
+            "meaning": "Mã Văn Tài",
+            "id": "b08-i02",
+            "hanViet": "Mã Văn Tài"
+          },
+          {
+            "page": 199,
+            "hanzi": "万松书院",
+            "pinyin": "Wànsōng shūyuàn",
+            "hanViet": "Vạn Tùng thư viện",
+            "meaning": "Vạn Tùng thư viện",
+            "id": "b08-i03"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          199
+        ]
+      },
+      {
+        "kind": "wordUsage",
+        "format": "grammar-pattern",
+        "title": "Cách dùng từ ngữ",
+        "sourceHeading": "词语用法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 199,
+            "title": "由于",
+            "explanation": "Giới từ “由于” biểu thị nguyên nhân. Có thể đặt sau “是”, cũng có thể đặt trước hoặc sau chủ ngữ. Liên từ “由于” cũng có thể biểu thị nguyên nhân đồng nghĩa với “因为” (trong khẩu ngữ thường dùng “因为”, rất ít dùng “由于”). So sánh “由于” và “因为”: liên từ “由于” có thể kết hợp với “因此”, “因而” trong một câu, còn “因为” không thể; “因为” có thể dùng ở phân câu sau, “由于” không thể.",
+            "examples": [
+              {
+                "hanzi": "他不参加是由于最近身体不太好。",
+                "pinyin": "Tā bù cānjiā shì yóuyú zuìjìn shēntǐ bù tài hǎo.",
+                "meaning": "Anh ấy không tham gia là do sức khỏe dạo này không được tốt lắm.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "参加",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "由于",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "最近",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "身体",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不太好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "由于古时候女子不能上学读书，祝英台常常靠在窗前，望着大街上背着书包来来往往的人，心里非常羡慕。",
+                "pinyin": "Yóuyú gǔ shíhou nǚzǐ bùnéng shàngxué dúshū, Zhù Yīngtái chángcháng kào zài chuāngqián, wàngzhe dàjiē shàng bēizhe shūbāo láilái wǎngwǎng de rén, xīnlǐ fēicháng xiànmù.",
+                "meaning": "Do phụ nữ thời cổ đại không được đi học, Chúc Anh Đài thường tựa cửa sổ, nhìn những người đeo cặp sách đi lại ngoài đường, trong lòng vô cùng ngưỡng mộ.",
+                "segments": [
+                  {
+                    "text": "由于",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "古时候",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "女子",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不能",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "上学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "读书",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "祝英台",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "常常",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "靠",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "在",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "窗前",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "望着",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "大街",
+                    "role": "object"
+                  },
+                  {
+                    "text": "上",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "背着",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "书包",
+                    "role": "object"
+                  },
+                  {
+                    "text": "来来往往",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "人",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "心里",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "非常",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "羡慕",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "由于多年劳累，他得了一身病。",
+                "pinyin": "Yóuyú duōnián láolèi, tā dé le yì shēn bìng.",
+                "meaning": "Do nhiều năm lao lực, anh ấy mang bệnh đầy người.",
+                "segments": [
+                  {
+                    "text": "由于",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "多年",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "劳累",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "得",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一身",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "病",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "由于这个故事非常感人，所以一直在民间流传。",
+                "pinyin": "Yóuyú zhège gùshì fēicháng gǎnrén, suǒyǐ yìzhí zài mínjiān liúchuán.",
+                "meaning": "Vì câu chuyện này vô cùng cảm động, nên vẫn luôn lưu truyền trong dân gian.",
+                "segments": [
+                  {
+                    "text": "由于",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "这个",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "故事",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "非常",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "感人",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "所以",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一直",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "在",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "民间",
+                    "role": "object"
+                  },
+                  {
+                    "text": "流传",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "由于她学习非常刻苦，因而考上了一个好大学。",
+                "pinyin": "Yóuyú tā xuéxí fēicháng kèkǔ, yīn'ér kǎoshàng le yí gè hǎo dàxué.",
+                "meaning": "Do cô ấy học tập vô cùng chăm chỉ, cho nên đã thi đỗ vào một trường đại học tốt.",
+                "segments": [
+                  {
+                    "text": "由于",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "学习",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "非常",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "刻苦",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "因而",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "考上",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一个",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "大学",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他所以也搬到这个小区来住，因为这里安静，离上班的地方近。",
+                "pinyin": "Tā suǒyǐ yě bān dào zhège xiǎoqū lái zhù, yīnwèi zhèlǐ ānjìng, lí shàngbān de dìfang jìn.",
+                "meaning": "Anh ấy chuyển đến khu dân cư này ở là vì ở đây yên tĩnh, gần nơi đi làm.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "所以",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "也",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "搬",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "到",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "这个",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "小区",
+                    "role": "object"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "住",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "因为",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "这里",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "安静",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "离",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上班",
+                    "role": "object"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "地方",
+                    "role": "object"
+                  },
+                  {
+                    "text": "近",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i01"
+          },
+          {
+            "page": 200,
+            "title": "为",
+            "explanation": "Động từ “为” có các nghĩa: 1. Làm, thành, là. 2. Trở thành, biến thành. 3. Làm, thi hành. 4. Là. 5. Bị (dùng với 所 trong câu bị động).",
+            "examples": [
+              {
+                "hanzi": "他们在杭州草桥结拜为兄弟。",
+                "pinyin": "Tāmen zài Hángzhōu cǎoqiáo jiébài wèi xiōngdì.",
+                "meaning": "Họ kết nghĩa anh em ở Cầu Cỏ Hàng Châu.",
+                "segments": [
+                  {
+                    "text": "他们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "在",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "杭州",
+                    "role": "object"
+                  },
+                  {
+                    "text": "草桥",
+                    "role": "object"
+                  },
+                  {
+                    "text": "结拜",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "为",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "兄弟",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "大家选他为班长。",
+                "pinyin": "Dàjiā xuǎn tā wèi bānzhǎng.",
+                "meaning": "Mọi người bầu anh ấy làm lớp trưởng.",
+                "segments": [
+                  {
+                    "text": "大家",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "选",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "他",
+                    "role": "object"
+                  },
+                  {
+                    "text": "为",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "班长",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "要以课文为主，通过课文学习词语的用法。",
+                "pinyin": "Yào yǐ kèwén wéizhǔ, tōngguò kèwén xuéxí cíyǔ de yòngfǎ.",
+                "meaning": "Phải lấy bài khóa làm chính, thông qua bài khóa học cách dùng từ ngữ.",
+                "segments": [
+                  {
+                    "text": "要",
+                    "role": "other"
+                  },
+                  {
+                    "text": "以",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "课文",
+                    "role": "other"
+                  },
+                  {
+                    "text": "为主",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，通过课文学习词语的用法。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "梁山伯和祝英台最后化为一对蝴蝶。",
+                "pinyin": "Liáng Shānbo hé Zhù Yīngtái zuìhòu huà wéi yí duì húdié.",
+                "meaning": "Lương Sơn Bá và Chúc Anh Đài cuối cùng hóa thành một đôi bướm.",
+                "segments": [
+                  {
+                    "text": "梁山伯",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "和",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "祝英台",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "最后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "化为",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一对",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "蝴蝶",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "一个人一生中，有所不为才能有所为。",
+                "pinyin": "Yí gè rén yìshēng zhōng, yǒu suǒ bù wéi cáinéng yǒu suǒ wéi.",
+                "meaning": "Đời người có cái không nên làm thì mới có cái nên làm.",
+                "segments": [
+                  {
+                    "text": "一个",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "人",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "一生",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "中",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "有所",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不为",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "才能",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "有所",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "为",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "中国大陆总面积为960多万平方公里，海洋总面积为470多万平方公里。",
+                "pinyin": "Zhōngguó dàlù zǒng miànjī wèi jiǔbǎi liùshí duō wàn píngfāng gōnglǐ, hǎiyáng zǒng miànjī wèi sìbǎi qīshí duō wàn píngfāng gōnglǐ.",
+                "meaning": "Tổng diện tích lục địa Trung Quốc là hơn 9,6 triệu kilômét vuông, tổng diện tích hải dương là hơn 4,7 triệu kilômét vuông.",
+                "segments": [
+                  {
+                    "text": "中国",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "大陆",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "总面积",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "为",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "960多万",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "平方公里",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "海洋",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "总面积",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "为",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "470多万",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "平方公里",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她为这个故事所感动，想把它改成电影。",
+                "pinyin": "Tā wèi zhège gùshì suǒ gǎndòng, xiǎng bǎ tā gǎichéng diànyǐng.",
+                "meaning": "Cô ấy bị cảm động bởi câu chuyện này, muốn chuyển thể nó thành phim điện ảnh.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "other"
+                  },
+                  {
+                    "text": "为",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "这个故事",
+                    "role": "other"
+                  },
+                  {
+                    "text": "所",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "感动，想把它改成电影。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i02"
+          },
+          {
+            "page": 201,
+            "title": "表达",
+            "explanation": "Động từ “表达” biểu đạt (ý tưởng hoặc cảm xúc). So sánh “表达” và “表示”: “表达” chủ yếu dùng phương thức nói và viết; “表示” thì dùng phong phú hơn nhiều (có thể là nói/viết, cũng có thể là bản thân sự vật, ký hiệu, màu sắc, ánh mắt, hành vi...). Ngoài ra, “表示” còn là danh từ, còn “表达” chỉ là động từ.",
+            "examples": [
+              {
+                "hanzi": "一路上英台曾多次向山伯暗示自己是个女孩子，表达对山伯恋恋不舍之情。",
+                "pinyin": "Yílù shàng Yīngtái céng duōcì xiàng Shānbo ànshì zìjǐ shì gè nǚháizi, biǎodá duì Shānbo liànliàn bù shě zhī qíng.",
+                "meaning": "Dọc đường Anh Đài nhiều lần ám chỉ với Sơn Bá mình là con gái, bày tỏ tình cảm lưu luyến không nỡ rời xa đối với Sơn Bá.",
+                "segments": [
+                  {
+                    "text": "一路上",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "英台",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "曾",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "多次",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "向",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "山伯",
+                    "role": "object"
+                  },
+                  {
+                    "text": "暗示",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "自己",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "个",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "女孩子",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "表达",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "对",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "山伯",
+                    "role": "object"
+                  },
+                  {
+                    "text": "恋恋不舍",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "之",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "情",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我现在还不能准确地用汉语表达自己的思想和感情。",
+                "pinyin": "Wǒ xiànzài hái bùnéng zhǔnquè de yòng Hànyǔ biǎodá zìjǐ de sīxiǎng hé gǎnqíng.",
+                "meaning": "Bây giờ tôi vẫn chưa thể dùng tiếng Hán để biểu đạt chính xác tư tưởng và tình cảm của mình.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "现在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "还",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不能",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "准确",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "地",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "用",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "表达",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "自己",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "思想",
+                    "role": "object"
+                  },
+                  {
+                    "text": "和",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "感情",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这篇文章充分表达了作者对家乡的热爱。",
+                "pinyin": "Zhè piān wénzhāng chōngfèn biǎodá le zuòzhě duì jiāxiāng de rè'ài.",
+                "meaning": "Bài văn này biểu đạt đầy đủ tình yêu tha thiết của tác giả đối với quê hương.",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "篇",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "文章",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "充分",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "表达",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "作者",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "对",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "家乡",
+                    "role": "object"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "热爱",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "到了短文阶段，要重视培养留学生的成段表达能力。",
+                "pinyin": "Dào le duǎnwén jiēduàn, yào zhòngshì péiyǎng liúxuéshēng de chéng duàn biǎodá nénglì.",
+                "meaning": "Đến giai đoạn đoản văn, phải coi trọng việc bồi dưỡng năng lực biểu đạt thành đoạn của lưu học sinh.",
+                "segments": [
+                  {
+                    "text": "到",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "短文",
+                    "role": "object"
+                  },
+                  {
+                    "text": "阶段",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "要",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "重视",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "培养",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "留学生",
+                    "role": "object"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "成",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "段",
+                    "role": "object"
+                  },
+                  {
+                    "text": "表达",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "能力",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "绿色表示和平。",
+                "pinyin": "Lǜsè biǎoshì hépíng.",
+                "meaning": "Màu xanh biểu thị hòa bình.",
+                "segments": [
+                  {
+                    "text": "绿色",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "表示",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "和平",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我送给他一件礼物表示感谢。",
+                "pinyin": "Wǒ sòng gěi tā yí jiàn lǐwù biǎoshì gǎnxiè.",
+                "meaning": "Tôi tặng anh ấy một món quà để bày tỏ lòng biết ơn.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "送",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "给",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "他",
+                    "role": "object"
+                  },
+                  {
+                    "text": "一件",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "礼物",
+                    "role": "object"
+                  },
+                  {
+                    "text": "表示",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "感谢",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "要提高笔头表达能力，就得多读多写。",
+                "pinyin": "Yào tígāo bǐtóu biǎodá nénglì, jiù děi duō dú duō xiě.",
+                "meaning": "Muốn nâng cao năng lực biểu đạt viết, thì phải đọc nhiều viết nhiều.",
+                "segments": [
+                  {
+                    "text": "要",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "提高",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "笔头",
+                    "role": "object"
+                  },
+                  {
+                    "text": "表达",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "能力",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "多",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "读",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "多",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "写",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这个信物是她爱的表示。",
+                "pinyin": "Zhège xìnwù shì tā ài de biǎoshì.",
+                "meaning": "Tín vật này là biểu hiện tình yêu của cô ấy.",
+                "segments": [
+                  {
+                    "text": "这个信物是她爱的表示。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i03"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          199,
+          200,
+          201,
+          202
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Cách dùng “不然”",
+        "sourceHeading": "(四) 不然",
+        "origin": "source",
+        "instructions": "Nếu không như vậy, không phải như vậy",
+        "items": [
+          {
+            "page": 202,
+            "title": "Tính từ \"不然\"",
+            "hanzi": "你说他笨，其实不然，他可聪明啦。",
+            "pinyin": "Nǐ shuō tā bèn, qíshí bùrán, tā kě cōngmíng la.",
+            "meaning": "Cậu nói nó ngốc, thực ra không phải vậy, nó thông minh lắm đấy.",
+            "explanation": "Biểu thị không như vậy. Chỉ dùng làm vị ngữ.",
+            "examples": [
+              {
+                "hanzi": "你说他笨，其实不然，他可聪明啦。",
+                "pinyin": "Nǐ shuō tā bèn, qíshí bùrán, tā kě cōngmíng la.",
+                "meaning": "Cậu nói nó ngốc, thực ra không phải vậy, nó thông minh lắm đấy.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "他",
+                    "role": "object"
+                  },
+                  {
+                    "text": "笨",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "其实",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不然",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "可",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "聪明",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "啦",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b10-i01"
+          },
+          {
+            "page": 202,
+            "title": "Liên từ \"不然\"",
+            "hanzi": "祝英台要求迎亲的花轿一定要路过梁山伯的坟墓。她要为山伯做最后的告别不然宁可一死。",
+            "pinyin": "Zhù Yīngtái yàoqiú yíngqīn de huājiào yídìng yào lùguò Liáng Shānbó de fénmù. Tā yào wèi Shānbó zuò zuìhòu de gàobié bùrán nìngkě yì sǐ.",
+            "meaning": "Chúc Anh Đài yêu cầu kiệu rước dâu nhất định phải đi qua mộ của Lương Sơn Bá. Cô ấy muốn từ biệt Lương Sơn Bá lần cuối, nếu không thà chết.",
+            "explanation": "Nghĩa là nếu không như vậy, thì dùng để đưa ra phân câu biểu thị kết quả hoặc kết luận. Sau “不然”, còn có thể mang “的话” tăng cường ngữ khí giả thiết. Trong khẩu ngữ cũng có thể nói “要不然” hoặc “要不”.",
+            "examples": [
+              {
+                "hanzi": "祝英台要求迎亲的花轿一定要路过梁山伯的坟墓。她要为山伯做最后的告别不然宁可一死。",
+                "pinyin": "Zhù Yīngtái yàoqiú yíngqīn de huājiào yídìng yào lùguò Liáng Shānbó de fénmù. Tā yào wèi Shānbó zuò zuìhòu de gàobié bùrán nìngkě yì sǐ.",
+                "meaning": "Chúc Anh Đài yêu cầu kiệu rước dâu nhất định phải đi qua mộ của Lương Sơn Bá. Cô ấy muốn từ biệt Lương Sơn Bá lần cuối, nếu không thà chết.",
+                "segments": [
+                  {
+                    "text": "祝英台",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "要求",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "迎亲",
+                    "role": "object"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "花轿",
+                    "role": "object"
+                  },
+                  {
+                    "text": "一定要",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "路过",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "梁山伯",
+                    "role": "object"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "坟墓",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  },
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "为",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "山伯",
+                    "role": "object"
+                  },
+                  {
+                    "text": "做",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "最后",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "告别",
+                    "role": "object"
+                  },
+                  {
+                    "text": "不然",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "宁可",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "一死",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "还是给他打个电话吧，不然他会担心的。",
+                "pinyin": "Háishi gěi tā dǎ ge diànhuà ba, bùrán tā huì dānxīn de.",
+                "meaning": "Hay là gọi điện cho anh ấy đi, nếu không anh ấy sẽ lo lắng đấy.",
+                "segments": [
+                  {
+                    "text": "还是给他打个电话吧，不然他会担心的。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "应该坚持上课，不然的话，你来中国留学干什么？",
+                "pinyin": "Yīnggāi jiānchí shàngkè, bùrán de huà, nǐ lái Zhōngguó liúxué gàn shénme?",
+                "meaning": "Nên kiên trì lên lớp, nếu không thì cậu sang Trung Quốc du học làm gì?",
+                "segments": [
+                  {
+                    "text": "应该坚持上课，不然的话，你来中国留学干什么？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们快点儿吧，要不然该迟到了。（也可以说：我们快点儿吧，要不该迟到了。）",
+                "pinyin": "Wǒmen kuài diǎnr ba, yàobùrán gāi chídào le. (Yě kěyǐ shuō: Wǒmen kuài diǎnr ba, yàobù gāi chídào le.)",
+                "meaning": "Chúng ta nhanh lên chút đi, không thì sắp muộn rồi. (Cũng có thể nói: ... 要不 ...)",
+                "segments": [
+                  {
+                    "text": "我们快点儿吧，要不然该迟到了。（也可以说：我们快点儿吧，要不该迟到了。）",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b10-i02"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          202
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Biểu thị sự so sánh lựa chọn",
+        "sourceHeading": "(五) 宁可",
+        "origin": "source",
+        "instructions": "Thà rằng",
+        "items": [
+          {
+            "page": 202,
+            "title": "Cấu trúc \"宁可\"",
+            "hanzi": "她宁可一死，也不进马家的门。",
+            "pinyin": "Tā nìngkě yì sǐ, yě bú jìn Mǎ jiā de mén.",
+            "meaning": "Cô ấy thà chết chứ không bước vào cửa nhà họ Mã.",
+            "explanation": "\"宁可\" cũng có thể nói \"宁肯\", \"宁愿\". Biểu thị sau khi so sánh sự lợi hại để lựa chọn một giải pháp. Thường dùng trước động từ cũng có thể dùng trước chủ ngữ và thường dùng phối hợp với \"也\".",
+            "examples": [
+              {
+                "hanzi": "她宁可一死，也不进马家的门。",
+                "pinyin": "Tā nìngkě yì sǐ, yě bú jìn Mǎ jiā de mén.",
+                "meaning": "Cô ấy thà chết chứ không bước vào cửa nhà họ Mã.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "宁可",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "一死",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "也",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "进",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "马家",
+                    "role": "object"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "门",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "无论干什么事，宁可把困难想得多一些，也不要把事情看得太容易。",
+                "pinyin": "Wúlùn gàn shénme shì, nìngkě bǎ kùnnan xiǎng de duō yìxiē, yě búyào bǎ shìqing kàn de tài róngyì.",
+                "meaning": "Bất kể làm việc gì, thà nghĩ đến khó khăn nhiều một chút, cũng đừng xem nhẹ mọi việc.",
+                "segments": [
+                  {
+                    "text": "无论干什么事，宁可把困难想得多一些，也不要把事情看得太容易。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我宁可不休息，也要把这个任务完成。",
+                "pinyin": "Wǒ nìngkě bù xiūxi, yě yào bǎ zhège rènwu wánchéng.",
+                "meaning": "Tôi thà không nghỉ ngơi, cũng phải hoàn thành nhiệm vụ này.",
+                "segments": [
+                  {
+                    "text": "我宁可不休息，也要把这个任务完成。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b11-i01"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          202,
+          203
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Biểu thị thời gian/trạng thái",
+        "sourceHeading": "(六) 始终",
+        "origin": "source",
+        "instructions": "Luôn, trước sau",
+        "items": [
+          {
+            "page": 203,
+            "title": "Cấu trúc \"始终\"",
+            "hanzi": "无论祝英台怎么暗示，但忠厚老实的梁山伯始终没有领悟她的意思。",
+            "pinyin": "Wúlùn Zhù Yīngtái zěnme ànshì, dàn zhōnghòu lǎoshí de Liáng Shānbó shǐzhōng méiyǒu lǐngwù tā de yìsi.",
+            "meaning": "Cho dù Chúc Anh Đài có ám chỉ thế nào đi nữa, nhưng Lương Sơn Bá chân thành chất phác trước sau vẫn không hiểu được ý của cô ấy.",
+            "explanation": "“始终” đa phần dùng trong hình thức phủ định. So sánh “始终” và “一直”: câu dùng “始终” nói chung có thể thay bằng “一直”; nhưng “一直” có thể mang từ ngữ chỉ thời gian và chỉ tương lai, còn “始终” thì không thể.",
+            "examples": [
+              {
+                "hanzi": "无论祝英台怎么暗示，但忠厚老实的梁山伯始终没有领悟她的意思。",
+                "pinyin": "Wúlùn Zhù Yīngtái zěnme ànshì, dàn zhōnghòu lǎoshí de Liáng Shānbó shǐzhōng méiyǒu lǐngwù tā de yìsi.",
+                "meaning": "Cho dù Chúc Anh Đài có ám chỉ thế nào đi nữa, nhưng Lương Sơn Bá chân thành chất phác trước sau vẫn không hiểu được ý của cô ấy.",
+                "segments": [
+                  {
+                    "text": "无论",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "祝英台",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "怎么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "暗示",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "但",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "忠厚",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "老实",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "梁山伯",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "始终",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "没有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "领悟",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "她",
+                    "role": "object"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "意思",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我始终不明白他为什么这么对待我？",
+                "pinyin": "Wǒ shǐzhōng bù míngbai tā wèishénme zhème duìdài wǒ?",
+                "meaning": "Tôi trước sau vẫn không hiểu tại sao anh ấy lại đối xử với tôi như vậy?",
+                "segments": [
+                  {
+                    "text": "我始终不明白他为什么这么对待我？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我等了他一个上午，他始终没来。",
+                "pinyin": "Wǒ děng le tā yí ge shàngwǔ, tā shǐzhōng méi lái.",
+                "meaning": "Tôi đợi anh ấy cả một buổi sáng, anh ấy vẫn không đến.",
+                "segments": [
+                  {
+                    "text": "我等了他一个上午，他始终没来。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "一年来，他始终坚持上课，所以，学得比别人都好。",
+                "pinyin": "Yì nián lái, tā shǐzhōng jiānchí shàngkè, suǒyǐ, xué de bǐ biérén dōu hǎo.",
+                "meaning": "Một năm qua, cậu ấy luôn kiên trì lên lớp, nên học tốt hơn mọi người.",
+                "segments": [
+                  {
+                    "text": "一年来，他始终坚持上课，所以，学得比别人都好。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "两个多月了，我始终没有看见过他。（也可以说：两个多月了，我一直没有看见过他。）",
+                "pinyin": "Liǎng ge duō yuè le, wǒ shǐzhōng méiyǒu kànjiàn guo tā.",
+                "meaning": "Hơn hai tháng rồi, tôi vẫn chưa từng gặp lại anh ấy.",
+                "segments": [
+                  {
+                    "text": "两个多月了，我始终没有看见过他。（也可以说：两个多月了，我一直没有看见过他。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "昨天晚上我一直工作到十二点。（不说：*昨天晚上我始终工作到十二点。）",
+                "pinyin": "Zuótiān wǎnshang wǒ yìzhí gōngzuò dào shí'èr diǎn.",
+                "meaning": "Tối hôm qua tôi làm việc liền một mạch đến 12 giờ.",
+                "segments": [
+                  {
+                    "text": "昨天晚上我一直工作到十二点。（不说：*昨天晚上我始终工作到十二点。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我要一直坚持学下去，实现自己当翻译的愿望。（不说：*我要始终坚持学下去，实现自己当翻译的愿望。）",
+                "pinyin": "Wǒ yào yìzhí jiānchí xué xiàqù, shíxiàn zìjǐ dāng fānyì de yuànwàng.",
+                "meaning": "Tôi sẽ kiên trì học tiếp, thực hiện nguyện vọng làm phiên dịch của mình.",
+                "segments": [
+                  {
+                    "text": "我要一直坚持学下去，实现自己当翻译的愿望。（不说：*我要始终坚持学下去，实现自己当翻译的愿望。）",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b12-i01"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          203,
+          204
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Phân biệt âm, thanh điệu",
+        "sourceHeading": "1 语音 Phonetics Exercises Ngữ âm",
+        "origin": "source",
+        "instructions": "(1) 辨音辨调 Pronunciations and tones",
+        "items": [
+          {
+            "page": 204,
+            "hanzi": "始终 shǐzhōng - 时钟 shízhōng",
+            "pinyin": "shǐzhōng - shízhōng",
+            "meaning": "Trước sau - Đồng hồ",
+            "id": "b13-i01"
+          },
+          {
+            "page": 204,
+            "hanzi": "送行 sòngxíng - 送信 sòngxìn",
+            "pinyin": "sòngxíng - sòngxìn",
+            "meaning": "Tiễn hành - Gửi thư",
+            "id": "b13-i02"
+          },
+          {
+            "page": 204,
+            "hanzi": "暗示 ànshì - 按时 ànshí",
+            "pinyin": "ànshì - ànshí",
+            "meaning": "Ám chỉ - Đúng giờ",
+            "id": "b13-i03"
+          },
+          {
+            "page": 204,
+            "hanzi": "相亲 xiāngqīn - 相信 xiāngxìn",
+            "pinyin": "xiāngqīn - xiāngxìn",
+            "meaning": "Xem mắt - Tin tưởng",
+            "id": "b13-i04"
+          },
+          {
+            "page": 204,
+            "hanzi": "表明 biǎomíng - 标明 biāomíng",
+            "pinyin": "biǎomíng - biāomíng",
+            "meaning": "Biểu thị - Đánh dấu",
+            "id": "b13-i05"
+          },
+          {
+            "page": 204,
+            "hanzi": "痛哭 tòngkū - 痛苦 tòngkǔ",
+            "pinyin": "tòngkū - tòngkǔ",
+            "meaning": "Khóc lớn - Đau khổ",
+            "id": "b13-i06"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          204
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "paragraph",
+        "title": "Đọc thành tiếng",
+        "sourceHeading": "(2) 朗读 Read out the following verse",
+        "origin": "source",
+        "instructions": "Đọc thành tiếng bài thơ",
+        "items": [
+          {
+            "page": 204,
+            "hanzi": "山伯英台两无猜，\n同窗共读整三载。\n心心相印情意深，\n可叹阴阳两分开。\n感天动地哭声哀，\n二人化为彩蝶来。\n《梁祝》一曲传千古，\n昭示人间有真爱。",
+            "pinyin": "Shān bó Yīng tái liǎng wú cāi,\nTóng chuāng gòng dú zhěng sān zǎi.\nXīn xīn xiāng yìn qíng yì shēn,\nKě tàn yīn yáng liǎng fēn kāi.\nGǎn tiān dòng dì kū shēng āi,\nÈr rén huà wéi cǎi dié lái.\n《Liáng Zhù》 yì qū chuán qiān gǔ,\nZhāo shì rén jiān yǒu zhēn ài.",
+            "meaning": "Sơn Bá Anh Đài thuở vô tư,\nCùng trường đọc sách trọn ba năm.\nTâm đầu ý hợp tình nghĩa sâu,\nThan ôi âm dương đành chia lìa.\nCảm động trời đất tiếng khóc thương,\nHai người hóa thành bướm sặc sỡ.\nKhúc Lương Chúc truyền muôn thuở,\nMinh chứng trần gian có tình thật.",
+            "id": "b14-i01"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          204
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ ngữ",
+        "sourceHeading": "2 词语 Read out the following phrases",
+        "origin": "source",
+        "instructions": "Đọc các cụm từ sau",
+        "items": [
+          {
+            "page": 204,
+            "hanzi": "家喻户晓",
+            "pinyin": "jiāyùhùxiǎo",
+            "meaning": "Nhà nhà đều biết",
+            "id": "b15-i01"
+          },
+          {
+            "page": 204,
+            "hanzi": "女扮男装",
+            "pinyin": "nǚbànnánzhuāng",
+            "meaning": "Nữ cải trang nam",
+            "id": "b15-i02"
+          },
+          {
+            "page": 204,
+            "hanzi": "一见如故",
+            "pinyin": "yījiànrúgù",
+            "meaning": "Gặp mặt như quen từ trước",
+            "id": "b15-i03"
+          },
+          {
+            "page": 204,
+            "hanzi": "恍然大悟",
+            "pinyin": "huǎngrándàwù",
+            "meaning": "Sực tỉnh ngộ ra",
+            "id": "b15-i04"
+          },
+          {
+            "page": 204,
+            "hanzi": "苦苦哀求",
+            "pinyin": "kǔkǔ āiqiú",
+            "meaning": "Khẩn khoản van xin",
+            "id": "b15-i05"
+          },
+          {
+            "page": 204,
+            "hanzi": "苦苦等待",
+            "pinyin": "kǔkǔ děngdài",
+            "meaning": "Mòn mỏi chờ đợi",
+            "id": "b15-i06"
+          },
+          {
+            "page": 204,
+            "hanzi": "恋恋不舍",
+            "pinyin": "liànliàn bùshě",
+            "meaning": "Lưu luyến không nỡ rời",
+            "id": "b15-i07"
+          },
+          {
+            "page": 204,
+            "hanzi": "翩翩起舞",
+            "pinyin": "piānpiān qǐwǔ",
+            "meaning": "Nhảy múa uyển chuyển",
+            "id": "b15-i08"
+          },
+          {
+            "page": 204,
+            "hanzi": "不断暗示",
+            "pinyin": "búduàn ànshì",
+            "meaning": "Liên tục ám chỉ",
+            "id": "b15-i09"
+          },
+          {
+            "page": 204,
+            "hanzi": "难以领悟",
+            "pinyin": "nányǐ lǐngwù",
+            "meaning": "Khó lòng lĩnh hội",
+            "id": "b15-i10"
+          },
+          {
+            "page": 204,
+            "hanzi": "告别朋友",
+            "pinyin": "gàobié péngyou",
+            "meaning": "Tạm biệt bạn bè",
+            "id": "b15-i11"
+          },
+          {
+            "page": 204,
+            "hanzi": "告别父母",
+            "pinyin": "gàobié fùmǔ",
+            "meaning": "Tạm biệt cha mẹ",
+            "id": "b15-i12"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          204
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền từ vào chỗ trống",
+        "sourceHeading": "3 选词填空 Choose from the following words to fill in the blanks",
+        "origin": "source",
+        "instructions": "Điền từ vào chỗ trống",
+        "wordBank": [
+          {
+            "id": "A",
+            "text": "传说"
+          },
+          {
+            "id": "B",
+            "text": "宁可"
+          },
+          {
+            "id": "C",
+            "text": "经不住"
+          },
+          {
+            "id": "D",
+            "text": "始终"
+          },
+          {
+            "id": "E",
+            "text": "恍然大悟"
+          },
+          {
+            "id": "F",
+            "text": "如此"
+          },
+          {
+            "id": "G",
+            "text": "转交"
+          },
+          {
+            "id": "H",
+            "text": "家喻户晓"
+          },
+          {
+            "id": "I",
+            "text": "情谊"
+          }
+        ],
+        "items": [
+          {
+            "page": 205,
+            "prompt": "梁山伯和祝英台的故事，在中国可以说__________。",
+            "answer": [
+              "家喻户晓"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i01"
+          },
+          {
+            "page": 205,
+            "prompt": "这真是一个美丽动人的__________。",
+            "answer": [
+              "传说"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i02"
+          },
+          {
+            "page": 205,
+            "prompt": "我本来不想陪她去，但是__________她苦苦请求，我只好同意了。",
+            "answer": [
+              "经不住"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i03"
+          },
+          {
+            "page": 205,
+            "prompt": "我们班的同学来自世界各国，大家共同学习生活了一年，结下了深厚的__________。",
+            "answer": [
+              "情谊"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i04"
+          },
+          {
+            "page": 205,
+            "prompt": "一年来，他__________坚持上课，所以，学得比别人都好。",
+            "answer": [
+              "始终"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i05"
+          },
+          {
+            "page": 205,
+            "prompt": "我想拜托你把这个__________给他。",
+            "answer": [
+              "转交"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i06"
+          },
+          {
+            "page": 205,
+            "prompt": "直到现在我才__________，原来她也深深地爱着我。",
+            "answer": [
+              "恍然大悟"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i07"
+          },
+          {
+            "page": 205,
+            "prompt": "我__________走着去，也不坐你这破车。",
+            "answer": [
+              "宁可"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i08"
+          },
+          {
+            "id": "b16-i09",
+            "page": 205,
+            "prompt": "B. (1) 他所以也搬到这个小区来住，是__________这里安静，离公司也近。（因为  由于）",
+            "answer": [
+              "因为"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b16-i10",
+            "page": 205,
+            "prompt": "B. (2) __________她学习非常刻苦，因而考上了一个好大学。（因为  由于）",
+            "answer": [
+              "由于"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b16-i11",
+            "page": 205,
+            "prompt": "B. (3) 昨天晚上他__________工作到十二点。（一直  始终）",
+            "answer": [
+              "一直"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b16-i12",
+            "page": 205,
+            "prompt": "B. (4) 她决心__________坚持学下去，实现自己当翻译的理想。（一直  始终）",
+            "answer": [
+              "一直"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b16-i13",
+            "page": 205,
+            "prompt": "B. (5) 我送给他一件礼物是为了向他__________感谢。（表达  表示）",
+            "answer": [
+              "表示"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b16-i14",
+            "page": 205,
+            "prompt": "B. (6) 他现在的口笔头__________能力还不行。（表达  表示）",
+            "answer": [
+              "表达"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          204,
+          205
+        ]
+      },
+      {
+        "id": "b16b",
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Hoàn thành cụm từ và đặt câu",
+        "sourceHeading": "4 完成下列词语并造句",
+        "pages": [
+          205,
+          206
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b16b-i01",
+            "page": 206,
+            "prompt": "(1) 一见如____",
+            "answer": [
+              "故（例句：他们俩一见如故，聊得很投机。）"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b16b-i02",
+            "page": 206,
+            "prompt": "(2) 恍____大悟",
+            "answer": [
+              "然（例句：听了老师的话，我才恍然大悟。）"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b16b-i03",
+            "page": 206,
+            "prompt": "(3) 家喻____晓",
+            "answer": [
+              "户（例句：梁山伯与祝英台的故事在中国家喻户晓。）"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b16b-i04",
+            "page": 206,
+            "prompt": "(4) 恋恋不____",
+            "answer": [
+              "舍（例句：毕业分别时，同学们都恋恋不舍。）"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "instructions": "Hoàn thành các cụm từ dưới đây và ghép thành câu."
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Hoàn thành câu",
+        "sourceHeading": "完成句子",
+        "origin": "source",
+        "instructions": "Hoàn thành câu",
+        "items": [
+          {
+            "page": 206,
+            "prompt": "(1) 他不想参加是 ___________________________________ 。 (由于)",
+            "answer": [
+              "由于身体不太好"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i01"
+          },
+          {
+            "page": 206,
+            "prompt": "(2) 读了这个故事， ___________________________________ 。 (十分)",
+            "answer": [
+              "我十分感动"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i02"
+          },
+          {
+            "page": 206,
+            "prompt": "(3) 老师的话我差不多都能听懂，但是 ________________________ 。 (表达)",
+            "answer": [
+              "我的表达能力还不够好"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i03"
+          },
+          {
+            "page": 206,
+            "prompt": "(4) 学习汉语当然应该到中国各地多走走多看看，______________________。（不然）",
+            "answer": [
+              "不然很难真正了解中国"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i04"
+          },
+          {
+            "page": 206,
+            "prompt": "(5) ___________________________________ ，也不交这样的男/女朋友。 (宁可)",
+            "answer": [
+              "宁可不谈恋爱"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i05"
+          },
+          {
+            "page": 206,
+            "prompt": "(6) 虽然那么多人说这件事是他干的，但是 ____________________________ 。 (始终)",
+            "answer": [
+              "我始终不相信"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i06"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          206
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "完成会话",
+        "origin": "source",
+        "instructions": "Hoàn thành hội thoại",
+        "items": [
+          {
+            "page": 206,
+            "prompt": "(1) A: 你怎么知道他不会干出这样的事？\nB: 我了解他的人品，所以 ________________________ 。 (始终)",
+            "answer": [
+              "我始终相信他不会做这种事"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i01"
+          },
+          {
+            "page": 206,
+            "prompt": "(2) A: 你为什么选他做你的指导老师？\nB: ___________________________________ 。 (由于)",
+            "answer": [
+              "由于他在这个领域很有经验，我决定选他做我的指导老师"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i02"
+          },
+          {
+            "page": 206,
+            "prompt": "(3) A: 我发现他是个非常认真的人。\nB: 不仅如此。他还是 ________________________ 。 (学问)",
+            "answer": [
+              "一个很有学问的人"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i03"
+          },
+          {
+            "page": 206,
+            "prompt": "(4) A: ___________________________________ ？\nB: 我现在的口笔头表达能力还不行。尤其是写， ________________________ 。 (十分)",
+            "answer": [
+              "你觉得你现在最大的困难是什么",
+              "我十分需要提高写作水平"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i04"
+          },
+          {
+            "page": 207,
+            "prompt": "(5) A: 老师，汉字对我来说太难了，我想只学口语，不学汉字，行吗？\nB: 可能不行，你真想学好汉语，就必须学习汉字， ________________________ 。 (不然)",
+            "answer": [
+              "不然很难真正掌握这门语言"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i05"
+          },
+          {
+            "page": 207,
+            "prompt": "(6) A: 你们以前不是好朋友吗，怎么现在连话都不说了？\nB: ___________________________________ 。 (宁可)",
+            "answer": [
+              "我宁可失去这个朋友，也不愿受这种委屈"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i06"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          206,
+          207
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "ordering",
+        "title": "Sắp xếp các câu thành đoạn văn",
+        "sourceHeading": "连句成段",
+        "origin": "source",
+        "instructions": "Sắp xếp các câu thành đoạn văn",
+        "items": [
+          {
+            "page": 207,
+            "prompt": "(1) A. 这难道是因为丈夫优点不多，反而更加值得被爱吗\nB. 美满的婚姻是难得一见的，常可以看到这种家庭\nC. 还是因为有这么一位丈夫，女人会感到更安全更放心\nD. 不怎么出色的丈夫却有着一位十分贤惠美丽的妻子",
+            "options": [
+              {
+                "id": "A",
+                "text": "这难道是因为丈夫优点不多，反而更加值得被爱吗"
+              },
+              {
+                "id": "B",
+                "text": "美满的婚姻是难得一见的，常可以看到这种家庭"
+              },
+              {
+                "id": "C",
+                "text": "还是因为有这么一位丈夫，女人会感到更安全更放心"
+              },
+              {
+                "id": "D",
+                "text": "不怎么出色的丈夫却有着一位十分贤惠美丽的妻子"
+              }
+            ],
+            "answer": [
+              "B",
+              "D",
+              "A",
+              "C"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 217,
+            "id": "b19-i01"
+          },
+          {
+            "page": 207,
+            "prompt": "(2) A. 因此，我认为只要有合适的对象，任何时候结婚都是有道理的，而不要为了所谓的自由而逃避婚姻\nB. 她是青年时代的情人\nC. 中年时代的伴侣，晚年时代的守护者\nD. 在一个男人的生命历程中，妻子是什么呢",
+            "options": [
+              {
+                "id": "A",
+                "text": "因此，我认为只要有合适的对象，任何时候结婚都是有道理的，而不要为了所谓的自由而逃避婚姻"
+              },
+              {
+                "id": "B",
+                "text": "她是青年时代的情人"
+              },
+              {
+                "id": "C",
+                "text": "中年时代的伴侣，晚年时代的守护者"
+              },
+              {
+                "id": "D",
+                "text": "在一个男人的生命历程中，妻子是什么呢"
+              }
+            ],
+            "answer": [
+              "D",
+              "B",
+              "C",
+              "A"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 217,
+            "id": "b19-i02"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          207
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 207,
+            "prompt": "(1) 我决定了，无论遇到什么困难，都始终坚持下去。",
+            "answer": [
+              "我决定了，无论遇到什么困难，都要坚持下去。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 217,
+            "id": "b20-i01"
+          },
+          {
+            "page": 207,
+            "prompt": "(2) 他宁可不请假去旅行，也不想上课。",
+            "answer": [
+              "他宁可去旅行，也不想上他的课。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 217,
+            "id": "b20-i02"
+          },
+          {
+            "page": 207,
+            "prompt": "(3) 这个老师让我很怕。由于他常常不笑了。",
+            "answer": [
+              "这个老师让我有点儿怕。因为他常常没个笑脸。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 217,
+            "id": "b20-i03"
+          },
+          {
+            "page": 208,
+            "prompt": "(4) 我被梁山伯和祝英台的故事非常感动。",
+            "answer": [
+              "我被梁山伯和祝英台的故事深深感动了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 217,
+            "id": "b20-i04"
+          },
+          {
+            "page": 208,
+            "prompt": "(5) 我真想用汉语向她表示表示我的爱情。",
+            "answer": [
+              "我真想用汉语向她表达我的爱。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 217,
+            "id": "b20-i05"
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          207,
+          208
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Diễn đạt theo tình huống",
+        "sourceHeading": "情景表达",
+        "origin": "source",
+        "instructions": "Phần A: giải thích ngữ cảnh câu trong giáo trình (câu 1 là lời thoại thể hiện tuyệt vọng, không phải lời khuyên). Phần B: diễn đạt theo từ gợi ý.",
+        "items": [
+          {
+            "page": 208,
+            "prompt": "A. 下列的句子什么时候说？\n(1) 你如果再逼我，我宁可一死。\n(2) 这时我才恍然大悟，原来他也爱我。\n(3) 我真是感到很无奈。",
+            "answer": [
+              "文学作品中人物受到极端逼迫、表达绝望时。",
+              "突然明白对方也爱自己时。",
+              "面对无法改变的情况，感到无能为力时。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b21-i01"
+          },
+          {
+            "page": 208,
+            "prompt": "B. 下列的情况怎么说\n(1) 路上太拥挤，当朋友问你怎么去某地时，你怎么说？ (宁可)\n(2) 两个人一见面就无话不谈，像多年不见的老朋友一样，怎么说？ (一见如故)\n(3) 梁山伯与祝英台的爱情传说在中国没有人不知道，怎么表达？ (家喻户晓)",
+            "answer": [
+              "路上太堵了，我宁可坐地铁，也不坐汽车。",
+              "他们俩一见如故，有说不完的话。",
+              "梁山伯与祝英台的爱情传说在中国家喻户晓。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b21-i02"
+          }
+        ],
+        "id": "b21",
+        "pages": [
+          208
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Điền từ vào chỗ trống",
+        "sourceHeading": "综合填空",
+        "origin": "source",
+        "instructions": "Điền từ vào chỗ trống",
+        "items": [
+          {
+            "page": 208,
+            "hanzi": "端午节\n农历五月初五，是中国传统的节日——端午节。端午节这一天，民间有吃粽子、赛龙舟的风俗。那么，端午节是怎么来的呢？这里也有一个家喻户晓的传说。\n据说，战国时代，强大的秦国总想灭掉楚国。开始，楚怀王①_____屈原还是很重视，为了国家的安全，屈原给楚怀王出了不少好主意。后来，秦国收买了楚怀王身边的大臣，他们在楚怀王面前说屈原的坏话，反对屈原的正确主张，楚怀王没有主见，②_____渐渐疏远了屈原。\n屈原感到很痛心，他看到自己的祖国将要③_____强大的秦国所消灭，而自己的主张又得不到楚怀王的支持，于是，便怀着难以抑制的悲愤，写出了《离骚》、《天问》等不朽的诗篇，抒发心中的苦闷，表达自己救国救民的远大理想。\n公元前229年，秦国攻占了楚国的八个城市，接着便派使者请楚怀王去秦国议和。屈原看破了秦王的阴谋，劝告他不要去秦国，楚怀王不但不听，④_____将屈原赶出了都城。后来楚怀王到了秦国，但他一到秦国就被囚禁了起来，楚怀王非常后悔，后来又死在了秦国。不久，秦兵就⑤_____郢都（Yǐngdū）攻占了。\n屈原在流放途中，听到楚怀王死了，郢都被攻破的消息，觉得没有了希望，就跳进了激流滚滚的汨罗江。这一天正好是五月初五。\n江上的渔夫和岸上的百姓，听说屈原跳江了，⑥_____纷纷来到江上，打捞屈原的尸体。他们拿出粽子投入江中，为的是不让江中的鱼虫伤害屈原的尸体。\n⑦_____，每年五月初五屈原投江这一天，人们都到江上划龙舟，投粽子，以此来纪念这位伟大的爱国诗人，端午节的风俗就这样流传了⑧_____。",
+            "meaning": "Tết Đoan Ngọ",
+            "id": "b22-i01",
+            "pinyin": "Duānwǔjié\nNónglì wǔyuè chūwǔ, shì Zhōngguó chuántǒng de jiérì —— Duānwǔjié. Duānwǔjié zhè yì tiān, mínjiān yǒu chī zòngzi, sài lóngzhōu de fēngsú. Nàme, Duānwǔjié shì zěnme lái de ne? Zhèlǐ yě yǒu yí ge jiāyù hùxiǎo de chuánshuō.\nJùshuō, Zhànguó shídài, qiángdà de Qínguó zǒng xiǎng mièdiào Chǔguó. Kāishǐ, Chǔ Huáiwáng ①_____ Qū Yuán hái shì hěn zhòngshì, wèile guójiā de ānquán, Qū Yuán gěi Chǔ Huáiwáng chū le bùshǎo hǎo zhǔyi. Hòulái, Qínguó shōumǎi le Chǔ Huáiwáng shēnbiān de dàchén, tāmen zài Chǔ Huáiwáng miànqián shuō Qū Yuán de huàihuà, fǎnduì Qū Yuán de zhèngquè zhǔzhāng, Chǔ Huáiwáng méiyǒu zhǔjiàn, ②_____ jiànjiàn shūyuǎn le Qū Yuán.\nQū Yuán gǎndào hěn tòngxīn, tā kàndào zìjǐ de zǔguó jiāngyào ③_____ qiángdà de Qínguó suǒ xiāomiè, ér zìjǐ de zhǔzhāng yòu débudào Chǔ Huáiwáng de zhīchí, yúshì, biàn huáizhe nányǐ yìzhì de bēifèn, xiěchū le 《Lísāo》, 《Tiānwèn》 děng bùxiǔ de shīpiān, shūfā xīnzhōng de kǔmèn, biǎodá zìjǐ jiùguó jiùmín de yuǎndà lǐxiǎng.\nGōngyuánqián 229 nián, Qínguó gōngzhàn le Chǔguó de bā ge chéngshì, jiēzhe biàn pài shǐzhě qǐng Chǔ Huáiwáng qù Qínguó yìhé. Qū Yuán kànpò le Qínwáng de yīnmóu, quàngào tā búyào qù Qínguó, Chǔ Huáiwáng búdàn bù tīng, ④_____ jiāng Qū Yuán gǎnchū le dūchéng. Hòulái Chǔ Huáiwáng dào le Qínguó, dàn tā yí dào Qínguó jiù bèi qiújìn le qǐlái, Chǔ Huáiwáng fēicháng hòuhuǐ, hòulái yòu sǐ zài le Qínguó. Bùjiǔ, Qínbīng jiù ⑤_____ Yǐngdū gōngzhàn le.\nQū Yuán zài liúfàng túzhōng, tīngdào Chǔ Huáiwáng sǐ le, Yǐngdū bèi gōngpò de xiāoxi, juéde méiyǒu le xīwàng, jiù tiàojìn le jīliú gǔngǔn de Mìluójiāng. Zhè yì tiān zhènghǎo shì wǔyuè chūwǔ.\nJiāngshàng de yúfū hé ànshàng de bǎixìng, tīngshuō Qū Yuán tiàojiāng le, ⑥_____ fēnfēn láidào jiāngshàng, dǎlāo Qū Yuán de shītǐ. Tāmen náchū zòngzi tóurù jiāngzhōng, wèi de shì bú ràng jiāngzhōng de yúchóng shānghài Qū Yuán de shītǐ.\n⑦_____, měinián wǔyuè chūwǔ Qū Yuán tóujiāng zhè yì tiān, rénmen dōu dào jiāngshàng huá lóngzhōu, tóu zòngzi, yǐcǐ lái jìniàn zhè wèi wěidà de àiguó shīrén, Duānwǔjié de fēngsú jiù zhèyàng liúchuán le ⑧_____."
+          }
+        ],
+        "id": "b22",
+        "pages": [
+          208,
+          209
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 193,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 194,
+        "blockIds": [
+          "b01",
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 195,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 196,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 197,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 198,
+        "blockIds": [
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 199,
+        "blockIds": [
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 200,
+        "blockIds": [
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 201,
+        "blockIds": [
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 202,
+        "blockIds": [
+          "b09",
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 203,
+        "blockIds": [
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 204,
+        "blockIds": [
+          "b12",
+          "b13",
+          "b14",
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 205,
+        "blockIds": [
+          "b16",
+          "b16b"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 206,
+        "blockIds": [
+          "b16b",
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 207,
+        "blockIds": [
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 208,
+        "blockIds": [
+          "b20",
+          "b21",
+          "b22"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 209,
+        "blockIds": [
+          "b22"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v6/l26",
+    "sourceSha256": "adfca189a92adffca0fed5bdaab0269e296db8bf481a9d75b437152fd819c620",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 438065,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 15395,
+        "endMs": 20740,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 22285,
+        "endMs": 33900,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 34725,
+        "endMs": 49595,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 51115,
+        "endMs": 54370,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 55355,
+        "endMs": 57830,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 58775,
+        "endMs": 69510,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 70375,
+        "endMs": 77360,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 79025,
+        "endMs": 88060,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 89145,
+        "endMs": 97570,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 98485,
+        "endMs": 109515,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 110735,
+        "endMs": 119555,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i12",
+        "startMs": 120995,
+        "endMs": 126700,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i13",
+        "startMs": 127565,
+        "endMs": 134250,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i14",
+        "startMs": 134895,
+        "endMs": 138085,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 143465,
+        "endMs": 146040,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 147025,
+        "endMs": 154775,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 156045,
+        "endMs": 164275,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 165435,
+        "endMs": 172030,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 173125,
+        "endMs": 193115,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 194905,
+        "endMs": 214250,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 215625,
+        "endMs": 238055,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i01",
+        "startMs": 243015,
+        "endMs": 250120,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i02",
+        "startMs": 250585,
+        "endMs": 261715,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i03",
+        "startMs": 262485,
+        "endMs": 268015,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i04",
+        "startMs": 268825,
+        "endMs": 280235,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i05",
+        "startMs": 281765,
+        "endMs": 291620,
+        "tokens": []
+      },
+      {
+        "itemId": "b04-i01",
+        "startMs": 296445,
+        "endMs": 299620,
+        "tokens": []
+      },
+      {
+        "itemId": "b04-i02",
+        "startMs": 300455,
+        "endMs": 311000,
+        "tokens": []
+      },
+      {
+        "itemId": "b04-i03",
+        "startMs": 312005,
+        "endMs": 319155,
+        "tokens": []
+      },
+      {
+        "itemId": "b04-i04",
+        "startMs": 320735,
+        "endMs": 326805,
+        "tokens": []
+      },
+      {
+        "itemId": "b04-i05",
+        "startMs": 327685,
+        "endMs": 330165,
+        "tokens": []
+      },
+      {
+        "itemId": "b04-i06",
+        "startMs": 331305,
+        "endMs": 346995,
+        "tokens": []
+      },
+      {
+        "itemId": "b04-i07",
+        "startMs": 348025,
+        "endMs": 351920,
+        "tokens": []
+      },
+      {
+        "itemId": "b04-i08",
+        "startMs": 353185,
+        "endMs": 356110,
+        "tokens": []
+      },
+      {
+        "itemId": "b04-i09",
+        "startMs": 357334,
+        "endMs": 360842,
+        "tokens": []
+      },
+      {
+        "itemId": "b04-i10",
+        "startMs": 361965,
+        "endMs": 374725,
+        "tokens": []
+      },
+      {
+        "itemId": "b04-i11",
+        "startMs": 375625,
+        "endMs": 402560,
+        "tokens": []
+      },
+      {
+        "itemId": "b04-i12",
+        "startMs": 403828,
+        "endMs": 423630,
+        "tokens": []
+      },
+      {
+        "itemId": "b04-i13",
+        "startMs": 424855,
+        "endMs": 432680,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b13-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b13-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b13-i03": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b13-i04": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b13-i05": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b13-i06": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b14-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {
+    "b19-i01": {
+      "itemId": "b19-i01",
+      "mode": "ordering",
+      "expected": [
+        [
+          "B"
+        ],
+        [
+          "D"
+        ],
+        [
+          "A"
+        ],
+        [
+          "C"
+        ]
+      ],
+      "sourcePage": 217,
+      "fingerprint": "[\"b19\",\"ordering\",\"b19-i01\",207,\"(1) A. 这难道是因为丈夫优点不多，反而更加值得被爱吗\\nB. 美满的婚姻是难得一见的，常可以看到这种家庭\\nC. 还是因为有这么一位丈夫，女人会感到更安全更放心\\nD. 不怎么出色的丈夫却有着一位十分贤惠美丽的妻子\",null,[{\"id\":\"A\",\"text\":\"这难道是因为丈夫优点不多，反而更加值得被爱吗\"},{\"id\":\"B\",\"text\":\"美满的婚姻是难得一见的，常可以看到这种家庭\"},{\"id\":\"C\",\"text\":\"还是因为有这么一位丈夫，女人会感到更安全更放心\"},{\"id\":\"D\",\"text\":\"不怎么出色的丈夫却有着一位十分贤惠美丽的妻子\"}],null,[\"B\",\"D\",\"A\",\"C\"],\"source-key\",217]"
+    },
+    "b19-i02": {
+      "itemId": "b19-i02",
+      "mode": "ordering",
+      "expected": [
+        [
+          "D"
+        ],
+        [
+          "B"
+        ],
+        [
+          "C"
+        ],
+        [
+          "A"
+        ]
+      ],
+      "sourcePage": 217,
+      "fingerprint": "[\"b19\",\"ordering\",\"b19-i02\",207,\"(2) A. 因此，我认为只要有合适的对象，任何时候结婚都是有道理的，而不要为了所谓的自由而逃避婚姻\\nB. 她是青年时代的情人\\nC. 中年时代的伴侣，晚年时代的守护者\\nD. 在一个男人的生命历程中，妻子是什么呢\",null,[{\"id\":\"A\",\"text\":\"因此，我认为只要有合适的对象，任何时候结婚都是有道理的，而不要为了所谓的自由而逃避婚姻\"},{\"id\":\"B\",\"text\":\"她是青年时代的情人\"},{\"id\":\"C\",\"text\":\"中年时代的伴侣，晚年时代的守护者\"},{\"id\":\"D\",\"text\":\"在一个男人的生命历程中，妻子是什么呢\"}],null,[\"D\",\"B\",\"C\",\"A\"],\"source-key\",217]"
+    }
+  }
+}

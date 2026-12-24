@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v4/l16",
+  "sourceSha256": "8ca026d869fab9d3c7c29911207ae16b94710ea1b0ed8be70ea7b3001464afca",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 224147,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 18915,
+      "endMs": 28085,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 29365,
+      "endMs": 34450,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 35865,
+      "endMs": 40550,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 46455,
+      "endMs": 52920,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 54105,
+      "endMs": 54900,
+      "tokens": [
+        {
+          "text": "爬",
+          "pinyin": "Pá",
+          "startMs": 54110,
+          "endMs": 54450
+        },
+        {
+          "text": "得",
+          "pinyin": "de",
+          "startMs": 54450,
+          "endMs": 54610
+        },
+        {
+          "text": "动",
+          "pinyin": "dòng",
+          "startMs": 54610,
+          "endMs": 54870
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 54905,
+      "endMs": 72945,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 79375,
+      "endMs": 88705,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 91144,
+      "endMs": 95472,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 97115,
+      "endMs": 103300,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 104335,
+      "endMs": 104920,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 112695,
+      "endMs": 119755,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 120415,
+      "endMs": 123575,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 124085,
+      "endMs": 125850,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 126775,
+      "endMs": 134340,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 135435,
+      "endMs": 136485,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 137375,
+      "endMs": 142180,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 143585,
+      "endMs": 153375,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i08",
+      "startMs": 154315,
+      "endMs": 156060,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i09",
+      "startMs": 157205,
+      "endMs": 167450,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i10",
+      "startMs": 168395,
+      "endMs": 170710,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i11",
+      "startMs": 171705,
+      "endMs": 175880,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i12",
+      "startMs": 176955,
+      "endMs": 186775,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i13",
+      "startMs": 188025,
+      "endMs": 191810,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i14",
+      "startMs": 193395,
+      "endMs": 197140,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i15",
+      "startMs": 198025,
+      "endMs": 204920,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i16",
+      "startMs": 205805,
+      "endMs": 210585,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i17",
+      "startMs": 211815,
+      "endMs": 218530,
+      "tokens": []
+    }
+  ]
+}

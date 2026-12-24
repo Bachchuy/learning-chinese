@@ -1,0 +1,2325 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v4/l16",
+    "titleHanzi": "第十六课 山这么高，你爬得上去吗",
+    "titleVi": "BÀI 16 NÚI CAO THẾ NÀY, BẠN CÓ LEO LÊN ĐƯỢC KHÔNG",
+    "pdfStart": 89,
+    "pdfEnd": 103,
+    "goals": [],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "instructions": "(王老师和林老师跟同学们一起去爬山……)",
+        "items": [
+          {
+            "page": 89,
+            "speaker": "林老师",
+            "hanzi": "王老师，咱们怎么上山？坐缆车上去还是爬上去？",
+            "pinyin": "Wáng lǎoshī, zánmen zěnme shàngshān? Zuò lǎnchē shàngqù háishì pá shàngqù?",
+            "id": "b01-i01",
+            "meaning": "Thầy Vương ơi, chúng ta lên núi bằng cách nào ạ? Đi cáp treo lên hay leo bộ lên ạ?"
+          },
+          {
+            "page": 89,
+            "speaker": "王老师",
+            "hanzi": "别坐缆车了。跟同学们一起爬上去吧。",
+            "pinyin": "Bié zuò lǎnchē le. Gēn tóngxuémen yīqǐ pá shàngqù ba.",
+            "id": "b01-i02",
+            "meaning": "Đừng đi cáp treo nữa. Cứ cùng các bạn học leo bộ lên đi."
+          },
+          {
+            "page": 89,
+            "speaker": "林老师",
+            "hanzi": "这座山很高啊，你爬得上去吗？",
+            "pinyin": "Zhè zuò shān hěn gāo a, nǐ pá de shàngqù ma?",
+            "id": "b01-i03",
+            "meaning": "Ngọn núi này cao lắm đấy, cậu có leo lên nổi không?"
+          },
+          {
+            "page": 89,
+            "speaker": "林老师",
+            "hanzi": "美英，我看你累得都喘不上气来了，还爬得动吗？",
+            "pinyin": "Měiyīng, wǒ kàn nǐ lèi de dōu chuǎn bù shàng qì lái le, hái pá de dòng ma?",
+            "id": "b01-i04",
+            "meaning": "Mỹ Anh à, mình thấy cậu mệt đến mức thở không ra hơi rồi, còn leo nổi không đấy?"
+          },
+          {
+            "page": 89,
+            "speaker": "李美英",
+            "hanzi": "爬得动。",
+            "pinyin": "Pá de dòng.",
+            "id": "b01-i05",
+            "meaning": "Leo nổi mà."
+          },
+          {
+            "page": 89,
+            "speaker": "林老师",
+            "hanzi": "别着急，一步一步地往上爬，爬不动的时候就休息一会儿。走，咱们一起爬，要坚持到底，坚持就是胜利。",
+            "pinyin": "Bié zháojí, yībù yībù de wǎng shàng pá, pá bù dòng de shíhòu jiù xiūxi yìhuǐr. Zǒu, zánmen yīqǐ pá, yào jiānchí dàodǐ, jiānchí jiùshì shènglì.",
+            "id": "b01-i06",
+            "meaning": "Đừng vội, cứ từng bước từng bước leo lên, lúc nào leo không nổi nữa thì nghỉ một lát. Đi nào, chúng ta cùng leo, phải kiên trì đến cùng, kiên trì chính là thắng lợi."
+          },
+          {
+            "page": 90,
+            "speaker": "王老师",
+            "hanzi": "刚爬一会儿就出了一身汗，我休息一会儿再接着爬，比不了你们年轻人啦。",
+            "pinyin": "Gāng pá yìhuǐr jiù chū le yīshēn hàn, wǒ xiūxi yìhuǐr zài jiēzhe pá, bǐ bù liǎo nǐmen niánqīng rén la.",
+            "id": "b01-i07",
+            "meaning": "Mới leo một lát đã toát hết cả mồ hôi, thầy nghỉ một chút rồi leo tiếp, không thể so với lớp trẻ các em được rồi."
+          },
+          {
+            "page": 90,
+            "speaker": "李美英",
+            "hanzi": "啊，看，王老师也爬上来了。",
+            "pinyin": "A, kàn, Wáng lǎoshī yě pá shànglái le.",
+            "id": "b01-i08",
+            "meaning": "À, nhìn kìa, thầy Vương cũng leo lên tới rồi."
+          },
+          {
+            "page": 90,
+            "speaker": "王老师",
+            "hanzi": "麦克，别从那儿上，太危险了。要注意安全。",
+            "pinyin": "Màikè, bié cóng nà'er shàng, tài wēixiǎn le. Yào zhùyì ānquán.",
+            "id": "b01-i09",
+            "meaning": "Mike, đừng leo từ chỗ đó, nguy hiểm lắm. Phải chú ý an toàn."
+          },
+          {
+            "page": 90,
+            "speaker": "麦克",
+            "hanzi": "知道了。",
+            "pinyin": "Zhīdào le.",
+            "id": "b01-i10",
+            "meaning": "Em biết rồi ạ."
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          89,
+          90
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2",
+        "sourceHeading": "(二) 我担心自己演不好",
+        "origin": "source",
+        "instructions": "(同学们都在积极准备节目，参加联欢会……)",
+        "items": [
+          {
+            "page": 90,
+            "speaker": "林老师",
+            "hanzi": "爱德华，咱们班参加联欢会的节目准备得怎么样了？",
+            "pinyin": "Àidéhuá, zánmen bān cānjiā liánhuānhuì de jiémù zhǔnbèi de zěnmeyàng le?",
+            "id": "b02-i01",
+            "meaning": "Edward, tiết mục tham gia liên hoan của lớp mình chuẩn bị đến đâu rồi?"
+          },
+          {
+            "page": 90,
+            "speaker": "爱德华",
+            "hanzi": "大家都在积极地准备呢。",
+            "pinyin": "Dàjiā dōu zài jījí de zhǔnbèi ne.",
+            "id": "b02-i02",
+            "meaning": "Mọi người đều đang tích cực chuẩn bị rồi ạ."
+          },
+          {
+            "page": 90,
+            "speaker": "林老师",
+            "hanzi": "你表演什么节目？",
+            "pinyin": "Nǐ biǎoyǎn shénme jiémù?",
+            "id": "b02-i03",
+            "meaning": "Em biểu diễn tiết mục gì?"
+          },
+          {
+            "page": 90,
+            "speaker": "爱德华",
+            "hanzi": "我和麦克说个相声。可是总记不住台词，正背台词呢。",
+            "pinyin": "Wǒ hé Màikè shuō gè xiàngsheng. Kěshì zǒng jì bù zhù táicí, zhèng bèi táicí ne.",
+            "id": "b02-i04",
+            "meaning": "Em và Mike diễn một vở tấu nói (tướng thanh). Nhưng cứ mãi không nhớ nổi lời thoại, đang học thuộc lời thoại đây ạ."
+          },
+          {
+            "page": 90,
+            "speaker": "林老师",
+            "hanzi": "背会了吗？",
+            "pinyin": "Bèi huì le ma?",
+            "id": "b02-i05",
+            "meaning": "Đã thuộc chưa?"
+          },
+          {
+            "page": 90,
+            "speaker": "爱德华",
+            "hanzi": "快了。山本，你们的小话剧呢？",
+            "pinyin": "Kuài le. Shānběn, nǐmen de xiǎo huàjù ne?",
+            "id": "b02-i06",
+            "meaning": "Sắp rồi ạ. Yamamoto, vở kịch ngắn của các cậu thế nào rồi?"
+          },
+          {
+            "page": 90,
+            "speaker": "山本",
+            "hanzi": "我们也正在排练呢。有的音我发不准，我请田芳一句一句地给我纠正。",
+            "pinyin": "Wǒmen yě zhèngzài páiliàn ne. Yǒu de yīn wǒ fā bù zhǔn, wǒ qǐng Tián Fāng yījù yījù de gěi wǒ jiūzhèng.",
+            "id": "b02-i07",
+            "meaning": "Bọn mình cũng đang tập dượt đây. Có vài âm mình phát chưa chuẩn, mình nhờ Điền Phương sửa giúp từng câu một."
+          },
+          {
+            "page": 90,
+            "speaker": "林老师",
+            "hanzi": "谁跟你一起表演？",
+            "pinyin": "Shéi gēn nǐ yīqǐ biǎoyǎn?",
+            "id": "b02-i08",
+            "meaning": "Ai biểu diễn cùng cậu?"
+          },
+          {
+            "page": 90,
+            "speaker": "山本",
+            "hanzi": "原来是玛丽，可是玛丽的腿受伤了，参加不了了。我请罗兰跟我一起表演。",
+            "pinyin": "Yuánlái shì Mǎlì, kěshì Mǎlì de tuǐ shòushāng le, cānjiā bù liǎo le. Wǒ qǐng Luólán gēn wǒ yīqǐ biǎoyǎn.",
+            "id": "b02-i09",
+            "meaning": "Ban đầu là Mary, nhưng chân Mary bị thương nên không tham gia được nữa. Mình mời Roland biểu diễn cùng."
+          },
+          {
+            "page": 90,
+            "speaker": "罗兰",
+            "hanzi": "我担心自己演不好。",
+            "pinyin": "Wǒ dānxīn zìjǐ yǎn bù hǎo.",
+            "id": "b02-i10",
+            "meaning": "Mình lo bản thân diễn không tốt."
+          },
+          {
+            "page": 90,
+            "speaker": "林老师",
+            "hanzi": "要有自信，相信自己能演好。",
+            "pinyin": "Yào yǒu zìxìn, xiāngxìn zìjǐ néng yǎn hǎo.",
+            "id": "b02-i11",
+            "meaning": "Phải có tự tin, tin rằng mình có thể diễn tốt."
+          },
+          {
+            "page": 90,
+            "speaker": "山本",
+            "hanzi": "只要我们好好儿练，就一定能演好。“世上无难事，只怕有心人”嘛！",
+            "pinyin": "Zhǐyào wǒmen hǎohǎo'er liàn, jiù yīdìng néng yǎn hǎo. “Shì shàng wú nán shì, zhǐ pà yǒuxīnrén” ma!",
+            "id": "b02-i12",
+            "meaning": "Chỉ cần chúng ta luyện tập chăm chỉ thì nhất định sẽ diễn tốt. “Trên đời không có việc gì khó, chỉ sợ lòng không bền” mà!"
+          },
+          {
+            "page": 91,
+            "speaker": "罗兰",
+            "hanzi": "我一定努力，争取演出成功。",
+            "pinyin": "Wǒ yīdìng nǔlì, zhēngqǔ yǎnchū chénggōng.",
+            "id": "b02-i13",
+            "meaning": "Mình nhất định sẽ cố gắng, phấn đấu để buổi diễn thành công."
+          },
+          {
+            "page": 91,
+            "speaker": "山本",
+            "hanzi": "老师，您也给我们表演个节目吧。",
+            "pinyin": "Lǎoshī, nín yě gěi wǒmen biǎoyǎn gè jiémù ba.",
+            "id": "b02-i14",
+            "meaning": "Thưa thầy, thầy cũng biểu diễn cho chúng em một tiết mục đi ạ."
+          },
+          {
+            "page": 91,
+            "speaker": "林老师",
+            "hanzi": "我准备了一首歌，不过，很长时间没唱了，恐怕唱不好。",
+            "pinyin": "Wǒ zhǔnbèi le yī shǒu gē, bùguò, hěn cháng shíjiān méi chàng le, kǒngpà chàng bù hǎo.",
+            "id": "b02-i15",
+            "meaning": "Thầy có chuẩn bị một bài hát, nhưng lâu lắm rồi không hát, e là hát không hay."
+          },
+          {
+            "page": 91,
+            "speaker": "山本",
+            "hanzi": "这个地方这么小，坐得下二百多人吗？",
+            "pinyin": "Zhège dìfāng zhème xiǎo, zuò de xià èr bǎi duō rén ma?",
+            "id": "b02-i16",
+            "meaning": "Chỗ này nhỏ thế này, có ngồi đủ hơn hai trăm người không ạ?"
+          },
+          {
+            "page": 91,
+            "speaker": "林老师",
+            "hanzi": "联欢会在楼下小礼堂举行，那儿能坐下三四百人呢。",
+            "pinyin": "Liánhuānhuì zài lóu xià xiǎo lǐtáng jǔxíng, nà'er néng zuò xià sān sì bǎi rén ne.",
+            "id": "b02-i17",
+            "meaning": "Buổi liên hoan tổ chức ở hội trường nhỏ dưới lầu, chỗ đó có thể ngồi đủ ba bốn trăm người cơ."
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          90,
+          91
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "二生词 Shēngcí New Words - Từ mới",
+        "origin": "source",
+        "items": [
+          {
+            "page": 91,
+            "hanzi": "缆车",
+            "pinyin": "lǎnchē",
+            "hanViet": "lãm xa",
+            "wordType": "名",
+            "meaning": "xe cáp, cáp treo",
+            "id": "b03-i01"
+          },
+          {
+            "page": 91,
+            "hanzi": "喘气",
+            "pinyin": "chuǎn qì",
+            "hanViet": "suyễn khí",
+            "wordType": "",
+            "meaning": "thở, thở dốc",
+            "id": "b03-i02"
+          },
+          {
+            "page": 91,
+            "hanzi": "动",
+            "pinyin": "dòng",
+            "hanViet": "động",
+            "wordType": "动",
+            "meaning": "động, di động, lay động",
+            "id": "b03-i03"
+          },
+          {
+            "page": 91,
+            "hanzi": "到底",
+            "pinyin": "dàodǐ",
+            "hanViet": "đáo để",
+            "wordType": "动",
+            "meaning": "đến cùng, rốt cuộc",
+            "id": "b03-i04"
+          },
+          {
+            "page": 91,
+            "hanzi": "胜利",
+            "pinyin": "shènglì",
+            "hanViet": "thắng lợi",
+            "wordType": "动",
+            "meaning": "thắng lợi",
+            "id": "b03-i05"
+          },
+          {
+            "page": 91,
+            "hanzi": "加油",
+            "pinyin": "jiā yóu",
+            "hanViet": "gia du",
+            "wordType": "",
+            "meaning": "cố lên, cố gắng",
+            "id": "b03-i06"
+          },
+          {
+            "page": 91,
+            "hanzi": "出汗",
+            "pinyin": "chū hàn",
+            "hanViet": "xuất hãn",
+            "wordType": "",
+            "meaning": "ra mồ hôi",
+            "id": "b03-i07"
+          },
+          {
+            "page": 91,
+            "hanzi": "汗",
+            "pinyin": "hàn",
+            "hanViet": "hãn",
+            "wordType": "名",
+            "meaning": "mồ hôi",
+            "id": "b03-i08"
+          },
+          {
+            "page": 91,
+            "hanzi": "身",
+            "pinyin": "shēn",
+            "hanViet": "thân",
+            "wordType": "名",
+            "meaning": "thân thể",
+            "id": "b03-i09"
+          },
+          {
+            "page": 91,
+            "hanzi": "接着",
+            "pinyin": "jiēzhe",
+            "hanViet": "tiếp trước",
+            "wordType": "动",
+            "meaning": "tiếp tục, tiếp theo",
+            "id": "b03-i10"
+          },
+          {
+            "page": 91,
+            "hanzi": "危险",
+            "pinyin": "wēixiǎn",
+            "hanViet": "nguy hiểm",
+            "wordType": "形、名",
+            "meaning": "nguy hiểm",
+            "id": "b03-i11"
+          },
+          {
+            "page": 91,
+            "hanzi": "比",
+            "pinyin": "bǐ",
+            "hanViet": "tỷ",
+            "wordType": "动",
+            "meaning": "so sánh, sánh (với)",
+            "id": "b03-i12"
+          },
+          {
+            "page": 92,
+            "hanzi": "积极",
+            "pinyin": "jījí",
+            "hanViet": "tích cực",
+            "wordType": "形",
+            "meaning": "tích cực",
+            "id": "b03-i13"
+          },
+          {
+            "page": 92,
+            "hanzi": "相声",
+            "pinyin": "xiàngsheng",
+            "hanViet": "tướng thanh",
+            "wordType": "名",
+            "meaning": "tấu, tấu hài",
+            "id": "b03-i14"
+          },
+          {
+            "page": 92,
+            "hanzi": "台词",
+            "pinyin": "táicí",
+            "hanViet": "đài từ",
+            "wordType": "名",
+            "meaning": "lời thoại",
+            "id": "b03-i15"
+          },
+          {
+            "page": 92,
+            "hanzi": "背",
+            "pinyin": "bèi",
+            "hanViet": "bối",
+            "wordType": "动",
+            "meaning": "học thuộc lòng, cõng",
+            "id": "b03-i16"
+          },
+          {
+            "page": 92,
+            "hanzi": "话剧",
+            "pinyin": "huàjù",
+            "hanViet": "thoại kịch",
+            "wordType": "名",
+            "meaning": "kịch nói",
+            "id": "b03-i17"
+          },
+          {
+            "page": 92,
+            "hanzi": "排练",
+            "pinyin": "páiliàn",
+            "hanViet": "bài luyện",
+            "wordType": "动",
+            "meaning": "tập dượt, diễn tập",
+            "id": "b03-i18"
+          },
+          {
+            "page": 92,
+            "hanzi": "受伤",
+            "pinyin": "shòu shāng",
+            "hanViet": "thụ thương",
+            "wordType": "",
+            "meaning": "bị thương",
+            "id": "b03-i19"
+          },
+          {
+            "page": 92,
+            "hanzi": "纠正",
+            "pinyin": "jiūzhèng",
+            "hanViet": "củ chính",
+            "wordType": "动",
+            "meaning": "sửa chữa, uốn nắn",
+            "id": "b03-i20"
+          },
+          {
+            "page": 92,
+            "hanzi": "演",
+            "pinyin": "yǎn",
+            "hanViet": "diễn",
+            "wordType": "动",
+            "meaning": "diễn, biểu diễn",
+            "id": "b03-i21"
+          },
+          {
+            "page": 92,
+            "hanzi": "只要……就……",
+            "pinyin": "zhǐyào... jiù...",
+            "hanViet": "chỉ yếu... tựu...",
+            "wordType": "",
+            "meaning": "chỉ cần... sẽ (thì)",
+            "id": "b03-i22"
+          },
+          {
+            "page": 92,
+            "hanzi": "世上",
+            "pinyin": "shìshàng",
+            "hanViet": "thế thượng",
+            "wordType": "名",
+            "meaning": "ở đời, trên thế giới",
+            "id": "b03-i23"
+          },
+          {
+            "page": 92,
+            "hanzi": "无",
+            "pinyin": "wú",
+            "hanViet": "vô",
+            "wordType": "动",
+            "meaning": "không có",
+            "id": "b03-i24"
+          },
+          {
+            "page": 92,
+            "hanzi": "怕",
+            "pinyin": "pà",
+            "hanViet": "phạ",
+            "wordType": "动",
+            "meaning": "sợ, sợ hãi",
+            "id": "b03-i25"
+          },
+          {
+            "page": 92,
+            "hanzi": "心",
+            "pinyin": "xīn",
+            "hanViet": "tâm",
+            "wordType": "名",
+            "meaning": "tim, tư tưởng",
+            "id": "b03-i26"
+          },
+          {
+            "page": 92,
+            "hanzi": "自信",
+            "pinyin": "zìxìn",
+            "hanViet": "tự tín",
+            "wordType": "形",
+            "meaning": "tự tin",
+            "id": "b03-i27"
+          },
+          {
+            "page": 92,
+            "hanzi": "相信",
+            "pinyin": "xiāngxìn",
+            "hanViet": "tương tín",
+            "wordType": "动",
+            "meaning": "tin tưởng",
+            "id": "b03-i28"
+          },
+          {
+            "page": 92,
+            "hanzi": "争取",
+            "pinyin": "zhēngqǔ",
+            "hanViet": "tranh cử",
+            "wordType": "动",
+            "meaning": "tranh thủ, phấn đấu giành lấy",
+            "id": "b03-i29"
+          },
+          {
+            "page": 92,
+            "hanzi": "恐怕",
+            "pinyin": "kǒngpà",
+            "hanViet": "khủng phạ",
+            "wordType": "副",
+            "meaning": "sợ rằng, có lẽ",
+            "id": "b03-i30"
+          },
+          {
+            "page": 92,
+            "hanzi": "首",
+            "pinyin": "shǒu",
+            "hanViet": "thủ",
+            "wordType": "量",
+            "meaning": "bài (lượng từ cho bài hát, bài thơ)",
+            "id": "b03-i31"
+          },
+          {
+            "page": 92,
+            "hanzi": "李美英",
+            "pinyin": "Lǐ Měiyīng",
+            "hanViet": "Lý Mỹ Anh",
+            "wordType": "",
+            "meaning": "Lý Mỹ Anh (tên người Hàn Quốc)",
+            "id": "b03-i32"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          91,
+          92
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "三注释 Zhùshì Notes - Chú thích",
+        "origin": "source",
+        "items": [
+          {
+            "page": 93,
+            "title": "世上无难事，只怕有心人",
+            "hanzi": "世上无难事，只怕有心人",
+            "pinyin": "Shì shàng wú nán shì, zhǐ pà yǒuxīnrén",
+            "meaning": "Không có việc gì khó, chỉ sợ lòng không bền",
+            "explanation": "Không có việc gì khó, chỉ sợ lòng không bền. Hán ngữ tục ngữ. 意思是，只要按照自己的目标努力去干，肯动脑筋想办法，就一定能克服困难，获得成功。Chinese proverb. It means that if one sets his/her mind on a goal and strives hard for it, he/she will surely overcome all difficulties and eventually succeed. Ngạn ngữ tiếng Hán, ý nghĩa là: chỉ cần cố gắng làm theo mục tiêu của bản thân, cố động não nghĩ ra biện pháp thì chắc chắn có thể khắc phục được khó khăn, đạt được thành công.",
+            "id": "b04-i01"
+          },
+          {
+            "page": 93,
+            "title": "加油",
+            "hanzi": "加油",
+            "pinyin": "jiāyóu",
+            "meaning": "Cố lên",
+            "explanation": "进一步努力。Make more efforts. Used to encourage someone to try harder. Cố gắng hơn nữa",
+            "id": "b04-i02"
+          },
+          {
+            "page": 93,
+            "title": "没问题",
+            "hanzi": "没问题",
+            "pinyin": "méi wèntí",
+            "meaning": "Không vấn đề",
+            "explanation": "没有困难，能够做到。用于表达鼓励、同意等。It means \"not too difficult\". Used to express encouragement or agreement, etc. Không có khó khăn gì, có thể làm được. Dùng để biểu đạt sự khích lệ, đồng ý.\n(1) A: 一个小时做得完吗？ B: 没问题。\n(2) A: 老师，我能学好汉语吗？ B: 没问题，你一定能学好。\n(3) A: 你能帮我办件事吗？ B: 没问题。",
+            "id": "b04-i03"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          93
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp: Bổ ngữ khả năng (2)",
+        "sourceHeading": "四语法 Yǔfǎ Grammar - Ngữ pháp",
+        "origin": "source",
+        "items": [
+          {
+            "page": 93,
+            "title": "动词 + 得 / 不 + 动",
+            "hanzi": "动词 + 得 / 不 + 动",
+            "pinyin": "dòngcí + de / bù + dòng",
+            "meaning": "Động từ + 得 / 不 + 动",
+            "explanation": "动词“动”作可能补语表示动作能否使人或物移动位置。例如：The verb \"动\" as a complement of potentiality indicateswhether an act is able to change the position of someone or something, e. g. Động từ \"动\" làm bổ ngữ khả năng biểu thị động tác có làm cho người hoặc vật thay đổi vị trí được hay không. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "A: 你一个人搬得动吗？ B: 这张桌子不重，我搬得动。",
+                "pinyin": "A: Nǐ yī gè rén bān de dòng ma? B: Zhè zhāng zhuōzi bú zhòng, wǒ bān de dòng.",
+                "meaning": "A: Một mình bạn bê nổi không? B: Cái bàn này không nặng, tôi bê nổi.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "一个人",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "搬得动",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吗",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "已经爬了半个小时了，我有点儿爬不动了。",
+                "pinyin": "Yǐjīng pá le bàn gè xiǎoshí le, wǒ yǒudiǎnr pá bu dòng le.",
+                "meaning": "Đã leo nửa tiếng đồng hồ rồi, tôi hơi leo không nổi nữa rồi.",
+                "segments": [
+                  {
+                    "text": "已经",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "爬",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "半个小时",
+                    "role": "object"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "爬不动",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          93,
+          94
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Động từ + 得 / 不 + 好",
+        "sourceHeading": "2. 动词 + 得 / 不 + 好",
+        "origin": "source",
+        "instructions": "Hình dung từ 'hảo' làm bổ ngữ khả năng biểu thị động tác có đạt tới mức hoàn thiện, làm cho mọi người vừa lòng hay không. Ví dụ:",
+        "items": [
+          {
+            "page": 94,
+            "title": "Động từ + 得 / 不 + 好",
+            "explanation": "Hình dung từ 'hảo' làm bổ ngữ khả năng biểu thị động tác có đạt tới mức hoàn thiện, làm cho mọi người vừa lòng hay không.",
+            "examples": [
+              {
+                "hanzi": "我担心这个节目演不好。",
+                "pinyin": "Wǒ dānxīn zhège jiémù yǎn bu hǎo.",
+                "meaning": "Tôi lo chương trình này diễn không tốt.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "担心",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "这个",
+                    "role": "object"
+                  },
+                  {
+                    "text": "节目",
+                    "role": "object"
+                  },
+                  {
+                    "text": "演",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "不好",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "要相信自己学得好。",
+                "pinyin": "Yào xiāngxìn zìjǐ xué de hǎo.",
+                "meaning": "Phải tin tưởng bản thân học giỏi.",
+                "segments": [
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "相信",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "自己",
+                    "role": "object"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "好",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          94
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Động từ + 得 / 不 + 住",
+        "sourceHeading": "3. 动词 + 得 / 不 + 住",
+        "origin": "source",
+        "instructions": "Động từ 'trú' làm bổ ngữ khả năng biểu thị động tác có làm cho sự vật nào đó cố định hoặc lưu lại ở vị trí nào đó hay không. Ví dụ:",
+        "items": [
+          {
+            "page": 94,
+            "title": "Động từ + 得 / 不 + 住",
+            "explanation": "Động từ 'trú' làm bổ ngữ khả năng biểu thị động tác có làm cho sự vật nào đó cố định hoặc lưu lại ở vị trí nào đó hay không.",
+            "examples": [
+              {
+                "hanzi": "你一天记得住二十个生词吗？",
+                "pinyin": "Nǐ yì tiān jì de zhù èrshí gè shēngcí ma?",
+                "meaning": "Một ngày bạn nhớ nổi 20 từ mới không?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "一天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "记得住",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "二十个生词",
+                    "role": "object"
+                  },
+                  {
+                    "text": "吗",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我想记得住。",
+                "pinyin": "Wǒ xiǎng jì de zhù.",
+                "meaning": "Tôi muốn nhớ nổi.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "记得住",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他的车停不住了。",
+                "pinyin": "Tā de chē tíng bu zhù le.",
+                "meaning": "Xe của anh ấy phanh không lại nữa rồi.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "车",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "停不住",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          94
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Bổ ngữ khả năng và bổ ngữ trạng thái",
+        "sourceHeading": "(二) 可能补语与状态补语",
+        "origin": "source",
+        "instructions": "Phân biệt bổ ngữ khả năng và bổ ngữ trạng thái.",
+        "items": [
+          {
+            "page": 95,
+            "title": "Bổ ngữ khả năng và bổ ngữ trạng thái",
+            "explanation": "1. Bổ ngữ khả năng biểu thị kết quả có thể thực hiện được, còn bổ ngữ trạng thái biểu thị kết quả đã được thực hiện. Trọng âm câu của trường hợp trước rơi vào động từ, còn trọng âm câu trường hợp sau rơi vào bổ ngữ trạng thái. Ví dụ:\n(1) 他'演得好这个节目。(可能补语，可能但无结果。)\n(2) 这个节目她演得'好。(状态补语，评价、称赞已有结果。)\n2. 否定式不同。\n(1) 这个节目她担心演不好。(可能补语)\n(2) 这个节目她演得不好。(状态补语)\n3. 正反疑问句的形式不同。\n(1) 这个节目她演得好演不好？(可能补语)\n(2) 这个节目她演得好不好？(状态补语)\n4. 可能补语 能够带宾语，状态补语 不能带宾语。\n(1) 我演不好这个节目。(可能补语)\n不能说：* 他演得不好这个节目。(状态补语)",
+            "examples": [
+              {
+                "hanzi": "他演得好这个节目。",
+                "pinyin": "Tā yǎn de hǎo zhège jiémù.",
+                "meaning": "Anh ấy có thể diễn tốt chương trình này.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "演得好",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "这个节目",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这个节目他演得好。",
+                "pinyin": "Zhège jiémù tā yǎn de hǎo.",
+                "meaning": "Chương trình này anh ấy diễn rất hay.",
+                "segments": [
+                  {
+                    "text": "这个节目",
+                    "role": "object"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "演",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "好",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          95
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "只要……就……",
+        "sourceHeading": "(三) 只要……就……",
+        "origin": "source",
+        "instructions": "“只要……就……”sử dụng cấu trúc câu điều kiện.",
+        "items": [
+          {
+            "page": 95,
+            "title": "只要……就……",
+            "explanation": "“只要……就……”liên kết câu phức có điều kiện.“只要”nêu lên điều kiện tất yếu ; phía sau “就”(都) là kết quả sinh ra từ điều kiện đó. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "只要努力，就一定能学好。",
+                "pinyin": "Zhǐyào nǔlì, jiù yídìng néng xué hǎo.",
+                "meaning": "Chỉ cần nỗ lực, nhất định sẽ học giỏi.",
+                "segments": [
+                  {
+                    "text": "只要",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "努力",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "就",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一定",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "能",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "学好",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "只要她知道，就一定会来。",
+                "pinyin": "Zhǐyào tā zhīdào, jiù yídìng huì lái.",
+                "meaning": "Chỉ cần cô ấy biết, nhất định sẽ đến.",
+                "segments": [
+                  {
+                    "text": "只要",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "知道",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "就",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一定",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "会",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i01"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          95,
+          96
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Phân biệt âm, thanh điệu",
+        "sourceHeading": "(1) 辨音辨调 Pronunciations and tones",
+        "origin": "source",
+        "instructions": "Đọc các từ sau:",
+        "items": [
+          {
+            "page": 96,
+            "pinyin": "xiāngxìn xiānjìn wèntí wényì\nshènglì shēngyi jiūzhèng qiúzhèng\nshìshàng shíshàng zìxí cíxìng",
+            "id": "b10-i01"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          96
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Đọc thành tiếng",
+        "sourceHeading": "(2) 朗读 Read out the following phrases",
+        "origin": "source",
+        "instructions": "Đọc thành tiếng các cụm từ sau:",
+        "items": [
+          {
+            "page": 96,
+            "hanzi": "爬得上去 爬不上去 回得来 回不来\n坐得下 坐不下 演得好 演不好\n唱得好 唱不好 说得好 说不好\n爬得动爬不动 走得动走不动\n搬得动搬不动 跑得动跑不动\n记得住记不住 接得住接不住\n坐得下坐不下 装得下装不下",
+            "id": "b11-i01"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          96
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises",
+        "origin": "source",
+        "instructions": "Thay thế từ ngữ vào hội thoại:",
+        "items": [
+          {
+            "page": 96,
+            "prompt": "Mẫu:\nA: 你爬得上去吗？\nB: 我爬得/不上去。\nTừ thay thế: 搬/进去；开/过去；放/进去；拿/下来；走/回去",
+            "id": "b12-i01",
+            "answer": [
+              "A: 你搬得进去吗？\nB: 我搬得进去。/我搬不进去。",
+              "A: 你开得过去吗？\nB: 我开得过去。/我开不过去。",
+              "A: 你放得进去吗？\nB: 我放得进去。/我放不进去。",
+              "A: 你拿得下来吗？\nB: 我拿得下来。/我拿不下来。",
+              "A: 你走得回去吗？\nB: 我走得回去。/我走不回去。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 97,
+            "prompt": "Mẫu:\nA: 还爬得动爬不动？\nB: 爬得动。/爬不动了。\nTừ thay thế: 骑；搬；提；拿；走；跑",
+            "id": "b12-i02",
+            "answer": [
+              "A: 还骑得动骑不动？\nB: 骑得动。/骑不动了。",
+              "A: 还搬得动搬不动？\nB: 搬得动。/搬不动了。",
+              "A: 还提得动提不动？\nB: 提得动。/提不动了。",
+              "A: 还拿得动拿不动？\nB: 拿得动。/拿不动了。",
+              "A: 还走得动走不动？\nB: 走得动。/走不动了。",
+              "A: 还跑得动跑不动？\nB: 跑得动。/跑不动了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 97,
+            "prompt": "Mẫu:\nA: 走得动吗？\nB: 太累了，我走不动了。\nTừ thay thế: 骑/风太大；提/这个箱子太重；跑/跑得时间太长了；拿/这些书很重；开/汽车坏了",
+            "id": "b12-i03",
+            "answer": [
+              "A: 骑得动吗？\nB: 风太大，我骑不动了。",
+              "A: 提得动吗？\nB: 这个箱子太重，我提不动了。",
+              "A: 跑得动吗？\nB: 跑得时间太长了，我跑不动了。",
+              "A: 拿得动吗？\nB: 这些书很重，我拿不动了。",
+              "A: 开得动吗？\nB: 汽车坏了，我开不动了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 97,
+            "prompt": "Mẫu:\nA: 课文的生词你记得住记不住？\nB: 生词太多，记不住。\nTừ thay thế: 这个音/发/好/太难；这些词/记/住/不常用；这首歌/唱/好/很难；太极拳/打/好/太难；沙发/搬/动/太重了",
+            "id": "b12-i04",
+            "answer": [
+              "A: 这个音你发得好发不好？\nB: 太难，发不好。",
+              "A: 这些词你记得住记不住？\nB: 不常用，记不住。",
+              "A: 这首歌你唱得好唱不好？\nB: 很难，唱不好。",
+              "A: 太极拳你打得好打不好？\nB: 太难，打不好。",
+              "A: 沙发你搬得动搬不动？\nB: 太重了，搬不动。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 97,
+            "prompt": "Mẫu:\nA: 你的车找到了没有？\nB: 没有，我想找不到了。\nTừ thay thế: 钱包；护照；钥匙；照相机；手机；摄像机",
+            "id": "b12-i05",
+            "answer": [
+              "A: 你的钱包找到了没有？\nB: 没有，我想找不到了。",
+              "A: 你的护照找到了没有？\nB: 没有，我想找不到了。",
+              "A: 你的钥匙找到了没有？\nB: 没有，我想找不到了。",
+              "A: 你的照相机找到了没有？\nB: 没有，我想找不到了。",
+              "A: 你的手机找到了没有？\nB: 没有，我想找不到了。",
+              "A: 你的摄像机找到了没有？\nB: 没有，我想找不到了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 98,
+            "prompt": "Mẫu:\nA: 我担心自己演不好。\nB: 只要好好练，就一定演得好。\nTừ thay thế: 唱；画；学；写；打；说",
+            "id": "b12-i06",
+            "answer": [
+              "A: 我担心自己唱不好。\nB: 只要好好练，就一定唱得好。",
+              "A: 我担心自己画不好。\nB: 只要好好练，就一定画得好。",
+              "A: 我担心自己学不好。\nB: 只要好好练，就一定学得好。",
+              "A: 我担心自己写不好。\nB: 只要好好练，就一定写得好。",
+              "A: 我担心自己打不好。\nB: 只要好好练，就一定打得好。",
+              "A: 我担心自己说不好。\nB: 只要好好练，就一定说得好。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          96,
+          97,
+          98
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền trống",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in blanks",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống.",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "加油"
+          },
+          {
+            "id": "2",
+            "text": "动"
+          },
+          {
+            "id": "3",
+            "text": "联欢会"
+          },
+          {
+            "id": "4",
+            "text": "积极"
+          },
+          {
+            "id": "5",
+            "text": "相信"
+          },
+          {
+            "id": "6",
+            "text": "放"
+          },
+          {
+            "id": "7",
+            "text": "下"
+          },
+          {
+            "id": "8",
+            "text": "怕"
+          },
+          {
+            "id": "9",
+            "text": "演"
+          },
+          {
+            "id": "10",
+            "text": "纠正"
+          },
+          {
+            "id": "11",
+            "text": "背"
+          }
+        ],
+        "items": [
+          {
+            "page": 98,
+            "prompt": "(1) 我累得一点儿也走________了。",
+            "answer": [
+              "动"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i01"
+          },
+          {
+            "page": 98,
+            "prompt": "(2) 我不________他说的话。",
+            "answer": [
+              "相信"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i02"
+          },
+          {
+            "page": 98,
+            "prompt": "(3) A: 在比赛时不停地喊“________！________！”的那些人叫什么？\nB: 叫拉拉队 (lālāduì: cheering squad; rooters)。",
+            "answer": [
+              "加油",
+              "加油"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i03"
+          },
+          {
+            "page": 98,
+            "prompt": "(4) 上课的时候要________回答老师的问题。",
+            "answer": [
+              "积极"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i04"
+          },
+          {
+            "page": 98,
+            "prompt": "(5) 星期六晚上，我们班开了一个________，我在会上________了一个节目。",
+            "answer": [
+              "联欢会",
+              "演"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i05"
+          },
+          {
+            "page": 98,
+            "prompt": "(6) 老师常常要求我们把课文背下来，可是，我不喜欢________课文。",
+            "answer": [
+              "背"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i06"
+          },
+          {
+            "page": 98,
+            "prompt": "(7) 房间太小，坐不________这么多人。",
+            "answer": [
+              "下"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i07"
+          },
+          {
+            "page": 98,
+            "prompt": "(8) 她常________我的发音错误。",
+            "answer": [
+              "纠正"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i08"
+          },
+          {
+            "page": 99,
+            "prompt": "(9) 书太多了，家里的书架已经_______不下了。",
+            "answer": [
+              "放"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i01"
+          },
+          {
+            "page": 99,
+            "prompt": "(10) 不少同学的问题是______说错，学习外语一定不要______说错，越______说错越不敢说，也就越不会说。",
+            "answer": [
+              "怕",
+              "怕",
+              "怕"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i02"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          98,
+          99
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ đúng điền vào chỗ trống",
+        "sourceHeading": "选择词语填空",
+        "origin": "source",
+        "instructions": "Chọn cụm từ thích hợp trong bảng điền vào chỗ trống.",
+        "items": [
+          {
+            "page": 99,
+            "prompt": "(1) 一天我_______那么多生词。",
+            "answer": [
+              "记不住"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i03"
+          },
+          {
+            "page": 99,
+            "prompt": "(2) 他没去过那儿，肯定_______。",
+            "answer": [
+              "找不到"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i04"
+          },
+          {
+            "page": 99,
+            "prompt": "(3) 我们一年_______五千个词。",
+            "answer": [
+              "学得了"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i05"
+          },
+          {
+            "page": 99,
+            "prompt": "(4) 从这儿到天津坐火车_______三个小时。",
+            "answer": [
+              "用不了"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i06"
+          },
+          {
+            "page": 99,
+            "prompt": "(5) 这辆车人太多，_______了，我们再等一辆吧。",
+            "answer": [
+              "上不去"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i07"
+          },
+          {
+            "page": 99,
+            "prompt": "(6) 你这台电视机太旧了，可能_______了，换一台新的吧。",
+            "answer": [
+              "修不好"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i08"
+          },
+          {
+            "page": 99,
+            "prompt": "(7) 他感冒了，明天的运动会可能_______。",
+            "answer": [
+              "参加不了"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i09"
+          },
+          {
+            "page": 99,
+            "prompt": "(8) 我们休息休息吧，我_______。",
+            "answer": [
+              "走不动"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i10"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          99
+        ],
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "学得了"
+          },
+          {
+            "id": "2",
+            "text": "学不了"
+          },
+          {
+            "id": "3",
+            "text": "记得住"
+          },
+          {
+            "id": "4",
+            "text": "记不住"
+          },
+          {
+            "id": "5",
+            "text": "修不好"
+          },
+          {
+            "id": "6",
+            "text": "修不了"
+          },
+          {
+            "id": "7",
+            "text": "上得去"
+          },
+          {
+            "id": "8",
+            "text": "上不去"
+          },
+          {
+            "id": "9",
+            "text": "用得了"
+          },
+          {
+            "id": "10",
+            "text": "用不了"
+          },
+          {
+            "id": "11",
+            "text": "找得到"
+          },
+          {
+            "id": "12",
+            "text": "找不到"
+          },
+          {
+            "id": "13",
+            "text": "走得动"
+          },
+          {
+            "id": "14",
+            "text": "走不动"
+          },
+          {
+            "id": "15",
+            "text": "搬得动"
+          },
+          {
+            "id": "16",
+            "text": "搬不动"
+          },
+          {
+            "id": "17",
+            "text": "参加得了"
+          },
+          {
+            "id": "18",
+            "text": "参加不了"
+          },
+          {
+            "id": "19",
+            "text": "放不进去"
+          },
+          {
+            "id": "20",
+            "text": "放得进去"
+          },
+          {
+            "id": "21",
+            "text": "爬得上去"
+          },
+          {
+            "id": "22",
+            "text": "爬不上去"
+          }
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "完成会话",
+        "origin": "source",
+        "instructions": "Complete the following dialogues / Hoàn thành hội thoại",
+        "items": [
+          {
+            "page": 99,
+            "speaker": "A",
+            "prompt": "明天的晚会你能参加吗？",
+            "answerSource": "none",
+            "id": "b15-i01"
+          },
+          {
+            "page": 99,
+            "speaker": "B",
+            "prompt": "我能参加。",
+            "answer": [],
+            "answerSource": "open-ended",
+            "id": "b15-i02"
+          },
+          {
+            "page": 99,
+            "speaker": "A",
+            "prompt": "罗兰呢？",
+            "answer": [],
+            "answerSource": "open-ended",
+            "id": "b15-i03"
+          },
+          {
+            "page": 100,
+            "speaker": "B",
+            "prompt": "A: 明天的晚会你能参加吗？\nB: 我能参加。\nA: 罗兰呢？\nB: 她可能_______。",
+            "answer": [
+              "参加不了"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i04"
+          },
+          {
+            "page": 100,
+            "speaker": "A",
+            "prompt": "为什么？",
+            "answer": [],
+            "answerSource": "open-ended",
+            "id": "b15-i05"
+          },
+          {
+            "page": 100,
+            "speaker": "B",
+            "prompt": "A: 为什么？\nB: 她去大同了，明天_______。",
+            "answer": [
+              "回不来"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i06"
+          },
+          {
+            "page": 100,
+            "speaker": "A",
+            "prompt": "请你填一下这张表。",
+            "answer": [],
+            "answerSource": "open-ended",
+            "id": "b15-i07"
+          },
+          {
+            "page": 100,
+            "speaker": "B",
+            "prompt": "A: 请你填一下这张表。\nB: 对不起，有没有法文的，汉语的我_______。",
+            "answer": [
+              "填不了"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i08"
+          },
+          {
+            "page": 100,
+            "speaker": "A",
+            "prompt": "英文的你填得了吗？",
+            "answer": [],
+            "answerSource": "open-ended",
+            "id": "b15-i09"
+          },
+          {
+            "page": 100,
+            "speaker": "B",
+            "prompt": "A: 英文的你填得了吗？\nB: 英文的我也_______。\nA: 那怎么办呢？",
+            "answer": [
+              "填不了"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i10"
+          },
+          {
+            "page": 100,
+            "speaker": "A",
+            "prompt": "那怎么办呢？",
+            "answer": [],
+            "answerSource": "open-ended",
+            "id": "b15-i11"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          99,
+          100
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句",
+        "origin": "source",
+        "instructions": "Correct the sentences / Sửa câu sai",
+        "items": [
+          {
+            "page": 100,
+            "hanzi": "门太小了，这个沙发搬得不进去。",
+            "pinyin": "Mén tài xiǎo le, zhège shāfā bān de bù jìnqù.",
+            "meaning": "Cửa quá nhỏ, chiếc sô-fa này bê không vào được.",
+            "answer": [
+              "门太小了，这个沙发搬不进去。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 169,
+            "id": "b16-i01"
+          },
+          {
+            "page": 100,
+            "hanzi": "今天我们见面得了吗？",
+            "pinyin": "Jīntiān wǒmen jiànmiàn de liǎo ma?",
+            "meaning": "Hôm nay chúng ta gặp mặt được không?",
+            "answer": [
+              "今天我们见得了面吗？",
+              "今天我们能见面吗？"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 169,
+            "id": "b16-i02"
+          },
+          {
+            "page": 100,
+            "hanzi": "这个书架我们两个抱不动。",
+            "pinyin": "Zhège shūjià wǒmen liǎng gè bào bu dòng.",
+            "meaning": "Cái giá sách này hai chúng tôi ôm không nổi.",
+            "answer": [
+              "这个书柜我们两个搬不动。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 169,
+            "id": "b16-i03"
+          },
+          {
+            "page": 100,
+            "hanzi": "你要的菜太多了，我们肯定吃得不了。",
+            "pinyin": "Nǐ yào de cài tài duō le, wǒmen kěndìng chī de bù liǎo.",
+            "meaning": "Món ăn bạn gọi nhiều quá, chúng tôi chắc chắn ăn không xuể.",
+            "answer": [
+              "你要的菜太多了，我们肯定吃不了。",
+              "你要的菜太多了，我们肯定吃不完。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 169,
+            "id": "b16-i04"
+          },
+          {
+            "page": 100,
+            "hanzi": "天太黑了，我什么都不看见。",
+            "pinyin": "Tiān tài hēi le, wǒ shénme dōu bù kànjiàn.",
+            "meaning": "Trời tối rồi, tôi cái gì cũng không nhìn thấy.",
+            "answer": [
+              "天太黑了，我什么都看不见。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 169,
+            "id": "b16-i05",
+            "prompt": "天太黑了，我什么都不看见。"
+          },
+          {
+            "page": 100,
+            "hanzi": "这个包放得不下这么多书。",
+            "pinyin": "Zhège bāo fàng de bú xià zhème duō shū.",
+            "meaning": "Cái túi này đặt không hết từng này sách.",
+            "answer": [
+              "这个包放不下这么多书。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 169,
+            "id": "b16-i06"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          100
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Dùng kết cấu 'động từ + Bổ ngữ khả năng' nói theo các tình huống sau",
+        "sourceHeading": "遇到下列情况怎么说？（用“动词+可能补语”）",
+        "origin": "source",
+        "instructions": "What should you say in the following situations (Using 'Verb + Complement of potentiality') / Dùng kết cấu 'động từ + Bổ ngữ khả năng' nói theo các tình huống sau",
+        "items": [
+          {
+            "page": 101,
+            "prompt": "一个女同学拿了很多东西，你想帮助她拿，怎么说？",
+            "answer": [
+              "这么多东西，你一个人拿得了吗？我帮你拿吧。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i01"
+          },
+          {
+            "page": 101,
+            "prompt": "想把一个冰箱搬出去，你一个人搬不动，想请朋友帮忙，怎么说？",
+            "answer": [
+              "我一个人搬不动，你能帮我搬出去吗？"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i02"
+          },
+          {
+            "page": 101,
+            "prompt": "老师说明天要听写 25 个生词，你觉得太多，记不住，怎么说？",
+            "answer": [
+              "生词太多了，我记不住。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i03"
+          },
+          {
+            "page": 101,
+            "prompt": "去邮局给国内的朋友寄书，你想知道什么时候能收到，怎么问？",
+            "answer": [
+              "这些书什么时候收得到？"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i04"
+          },
+          {
+            "page": 101,
+            "prompt": "你穿二十六号的鞋（xié: shoe），售货员给你了一双二十五号的鞋，你怎么说？",
+            "answer": [
+              "这双鞋太小了，我穿不下。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i05"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          101
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Đọc và nói",
+        "sourceHeading": "读后说 Read and express",
+        "origin": "source",
+        "instructions": "Đọc và nói",
+        "items": [
+          {
+            "page": 101,
+            "title": "画蛇添足",
+            "hanzi": "从前，有几个人得到了一壶酒。他们谁都想喝这壶酒，可是这壶酒只够一个人喝，给谁喝呢，半天决定不了。一个人说：“这样吧，我们每个人都在地上画一条蛇。谁先画完，这壶酒就给谁。”\n大家都同意他的办法，于是就在地上画了起来。\n有一个人很快把蛇画好了。他看别人还都没有画完，就左手拿起酒壶，右手又画起来，还得意地说：“你们画得太慢了！你们看我，还能给蛇添上几只脚呢。”\n当他正在给蛇画脚的时候，另一个人也把蛇画好了，就把酒壶拿了过去，说：“蛇是没有脚的，你给它画上了脚，就不是蛇了。所以，第一个画完蛇的是我，不是你！”说完就把酒喝了。",
+            "pinyin": "Cóngqián, yǒu jǐ gè rén dédào le yì hú jiǔ. Tāmen shéi dōu xiǎng hē zhè hú jiǔ, kěshì zhè hú jiǔ zhǐ gòu yí gè rén hē, gěi shéi hē ne, bàntiān juédìng bu liǎo. Yí gè rén shuō: “Zhèyàng ba, wǒmen měi gè rén dōu zài dìshang huà yì tiáo shé. Shéi xiān huà wán, zhè hú jiǔ jiù gěi shéi.” Dàjiā dōu tóngyì tā de bànfǎ, yúshì jiù zài dìshang huà le qǐlái. Yǒu yí gè rén hěn kuài bǎ shé huà hǎo le. Tā kàn biérén hái dōu méiyǒu huà wán, jiù zuǒshǒu ná qǐ jiǔhú, yòushǒu yòu huà qǐlái, hái déyì de shuō: “Nǐmen huà de tài màn le! Nǐmen kàn wǒ, hái néng gěi shé tiān shàng jǐ zhī jiǎo ne.” Dāng tā zhèngzài gěi shé huà jiǎo de shíhou, lìng yí gè rén yě bǎ shé huà hǎo le, jiù bǎ jiǔhú ná le guòqù, shuō: “Shé shì méiyǒu jiǎo de, nǐ gěi tā huà shàng le jiǎo, jiù bú shì shé le. Suǒyǐ, dì yī gè huà wán shé de shì wǒ, bú shì nǐ!” Shuō wán jiù bǎ jiǔ hē le.",
+            "meaning": "Vẽ rắn thêm chân: Ngày xưa, có mấy người có được một bình rượu. Ai trong số họ cũng muốn uống bình rượu này, nhưng bình rượu chỉ đủ cho một người uống, đưa cho ai uống đây, mãi mà không quyết định được. Một người nói: “Thế này đi, mỗi người chúng ta đều vẽ một con rắn trên mặt đất. Ai vẽ xong trước thì bình rượu này sẽ thuộc về người đó.” Mọi người đều đồng ý với cách của anh ta, thế là liền bắt đầu vẽ trên mặt đất. Có một người rất nhanh đã vẽ xong con rắn. Anh ta thấy những người khác đều vẫn chưa vẽ xong, liền tay trái cầm bình rượu lên, tay phải lại vẽ tiếp, còn đắc ý nói: “Các anh vẽ chậm quá! Các anh xem tôi này, còn có thể vẽ thêm cho con rắn mấy cái chân nữa đấy.” Đúng lúc anh ta đang vẽ chân cho con rắn thì một người khác cũng vẽ xong con rắn rồi, liền cầm lấy bình rượu qua và nói: “Rắn vốn không có chân, anh vẽ thêm chân cho nó thì không phải là rắn nữa rồi. Cho nên, người đầu tiên vẽ xong rắn là tôi, không phải anh!” Nói xong liền uống hết rượu.",
+            "id": "b18-i01"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          101
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词 Supplementary words",
+        "origin": "source",
+        "items": [
+          {
+            "page": 102,
+            "hanzi": "画蛇添足",
+            "pinyin": "huà shé tiān zú",
+            "wordType": "thành ngữ",
+            "meaning": "vẽ rắn thêm chân (làm việc thừa thãi, phản tác dụng)",
+            "id": "b19-i01"
+          },
+          {
+            "page": 102,
+            "hanzi": "蛇",
+            "pinyin": "shé",
+            "meaning": "rắn",
+            "id": "b19-i02"
+          },
+          {
+            "page": 102,
+            "hanzi": "添",
+            "pinyin": "tiān",
+            "meaning": "thêm, cho thêm",
+            "id": "b19-i03"
+          },
+          {
+            "page": 102,
+            "hanzi": "壶",
+            "pinyin": "hú",
+            "meaning": "cái bình, cái lọ",
+            "id": "b19-i04"
+          },
+          {
+            "page": 102,
+            "hanzi": "同意",
+            "pinyin": "tóngyì",
+            "meaning": "đồng ý",
+            "id": "b19-i05"
+          },
+          {
+            "page": 102,
+            "hanzi": "得意",
+            "pinyin": "déyì",
+            "meaning": "đắc ý",
+            "id": "b19-i06"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          102
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "写汉字 Learn to write character. The order of strokes",
+        "origin": "source",
+        "items": [
+          {
+            "page": 102,
+            "hanzi": "无",
+            "id": "b20-i01"
+          },
+          {
+            "page": 102,
+            "hanzi": "声",
+            "id": "b20-i02"
+          },
+          {
+            "page": 102,
+            "hanzi": "喘",
+            "id": "b20-i03"
+          },
+          {
+            "page": 102,
+            "hanzi": "恐",
+            "id": "b20-i04"
+          },
+          {
+            "page": 102,
+            "hanzi": "怕",
+            "id": "b20-i05"
+          },
+          {
+            "page": 102,
+            "hanzi": "争",
+            "id": "b20-i06"
+          },
+          {
+            "page": 102,
+            "hanzi": "胜",
+            "id": "b20-i07"
+          },
+          {
+            "page": 103,
+            "hanzi": "危",
+            "id": "b20-i08"
+          },
+          {
+            "page": 103,
+            "hanzi": "险",
+            "id": "b20-i09"
+          },
+          {
+            "page": 103,
+            "hanzi": "积",
+            "id": "b20-i10"
+          },
+          {
+            "page": 103,
+            "hanzi": "底",
+            "id": "b20-i11"
+          },
+          {
+            "page": 103,
+            "hanzi": "背",
+            "id": "b20-i12"
+          },
+          {
+            "page": 103,
+            "hanzi": "纠",
+            "id": "b20-i13"
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          102,
+          103
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 89,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 90,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 91,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 92,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 93,
+        "blockIds": [
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 94,
+        "blockIds": [
+          "b05",
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 95,
+        "blockIds": [
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 96,
+        "blockIds": [
+          "b09",
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 97,
+        "blockIds": [
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 98,
+        "blockIds": [
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 99,
+        "blockIds": [
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 100,
+        "blockIds": [
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 101,
+        "blockIds": [
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 102,
+        "blockIds": [
+          "b19",
+          "b20"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 103,
+        "blockIds": [
+          "b20"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v4/l16",
+    "sourceSha256": "8ca026d869fab9d3c7c29911207ae16b94710ea1b0ed8be70ea7b3001464afca",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 224147,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 18915,
+        "endMs": 28085,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 29365,
+        "endMs": 34450,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 35865,
+        "endMs": 40550,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 46455,
+        "endMs": 52920,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 54105,
+        "endMs": 54900,
+        "tokens": [
+          {
+            "text": "爬",
+            "pinyin": "Pá",
+            "startMs": 54110,
+            "endMs": 54450
+          },
+          {
+            "text": "得",
+            "pinyin": "de",
+            "startMs": 54450,
+            "endMs": 54610
+          },
+          {
+            "text": "动",
+            "pinyin": "dòng",
+            "startMs": 54610,
+            "endMs": 54870
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 54905,
+        "endMs": 72945,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 79375,
+        "endMs": 88705,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 91144,
+        "endMs": 95472,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 97115,
+        "endMs": 103300,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 104335,
+        "endMs": 104920,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 112695,
+        "endMs": 119755,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 120415,
+        "endMs": 123575,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 124085,
+        "endMs": 125850,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 126775,
+        "endMs": 134340,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 135435,
+        "endMs": 136485,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 137375,
+        "endMs": 142180,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 143585,
+        "endMs": 153375,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 154315,
+        "endMs": 156060,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 157205,
+        "endMs": 167450,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 168395,
+        "endMs": 170710,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i11",
+        "startMs": 171705,
+        "endMs": 175880,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i12",
+        "startMs": 176955,
+        "endMs": 186775,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i13",
+        "startMs": 188025,
+        "endMs": 191810,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i14",
+        "startMs": 193395,
+        "endMs": 197140,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i15",
+        "startMs": 198025,
+        "endMs": 204920,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i16",
+        "startMs": 205805,
+        "endMs": 210585,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i17",
+        "startMs": 211815,
+        "endMs": 218530,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b11-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b15-i01": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b15-i04"
+    },
+    "b15-i02": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b15-i04"
+    },
+    "b15-i03": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b15-i05": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b15-i07": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b15-i09": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b15-i11": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

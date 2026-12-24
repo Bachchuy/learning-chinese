@@ -1,0 +1,886 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v1/l9",
+    "titleHanzi": "我换人民币",
+    "titleVi": "Tôi đổi tiền nhân dân tệ",
+    "pdfStart": 88,
+    "pdfEnd": 93,
+    "goals": [
+      "Hỏi và đổi tiền ngân hàng",
+      "Cách dùng các số đếm hàng trăm, nghìn, vạn",
+      "Quy tắc biến âm của ba thanh 3 đi liền nhau"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc - Kèwén",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "instructions": "Text - Bài đọc",
+        "items": [
+          {
+            "page": 88,
+            "speaker": "玛丽",
+            "hanzi": "下午我去图书馆，你去不去？",
+            "pinyin": "Xiàwǔ wǒ qù túshūguǎn, nǐ qù bu qù?",
+            "id": "b01-i01",
+            "meaning": "Buổi chiều tôi đi thư viện, bạn có đi không?"
+          },
+          {
+            "page": 88,
+            "speaker": "麦克",
+            "hanzi": "我不去。我要去银行换钱。",
+            "pinyin": "Wǒ bú qù. Wǒ yào qù yínháng huàn qián.",
+            "id": "b01-i02",
+            "meaning": "Tôi không đi. Tôi phải đi ngân hàng đổi tiền."
+          },
+          {
+            "id": "b01-i12",
+            "page": 88,
+            "hanzi": "（在中国银行换钱）",
+            "meaning": "Đổi tiền ở ngân hàng Trung Quốc"
+          },
+          {
+            "page": 88,
+            "speaker": "麦克",
+            "hanzi": "小姐，我换钱。",
+            "pinyin": "Xiǎojie, wǒ huàn qián.",
+            "id": "b01-i03",
+            "meaning": "Cô ơi, tôi đổi tiền."
+          },
+          {
+            "page": 88,
+            "speaker": "营业员",
+            "hanzi": "您换什么钱？",
+            "pinyin": "Nín huàn shénme qián?",
+            "id": "b01-i04",
+            "meaning": "Ngài đổi tiền gì ạ?"
+          },
+          {
+            "page": 88,
+            "speaker": "麦克",
+            "hanzi": "我换人民币。",
+            "pinyin": "Wǒ huàn rénmínbì.",
+            "id": "b01-i05",
+            "meaning": "Tôi đổi Nhân dân tệ."
+          },
+          {
+            "page": 88,
+            "speaker": "营业员",
+            "hanzi": "换多少？",
+            "pinyin": "Huàn duōshao?",
+            "id": "b01-i06",
+            "meaning": "Đổi bao nhiêu?"
+          },
+          {
+            "page": 89,
+            "speaker": "麦克",
+            "hanzi": "二百美元。",
+            "pinyin": "Èr bǎi měiyuán.",
+            "id": "b01-i07",
+            "meaning": "Hai trăm đô la Mỹ."
+          },
+          {
+            "page": 89,
+            "speaker": "营业员",
+            "hanzi": "请等一会儿…… 先生，给您钱。",
+            "pinyin": "Qǐng děng yíhuìr …… Xiānsheng, gěi nín qián.",
+            "id": "b01-i08",
+            "meaning": "Xin đợi một lát…… Thưa ngài, gửi ngài tiền."
+          },
+          {
+            "page": 89,
+            "speaker": "营业员",
+            "hanzi": "请数数。",
+            "pinyin": "Qǐng shǔshu.",
+            "id": "b01-i09",
+            "meaning": "Xin mời đếm lại."
+          },
+          {
+            "page": 89,
+            "speaker": "麦克",
+            "hanzi": "对了。谢谢！",
+            "pinyin": "Duì le. Xièxie!",
+            "id": "b01-i10",
+            "meaning": "Đúng rồi. Cảm ơn!"
+          },
+          {
+            "page": 89,
+            "speaker": "营业员",
+            "hanzi": "不客气！",
+            "pinyin": "Bú kèqi!",
+            "id": "b01-i11",
+            "meaning": "Không có gì!"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          88,
+          89
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới - Shēngcí",
+        "sourceHeading": "生词 Shēngcí",
+        "origin": "source",
+        "instructions": "New Words - Từ mới",
+        "items": [
+          {
+            "page": 89,
+            "hanzi": "下午",
+            "pinyin": "xiàwǔ",
+            "hanViet": "hạ ngọ",
+            "wordType": "danh từ",
+            "meaning": "buổi chiều (afternoon)",
+            "id": "b02-i01"
+          },
+          {
+            "page": 89,
+            "hanzi": "上午",
+            "pinyin": "shàngwǔ",
+            "hanViet": "thượng ngọ",
+            "wordType": "danh từ",
+            "meaning": "buổi sáng (morning)",
+            "id": "b02-i02"
+          },
+          {
+            "page": 89,
+            "hanzi": "图书馆",
+            "pinyin": "túshūguǎn",
+            "hanViet": "đồ thư quán",
+            "wordType": "danh từ",
+            "meaning": "thư viện (library)",
+            "id": "b02-i03"
+          },
+          {
+            "page": 89,
+            "hanzi": "要",
+            "pinyin": "yào",
+            "hanViet": "yếu",
+            "wordType": "động từ khuyết thiếu",
+            "meaning": "muốn; cần; sẽ",
+            "id": "b02-i04"
+          },
+          {
+            "page": 89,
+            "hanzi": "换",
+            "pinyin": "huàn",
+            "hanViet": "hoán",
+            "wordType": "động từ",
+            "meaning": "đổi; thay",
+            "id": "b02-i05"
+          },
+          {
+            "page": 89,
+            "hanzi": "小姐",
+            "pinyin": "xiǎojie",
+            "hanViet": "tiểu thư",
+            "wordType": "danh từ",
+            "meaning": "cô gái; tiểu thư (miss)",
+            "id": "b02-i06"
+          },
+          {
+            "page": 89,
+            "hanzi": "营业员",
+            "pinyin": "yíngyèyuán",
+            "hanViet": "doanh nghiệp viên",
+            "wordType": "danh từ",
+            "meaning": "nhân viên giao dịch, nhân viên cửa hàng (shop employee)",
+            "id": "b02-i07"
+          },
+          {
+            "page": 89,
+            "hanzi": "人民币",
+            "pinyin": "rénmínbì",
+            "hanViet": "nhân dân tệ",
+            "wordType": "danh từ",
+            "meaning": "đồng nhân dân tệ",
+            "id": "b02-i08"
+          },
+          {
+            "page": 89,
+            "hanzi": "人民",
+            "pinyin": "rénmín",
+            "hanViet": "nhân dân",
+            "wordType": "danh từ",
+            "meaning": "nhân dân (people)",
+            "id": "b02-i09"
+          },
+          {
+            "page": 89,
+            "hanzi": "百",
+            "pinyin": "bǎi",
+            "hanViet": "bách",
+            "wordType": "số từ",
+            "meaning": "trăm (hundred)",
+            "id": "b02-i10"
+          },
+          {
+            "page": 89,
+            "hanzi": "千",
+            "pinyin": "qiān",
+            "hanViet": "thiên",
+            "wordType": "số từ",
+            "meaning": "nghìn (thousand)",
+            "id": "b02-i11"
+          },
+          {
+            "page": 89,
+            "hanzi": "万",
+            "pinyin": "wàn",
+            "hanViet": "vạn",
+            "wordType": "số từ",
+            "meaning": "vạn; mười nghìn (ten thousand)",
+            "id": "b02-i12"
+          },
+          {
+            "page": 90,
+            "hanzi": "美元",
+            "pinyin": "měiyuán",
+            "hanViet": "Mỹ nguyên",
+            "wordType": "danh từ",
+            "meaning": "đô la Mỹ (US dollar)",
+            "id": "b02-i13"
+          },
+          {
+            "page": 90,
+            "hanzi": "港币",
+            "pinyin": "gǎngbì",
+            "hanViet": "Cảng tệ",
+            "wordType": "danh từ",
+            "meaning": "đô la Hồng Kông (Hong Kong dollar)",
+            "id": "b02-i14"
+          },
+          {
+            "page": 90,
+            "hanzi": "日元",
+            "pinyin": "rìyuán",
+            "hanViet": "Nhật nguyên",
+            "wordType": "danh từ",
+            "meaning": "đồng Yên Nhật (Japanese yen)",
+            "id": "b02-i15"
+          },
+          {
+            "page": 90,
+            "hanzi": "欧元",
+            "pinyin": "ōuyuán",
+            "hanViet": "Âu nguyên",
+            "wordType": "danh từ",
+            "meaning": "đồng Euro (Euro)",
+            "id": "b02-i16"
+          },
+          {
+            "page": 90,
+            "hanzi": "等",
+            "pinyin": "děng",
+            "hanViet": "đẳng",
+            "wordType": "động từ",
+            "meaning": "đợi; chờ",
+            "id": "b02-i17"
+          },
+          {
+            "page": 90,
+            "hanzi": "一会儿",
+            "pinyin": "yíhuìr",
+            "hanViet": "nhất hội nhi",
+            "wordType": "danh từ, phó từ",
+            "meaning": "một lúc, một lát",
+            "id": "b02-i18"
+          },
+          {
+            "page": 90,
+            "hanzi": "先生",
+            "pinyin": "xiānsheng",
+            "hanViet": "tiên sinh",
+            "wordType": "danh từ",
+            "meaning": "ông, ngài",
+            "id": "b02-i19"
+          },
+          {
+            "page": 90,
+            "hanzi": "数",
+            "pinyin": "shǔ",
+            "hanViet": "số",
+            "wordType": "động từ",
+            "meaning": "đếm",
+            "id": "b02-i20"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          89,
+          90
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích - Zhùshì",
+        "sourceHeading": "注释 Zhùshì",
+        "origin": "source",
+        "instructions": "Notes - Chú thích",
+        "items": [
+          {
+            "page": 90,
+            "title": "先生、小姐 Mr., Miss Ông, bà",
+            "explanation": "“先生”是对男性的称呼。“小姐”是对未婚女性的称呼。“先生”dùng để xưng hô với nam giới, “小姐”dùng để xưng hô với nữ giới.",
+            "id": "b03-i01"
+          },
+          {
+            "page": 90,
+            "title": "请等一会儿 Xin chờ một lát",
+            "explanation": "It means “Please wait for a little while/a moment.” Ý nghĩa là xin vui lòng chờ đợi một lát.",
+            "id": "b03-i02"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          90
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "tone",
+        "title": "Ngữ âm - Yǔyīn",
+        "sourceHeading": "四 语音 Yǔyīn Phonetics - Ngữ âm",
+        "origin": "source",
+        "instructions": "Phonetics - Ngữ âm: 三个三声的读法：一般情况下，前两个三声变二声，第三个三声读第三声（或半三声）。如强调第一个三声字或它后面有停顿时，要读半三声。",
+        "items": [
+          {
+            "page": 90,
+            "prompt": "Cách đọc 3 thanh 3 liền nhau: nói chung 2 thanh 3 trước đọc thành thanh 2, thanh thứ ba vẫn đọc thanh 3 (hoặc nửa thanh 3). Nếu muốn nhấn mạnh âm tiết thanh 3 đầu tiên hoặc sau âm tiết này có ngừng ngắt thì đọc thanh 3.\nVí dụ:\n• 五百美元。（“五”和“百”读第二声，“美”读半三声。）\n• 我很好。（“我”读半三声，“很”读第二声，“好”读第三声。）",
+            "id": "b04-i01"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          90,
+          91
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Phát âm - Bài tập",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "1 语音 Phonetics Ngữ âm",
+        "items": [
+          {
+            "page": 91,
+            "prompt": "(1) 辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu",
+            "rows": [
+              [
+                "shàng",
+                "xià",
+                "huí",
+                "guò",
+                "qǐ"
+              ],
+              [
+                "lái",
+                "qù",
+                "jìn",
+                "chū",
+                "huán"
+              ],
+              [
+                "tīng",
+                "shuō",
+                "dú",
+                "xiě",
+                "yì"
+              ],
+              [
+                "jiǎng",
+                "jiě",
+                "wèn",
+                "dá",
+                "liàn"
+              ],
+              [
+                "huàn qián",
+                "fàn qián",
+                "měiyuán",
+                "měi nián"
+              ],
+              [
+                "xiānsheng",
+                "shān shang",
+                "kèqi",
+                "kěqì"
+              ],
+              [
+                "duìhuàn",
+                "tuìhuàn",
+                "yíbàn",
+                "yìbān"
+              ]
+            ],
+            "answerSource": "none",
+            "id": "b05-i01"
+          },
+          {
+            "page": 91,
+            "prompt": "(2) 多音节连读 Multisyllablic liaison Đọc liền nhiều âm tiết",
+            "columns": [
+              "yǒu shíhou",
+              "qù yínháng",
+              "huàn měiyuán",
+              "qù shāngdiàn",
+              "mǎi dōngxi",
+              "zhǎo língqián",
+              "wǔbǎi yuán",
+              "zhǎnlǎnguǎn",
+              "hěn hǎokàn",
+              "kāi wánxiào",
+              "méi guānxi",
+              "yǒu yìsi"
+            ],
+            "rows": [],
+            "answerSource": "none",
+            "id": "b05-i02"
+          },
+          {
+            "page": 91,
+            "prompt": "(3) “不”的变调 The mudulations of “不” Biến điệu của “不”",
+            "columns": [
+              "bù shuō",
+              "bù duō",
+              "bù néng",
+              "bù lái",
+              "bù hǎo",
+              "bù mǎi",
+              "bú jiè",
+              "bú xiè"
+            ],
+            "rows": [],
+            "answerSource": "none",
+            "id": "b05-i03"
+          },
+          {
+            "page": 91,
+            "prompt": "(4) 声调搭配 Collocations of tones Phối hợp thanh điệu",
+            "columns": [
+              "diànchē",
+              "miànbāo",
+              "dàshēng",
+              "diàndēng",
+              "fùxí",
+              "kèwén",
+              "liànxí",
+              "wèntí"
+            ],
+            "rows": [],
+            "answerSource": "none",
+            "id": "b05-i04"
+          },
+          {
+            "page": 92,
+            "hanzi": "Hànyǔ wàiyǔ zhèlǐ nàlǐ guìxìng yùndòng yànhuì kàn bìng yuèliang piàoliang xièxie dàifu",
+            "pinyin": "Hànyǔ wàiyǔ zhèlǐ nàlǐ guìxìng yùndòng yànhuì kàn bìng yuèliang piàoliang xièxie dàifu",
+            "meaning": "Các từ vựng luyện phát âm",
+            "answerSource": "none",
+            "id": "b05-i05"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          91,
+          92
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Nhận biết chữ Hán và đọc",
+        "sourceHeading": "2 认读 Read and learn Nhận biết chữ Hán và đọc",
+        "origin": "source",
+        "items": [
+          {
+            "page": 92,
+            "hanzi": "给你 给我 给他 给你们 给他们 给老师",
+            "pinyin": "gěi nǐ, gěi wǒ, gěi tā, gěi nǐmen, gěi tāmen, gěi lǎoshī",
+            "meaning": "cho bạn, cho tôi, cho anh ấy, cho các bạn, cho họ, cho thầy giáo",
+            "id": "b06-i01"
+          },
+          {
+            "page": 92,
+            "hanzi": "一百 二百 三百 五百 六百 八百",
+            "pinyin": "yìbǎi, èrbǎi, sānbǎi, wǔbǎi, liùbǎi, bābǎi",
+            "meaning": "một trăm, hai trăm, ba trăm, năm trăm, sáu trăm, tám trăm",
+            "id": "b06-i02"
+          },
+          {
+            "page": 92,
+            "hanzi": "今天下午 明天下午 星期三下午",
+            "pinyin": "jīntiān xiàwǔ, míngtiān xiàwǔ, xīngqīsān xiàwǔ",
+            "meaning": "chiều nay, chiều mai, chiều thứ tư",
+            "id": "b06-i03"
+          },
+          {
+            "page": 92,
+            "speaker": "A",
+            "hanzi": "先生，我要换钱。",
+            "pinyin": "Xiānsheng, wǒ yào huàn qián.",
+            "meaning": "Thưa ông, tôi muốn đổi tiền.",
+            "id": "b06-i04"
+          },
+          {
+            "page": 92,
+            "speaker": "B",
+            "hanzi": "您换什么钱？",
+            "pinyin": "Nín huàn shénme qián?",
+            "meaning": "Ông đổi tiền gì?",
+            "id": "b06-i05"
+          },
+          {
+            "page": 92,
+            "speaker": "A",
+            "hanzi": "我换五万日元的人民币。",
+            "pinyin": "Wǒ huàn wǔwàn rìyuán de rénmínbì.",
+            "meaning": "Tôi muốn đổi 50.000 yên Nhật sang nhân dân tệ.",
+            "id": "b06-i06"
+          },
+          {
+            "page": 92,
+            "speaker": "B",
+            "hanzi": "请等一会儿……小姐，给您钱。您数数。",
+            "pinyin": "Qǐng děng yíhuìr... Xiǎojiě, gěi nín qián. Nín shǔ shǔ.",
+            "meaning": "Xin đợi một lát… Thưa cô, tiền của cô đây. Cô đếm lại xem.",
+            "id": "b06-i07"
+          },
+          {
+            "page": 92,
+            "speaker": "A",
+            "hanzi": "对了。谢谢！",
+            "pinyin": "Duì le. Xièxiè!",
+            "meaning": "Đúng rồi. Cảm ơn!",
+            "id": "b06-i08"
+          },
+          {
+            "page": 92,
+            "speaker": "B",
+            "hanzi": "不客气！",
+            "pinyin": "Bú kèqi!",
+            "meaning": "Không có gì!",
+            "id": "b06-i09"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          92
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "3 完成会话 Complete the dialogues Hoàn thành hội thoại",
+        "origin": "source",
+        "items": [
+          {
+            "page": 92,
+            "prompt": "(1) A: Nín huàn shénme qián? B: ________. A: Qǐng děng yíhuìr… Gěi nín qián. B: ________! A: Bú kèqi!",
+            "answerSource": "model-suggested",
+            "id": "b07-i01",
+            "answer": [
+              "Wǒ huàn rénmínbì",
+              "Xièxie"
+            ]
+          },
+          {
+            "page": 92,
+            "prompt": "(2) A: ________? B: Bú qù, wǒ qù yínháng.",
+            "answerSource": "model-suggested",
+            "id": "b07-i02",
+            "answer": [
+              "Nǐ qù yóujú ma"
+            ]
+          },
+          {
+            "page": 93,
+            "prompt": "(3) A: ________, ________. B: Wǒ huàn rénmínbì. A: ________, ________. B: Xièxie! A: __________!",
+            "answerSource": "model-suggested",
+            "id": "b07-i03",
+            "answer": [
+              "Xiānsheng",
+              "nín huàn shénme qián",
+              "Qǐng děng yíhuìr",
+              "gěi nín qián"
+            ]
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          92,
+          93
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "open-writing",
+        "title": "Diễn đạt thành đoạn",
+        "sourceHeading": "4 成段表达 Express yourself Diễn đạt thành đoạn",
+        "origin": "source",
+        "items": [
+          {
+            "page": 93,
+            "prompt": "玛丽问我去不去图书馆，我说，不去，我要去银行换钱。银行的小姐问我换什么钱，我说，换五百美元的人民币。",
+            "answerSource": "model-suggested",
+            "id": "b08-i01",
+            "answer": [
+              "昨天，朋友问我去不去书店。我说，不去，我要去邮局寄信。邮局的工作人员问我寄什么，我说，寄一封信。"
+            ]
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          93
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "5 写汉字 Learn to write Tập viết chữ Hán",
+        "origin": "source",
+        "items": [
+          {
+            "page": 93,
+            "hanzi": "上",
+            "pinyin": "shàng",
+            "meaning": "trên",
+            "id": "b09-i01"
+          },
+          {
+            "page": 93,
+            "hanzi": "下",
+            "pinyin": "xià",
+            "meaning": "dưới",
+            "id": "b09-i02"
+          },
+          {
+            "page": 93,
+            "hanzi": "午",
+            "pinyin": "wǔ",
+            "meaning": "trưa",
+            "id": "b09-i03"
+          },
+          {
+            "page": 93,
+            "hanzi": "小",
+            "pinyin": "xiǎo",
+            "meaning": "nhỏ",
+            "id": "b09-i04"
+          },
+          {
+            "page": 93,
+            "hanzi": "百",
+            "pinyin": "bǎi",
+            "meaning": "trăm",
+            "id": "b09-i05"
+          },
+          {
+            "page": 93,
+            "hanzi": "千",
+            "pinyin": "qiān",
+            "meaning": "nghìn",
+            "id": "b09-i06"
+          },
+          {
+            "page": 93,
+            "hanzi": "万",
+            "pinyin": "wàn",
+            "meaning": "vạn",
+            "id": "b09-i07"
+          },
+          {
+            "page": 93,
+            "hanzi": "美",
+            "pinyin": "měi",
+            "meaning": "mỹ",
+            "id": "b09-i08"
+          },
+          {
+            "page": 93,
+            "hanzi": "民",
+            "pinyin": "mín",
+            "meaning": "dân",
+            "id": "b09-i09"
+          },
+          {
+            "page": 93,
+            "hanzi": "先",
+            "pinyin": "xiān",
+            "meaning": "tiên",
+            "id": "b09-i10"
+          },
+          {
+            "page": 93,
+            "hanzi": "生",
+            "pinyin": "shēng",
+            "meaning": "sinh",
+            "id": "b09-i11"
+          },
+          {
+            "page": 93,
+            "hanzi": "客",
+            "pinyin": "kè",
+            "meaning": "khách",
+            "id": "b09-i12"
+          },
+          {
+            "page": 93,
+            "hanzi": "气",
+            "pinyin": "qì",
+            "meaning": "khí",
+            "id": "b09-i13"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          93
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 88,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 89,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 90,
+        "blockIds": [
+          "b02",
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 91,
+        "blockIds": [
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 92,
+        "blockIds": [
+          "b05",
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 93,
+        "blockIds": [
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v1/l9",
+    "sourceSha256": "d3abbba338251d3301c7a0b402f4e7cdffd72d7a05a4cb02901170ae3ed601d3",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 51195,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 9385,
+        "endMs": 13860,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 14765,
+        "endMs": 19260,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 20635,
+        "endMs": 23419,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 23955,
+        "endMs": 26130,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 27235,
+        "endMs": 28930,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 29725,
+        "endMs": 31195,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 32105,
+        "endMs": 33165,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 33765,
+        "endMs": 38675,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 39525,
+        "endMs": 41075,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 41515,
+        "endMs": 43020,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 43645,
+        "endMs": 44800,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {},
+  "notes": {},
+  "approvals": {}
+}

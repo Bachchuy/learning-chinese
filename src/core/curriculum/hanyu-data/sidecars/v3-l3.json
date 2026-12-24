@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v3/l3",
+  "sourceSha256": "da82fc91dcf8162c191ea85f1246c4c4ccf381e105fdc83d76a1a00e2da614dd",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 180785,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 14475,
+      "endMs": 19310,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 20195,
+      "endMs": 22150,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 22815,
+      "endMs": 24590,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 25465,
+      "endMs": 56735,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 58665,
+      "endMs": 79415,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 80455,
+      "endMs": 85000,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 85765,
+      "endMs": 89275,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 90275,
+      "endMs": 93010,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 93935,
+      "endMs": 95550,
+      "tokens": [
+        {
+          "text": "刚",
+          "pinyin": "Gāng",
+          "startMs": 93950,
+          "endMs": 94370
+        },
+        {
+          "text": "七",
+          "pinyin": "qī",
+          "startMs": 94370,
+          "endMs": 94770
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "startMs": 94770,
+          "endMs": 95030
+        },
+        {
+          "text": "半",
+          "pinyin": "bàn",
+          "startMs": 95030,
+          "endMs": 95370
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 96645,
+      "endMs": 100485,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i11",
+      "startMs": 101605,
+      "endMs": 111110,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i12",
+      "startMs": 112145,
+      "endMs": 118640,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 127215,
+      "endMs": 132085,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 133455,
+      "endMs": 141730,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 143115,
+      "endMs": 149630,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 150545,
+      "endMs": 154285,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 155445,
+      "endMs": 159410,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 160575,
+      "endMs": 160955,
+      "tokens": [
+        {
+          "text": "对",
+          "pinyin": "Duì",
+          "startMs": 160575,
+          "endMs": 160810
+        }
+      ]
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 161945,
+      "endMs": 167005,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i08",
+      "startMs": 167745,
+      "endMs": 174820,
+      "tokens": []
+    }
+  ]
+}

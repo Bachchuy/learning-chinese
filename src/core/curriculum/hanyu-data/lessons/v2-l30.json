@@ -1,0 +1,2962 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v2/l30",
+    "titleHanzi": "第三十课 我来了两个多月了",
+    "titleVi": "Bài 30: Tôi đã đến được hơn hai tháng rồi",
+    "pdfStart": 220,
+    "pdfEnd": 235,
+    "goals": [
+      "Nói về khoảng thời gian thực hiện hành động",
+      "Diễn đạt sự thay đổi thói quen và cuộc sống ở môi trường mới",
+      "Học từ vựng và cấu trúc ngữ pháp liên quan đến thời gian và sinh hoạt hằng ngày"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Bài đọc 1: Tôi đã đến được hơn hai tháng rồi",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "items": [
+          {
+            "page": 220,
+            "hanzi": "我来了两个多月了，对这儿的生活差不多已经习惯了，不过有的地方还不太习惯。总觉得这儿的气候特别干燥，宿舍周围不太干净，也不太安静，食堂里的菜太油腻。",
+            "pinyin": "Wǒ lái le liǎng gè duō yuè le, duì zhèr de shēnghuó chàbuduō yǐjīng xíguàn le, búguò yǒu de dìfang hái bú tài xíguàn. Zǒng juéde zhèr de qìhòu tèbié gānzào, sùshè zhōuwéi bú tài gānjìng, yě bú tài ānjìng, shítáng lǐ de cài tài yóunì.",
+            "meaning": "Tôi đến đây được hơn hai tháng rồi, cuộc sống ở đây gần như đã quen rồi, nhưng có những nơi vẫn chưa quen lắm. Luôn cảm thấy khí hậu ở đây đặc biệt khô hanh, xung quanh ký túc xá không được sạch sẽ cho lắm, cũng không được yên tĩnh lắm, các món ăn ở nhà ăn quá ngấy.",
+            "id": "b01-i01"
+          },
+          {
+            "page": 220,
+            "hanzi": "我每天早上七点多才起床，所以常常没时间吃早饭，喝杯牛奶就去上课了。不过，课间休息的时候，我可以去喝杯咖啡，吃一块点心。中午我去食堂吃午饭。因为吃饭的人很多，所以常常要等十多分钟才能买到饭。",
+            "pinyin": "Wǒ měitiān zǎoshang qī diǎn duō cái qǐchuáng, suǒyǐ chángcháng méi shíjiān chī zǎofàn, hē bēi niúnǎi jiù qù shàngkè le. Búguò, kèjiān xiūxí de shíhou, wǒ kěyǐ qù hē bēi kāfēi, chī yí kuài diǎnxīn. Zhōngwǔ wǒ qù shítáng chī wǔfàn. Yīnwèi chīfàn de rén hěn duō, suǒyǐ chángcháng yào děng shí duō fēnzhōng cái néng mǎi dào fàn.",
+            "meaning": "Hàng ngày tôi hơn bảy giờ sáng mới ngủ dậy, cho nên thường không có thời gian ăn sáng, uống một cốc sữa là đi lên lớp luôn. Thế nhưng, vào lúc giờ giải lao, tôi có thể đi uống cốc cà phê, ăn một miếng bánh ngọt. Buổi trưa tôi đến nhà ăn ăn cơm trưa. Bởi vì người ăn cơm rất đông, cho nên thường phải đợi hơn mười phút mới mua được cơm.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 221,
+            "hanzi": "吃完饭，回宿舍看书或者听一会儿音乐。中午我从来不睡午觉。下午，有时候上两节课，有时候自己学习。四点以后我去体育馆锻炼身体、跑步、游泳、打球或者跟老师学打太极拳。我很喜欢运动，每天都坚持锻炼一个小时，所以身体很好。",
+            "pinyin": "Chī wán fàn, huí sùshè kàn shū huòzhě tīng yíhuìr yīnyuè. Zhōngwǔ wǒ cónglái bú shuì wǔjiào. Xiàwǔ, yǒushíhou shàng liǎng jié kè, yǒushíhou zìjǐ xuéxí. Sì diǎn yǐhòu wǒ qù tǐyùguǎn duànliàn shēntǐ, pǎobù, yóuyǒng, dǎqiú huòzhě gēn lǎoshī xué dǎ tàijíquán. Wǒ hěn xǐhuan yùndòng, měitiān dōu jiānchí duànliàn yí gè xiǎoshí, suǒyǐ shēntǐ hěn hǎo.",
+            "meaning": "Ăn cơm xong, về ký túc xá đọc sách hoặc nghe nhạc một lát. Buổi trưa tôi chưa bao giờ ngủ trưa. Buổi chiều, có lúc học hai tiết, có lúc tự học. Sau bốn giờ, tôi đến nhà thể thao rèn luyện sức khỏe, chạy bộ, bơi lội, chơi bóng hoặc học đánh Thái Cực Quyền với thầy cô. Tôi rất thích vận động, ngày nào cũng kiên trì rèn luyện một tiếng đồng hồ, cho nên cơ thể rất tốt.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 221,
+            "hanzi": "晚饭后我常常散一会儿步，有时跟朋友聊聊天儿。然后就开始复习功课。听半个小时课文录音，练习会话，预习生词和课文。生词要记住，课文要念熟，所以我每天晚上一般要复习预习两三个小时，常常学到十一点多才睡觉。我每天都很忙，但过得很愉快。我很感谢父母给我这个机会，让我来中国留学，原来打算学一年，现在我觉得一年时间太短了，准备再延长一年。",
+            "pinyin": "Wǎnfàn hòu wǒ chángcháng sàn yíhuìr bù, yǒushí gēn péngyou liáo liāotiānr. Ránhòu jiù kāishǐ fùxí gōngkè. Tīng bàn gè xiǎoshí kèwén lùyīn, liànxí huìhuà, yùxí shēngcí hé kèwén. Shēngcí yào jì zhù, kèwén yào niàn shú, suǒyǐ wǒ měitiān wǎnshang yìbān yào fùxí yùxí liǎng sān gè xiǎoshí, chángcháng xué dào shíyī diǎn duō cái shuìjiào. Wǒ měitiān dōu hěn máng, dàn guò de hěn yúkuài. Wǒ hěn gǎnxiè fùmǔ gěi wǒ zhè gè jīhuì, ràng wǒ lái Zhōngguó liúxué, yuánlái dǎsuàn xué yì nián, xiànzài wǒ juéde yì nián shíjiān tài duǎn le, zhǔnbèi zài yáncháng yì nián.",
+            "meaning": "Sau bữa tối, tôi thường đi dạo một lát, có lúc cùng bạn bè trò chuyện. Sau đó thì bắt đầu ôn tập bài vở. Nghe ghi âm bài khóa nửa tiếng, luyện hội thoại, chuẩn bị từ mới và bài khóa. Từ mới phải ghi nhớ, bài khóa phải đọc thuộc, cho nên mỗi tối tôi thường phải ôn tập và chuẩn bị trước hai ba tiếng, thường học đến hơn mười một giờ mới đi ngủ. Tôi ngày nào cũng rất bận, nhưng sống rất vui vẻ. Tôi rất cảm ơn bố mẹ đã cho tôi cơ hội này, để tôi đến Trung Quốc du học, vốn dĩ dự định học một năm, bây giờ tôi thấy thời gian một năm quá ngắn, chuẩn bị kéo dài thêm một năm nữa.",
+            "id": "b01-i04"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          220,
+          221
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2: Tôi ngày nào cũng luyện tập một tiếng",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "items": [
+          {
+            "id": "b02-i10",
+            "page": 221,
+            "hanzi": "（早上，关经理和王老师在操场上……）",
+            "meaning": "(Buổi sáng, giám đốc Quan và thầy giáo Vương ở trên sân tập……)"
+          },
+          {
+            "page": 221,
+            "speaker": "关经理",
+            "hanzi": "你好，王老师。每天都起得这么早吗？",
+            "pinyin": "Nǐ hǎo, Wáng lǎoshī. Měitiān dōu qǐ de zhème zǎo ma?",
+            "meaning": "Chào thầy Vương. Ngày nào cũng dậy sớm thế này sao?",
+            "id": "b02-i01"
+          },
+          {
+            "page": 221,
+            "speaker": "王老师",
+            "hanzi": "对，因为我练气功，所以每天五点多就起来了。",
+            "pinyin": "Duì, yīnwèi wǒ liàn qìgōng, suǒyǐ měitiān wǔ diǎn duō jiù qǐlái le.",
+            "meaning": "Đúng vậy, bởi vì tôi tập khí công, cho nên mỗi ngày hơn năm giờ đã dậy rồi.",
+            "id": "b02-i02"
+          },
+          {
+            "page": 221,
+            "speaker": "关经理",
+            "hanzi": "练了多长时间了？",
+            "pinyin": "Liàn le duō cháng shíjiān le?",
+            "meaning": "Tập được bao lâu rồi?",
+            "id": "b02-i03"
+          },
+          {
+            "page": 221,
+            "speaker": "王老师",
+            "hanzi": "已经练了好几年了。",
+            "pinyin": "Yǐjīng liàn le hǎo jǐ nián le.",
+            "meaning": "Đã tập mấy năm rồi.",
+            "id": "b02-i04"
+          },
+          {
+            "page": 222,
+            "speaker": "关经理",
+            "hanzi": "每天练多长时间？",
+            "pinyin": "Měitiān liàn duō cháng shíjiān?",
+            "meaning": "Mỗi ngày tập bao lâu?",
+            "id": "b02-i05"
+          },
+          {
+            "page": 222,
+            "speaker": "王老师",
+            "hanzi": "不一定。有时候练一个钟头，有时候半个钟头。",
+            "pinyin": "Bù yídìng. Yǒu shíhou liàn yí gè zhōngtóu, yǒu shíhou bàn gè zhōngtóu.",
+            "meaning": "Không nhất định. Có lúc tập một tiếng, có lúc nửa tiếng.",
+            "id": "b02-i06"
+          },
+          {
+            "page": 222,
+            "speaker": "关经理",
+            "hanzi": "效果 怎么样？",
+            "pinyin": "Xiàoguǒ zěnmeyàng?",
+            "meaning": "Hiệu quả thế nào?",
+            "id": "b02-i07"
+          },
+          {
+            "page": 222,
+            "speaker": "王老师",
+            "hanzi": "挺好的。练气功对身体很有好处。以前我有好几种慢性病呢，高血压、失眠，坚持练了几年，我的这些病差不多都好了。你也来练练吧。",
+            "pinyin": "Tǐng hǎo de. Liàn qìgōng duì shēntǐ hěn yǒu hǎochù. Yǐqián wǒ yǒu hǎo jǐ zhǒng mànxìngbìng ne, gāoxuèyā, shīmián, jiānchí liàn le jǐ nián, wǒ de zhèxiē bìng chàbuduō dōu hǎo le. Nǐ yě lái liànlian ba.",
+            "meaning": "Khá tốt. Tập khí công rất có lợi cho cơ thể. Trước đây tôi có mấy loại bệnh mãn tính cơ, cao huyết áp, mất ngủ, kiên trì tập mấy năm, những bệnh này của tôi gần như khỏi hết rồi. Anh cũng đến tập thử đi.",
+            "id": "b02-i08"
+          },
+          {
+            "page": 222,
+            "speaker": "关经理",
+            "hanzi": "练气功 必须 坚持 天天练，三天打鱼两天晒网 不行。我也很想练，但是工作太忙，没有时间。",
+            "pinyin": "Liàn qìgōng bìxū jiānchí tiāntiān liàn, sān tiān dǎ yú liǎng tiān shài wǎng bù xíng. Wǒ yě hěn xiǎng liàn, dànshì gōngzuò tài máng, méiyǒu shíjiān.",
+            "meaning": "Tập khí công bắt buộc phải kiên trì luyện tập hàng ngày, ba ngày đánh cá hai ngày phơi lưới thì không được. Tôi cũng rất muốn tập, nhưng công việc quá bận, không có thời gian.",
+            "id": "b02-i09"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          221,
+          222
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí New Words",
+        "origin": "source",
+        "items": [
+          {
+            "page": 223,
+            "hanzi": "生活",
+            "pinyin": "shēnghuó",
+            "hanViet": "sinh hoạt",
+            "wordType": "动、名 (Động, Danh)",
+            "meaning": "sống, cuộc sống",
+            "id": "b03-i01"
+          },
+          {
+            "page": 223,
+            "hanzi": "差不多",
+            "pinyin": "chàbuduō",
+            "hanViet": "sai bất đa",
+            "wordType": "副 (Phó)",
+            "meaning": "gần như, hầu như",
+            "id": "b03-i02"
+          },
+          {
+            "page": 223,
+            "hanzi": "习惯",
+            "pinyin": "xíguàn",
+            "hanViet": "tập quán",
+            "wordType": "动、名 (Động, Danh)",
+            "meaning": "thói quen, quen",
+            "id": "b03-i03"
+          },
+          {
+            "page": 223,
+            "hanzi": "气候",
+            "pinyin": "qìhòu",
+            "hanViet": "khí hậu",
+            "wordType": "名 (Danh)",
+            "meaning": "khí hậu",
+            "id": "b03-i04"
+          },
+          {
+            "page": 223,
+            "hanzi": "干燥",
+            "pinyin": "gānzào",
+            "hanViet": "can táo",
+            "wordType": "形 (Tính)",
+            "meaning": "hanh, khô hanh",
+            "id": "b03-i05"
+          },
+          {
+            "page": 223,
+            "hanzi": "干净",
+            "pinyin": "gānjìng",
+            "hanViet": "can tịnh",
+            "wordType": "形 (Tính)",
+            "meaning": "sạch, sạch sẽ",
+            "id": "b03-i06"
+          },
+          {
+            "page": 223,
+            "hanzi": "菜",
+            "pinyin": "cài",
+            "hanViet": "thái",
+            "wordType": "名 (Danh)",
+            "meaning": "rau, món ăn",
+            "id": "b03-i07"
+          },
+          {
+            "page": 223,
+            "hanzi": "油腻",
+            "pinyin": "yóunì",
+            "hanViet": "du nị",
+            "wordType": "形 (Tính)",
+            "meaning": "béo ngậy, ngấy",
+            "id": "b03-i08"
+          },
+          {
+            "page": 223,
+            "hanzi": "牛奶",
+            "pinyin": "niúnǎi",
+            "hanViet": "ngưu nãi",
+            "wordType": "名 (Danh)",
+            "meaning": "sữa",
+            "id": "b03-i09"
+          },
+          {
+            "page": 223,
+            "hanzi": "不过",
+            "pinyin": "búguò",
+            "hanViet": "bất quá",
+            "wordType": "连 (Liên)",
+            "meaning": "nhưng",
+            "id": "b03-i10"
+          },
+          {
+            "page": 223,
+            "hanzi": "课间",
+            "pinyin": "kèjiān",
+            "hanViet": "khóa gian",
+            "wordType": "名 (Danh)",
+            "meaning": "giữa giờ, giữa các tiết học",
+            "id": "b03-i11"
+          },
+          {
+            "page": 223,
+            "hanzi": "块",
+            "pinyin": "kuài",
+            "hanViet": "khối",
+            "wordType": "量 (Lượng)",
+            "meaning": "cục, hòn, miếng",
+            "id": "b03-i12"
+          },
+          {
+            "page": 223,
+            "hanzi": "点心",
+            "pinyin": "diǎnxīn",
+            "hanViet": "điểm tâm",
+            "wordType": "名 (Danh)",
+            "meaning": "điểm tâm, ăn sáng",
+            "id": "b03-i13"
+          },
+          {
+            "page": 223,
+            "hanzi": "从来",
+            "pinyin": "cónglái",
+            "hanViet": "tùng lai",
+            "wordType": "副 (Phó)",
+            "meaning": "từ xưa đến nay, từ trước đến giờ",
+            "id": "b03-i14"
+          },
+          {
+            "page": 223,
+            "hanzi": "午觉",
+            "pinyin": "wǔjiào",
+            "hanViet": "ngọ giác",
+            "wordType": "名 (Danh)",
+            "meaning": "ngủ trưa",
+            "id": "b03-i15"
+          },
+          {
+            "page": 223,
+            "hanzi": "游泳",
+            "pinyin": "yóuyǒng",
+            "hanViet": "du vịnh",
+            "meaning": "bơi, bơi lội",
+            "id": "b03-i16"
+          },
+          {
+            "page": 223,
+            "hanzi": "散步",
+            "pinyin": "sànbù",
+            "hanViet": "tản bộ",
+            "meaning": "đi dạo",
+            "id": "b03-i17"
+          },
+          {
+            "page": 223,
+            "hanzi": "功课",
+            "pinyin": "gōngkè",
+            "hanViet": "công khóa",
+            "wordType": "名 (Danh)",
+            "meaning": "bài vở",
+            "id": "b03-i18"
+          },
+          {
+            "page": 223,
+            "hanzi": "记住",
+            "pinyin": "jì zhù",
+            "hanViet": "ký trú",
+            "meaning": "nhớ kỹ",
+            "id": "b03-i19"
+          },
+          {
+            "page": 223,
+            "hanzi": "记",
+            "pinyin": "jì",
+            "hanViet": "ký",
+            "wordType": "动 (Động)",
+            "meaning": "nhớ",
+            "id": "b03-i20"
+          },
+          {
+            "page": 223,
+            "hanzi": "一般",
+            "pinyin": "yìbān",
+            "hanViet": "nhất ban",
+            "wordType": "形 (Tính)",
+            "meaning": "thông thường, nhìn chung, bình thường",
+            "id": "b03-i21"
+          },
+          {
+            "page": 223,
+            "hanzi": "感谢",
+            "pinyin": "gǎnxiè",
+            "hanViet": "cảm tạ",
+            "wordType": "动 (Động)",
+            "meaning": "cảm ơn, cảm tạ",
+            "id": "b03-i22"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          223
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ vựng (tiếp theo)",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 224,
+            "hanzi": "父母",
+            "pinyin": "fùmǔ",
+            "hanViet": "phụ mẫu",
+            "wordType": "danh từ",
+            "meaning": "bố mẹ",
+            "id": "b04-i01"
+          },
+          {
+            "page": 224,
+            "hanzi": "机会",
+            "pinyin": "jīhuì",
+            "hanViet": "cơ hội",
+            "wordType": "danh từ",
+            "meaning": "cơ hội",
+            "id": "b04-i02"
+          },
+          {
+            "page": 224,
+            "hanzi": "原来",
+            "pinyin": "yuánlái",
+            "hanViet": "nguyên lai",
+            "wordType": "tính từ",
+            "meaning": "vốn dĩ / hóa ra",
+            "id": "b04-i03"
+          },
+          {
+            "page": 224,
+            "hanzi": "延长",
+            "pinyin": "yáncháng",
+            "hanViet": "diên trường",
+            "wordType": "động từ",
+            "meaning": "kéo dài",
+            "id": "b04-i04"
+          },
+          {
+            "page": 224,
+            "hanzi": "练",
+            "pinyin": "liàn",
+            "hanViet": "luyện",
+            "wordType": "động từ",
+            "meaning": "luyện, tập luyện",
+            "id": "b04-i05"
+          },
+          {
+            "page": 224,
+            "hanzi": "气功",
+            "pinyin": "qìgōng",
+            "hanViet": "khí công",
+            "wordType": "danh từ",
+            "meaning": "khí công",
+            "id": "b04-i06"
+          },
+          {
+            "page": 224,
+            "hanzi": "好",
+            "pinyin": "hǎo",
+            "hanViet": "hảo",
+            "wordType": "phó từ",
+            "meaning": "rất, đến (biểu thị một số lượng nhiều)",
+            "id": "b04-i07"
+          },
+          {
+            "page": 224,
+            "hanzi": "不一定",
+            "pinyin": "bù yídìng",
+            "hanViet": "bất nhất định",
+            "wordType": "",
+            "meaning": "không nhất định",
+            "id": "b04-i08"
+          },
+          {
+            "page": 224,
+            "hanzi": "钟头",
+            "pinyin": "zhōngtóu",
+            "hanViet": "chung đầu",
+            "wordType": "danh từ",
+            "meaning": "giờ, tiếng đồng hồ",
+            "id": "b04-i09"
+          },
+          {
+            "page": 224,
+            "hanzi": "效果",
+            "pinyin": "xiàoguǒ",
+            "hanViet": "hiệu quả",
+            "wordType": "danh từ",
+            "meaning": "hiệu quả",
+            "id": "b04-i10"
+          },
+          {
+            "page": 224,
+            "hanzi": "挺",
+            "pinyin": "tǐng",
+            "hanViet": "đĩnh",
+            "wordType": "phó từ",
+            "meaning": "rất",
+            "id": "b04-i11"
+          },
+          {
+            "page": 224,
+            "hanzi": "好处",
+            "pinyin": "hǎochù",
+            "hanViet": "hảo xứ",
+            "wordType": "danh từ",
+            "meaning": "điểm tốt, chỗ tốt",
+            "id": "b04-i12"
+          },
+          {
+            "page": 224,
+            "hanzi": "坏处",
+            "pinyin": "huàichù",
+            "hanViet": "hoại xứ",
+            "wordType": "danh từ",
+            "meaning": "điểm xấu, chỗ xấu",
+            "id": "b04-i13"
+          },
+          {
+            "page": 224,
+            "hanzi": "慢性病",
+            "pinyin": "mànxìngbìng",
+            "hanViet": "mạn tính bệnh",
+            "wordType": "danh từ",
+            "meaning": "bệnh mãn tính",
+            "id": "b04-i14"
+          },
+          {
+            "page": 224,
+            "hanzi": "高血压",
+            "pinyin": "gāoxuèyā",
+            "hanViet": "cao huyết áp",
+            "wordType": "danh từ",
+            "meaning": "cao huyết áp",
+            "id": "b04-i15"
+          },
+          {
+            "page": 224,
+            "hanzi": "失眠",
+            "pinyin": "shī mián",
+            "hanViet": "thất miên",
+            "wordType": "",
+            "meaning": "mất ngủ",
+            "id": "b04-i16"
+          },
+          {
+            "page": 224,
+            "hanzi": "必须",
+            "pinyin": "bìxū",
+            "hanViet": "tất tu",
+            "wordType": "phó từ",
+            "meaning": "cần phải, phải",
+            "id": "b04-i17"
+          },
+          {
+            "page": 224,
+            "hanzi": "打鱼",
+            "pinyin": "dǎ yú",
+            "hanViet": "đả ngư",
+            "wordType": "",
+            "meaning": "bắt cá",
+            "id": "b04-i18"
+          },
+          {
+            "page": 224,
+            "hanzi": "晒",
+            "pinyin": "shài",
+            "hanViet": "sái",
+            "wordType": "động từ",
+            "meaning": "phơi, phơi nắng",
+            "id": "b04-i19"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          224
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 224,
+            "title": "对这儿的生活已经习惯了。",
+            "explanation": "“对”, 介词。后跟表示人、事件或处所等名词, 说明动作的对象。“对” as a preposition, is followed by a noun denoting people, an object or a place to indicate the target of an act, e. g. Giới từ “对”. Kết hợp cùng các danh từ biểu thị người, sự kiện, hoặc nơi chốn, nhằm nói rõ đối tượng của động tác. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "你对这儿的生活已经习惯了吧？",
+                "pinyin": "Nǐ duì zhèr de shēnghuó yǐjīng xíguàn le ba?",
+                "meaning": "Bạn đã quen với cuộc sống ở đây rồi chứ?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "对",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "这儿的",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "生活",
+                    "role": "object"
+                  },
+                  {
+                    "text": "已经",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "习惯",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他对我很 好。",
+                "pinyin": "Tā duì wǒ hěn hǎo.",
+                "meaning": "Anh ấy đối với tôi rất tốt.",
+                "segments": []
+              },
+              {
+                "hanzi": "练气功对身体很有好处。",
+                "pinyin": "Liàn qìgōng duì shēntǐ hěn yǒu hǎochù.",
+                "meaning": "Luyện khí công rất có lợi cho sức khỏe.",
+                "segments": [
+                  {
+                    "text": "练",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "气功",
+                    "role": "object"
+                  },
+                  {
+                    "text": "对",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "身体",
+                    "role": "object"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "好处",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          },
+          {
+            "page": 225,
+            "title": "练了好几年了",
+            "explanation": "副词 “好” 用在 “一”、“几”、“多”、“久” 等词前, 强调数量多、时间久。例句: The adverb “好” is used before the words “一”, “几”, “多”, “久”, etc. to emphasize the number and quantity as well as the length of time, e. g. Phó từ “好” dùng trước các từ “一”, “几”, “多”, “久”... nhấn mạnh số lượng nhiều, thời gian lâu. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "他学了好几年了。",
+                "pinyin": "Tā xué le hǎo jǐ nián le.",
+                "meaning": "Anh ấy học mấy năm rồi.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "好几",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "年",
+                    "role": "object"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我等了你好一会儿了。",
+                "pinyin": "Wǒ děng le nǐ hǎo yīhuìr le.",
+                "meaning": "Tôi đợi bạn một lúc lâu rồi.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "等",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "你",
+                    "role": "object"
+                  },
+                  {
+                    "text": "好一会儿",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们学了好多生词了。",
+                "pinyin": "Wǒmen xué le hǎoduō shēngcí le.",
+                "meaning": "Chúng ta học rất nhiều từ mới rồi.",
+                "segments": [
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "好多",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "生词",
+                    "role": "object"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i02"
+          },
+          {
+            "page": 225,
+            "title": "三天打鱼，两天晒网",
+            "explanation": "比喻做事时断时续, 不能坚持。 A figure of speech for lacking in perseverance in doing something. Ví dụ làm việc lúc làm, lúc nghỉ, không kiên trì.",
+            "examples": [],
+            "id": "b05-i03"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          224,
+          225
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp",
+        "sourceHeading": "语法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 225,
+            "title": "动作持续时间的表达：时量补语",
+            "explanation": "Indicating the duration of an act: the complement of duration. Biểu đạt thời gian tiếp diễn của động tác: bổ ngữ thời lượng.\n表达动作或状态持续的时间汉语用时量补语。询问要说“多长时间（了）”，时量补语由表示时段的词语充当。汉语的时段词语有：一会儿、一分钟、一刻钟、半个小时、一个小时、半天、一天、一个星期、半个月、一个月、半年、一年等。\nThe complement of duration is used to express the duration of an act or a state. The interrogative form is “多长时间（了）？” (How long?) This type of complement is formed by words denoting the period of time. In Chinese these words include 一会儿 (a while), 一分钟 (a minute), 一刻钟 (a quarter), 半个小时 (half an hour), 一个小时 (an hour), 半天 (half a day), 半个月 (half a month), 一个月 (a month), 半年 (half a year), 一年 (a year), etc.\nTrong tiếng Hán để biểu đạt thời gian tiếp diễn của động tác hoặc thời gian duy trì của trạng thái thường dùng bổ ngữ thời lượng. Câu hỏi thường là “多长时间（了）？” bổ ngữ thời lượng do từ ngữ chỉ thời đoạn đảm nhiệm. Từ ngữ chỉ thời đoạn trong tiếng Hán thường là: 一会儿, 一分钟, 一刻钟, 半个小时, 一个小时, 半天, 一天, 一个星期, 半个月, 一个月, 半年, 一年.",
+            "id": "b06-i01"
+          },
+          {
+            "page": 226,
+            "title": "动词不带宾语时",
+            "explanation": "If the verb does not take an object, the complement of duration is placed after the verb. Khi động từ không mang tân ngữ, bổ ngữ thời lượng đặt sau động từ. Hình thức câu là:",
+            "formula": [
+              {
+                "text": "主语",
+                "role": "subject"
+              },
+              {
+                "text": " + ",
+                "role": "other"
+              },
+              {
+                "text": "动词",
+                "role": "verb"
+              },
+              {
+                "text": " + ",
+                "role": "other"
+              },
+              {
+                "text": "（了）",
+                "role": "marker"
+              },
+              {
+                "text": " + ",
+                "role": "other"
+              },
+              {
+                "text": "时量补语",
+                "role": "complement"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "她在大学学了两年。",
+                "pinyin": "Tā zài dàxué xué le liǎng nián.",
+                "meaning": "Cô ấy học ở đại học 2 năm.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "在大学",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "两年",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他在中国生活了一年。",
+                "pinyin": "Tā zài Zhōngguó shēnghuó le yī nián.",
+                "meaning": "Anh ấy sống ở Trung Quốc một năm.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "中国",
+                    "role": "object"
+                  },
+                  {
+                    "text": "生活",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一年",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我每天都坚持锻炼一个小时。",
+                "pinyin": "Wǒ měitiān dōu jiānchí duànliàn yī gè xiǎoshí.",
+                "meaning": "Mỗi ngày tôi đều kiên trì rèn luyện một tiếng đồng hồ.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "每天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "坚持",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "锻炼",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一个",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "小时",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i02"
+          },
+          {
+            "page": 226,
+            "title": "动词带宾语时（或动词是离合词）",
+            "explanation": "If the verb takes an object (or if the verb is a clutching word), the verb needs to be repeated and the complement is placed after the repetition. Khi động từ mang tân ngữ (hoặc động từ là từ ly hợp) cần phải lặp lại động từ, bổ ngữ thời lượng đặt sau động từ lặp lại. Hình thức câu là:",
+            "formula": [
+              {
+                "text": "主语",
+                "role": "subject"
+              },
+              {
+                "text": " + ",
+                "role": "other"
+              },
+              {
+                "text": "动词",
+                "role": "verb"
+              },
+              {
+                "text": " + ",
+                "role": "other"
+              },
+              {
+                "text": "宾语",
+                "role": "object"
+              },
+              {
+                "text": " + ",
+                "role": "other"
+              },
+              {
+                "text": "动词",
+                "role": "verb"
+              },
+              {
+                "text": " + ",
+                "role": "other"
+              },
+              {
+                "text": "了",
+                "role": "marker"
+              },
+              {
+                "text": " + ",
+                "role": "other"
+              },
+              {
+                "text": "时量补语",
+                "role": "complement"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "他游泳游了一个下午。",
+                "pinyin": "Tā yóuyǒng yóu le yī gè xiàwǔ.",
+                "meaning": "Anh ấy bơi một buổi chiều.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "other"
+                  },
+                  {
+                    "text": "游",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "泳",
+                    "role": "object"
+                  },
+                  {
+                    "text": "游",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一个下午",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她学汉语学了两个多月了。",
+                "pinyin": "Tā xué Hànyǔ xué le liǎng gè duō yuè le.",
+                "meaning": "Cô ấy học tiếng Hán hơn hai tháng rồi.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "other"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "两个多月",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我写汉字写了半个小时。",
+                "pinyin": "Wǒ xiě hànzì xiě le bàn gè xiǎoshí.",
+                "meaning": "Tôi viết chữ Hán nửa tiếng đồng hồ.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "写",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "汉字",
+                    "role": "object"
+                  },
+                  {
+                    "text": "写",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "半个小时",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i03"
+          },
+          {
+            "page": 227,
+            "title": "宾语是人称代词时",
+            "explanation": "If the object is a personal pronoun, the complement of duration is placed after the object. Khi tân ngữ là đại từ nhân xưng, bổ ngữ thời lượng phải đặt sát ngay sau tân ngữ.",
+            "examples": [
+              {
+                "hanzi": "我找了你一个小时。",
+                "pinyin": "Wǒ zhǎo le nǐ yī gè xiǎoshí.",
+                "meaning": "Tôi tìm bạn một tiếng đồng hồ.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "找",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "你",
+                    "role": "object"
+                  },
+                  {
+                    "text": "一个小时",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们在这儿等她一会儿吧。",
+                "pinyin": "Wǒmen zài zhèr děng tā yīhuìr ba.",
+                "meaning": "Chúng ta đợi cô ấy ở đây một lát nhé.",
+                "segments": [
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "这里",
+                    "role": "object"
+                  },
+                  {
+                    "text": "等",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "她",
+                    "role": "object"
+                  },
+                  {
+                    "text": "一会儿",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i04"
+          },
+          {
+            "page": 227,
+            "title": "宾语不是人称代词时",
+            "explanation": "If the object is not a personal pronoun, the complement of duration may be placed between the verb and the object and “的” may be added between the complement and the object. Khi tân ngữ không phải là đại từ nhân xưng, bổ ngữ thời lượng cũng có thể đặt giữa động từ và tân ngữ. Giữa nó và tân ngữ có thể thêm “的”.",
+            "examples": [
+              {
+                "hanzi": "A: 你看了多长时间（的）电视？\nB: 我看了一个小时（的）电视。",
+                "pinyin": "A: Nǐ kàn le duō cháng shíjiān (de) diànshì?\nB: Wǒ kàn le yī gè xiǎoshí (de) diànshì.",
+                "meaning": "A: Bạn xem tivi bao nhiêu lâu rồi?\nB: Tôi xem tivi một tiếng rồi.",
+                "segments": [
+                  {
+                    "text": "A: 你",
+                    "role": "other"
+                  },
+                  {
+                    "text": "看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "多长时间",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "（的）",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "电视？\nB: 我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一个小时",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "（的）",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "电视。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 你学了几年（的）汉语？\nB: 我学了两年的汉语。",
+                "pinyin": "A: Nǐ xué le jǐ nián (de) Hànyǔ?\nB: Wǒ xué le liǎng nián de Hànyǔ.",
+                "meaning": "A: Bạn học tiếng Hán mấy năm rồi?\nB: Tôi học tiếng Hán hai năm rồi.",
+                "segments": [
+                  {
+                    "text": "A: 你",
+                    "role": "other"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "几年",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "（的）",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "汉语？\nB: 我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "两年",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "汉语。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 他在北京住了多长时间？\nB: 他在北京住了五天。",
+                "pinyin": "A: Tā zài Běijīng zhù le duō cháng shíjiān?\nB: Tā zài Běijīng zhù le wǔ tiān.",
+                "meaning": "A: Anh ấy ở Bắc Kinh bao lâu?\nB: Anh ấy ở Bắc Kinh 5 ngày.",
+                "segments": [
+                  {
+                    "text": "A: 他在北京",
+                    "role": "other"
+                  },
+                  {
+                    "text": "住",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "多长时间",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "？\nB: 他在北京",
+                    "role": "other"
+                  },
+                  {
+                    "text": "住",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "五天",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i05"
+          },
+          {
+            "page": 227,
+            "title": "如果动词后边有 “了”",
+            "explanation": "If the verb is followed by “了”, and there is the modal particle “了” at the end of the sentence, it indicates that the act is still in progress. Khi sau động từ có “了”, cuối câu lại có trợ từ ngữ khí “了” thì biểu thị động tác vẫn đang tiến hành. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "她学了一年汉语。（现在可能已不学汉语了。）\n她学了一年汉语了。（现在还在学习。）",
+                "pinyin": "Tā xué le yī nián Hànyǔ. (Xiànzài kěnéng yǐ bù xué Hànyǔ le.)\nTā xué le yī nián Hànyǔ le. (Xiànzài hái zài xuéxí.)",
+                "meaning": "Cô ấy học tiếng Hán một năm. (Bây giờ có lẽ không học tiếng Hán nữa).\nCô ấy học tiếng Hán một năm rồi. (Bây giờ vẫn đang học).",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "other"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一年",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "汉语。（现在可能已不",
+                    "role": "other"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。）\n她",
+                    "role": "other"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一年",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。（现在还在",
+                    "role": "other"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "习。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他在北京住了两年。（现在不在北京住。）\n他在北京住了两年了。（现在还在北京住。）",
+                "pinyin": "Tā zài Běijīng zhù le liǎng nián. (Xiànzài bú zài Běijīng zhù.)\nTā zài Běijīng zhù le liǎng nián le. (Xiànzài hái zài Běijīng zhù.)",
+                "meaning": "Anh ấy ở Bắc Kinh hai năm. (Bây giờ không ở Bắc Kinh nữa).\nAnh ấy ở Bắc Kinh hai năm rồi. (Bây giờ vẫn ở Bắc Kinh).",
+                "segments": [
+                  {
+                    "text": "他在北京",
+                    "role": "other"
+                  },
+                  {
+                    "text": "住",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "两年",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。（现在不在北京。）\n他在北京",
+                    "role": "other"
+                  },
+                  {
+                    "text": "住",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "两年",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。（现在还在北京。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我吃了十个饺子。（可能不吃了。）\n我吃了十个饺子了。（还在吃。）",
+                "pinyin": "Wǒ chī le shí gè jiǎozi. (Kěnéng bù chī le.)\nWǒ chī le shí gè jiǎozi le. (Hái zài chī.)",
+                "meaning": "Tôi ăn mười cái sủi cảo. (Có lẽ không ăn nữa).\nTôi ăn mười cái sủi cảo rồi. (Vẫn đang ăn).",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "吃",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "十个饺子",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。（可能不",
+                    "role": "other"
+                  },
+                  {
+                    "text": "吃",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。）\n我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "吃",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "十个饺子",
+                    "role": "object"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。（还在",
+                    "role": "other"
+                  },
+                  {
+                    "text": "吃",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。）",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i06"
+          },
+          {
+            "page": 227,
+            "title": "概数的表达",
+            "explanation": "Indicating approximate numbers. Biểu đạt số lượng xấp xỉ. 汉语表达概数主要有以下几种： There are many following ways to indicate approximate numbers. Tiếng Hán biểu đạt số lượng chủ yếu có mấy trường hợp sau:",
+            "examples": [],
+            "id": "b06-i07"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          225,
+          226,
+          227
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Số đếm liền nhau",
+        "sourceHeading": "相邻的两个数词连用",
+        "origin": "source",
+        "items": [
+          {
+            "page": 228,
+            "title": "相邻的两个数词连用",
+            "explanation": "Dùng hai số từ liên tiếp nhau để chỉ số lượng xấp xỉ.",
+            "examples": [
+              {
+                "hanzi": "我每天晚上学习两三个小时。",
+                "pinyin": "Wǒ měitiān wǎnshang xuéxí liǎng sān gè xiǎoshí.",
+                "meaning": "Mỗi tối tôi học khoảng hai, ba tiếng.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "每天晚上",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "学习",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "两三个小时",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "一件羽绒服要三四百块钱。",
+                "pinyin": "Yī jiàn yǔróngfú yào sān sì bǎi kuài qián.",
+                "meaning": "Một chiếc áo khoác lông vũ tốn khoảng ba bốn trăm đồng.",
+                "segments": [
+                  {
+                    "text": "一件羽绒服",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "三四百块钱",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          },
+          {
+            "page": 228,
+            "title": "多",
+            "explanation": "Dùng \"多\" (hơn) sau số từ để chỉ số lượng xấp xỉ dư ra.",
+            "examples": [
+              {
+                "hanzi": "这些苹果一共五斤多。",
+                "pinyin": "Zhèxiē píngguǒ yīgòng wǔ jīn duō.",
+                "meaning": "Số táo này tổng cộng hơn năm cân.",
+                "segments": [
+                  {
+                    "text": "这些苹果",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "一共",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "五斤多",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这件毛衣二百多块。",
+                "pinyin": "Zhè jiàn máoyī èr bǎi duō kuài.",
+                "meaning": "Chiếc áo len này hơn hai trăm đồng.",
+                "segments": [
+                  {
+                    "text": "这件毛衣",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "二百多块",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我来中国已经两个多月了。",
+                "pinyin": "Wǒ lái Zhōngguó yǐjīng liǎng gè duō yuè le.",
+                "meaning": "Tôi đến Trung Quốc đã hơn hai tháng rồi.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "来中国",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "已经",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "两个多月",
+                    "role": "object"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i02"
+          },
+          {
+            "page": 228,
+            "title": "几",
+            "explanation": "Dùng \"几\" (mấy, vài) để chỉ số lượng không xác định dưới 10.",
+            "examples": [
+              {
+                "hanzi": "昨天去了十几个人。",
+                "pinyin": "Zuótiān qù le shí jǐ gè rén.",
+                "meaning": "Hôm qua đã đi mười mấy người.",
+                "segments": [
+                  {
+                    "text": "昨天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "十几个人",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们大学有几千留学生呢。",
+                "pinyin": "Wǒmen dàxué yǒu jǐ qiān liúxuéshēng ne.",
+                "meaning": "Đại học chúng tôi có mấy nghìn lưu học sinh cơ mà.",
+                "segments": [
+                  {
+                    "text": "我们大学",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "几千留学生",
+                    "role": "object"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i03"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          228
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Động từ ly hợp",
+        "sourceHeading": "离合动词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 228,
+            "title": "离合动词",
+            "explanation": "离合动词是指一些动宾结构的双音动词，它们有词的特点，也有某种分离形式。例如：睡觉、考试、唱歌、跳舞、毕业、游泳、见面等。\nClutch verbs in Chinese refer to those disyllabic verbs with a verb-object structure. They bear the regular features of a word but can be detached in usage. These verbs include “睡觉, 考试, 唱歌, 跳舞, 毕业, 游泳, 见面”, etc.\nĐộng từ ly hợp là những động từ song âm tiết có kết cấu động tân, chúng mang đặc điểm của từ, song cũng có thể tách ra trong quá trình sử dụng. Ví dụ: 睡觉、考试、唱歌、跳舞、毕业、游泳、见面.\n\n使用上述动词时要注意 / Points to note / Khi sử dụng các động từ trên cần chú ý:\n(1) 多数不能带宾语。Most of them cannot take an object. Phần lớn không thể mang tân ngữ.\n不能说：*我去大使馆见面朋友。 要说：我去大使馆跟朋友见面。\n(2) 时量补语和动量补语只能放在动宾结构之间。The complements of frequency and duration must be inserted between the two parts of a clutch verb. Bổ ngữ thời lượng và bổ ngữ động lượng chỉ có thể đặt giữa kết cấu động tân. Ví dụ: 我睡了七个小时觉。 不能说：*我睡觉了七个小时。\n(3) 一些离合动词的重叠形式是：AAB式：游游泳、见见面、洗洗澡、跳跳舞，etc.\nThe reduplicated form for some clutch verbs is: AAB, e. g. 游游泳, 见见面, 洗洗澡, 跳跳舞, etc.\nHình thức lặp lại của một số động từ ly hợp là: AAB. Ví dụ: 游游泳、见见面、洗洗澡、跳跳舞.",
+            "examples": [],
+            "id": "b08-i01"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          228,
+          229
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Bài tập ngữ âm",
+        "sourceHeading": "练习 Liànxí",
+        "origin": "source",
+        "instructions": "Phân biệt âm thanh điệu",
+        "items": [
+          {
+            "page": 229,
+            "prompt": "辨音辨调 Pronunciations and tones",
+            "columns": [
+              "búguò",
+              "bǔ kè",
+              "cónglái",
+              "chóng lái"
+            ],
+            "rows": [
+              [
+                "yìbān",
+                "yíbàn",
+                "gōngkè",
+                "gōngkē"
+              ],
+              [
+                "yóu yǒng",
+                "yǒuyòng",
+                "gǎnxiè",
+                "gǎixiè"
+              ]
+            ],
+            "id": "b09-i01"
+          },
+          {
+            "page": 229,
+            "prompt": "朗读 Read out the following phrases / Đọc thành tiếng",
+            "columns": [
+              "一秒钟",
+              "五分钟",
+              "一刻钟",
+              "半个小时（钟头）"
+            ],
+            "rows": [
+              [
+                "一个小时（钟头）",
+                "半天",
+                "一个上午",
+                "一个下午"
+              ],
+              [
+                "一个晚上",
+                "一会儿",
+                "三天",
+                "一星期"
+              ],
+              [
+                "三周",
+                "半个月",
+                "两个月",
+                "半年"
+              ],
+              [
+                "一年",
+                "五十年",
+                "一百年"
+              ]
+            ],
+            "id": "b09-i02"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          229
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "替换 Substitution exercises",
+        "origin": "source",
+        "instructions": "Bài tập thay thế dựa trên đoạn hội thoại mẫu.",
+        "items": [
+          {
+            "page": 229,
+            "prompt": "Mẫu:\nA: 你睡觉了吗？\nB: 睡了。\nA: 睡了多长时间？\nB: 睡了两个小时。\nTừ/cụm từ thay thế (lần lượt): 参观/一个上午；跳舞/一个小时；练书法/一个晚上；打太极拳/半个小时；锻炼/一个钟头",
+            "columns": [
+              "参观",
+              "一个上午"
+            ],
+            "rows": [
+              [
+                "跳舞",
+                "一个小时"
+              ],
+              [
+                "练书法",
+                "一个晚上"
+              ],
+              [
+                "打太极拳",
+                "半个小时"
+              ],
+              [
+                "锻炼",
+                "一个钟头"
+              ]
+            ],
+            "id": "b10-i01",
+            "answer": [
+              "A: 你参观了吗？\nB: 参观了。\nA: 参观了多长时间？\nB: 参观了一个上午。",
+              "A: 你跳舞了吗？\nB: 跳了。\nA: 跳了多长时间？\nB: 跳了一个小时。",
+              "A: 你练书法了吗？\nB: 练了。\nA: 练了多长时间？\nB: 练了一个晚上。",
+              "A: 你打太极拳了吗？\nB: 打了。\nA: 打了多长时间？\nB: 打了半个小时。",
+              "A: 你锻炼了吗？\nB: 锻炼了。\nA: 锻炼了多长时间？\nB: 锻炼了一个钟头。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 230,
+            "prompt": "Mẫu:\nA: 你学了几年汉语了？\nB: 学了一年了。\nTừ/cụm từ thay thế (lần lượt): 教/汉语；当/翻译；当/律师；练/气功；开/车；学/书法",
+            "columns": [
+              "教",
+              "汉语"
+            ],
+            "rows": [
+              [
+                "当",
+                "翻译"
+              ],
+              [
+                "当",
+                "律师"
+              ],
+              [
+                "练",
+                "气功"
+              ],
+              [
+                "开",
+                "车"
+              ],
+              [
+                "学",
+                "书法"
+              ]
+            ],
+            "id": "b10-i02",
+            "answer": [
+              "A: 你教了几年汉语了？\nB: 教了一年了。",
+              "A: 你当了几年翻译了？\nB: 当了一年了。",
+              "A: 你当了几年律师了？\nB: 当了一年了。",
+              "A: 你练了几年气功了？\nB: 练了一年了。",
+              "A: 你开了几年车了？\nB: 开了一年了。",
+              "A: 你学了几年书法了？\nB: 学了一年了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 230,
+            "prompt": "Mẫu:\nA: 你坐了多长时间（的）飞机？\nB: 坐了八个多小时。\nTừ/cụm từ thay thế (lần lượt): 学/汉语/一年多；踢/足球/一个下午；练/气功/一个小时；游/泳/五十分钟；听/录音/半个小时",
+            "columns": [
+              "学汉语",
+              "一年多"
+            ],
+            "rows": [
+              [
+                "踢足球",
+                "一个下午"
+              ],
+              [
+                "练气功",
+                "一个小时"
+              ],
+              [
+                "游泳",
+                "五十分钟"
+              ],
+              [
+                "听录音",
+                "半个小时"
+              ]
+            ],
+            "id": "b10-i03",
+            "answer": [
+              "A: 你学了多长时间的汉语？\nB: 学了一年多。",
+              "A: 你踢了多长时间的足球？\nB: 踢了一个下午。",
+              "A: 你练了多长时间的气功？\nB: 练了一个小时。",
+              "A: 你游泳游了多长时间？\nB: 游了五十分钟。",
+              "A: 你听了多长时间的录音？\nB: 听了半个小时。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 230,
+            "prompt": "Mẫu:\nA: 你游泳游了多长时间？\nB: 我游了一个半钟头。\nTừ/cụm từ thay thế (lần lượt): 跳/舞/两个小时；看/病/一个上午；听/录音/半个小时；上/网/一个小时；看/电视/一个晚上；打/篮球/一个下午",
+            "columns": [
+              "跳舞",
+              "两个小时"
+            ],
+            "rows": [
+              [
+                "看病",
+                "一个上午"
+              ],
+              [
+                "听录音",
+                "半个小时"
+              ],
+              [
+                "上网",
+                "一个小时"
+              ],
+              [
+                "看电视",
+                "一个晚上"
+              ],
+              [
+                "打篮球",
+                "一个下午"
+              ]
+            ],
+            "id": "b10-i04",
+            "answer": [
+              "A: 你跳舞跳了多长时间？\nB: 我跳了两个小时。",
+              "A: 你看病看了多长时间？\nB: 我看了一个上午。",
+              "A: 你听录音听了多长时间？\nB: 我听了半个小时。",
+              "A: 你上网上了多长时间？\nB: 我上了一个小时。",
+              "A: 你看电视看了多长时间？\nB: 我看了一个晚上。",
+              "A: 你打篮球打了多长时间？\nB: 我打了一个下午。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 231,
+            "prompt": "Mẫu:\nA: 你看了两个小时比赛吗？\nB: 没有，我只看了一会儿。\nTừ/cụm từ thay thế (lần lượt): 看/电视/一个晚上/半个钟头；踢/足球/一个下午/一个小时；听/音乐/一个钟头/半个钟头；游/泳/一个小时/三十分钟；做/练习/两个小时/一个半小时",
+            "columns": [
+              "看电视",
+              "一个晚上",
+              "半个钟头"
+            ],
+            "rows": [
+              [
+                "踢足球",
+                "一个下午",
+                "一个小时"
+              ],
+              [
+                "听音乐",
+                "一个钟头",
+                "半个钟头"
+              ],
+              [
+                "游泳",
+                "一个小时",
+                "三十分钟"
+              ],
+              [
+                "做练习",
+                "两个小时",
+                "一个半小时"
+              ]
+            ],
+            "id": "b10-i05",
+            "answer": [
+              "A: 你看了一个晚上电视吗？\nB: 没有，我只看了半个钟头。",
+              "A: 你踢了一个下午足球吗？\nB: 没有，我只踢了一个小时。",
+              "A: 你听了一个钟头音乐吗？\nB: 没有，我只听了半个钟头。",
+              "A: 你游泳游了一个小时吗？\nB: 没有，我只游了三十分钟。",
+              "A: 你做了两个小时练习吗？\nB: 没有，我只做了一个半小时。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 231,
+            "prompt": "Mẫu:\nA: 你打算在这儿学习一年吗？\nB: 一年时间太短了，我想再延长一年。\nTừ/cụm từ thay thế (lần lượt): 国外/工作；中国/住；北京/生活；这儿/学习；那儿/教",
+            "columns": [
+              "国外",
+              "工作"
+            ],
+            "rows": [
+              [
+                "中国",
+                "住"
+              ],
+              [
+                "北京",
+                "生活"
+              ],
+              [
+                "这儿",
+                "学习"
+              ],
+              [
+                "那儿",
+                "教"
+              ]
+            ],
+            "id": "b10-i06",
+            "answer": [
+              "A: 你打算在国外工作一年吗？\nB: 一年时间太短了，我想再延长一年。",
+              "A: 你打算在中国住一年吗？\nB: 一年时间太短了，我想再延长一年。",
+              "A: 你打算在北京生活一年吗？\nB: 一年时间太短了，我想再延长一年。",
+              "A: 你打算在这儿学习一年吗？\nB: 一年时间太短了，我想再延长一年。",
+              "A: 你打算在那儿教书一年吗？\nB: 一年时间太短了，我想再延长一年。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          229,
+          230,
+          231
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền vào chỗ trống",
+        "sourceHeading": "选词填空 Choose the right words to fill in blanks",
+        "origin": "source",
+        "instructions": "Chọn từ điền vào chỗ trống.",
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "练"
+          },
+          {
+            "id": "w2",
+            "text": "差不多"
+          },
+          {
+            "id": "w3",
+            "text": "好处"
+          },
+          {
+            "id": "w4",
+            "text": "不一定"
+          },
+          {
+            "id": "w5",
+            "text": "原来"
+          },
+          {
+            "id": "w6",
+            "text": "必须"
+          },
+          {
+            "id": "w7",
+            "text": "不过"
+          },
+          {
+            "id": "w8",
+            "text": "从来"
+          },
+          {
+            "id": "w9",
+            "text": "效果"
+          },
+          {
+            "id": "w10",
+            "text": "挺"
+          }
+        ],
+        "items": [
+          {
+            "page": 231,
+            "prompt": "(1) 我________打算学一年，现在想再延长一年。",
+            "answerSource": "model-suggested",
+            "id": "b11-i01",
+            "answer": [
+              "原来"
+            ]
+          },
+          {
+            "page": 231,
+            "prompt": "(2) 玛丽每天晚上________要学三个多小时。",
+            "answerSource": "model-suggested",
+            "id": "b11-i02",
+            "answer": [
+              "差不多"
+            ]
+          },
+          {
+            "page": 231,
+            "prompt": "(3) 学习汉语________坚持，三天打鱼，两天晒网是不行的。",
+            "answerSource": "model-suggested",
+            "id": "b11-i03",
+            "answer": [
+              "必须"
+            ]
+          },
+          {
+            "page": 231,
+            "prompt": "(4) 我________不喝酒。",
+            "answerSource": "model-suggested",
+            "id": "b11-i04",
+            "answer": [
+              "从来"
+            ]
+          },
+          {
+            "page": 231,
+            "prompt": "(5) 她练太极拳已经________了好几个月了。",
+            "answerSource": "model-suggested",
+            "id": "b11-i05",
+            "answer": [
+              "练"
+            ]
+          },
+          {
+            "page": 231,
+            "prompt": "(6) A: 这种药的________怎么样？\nB: ________好的。",
+            "answerSource": "model-suggested",
+            "id": "b11-i06",
+            "answer": [
+              "效果",
+              "挺"
+            ]
+          },
+          {
+            "page": 232,
+            "prompt": "(7) 她今天晚上______能来。",
+            "answerSource": "model-suggested",
+            "id": "b11-i07",
+            "answer": [
+              "不一定"
+            ]
+          },
+          {
+            "page": 232,
+            "prompt": "(8) 打太极拳比较难，______很有意思。",
+            "answerSource": "model-suggested",
+            "id": "b11-i08",
+            "answer": [
+              "不过"
+            ]
+          },
+          {
+            "page": 232,
+            "prompt": "(9) 我觉得这本书对留学生很有______，但是这样的书太少了。",
+            "answerSource": "model-suggested",
+            "id": "b11-i09",
+            "answer": [
+              "好处"
+            ]
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          231,
+          232
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Hỏi đáp dựa theo bảng giờ bay",
+        "sourceHeading": "问答",
+        "origin": "source",
+        "instructions": "Ask and answer questions based on the following timetable. Hỏi đáp.",
+        "items": [
+          {
+            "page": 232,
+            "prompt": "Bảng giờ bay trong sách (không phải lịch bay thực tế):\n北京 10:10 → 广州 21:40\n北京 08:30 → 上海 10:45\n北京 08:00 → 香港 10:50\n北京 17:10 → 西安 18:45\nLuyện hỏi thời lượng. Lưu ý: dòng Quảng Châu mâu thuẫn với câu mẫu in sẵn (两个半钟头).",
+            "columns": [
+              "北京",
+              "->",
+              "广州"
+            ],
+            "rows": [
+              [
+                "10: 10",
+                "->",
+                "21: 40"
+              ],
+              [
+                "北京",
+                "->",
+                "上海"
+              ],
+              [
+                "08: 30",
+                "->",
+                "10: 45"
+              ],
+              [
+                "北京",
+                "->",
+                "香港"
+              ],
+              [
+                "08: 00",
+                "->",
+                "10: 50"
+              ],
+              [
+                "北京",
+                "->",
+                "西安"
+              ],
+              [
+                "17: 10",
+                "->",
+                "18: 45"
+              ]
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i01",
+            "answer": [
+              "A: 从北京到广州坐飞机要多长时间？ B: 按表上的时间计算，是十一个半钟头；课本例句写的是两个半钟头，两处不一致。",
+              "A: 从北京到上海坐飞机要多长时间？ B: 两个小时一刻钟。",
+              "A: 从北京到香港坐飞机要多长时间？ B: 两个小时五十分钟。",
+              "A: 从北京到西安坐飞机要多长时间？ B: 一个小时三十五分钟。"
+            ]
+          },
+          {
+            "page": 232,
+            "prompt": "例: A: 从北京到广州坐飞机要多长时间？ B: 两个半钟头。\nLưu ý: câu mẫu in trong sách mâu thuẫn với bảng giờ bay; bảng ghi 10:10–21:40 (11 giờ 30 phút).",
+            "answerSource": "none",
+            "id": "b13-i02"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          232
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Trả lời câu hỏi theo tình hình thực tế",
+        "sourceHeading": "根据实际情况回答下列问题",
+        "origin": "source",
+        "instructions": "Answer the questions according to actual situations. Căn cứ tình hình thực tế trả lời câu hỏi.",
+        "items": [
+          {
+            "page": 232,
+            "prompt": "(1) 你每天上几个小时课？",
+            "answerSource": "model-suggested",
+            "id": "b14-i01",
+            "answer": [
+              "我每天上四个小时的课。"
+            ]
+          },
+          {
+            "page": 232,
+            "prompt": "(2) 你每天预习/复习多长时间生词和课文？",
+            "answerSource": "model-suggested",
+            "id": "b14-i02",
+            "answer": [
+              "我每天花一个小时预习生词和课文。"
+            ]
+          },
+          {
+            "page": 232,
+            "prompt": "(3) 昨天你预习/复习了多长时间？",
+            "answerSource": "model-suggested",
+            "id": "b14-i03",
+            "answer": [
+              "昨天我复习了两个小时。"
+            ]
+          },
+          {
+            "page": 233,
+            "prompt": "(4) 你每天都上网吗？上多长时间？",
+            "answerSource": "model-suggested",
+            "id": "b14-i04",
+            "answer": [
+              "我每天都上网，上一个小时。"
+            ]
+          },
+          {
+            "page": 233,
+            "prompt": "(5) 昨天锻炼了吗？锻炼了多长时间？",
+            "answerSource": "model-suggested",
+            "id": "b14-i05",
+            "answer": [
+              "昨天我锻炼了，锻炼了半个小时。"
+            ]
+          },
+          {
+            "page": 233,
+            "prompt": "(6) 你晚上看多长时间电视？",
+            "answerSource": "model-suggested",
+            "id": "b14-i06",
+            "answer": [
+              "我晚上看半个小时的电视。"
+            ]
+          },
+          {
+            "page": 233,
+            "prompt": "(7) 你学了多长时间汉语了？",
+            "answerSource": "model-suggested",
+            "id": "b14-i07",
+            "answer": [
+              "我学了半年汉语了。"
+            ]
+          },
+          {
+            "page": 233,
+            "prompt": "(8) 你打算在中国学习/生活/工作/住几年？",
+            "answerSource": "model-suggested",
+            "id": "b14-i08",
+            "answer": [
+              "我打算在中国学习两年。"
+            ]
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          232,
+          233
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Dùng '才' hoặc '就' điền vào chỗ trống",
+        "sourceHeading": "用“才”或“就”填空",
+        "origin": "source",
+        "instructions": "Fill in the blanks with '才' and '就'.",
+        "items": [
+          {
+            "page": 233,
+            "prompt": "(1) 飞机已经起飞了，她______到机场。",
+            "answerSource": "model-suggested",
+            "id": "b15-i01",
+            "answer": [
+              "才"
+            ]
+          },
+          {
+            "page": 233,
+            "prompt": "(2) 今天的作业我只用了一个小时______做完了。",
+            "answerSource": "model-suggested",
+            "id": "b15-i02",
+            "answer": [
+              "就"
+            ]
+          },
+          {
+            "page": 233,
+            "prompt": "(3) 博物馆离这儿很近，坐车三站______到了。",
+            "answerSource": "model-suggested",
+            "id": "b15-i03",
+            "answer": [
+              "就"
+            ]
+          },
+          {
+            "page": 233,
+            "prompt": "(4) 这儿离北京很远，坐火车要坐二十多个小时______能到。",
+            "answerSource": "model-suggested",
+            "id": "b15-i04",
+            "answer": [
+              "才"
+            ]
+          },
+          {
+            "page": 233,
+            "prompt": "(5) 八点上课，他九点______来。",
+            "answerSource": "model-suggested",
+            "id": "b15-i05",
+            "answer": [
+              "才"
+            ]
+          },
+          {
+            "page": 233,
+            "prompt": "(6) 他早上六点______出发了。",
+            "answerSource": "model-suggested",
+            "id": "b15-i06",
+            "answer": [
+              "就"
+            ]
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          233
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句",
+        "origin": "source",
+        "instructions": "Correct the sentences. Sửa câu sai",
+        "items": [
+          {
+            "page": 233,
+            "prompt": "(1) 昨天我看了电视一个小时多。",
+            "answerSource": "model-suggested",
+            "id": "b16-i01",
+            "answer": [
+              "昨天我看了一个多小时的电视。"
+            ]
+          },
+          {
+            "page": 233,
+            "prompt": "(2) 我哥哥毕业大学已经两年了。",
+            "answerSource": "model-suggested",
+            "id": "b16-i02",
+            "answer": [
+              "我哥哥大学毕业已经两年了。"
+            ]
+          },
+          {
+            "page": 233,
+            "prompt": "(3) 吃完晚饭，我常常跟朋友谈话一会儿。",
+            "answerSource": "model-suggested",
+            "id": "b16-i03",
+            "answer": [
+              "吃完晚饭，我常常跟朋友谈一会儿话。"
+            ]
+          },
+          {
+            "page": 234,
+            "prompt": "(4) 他已经没上课三天了。",
+            "answerSource": "model-suggested",
+            "id": "b16-i04",
+            "answer": [
+              "他已经三天没上课了。"
+            ]
+          },
+          {
+            "page": 234,
+            "prompt": "(5) 我昨天晚上睡觉了八个小时。",
+            "answerSource": "model-suggested",
+            "id": "b16-i05",
+            "answer": [
+              "我昨天晚上睡了八个小时的觉。"
+            ]
+          },
+          {
+            "page": 234,
+            "prompt": "(6) 我学习汉语一个年了。",
+            "answerSource": "model-suggested",
+            "id": "b16-i06",
+            "answer": [
+              "我学习汉语一年了。"
+            ]
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          233,
+          234
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Đọc rồi nói lại",
+        "sourceHeading": "读后说",
+        "origin": "source",
+        "instructions": "Read and express. Đọc rồi nói lại",
+        "items": [
+          {
+            "page": 234,
+            "hanzi": "一个小伙子在公园玩了半天，玩累了，想找一个座位坐下休息一会儿。正好在离他不远的地方有一个长椅子。他想过去坐一会儿。这时一个老人也向椅子那儿走去。小伙子怕老人先过去坐，就很快向椅子那儿跑去。",
+            "pinyin": "Yīgè xiǎohuǒzi zài gōngyuán wán le bàntiān, wán lèi le, xiǎng zhǎo yīgè zuòwèi zuò xià xiūxi yíhuìr. Zhènghǎo zài lí tā bù yuǎn de dìfang yǒu yīgè cháng yǐzi. Tā xiǎng guòqù zuò yíhuìr. Zhèshí yīgè lǎorén yě xiàng yǐzi nàr zǒu qù. Xiǎohuǒzi pà lǎorén xiān guòqù zuò, jiù hěn kuài xiàng yǐzi nàr pǎo qù.",
+            "meaning": "Một chàng trai chơi ở công viên nửa ngày, chơi mệt rồi, muốn tìm một chỗ ngồi xuống nghỉ ngơi một lát. Vừa hay ở cách anh ấy không xa có một chiếc ghế dài. Anh ấy muốn qua đó ngồi một lát. Lúc này có một ông cụ cũng đi về phía chiếc ghế đó. Chàng trai sợ ông cụ sang ngồi trước, liền nhanh chóng chạy về phía chiếc ghế.",
+            "id": "b17-i01"
+          },
+          {
+            "page": 234,
+            "hanzi": "老人对小伙子大声叫：“小伙子，不要过去！”\n小伙子不听老人的话，很快跑到椅子那儿，一下子坐在椅子上。\n这时，老人过来了，他走到椅子旁边，生气地对小伙子说：“你这个小伙子，你没有看见吗？椅子刚涂上油漆，还没干呢！”\n“啊！”小伙子一听，马上站起来了。可是裤子已经坐上了很多油漆。",
+            "pinyin": "Lǎorén duì xiǎohuǒzi dàshēng jiào: “Xiǎohuǒzi, bùyào guòqù!”\nXiǎohuǒzi bù tīng lǎorén de huà, hěn kuài pǎo dào yǐzi nàr, yīxiàzi zuò zài yǐzi shàng.\nZhèshí, lǎorén guòlái le, tā zǒu dào yǐzi pángbiān, shēngqì de duì xiǎohuǒzi shuō: “Nǐ zhège xiǎohuǒzi, nǐ méiyǒu kànjiàn ma? Yǐzi gāng tú shàng yóuqī, hái méi gān ne!”\n“A!” Xiǎohuǒzi yī tīng, mǎshàng zhàn qǐlái le. Kěshì kùzi yǐjīng zuò shàng le hěnduō yóuqī.",
+            "meaning": "Ông cụ lớn tiếng gọi chàng trai: \"Chàng trai, đừng qua đó!\"\nChàng trai không nghe lời ông cụ, nhanh chóng chạy đến chỗ chiếc ghế, phịch một cái ngồi lên ghế.\nLúc này, ông cụ đi tới, ông đi đến bên chiếc ghế, tức giận nói với chàng trai: \"Cậu thanh niên này, cậu không thấy sao? Ghế vừa mới sơn dầu, còn chưa khô mà!\"\n\"Á!\" Chàng trai vừa nghe, lập tức đứng dậy. Nhưng chiếc quần đã dính rất nhiều sơn.",
+            "id": "b17-i02"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          234
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 234,
+            "hanzi": "怕",
+            "pinyin": "pà",
+            "wordType": "Động từ",
+            "meaning": "sợ",
+            "id": "b18-i01"
+          },
+          {
+            "page": 234,
+            "hanzi": "涂",
+            "pinyin": "tú",
+            "wordType": "Động từ",
+            "meaning": "bôi, tô, quét",
+            "id": "b18-i02"
+          },
+          {
+            "page": 234,
+            "hanzi": "油漆",
+            "pinyin": "yóuqī",
+            "wordType": "Danh từ",
+            "meaning": "sơn",
+            "id": "b18-i03"
+          },
+          {
+            "page": 234,
+            "hanzi": "裤子",
+            "pinyin": "kùzi",
+            "wordType": "Danh từ",
+            "meaning": "quần",
+            "id": "b18-i04"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          234
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "写汉字",
+        "origin": "source",
+        "instructions": "Learn to write. Viết chữ Hán.",
+        "items": [
+          {
+            "page": 235,
+            "hanzi": "原",
+            "answerSource": "none",
+            "id": "b19-i01"
+          },
+          {
+            "page": 235,
+            "hanzi": "延",
+            "answerSource": "none",
+            "id": "b19-i02"
+          },
+          {
+            "page": 235,
+            "hanzi": "功",
+            "answerSource": "none",
+            "id": "b19-i03"
+          },
+          {
+            "page": 235,
+            "hanzi": "活",
+            "answerSource": "none",
+            "id": "b19-i04"
+          },
+          {
+            "page": 235,
+            "hanzi": "游",
+            "answerSource": "none",
+            "id": "b19-i05"
+          },
+          {
+            "page": 235,
+            "hanzi": "泳",
+            "answerSource": "none",
+            "id": "b19-i06"
+          },
+          {
+            "page": 235,
+            "hanzi": "惯",
+            "answerSource": "none",
+            "id": "b19-i07"
+          },
+          {
+            "page": 235,
+            "hanzi": "效",
+            "answerSource": "none",
+            "id": "b19-i08"
+          },
+          {
+            "page": 235,
+            "hanzi": "果",
+            "answerSource": "none",
+            "id": "b19-i09"
+          },
+          {
+            "page": 235,
+            "hanzi": "处",
+            "answerSource": "none",
+            "id": "b19-i10"
+          },
+          {
+            "page": 235,
+            "hanzi": "失",
+            "answerSource": "none",
+            "id": "b19-i11"
+          },
+          {
+            "page": 235,
+            "hanzi": "必",
+            "answerSource": "none",
+            "id": "b19-i12"
+          },
+          {
+            "page": 235,
+            "hanzi": "须",
+            "answerSource": "none",
+            "id": "b19-i13"
+          },
+          {
+            "page": 235,
+            "hanzi": "散",
+            "answerSource": "none",
+            "id": "b19-i14"
+          },
+          {
+            "page": 235,
+            "hanzi": "钟",
+            "answerSource": "none",
+            "id": "b19-i15"
+          },
+          {
+            "page": 235,
+            "hanzi": "血",
+            "answerSource": "none",
+            "id": "b19-i16"
+          },
+          {
+            "page": 235,
+            "hanzi": "挺",
+            "answerSource": "none",
+            "id": "b19-i17"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          235
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 220,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 221,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 222,
+        "blockIds": [
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 223,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 224,
+        "blockIds": [
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 225,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 226,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 227,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 228,
+        "blockIds": [
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 229,
+        "blockIds": [
+          "b08",
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 230,
+        "blockIds": [
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 231,
+        "blockIds": [
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 232,
+        "blockIds": [
+          "b11",
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 233,
+        "blockIds": [
+          "b14",
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 234,
+        "blockIds": [
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 235,
+        "blockIds": [
+          "b19"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v2/l30",
+    "sourceSha256": "460c0ca6c272f3b0864a9ad1db22f0c1638120e1f8d7393d99a0fb576f882e05",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 288065,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 18165,
+        "endMs": 47035,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 48095,
+        "endMs": 86555,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 87845,
+        "endMs": 132400,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 132925,
+        "endMs": 200860,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 207145,
+        "endMs": 212700,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 213395,
+        "endMs": 221075,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 222725,
+        "endMs": 224680,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 225655,
+        "endMs": 227760,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 229035,
+        "endMs": 231440,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 232715,
+        "endMs": 239135,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 240375,
+        "endMs": 241880,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 242895,
+        "endMs": 263320,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 264395,
+        "endMs": 278020,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b09-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b09-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b13-i02": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b13-i01": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p21-b13-i01-42.png",
+          "label": "Bảng giờ bay",
+          "width": 826,
+          "height": 444,
+          "role": "question"
+        }
+      ]
+    }
+  },
+  "notes": {
+    "b13": "Bảng giờ bay và câu mẫu Quảng Châu không nhất quán. Dữ liệu giữ nguyên theo bản in; đáp án tính theo bảng và ghi chú câu mẫu."
+  },
+  "approvals": {}
+}

@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v2/l24",
+  "sourceSha256": "003c068704a420ef66366d219568cee3192ee3659878500c27c84053ba0f8d18",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 131145,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 17955,
+      "endMs": 20200,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 21295,
+      "endMs": 23550,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 24685,
+      "endMs": 28650,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 29595,
+      "endMs": 30590,
+      "tokens": [
+        {
+          "text": "想",
+          "pinyin": "Xiǎng",
+          "startMs": 29595,
+          "endMs": 29930
+        },
+        {
+          "text": "学",
+          "pinyin": "xué",
+          "startMs": 29930,
+          "endMs": 30290
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 31775,
+      "endMs": 33285,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 34345,
+      "endMs": 41130,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 42145,
+      "endMs": 42880,
+      "tokens": [
+        {
+          "text": "好",
+          "pinyin": "Hǎo",
+          "startMs": 42145,
+          "endMs": 42570
+        }
+      ]
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 51135,
+      "endMs": 57630,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 58655,
+      "endMs": 59430,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 61175,
+      "endMs": 63685,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 64555,
+      "endMs": 65840,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 66665,
+      "endMs": 69210,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 70185,
+      "endMs": 73655,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 74705,
+      "endMs": 83185,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i08",
+      "startMs": 84265,
+      "endMs": 89060,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i09",
+      "startMs": 90695,
+      "endMs": 93695,
+      "tokens": [
+        {
+          "text": "从",
+          "pinyin": "Cóng",
+          "startMs": 90695,
+          "endMs": 91010
+        },
+        {
+          "text": "几",
+          "pinyin": "jǐ",
+          "startMs": 91010,
+          "endMs": 91390
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "startMs": 91390,
+          "endMs": 91830
+        },
+        {
+          "text": "到",
+          "pinyin": "dào",
+          "startMs": 91830,
+          "endMs": 92210
+        },
+        {
+          "text": "几",
+          "pinyin": "jǐ",
+          "startMs": 92210,
+          "endMs": 92530
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "startMs": 92530,
+          "endMs": 92930
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "startMs": 92930,
+          "endMs": 93190
+        },
+        {
+          "text": "课",
+          "pinyin": "kè",
+          "startMs": 93190,
+          "endMs": 93530
+        }
+      ]
+    },
+    {
+      "itemId": "b02-i10",
+      "startMs": 95145,
+      "endMs": 100730,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i11",
+      "startMs": 102265,
+      "endMs": 105190,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i12",
+      "startMs": 106915,
+      "endMs": 126090,
+      "tokens": []
+    }
+  ]
+}

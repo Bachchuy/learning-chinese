@@ -1,0 +1,1965 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v4/l11",
+    "titleHanzi": "第十一课 前边开过来一辆空车",
+    "titleVi": "Bài 11: Phía trước có một cái xe trống đang đi tới",
+    "pdfStart": 11,
+    "pdfEnd": 24,
+    "goals": [
+      "Nói về sự thay đổi mức độ (càng ngày càng...)",
+      "Diễn đạt phương hướng và hành động với bổ ngữ xu hướng kép"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1: Phía trước có một cái xe trống đang đi tới",
+        "sourceHeading": "课文 Kèwén - Text - Bài đọc",
+        "origin": "source",
+        "instructions": "(秋天的一天，田芳请张东、玛丽和麦克到家里做客……)",
+        "items": [
+          {
+            "page": 11,
+            "speaker": "田芳",
+            "hanzi": "等车的人越来越多了，咱们还是打的吧，别坐公共汽车了。",
+            "pinyin": "Děng chē de rén yuè lái yuè duō le, zánmen háishì dǎ dí ba, bié zuò gōnggòng qìchē le.",
+            "id": "b01-i01",
+            "meaning": "Người đợi xe ngày càng đông rồi, chúng ta cứ bắt taxi đi nhé, đừng đi xe buýt nữa."
+          },
+          {
+            "page": 11,
+            "speaker": "玛丽",
+            "hanzi": "好吧。你看，那边正好开过来一辆空车，就坐这辆吧。",
+            "pinyin": "Hǎo ba. Nǐ kàn, nàbiān zhènghǎo kāi guòlái yí liàng kōngchē, jiù zuò zhè liàng ba.",
+            "id": "b01-i02",
+            "meaning": "Được thôi. Cậu xem, bên kia vừa khéo có một chiếc xe trống đang chạy tới, đi chiếc này nhé."
+          },
+          {
+            "id": "b01-i02a",
+            "page": 11,
+            "hanzi": "（在出租车上）",
+            "pinyin": "(Zài chūzūchē shàng)",
+            "meaning": "(Trên xe taxi)"
+          },
+          {
+            "page": 11,
+            "speaker": "玛丽",
+            "hanzi": "你家住的是四合院吗？",
+            "pinyin": "Nǐ jiā zhù de shì sìhéyuàn ma?",
+            "id": "b01-i03",
+            "meaning": "Nhà cậu ở là nhà tứ hợp viện à?"
+          },
+          {
+            "page": 11,
+            "speaker": "田芳",
+            "hanzi": "是啊。我家院子里种着一棵大枣树，树上结着很多红枣，远远儿地就能看见。一看见那棵大枣树就看到我家了。今天请你们尝尝我家的红枣，可甜了。",
+            "pinyin": "Shì a. Wǒ jiā yuànzi lǐ zhòng zhe yì kē dà zǎoshù, shù shàng jiē zhe hěnduō hóng zǎo, yuǎnyuǎnr de jiù néng kànjiàn. Yí kànjiàn nà kē dà zǎoshù jiù kàndào wǒ jiā le. Jīntiān qǐng nǐmen chángchang wǒ jiā de hóng zǎo, kě tián le.",
+            "id": "b01-i04",
+            "meaning": "Đúng vậy. Trong sân nhà mình trồng một cây táo lớn, trên cây sai trĩu rất nhiều táo đỏ, từ xa đã có thể nhìn thấy. Hễ thấy cây táo lớn đó là thấy nhà mình rồi. Hôm nay mời các cậu nếm thử táo đỏ nhà mình, ngọt lắm đấy."
+          },
+          {
+            "page": 11,
+            "speaker": "玛丽",
+            "hanzi": "我听说现在住四合院的越来越少了。",
+            "pinyin": "Wǒ tīngshuō xiànzài zhù sìhéyuàn de yuè lái yuè shǎo le.",
+            "id": "b01-i05",
+            "meaning": "Mình nghe nói bây giờ người ở nhà tứ hợp viện ngày càng ít đi rồi."
+          },
+          {
+            "page": 12,
+            "speaker": "田芳",
+            "hanzi": "是。现在城市里大楼越盖越多，住宅小区也越建越漂亮。很多人都搬进楼房里去住了。我们院子里最近也搬走了五六家，明年我们家也要搬走了。",
+            "pinyin": "Shì. Xiànzài chéngshì lǐ dàlóu yuè gài yuè duō, zhùzhái xiǎoqū yě yuè jiàn yuè piàoliang. Hěnduō rén dōu bān jìn lóufáng lǐ qù zhù le. Wǒmen yuànzi lǐ zuìjìn yě bān zǒu le wǔ liù jiā, míngnián wǒmen jiā yě yào bān zǒu le.",
+            "id": "b01-i06",
+            "meaning": "Đúng vậy. Bây giờ nhà cao tầng trong thành phố xây ngày càng nhiều, các khu chung cư cũng xây ngày càng đẹp. Rất nhiều người đều chuyển vào chung cư ở rồi. Khu sân nhà mình gần đây cũng có năm sáu hộ chuyển đi, sang năm nhà mình cũng sẽ chuyển đi."
+          },
+          {
+            "page": 12,
+            "speaker": "玛丽",
+            "hanzi": "那太遗憾了。",
+            "pinyin": "Nà tài yíhàn le.",
+            "id": "b01-i07",
+            "meaning": "Thế thì tiếc quá."
+          },
+          {
+            "page": 12,
+            "speaker": "田芳",
+            "hanzi": "我虽然也舍不得离开我们家的小院，但还是希望快点儿搬进现代化的楼房里去住。",
+            "pinyin": "Wǒ suīrán yě shěbude líkāi wǒmen jiā de xiǎo yuàn, dàn háishì xīwàng kuàidiǎnr bān jìn xiàndàihuà de lóufáng lǐ qù zhù.",
+            "id": "b01-i08",
+            "meaning": "Tuy mình cũng không nỡ rời khỏi mảnh sân nhỏ của nhà mình, nhưng vẫn hy vọng sớm chuyển vào ở trong tòa chung cư hiện đại."
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2: Người trẻ tuổi ăn mặc ngày càng đẹp hơn",
+        "sourceHeading": "(二) 年轻人打扮得越来越漂亮了",
+        "origin": "source",
+        "instructions": "(圣诞节和新年快到了……)",
+        "items": [
+          {
+            "page": 12,
+            "speaker": "王老师",
+            "hanzi": "同学们已经学了两个多月汉语了。今天，想请大家随便谈谈自己的感想和体会。有什么意见和建议也可以提。",
+            "pinyin": "Tóngxuémen yǐjīng xué le liǎng gè duō yuè hànyǔ le. Jīntiān, xiǎng qǐng dàjiā suíbiàn tán tán zìjǐ de gǎnxiǎng hé tǐhuì. Yǒu shénme yìjiàn hé jiànyì yě kěyǐ tí.",
+            "id": "b02-i01",
+            "meaning": "Các em đã học tiếng Hán được hơn hai tháng rồi. Hôm nay, thầy muốn mời mọi người tự nhiên chia sẻ cảm nghĩ và thu hoạch của bản thân. Có ý kiến hay đề xuất gì cũng có thể nêu ra."
+          },
+          {
+            "page": 12,
+            "speaker": "玛丽",
+            "hanzi": "刚来的时候，我不习惯北京的气候，常常感冒，现在越来越习惯了。",
+            "pinyin": "Gāng lái de shíhòu, wǒ bù xíguàn běijīng de qìhòu, chángcháng gǎnmào, xiànzài yuè lái yuè xíguàn le.",
+            "id": "b02-i02",
+            "meaning": "Lúc mới đến, em không quen khí hậu Bắc Kinh nên thường bị cảm, bây giờ ngày càng quen rồi ạ."
+          },
+          {
+            "page": 12,
+            "speaker": "麦克",
+            "hanzi": "我们的汉语越来越好，觉得越学越有意思了。",
+            "pinyin": "Wǒmen de hànyǔ yuè lái yuè hǎo, juéde yuè xué yuè yǒuyìsi le.",
+            "id": "b02-i03",
+            "meaning": "Tiếng Hán của chúng em ngày càng khá hơn, cảm thấy càng học càng thú vị ạ."
+          },
+          {
+            "page": 12,
+            "speaker": "玛丽",
+            "hanzi": "我的朋友越来越多了。",
+            "pinyin": "Wǒ de péngyǒu yuè lái yuè duō le.",
+            "id": "b02-i04",
+            "meaning": "Bạn bè của em ngày càng nhiều hơn ạ."
+          },
+          {
+            "page": 12,
+            "speaker": "麦克",
+            "hanzi": "朋友越多越好，“在家靠父母，出门靠朋友”嘛。",
+            "pinyin": "Péngyǒu yuè duō yuè hǎo, “zài jiā kào fùmǔ, chūmén kào péngyǒu” ma.",
+            "id": "b02-i05",
+            "meaning": "Bạn bè càng nhiều càng tốt, “Ở nhà cậy cha mẹ, ra đường nhờ bạn bè” mà."
+          },
+          {
+            "page": 12,
+            "speaker": "山本",
+            "hanzi": "中国菜很好吃，我越吃越喜欢吃，所以也越来越胖了。",
+            "pinyin": "Zhōngguó cài hěn hǎochī, wǒ yuè chī yuè xǐhuān chī, suǒyǐ yě yuè lái yuè pàng le.",
+            "id": "b02-i06",
+            "meaning": "Món ăn Trung Quốc rất ngon, em càng ăn càng thích nên cũng ngày càng béo lên ạ."
+          },
+          {
+            "page": 12,
+            "speaker": "麦克",
+            "hanzi": "我觉得人们的生活一天比一天丰富，年轻人越来越会打扮，打扮得越来越漂亮了。",
+            "pinyin": "Wǒ juéde rénmen de shēnghuó yì tiān bǐ yì tiān fēngfù, niánqīng rén yuè lái yuè huì dǎbàn, dǎbàn de yuè lái yuè piàoliang le.",
+            "id": "b02-i07",
+            "meaning": "Em thấy cuộc sống của mọi người ngày một phong phú, giới trẻ ngày càng biết ăn diện, trang điểm ngày càng đẹp."
+          },
+          {
+            "page": 13,
+            "speaker": "玛丽",
+            "hanzi": "圣诞节和新年快到了，不少商店都摆着圣诞树，装饰得非常漂亮，我看见很多中国人也买圣诞树和圣诞礼物。",
+            "pinyin": "Shèngdànjié hé xīnnián kuài dào le, bùshǎo shāngdiàn dōu bǎi zhe shèngdànshù, zhuāngshì de fēicháng piàoliang, wǒ kànjiàn hěnduō Zhōngguó rén yě mǎi shèngdànshù hé shèngdàn lǐwù.",
+            "id": "b02-i08",
+            "meaning": "Lễ Giáng sinh và Năm mới sắp đến rồi, không ít cửa hàng đều bày cây thông Noel, trang trí vô cùng đẹp, em thấy rất nhiều người Trung Quốc cũng mua cây thông và quà Giáng sinh."
+          },
+          {
+            "page": 13,
+            "speaker": "麦克",
+            "hanzi": "老师，我听说中国人也开始过圣诞节了，是吗？",
+            "pinyin": "Lǎoshī, wǒ tīngshuō zhōngguó rén yě kāishǐ guò shèngdànjié le, shì ma?",
+            "id": "b02-i09",
+            "meaning": "Thưa thầy, em nghe nói người Trung Quốc cũng bắt đầu đón lễ Giáng sinh rồi, có đúng không ạ?"
+          },
+          {
+            "page": 13,
+            "speaker": "王老师",
+            "hanzi": "一般家庭是不过圣诞节的。有的人过圣诞节，可能是喜欢圣诞节那种欢乐的气氛，孩子们能从爸爸妈妈那儿得到礼物，当然也很高兴。不过，中国最大的节日还是春节。",
+            "pinyin": "Yìbān jiātíng shì bú guò shèngdànjié de. Yǒu de rén guò shèngdànjié, kěnéng shì xǐhuān shèngdànjié nà zhǒng huānlè de qìfēn, háizimen néng cóng bàba māma nàr dédào lǐwù, dāngrán yě hěn gāoxìng. Búguò, zhōngguó zuìdà de jiérì háishì chūnjié.",
+            "id": "b02-i10",
+            "meaning": "Các gia đình bình thường thì không đón Giáng sinh đâu. Một số người đón Giáng sinh có lẽ là thích không khí vui tươi đó, trẻ con nhận được quà từ bố mẹ tất nhiên cũng rất vui. Tuy nhiên, ngày lễ lớn nhất của Trung Quốc vẫn là Tết Nguyên Đán."
+          },
+          {
+            "page": 13,
+            "speaker": "麦克",
+            "hanzi": "老师，我建议，咱们开一个新年联欢会怎么样？",
+            "pinyin": "Lǎoshī, wǒ jiànyì, zánmen kāi yí gè xīnnián liánhuānhuì zěnmeyàng?",
+            "id": "b02-i11",
+            "meaning": "Thưa thầy, em đề nghị chúng ta tổ chức một buổi liên hoan đón Năm mới được không ạ?"
+          },
+          {
+            "page": 13,
+            "speaker": "王老师",
+            "hanzi": "好啊！",
+            "pinyin": "Hǎo a!",
+            "id": "b02-i12",
+            "meaning": "Hay lắm!"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí - New Words - Từ mới",
+        "origin": "source",
+        "items": [
+          {
+            "page": 13,
+            "hanzi": "做客",
+            "pinyin": "zuò kè",
+            "hanViet": "(tố khách)",
+            "wordType": "",
+            "meaning": "làm khách",
+            "id": "b03-i01"
+          },
+          {
+            "page": 13,
+            "hanzi": "越来越",
+            "pinyin": "yuè lái yuè",
+            "hanViet": "(việt lai việt)",
+            "wordType": "",
+            "meaning": "càng ngày càng",
+            "id": "b03-i02"
+          },
+          {
+            "page": 13,
+            "hanzi": "打的",
+            "pinyin": "dǎ dí",
+            "hanViet": "(đả đích)",
+            "wordType": "",
+            "meaning": "đi xe taxi",
+            "id": "b03-i03"
+          },
+          {
+            "page": 13,
+            "hanzi": "空",
+            "pinyin": "kōng",
+            "hanViet": "(không)",
+            "wordType": "(形)",
+            "meaning": "không, trống",
+            "id": "b03-i04"
+          },
+          {
+            "page": 13,
+            "hanzi": "四合院",
+            "pinyin": "sìhéyuàn",
+            "hanViet": "(tứ hợp viện)",
+            "wordType": "(名)",
+            "meaning": "nhà tứ hợp viện (kiểu nhà truyền thống vây quanh sân)",
+            "id": "b03-i05"
+          },
+          {
+            "page": 13,
+            "hanzi": "院子",
+            "pinyin": "yuànzi",
+            "hanViet": "(viện tử)",
+            "wordType": "(名)",
+            "meaning": "sân",
+            "id": "b03-i06"
+          },
+          {
+            "page": 13,
+            "hanzi": "种",
+            "pinyin": "zhòng",
+            "hanViet": "(chủng)",
+            "wordType": "(动)",
+            "meaning": "trồng, cấy",
+            "id": "b03-i07"
+          },
+          {
+            "page": 13,
+            "hanzi": "棵",
+            "pinyin": "kē",
+            "hanViet": "(khỏa)",
+            "wordType": "(量)",
+            "meaning": "cây (lượng từ cho cây cối)",
+            "id": "b03-i08"
+          },
+          {
+            "page": 14,
+            "hanzi": "枣",
+            "pinyin": "zǎo",
+            "hanViet": "(táo, tào)",
+            "wordType": "(名)",
+            "meaning": "táo",
+            "id": "b03-i09"
+          },
+          {
+            "page": 14,
+            "hanzi": "结",
+            "pinyin": "jiē",
+            "hanViet": "(kết)",
+            "wordType": "(动)",
+            "meaning": "kết, ra (quả)",
+            "id": "b03-i10"
+          },
+          {
+            "page": 14,
+            "hanzi": "尝",
+            "pinyin": "cháng",
+            "hanViet": "(thường)",
+            "wordType": "(动)",
+            "meaning": "nếm, thử",
+            "id": "b03-i11"
+          },
+          {
+            "page": 14,
+            "hanzi": "甜",
+            "pinyin": "tián",
+            "hanViet": "(điềm)",
+            "wordType": "(形)",
+            "meaning": "ngọt",
+            "id": "b03-i12"
+          },
+          {
+            "page": 14,
+            "hanzi": "越……越……",
+            "pinyin": "yuè……yuè……",
+            "hanViet": "(việt...việt...)",
+            "wordType": "",
+            "meaning": "càng... càng...",
+            "id": "b03-i13"
+          },
+          {
+            "page": 14,
+            "hanzi": "盖",
+            "pinyin": "gài",
+            "hanViet": "(cái)",
+            "wordType": "(动)",
+            "meaning": "xây, xây dựng",
+            "id": "b03-i14"
+          },
+          {
+            "page": 14,
+            "hanzi": "住宅",
+            "pinyin": "zhùzhái",
+            "hanViet": "(trú trạch)",
+            "wordType": "(名)",
+            "meaning": "nhà ở",
+            "id": "b03-i15"
+          },
+          {
+            "page": 14,
+            "hanzi": "小区",
+            "pinyin": "xiǎoqū",
+            "hanViet": "(tiểu khu)",
+            "wordType": "(名)",
+            "meaning": "khu dân cư",
+            "id": "b03-i16"
+          },
+          {
+            "page": 14,
+            "hanzi": "建",
+            "pinyin": "jiàn",
+            "hanViet": "(kiến)",
+            "wordType": "(动)",
+            "meaning": "xây dựng, kiến thiết",
+            "id": "b03-i17"
+          },
+          {
+            "page": 14,
+            "hanzi": "搬",
+            "pinyin": "bān",
+            "hanViet": "(ban)",
+            "wordType": "(动)",
+            "meaning": "chuyển, dời",
+            "id": "b03-i18"
+          },
+          {
+            "page": 14,
+            "hanzi": "遗憾",
+            "pinyin": "yíhàn",
+            "hanViet": "(di hám)",
+            "wordType": "(形)",
+            "meaning": "tiếc, đáng tiếc",
+            "id": "b03-i19"
+          },
+          {
+            "page": 14,
+            "hanzi": "舍不得",
+            "pinyin": "shěbude",
+            "hanViet": "(xả bất đắc)",
+            "wordType": "(动)",
+            "meaning": "không nỡ rời, tiếc không nỡ",
+            "id": "b03-i20"
+          },
+          {
+            "page": 14,
+            "hanzi": "离开",
+            "pinyin": "líkāi",
+            "hanViet": "(ly khai)",
+            "wordType": "(动)",
+            "meaning": "rời xa, rời khỏi",
+            "id": "b03-i21"
+          },
+          {
+            "page": 14,
+            "hanzi": "现代化",
+            "pinyin": "xiàndàihuà",
+            "hanViet": "(hiện đại hóa)",
+            "wordType": "(动、名)",
+            "meaning": "hiện đại hóa",
+            "id": "b03-i22"
+          },
+          {
+            "page": 14,
+            "hanzi": "圣诞节",
+            "pinyin": "Shèngdàn Jié",
+            "hanViet": "(Thánh đản tiết)",
+            "wordType": "",
+            "meaning": "lễ Giáng Sinh",
+            "id": "b03-i23"
+          },
+          {
+            "page": 14,
+            "hanzi": "新年",
+            "pinyin": "xīnnián",
+            "hanViet": "(tân niên)",
+            "wordType": "(名)",
+            "meaning": "Năm mới",
+            "id": "b03-i24"
+          },
+          {
+            "page": 14,
+            "hanzi": "随便",
+            "pinyin": "suíbiàn",
+            "hanViet": "(tùy tiện)",
+            "wordType": "(副、形)",
+            "meaning": "tùy ý, tự nhiên",
+            "id": "b03-i25"
+          },
+          {
+            "page": 14,
+            "hanzi": "感想",
+            "pinyin": "gǎnxiǎng",
+            "hanViet": "(cảm tưởng)",
+            "wordType": "(名)",
+            "meaning": "cảm tưởng",
+            "id": "b03-i26"
+          },
+          {
+            "page": 14,
+            "hanzi": "体会",
+            "pinyin": "tǐhuì",
+            "hanViet": "(thể hội)",
+            "wordType": "(动、名)",
+            "meaning": "cảm nhận, lĩnh hội, thể nghiệm",
+            "id": "b03-i27"
+          },
+          {
+            "page": 14,
+            "hanzi": "意见",
+            "pinyin": "yìjiàn",
+            "hanViet": "(ý kiến)",
+            "wordType": "(名)",
+            "meaning": "ý kiến",
+            "id": "b03-i28"
+          },
+          {
+            "page": 14,
+            "hanzi": "建议",
+            "pinyin": "jiànyì",
+            "hanViet": "(kiến nghị)",
+            "wordType": "(名、动)",
+            "meaning": "đề nghị, kiến nghị",
+            "id": "b03-i29"
+          },
+          {
+            "page": 15,
+            "hanzi": "提",
+            "pinyin": "tí",
+            "hanViet": "(đề)",
+            "wordType": "(动)",
+            "meaning": "nêu ra, đề xuất, xách lên",
+            "id": "b03-i30"
+          },
+          {
+            "page": 15,
+            "hanzi": "出门",
+            "pinyin": "chūmén",
+            "hanViet": "(xuất môn)",
+            "wordType": "(动)",
+            "meaning": "ra khỏi nhà, đi xa",
+            "id": "b03-i31"
+          },
+          {
+            "page": 15,
+            "hanzi": "人们",
+            "pinyin": "rénmen",
+            "hanViet": "(nhân môn)",
+            "wordType": "(名)",
+            "meaning": "mọi người, người ta",
+            "id": "b03-i32"
+          },
+          {
+            "page": 15,
+            "hanzi": "丰富",
+            "pinyin": "fēngfù",
+            "hanViet": "(phong phú)",
+            "wordType": "(形)",
+            "meaning": "phong phú, dồi dào",
+            "id": "b03-i33"
+          },
+          {
+            "page": 15,
+            "hanzi": "打扮",
+            "pinyin": "dǎban",
+            "hanViet": "(đả ban)",
+            "wordType": "(动)",
+            "meaning": "trang điểm, ăn diện",
+            "id": "b03-i34"
+          },
+          {
+            "page": 15,
+            "hanzi": "装饰",
+            "pinyin": "zhuāngshì",
+            "hanViet": "(trang sức)",
+            "wordType": "(动、名)",
+            "meaning": "trang trí",
+            "id": "b03-i35"
+          },
+          {
+            "page": 15,
+            "hanzi": "礼物",
+            "pinyin": "lǐwù",
+            "hanViet": "(lễ vật)",
+            "wordType": "(名)",
+            "meaning": "lễ vật, quà tặng",
+            "id": "b03-i36"
+          },
+          {
+            "page": 15,
+            "hanzi": "欢乐",
+            "pinyin": "huānlè",
+            "hanViet": "(hoan lạc)",
+            "wordType": "(形)",
+            "meaning": "hoan hỉ, vui mừng",
+            "id": "b03-i37"
+          },
+          {
+            "page": 15,
+            "hanzi": "节日",
+            "pinyin": "jiérì",
+            "hanViet": "(tiết nhật)",
+            "wordType": "(名)",
+            "meaning": "ngày lễ",
+            "id": "b03-i38"
+          },
+          {
+            "page": 15,
+            "hanzi": "春节",
+            "pinyin": "Chūn Jié",
+            "hanViet": "(xuân tiết)",
+            "wordType": "",
+            "meaning": "Tết Nguyên Đán",
+            "id": "b03-i39"
+          },
+          {
+            "page": 15,
+            "hanzi": "开",
+            "pinyin": "kāi",
+            "hanViet": "(khai)",
+            "wordType": "(动)",
+            "meaning": "tổ chức (họp, liên hoan)",
+            "id": "b03-i40"
+          },
+          {
+            "page": 15,
+            "hanzi": "联欢会",
+            "pinyin": "liánhuānhuì",
+            "hanViet": "(liên hoan hội)",
+            "wordType": "(名)",
+            "meaning": "bữa tiệc",
+            "id": "b03-i41"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì - Notes - Chú thích",
+        "origin": "source",
+        "items": [
+          {
+            "page": 15,
+            "title": "四合院",
+            "explanation": "四周由平房围成的院子。北京人过去大都住在四合院里。\nA compound of houses around a square courtyard. Most of the Beijing residents lived in siheyuan in the past.\nNhà một tầng bao quanh sân . Người Bắc Kinh xưa thường sống ở Tứ hợp viện",
+            "id": "b04-i01"
+          },
+          {
+            "page": 15,
+            "title": "在家靠父母，出门靠朋友",
+            "explanation": "这句话的意思是：在家的时候依靠父母，离家在外时依靠朋友。\nThis sentence means: At home one relies on (needs the help of) parents; away from home one relies on friends.\nÝ nghĩa của câu này là: Khi ở nhà dựa bố mẹ, khi ra ngoài dựa bạn bè.",
+            "id": "b04-i02"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          15
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp: Câu tồn tại & Biểu đạt sự thay đổi",
+        "sourceHeading": "四 语法 Yǔfǎ - Grammar - Ngữ pháp",
+        "origin": "source",
+        "instructions": "Câu tồn tại (存现句) và biểu đạt sự thay đổi (越来越…… / 越……越……)",
+        "items": [
+          {
+            "id": "b05-i00",
+            "page": 16,
+            "title": "人或事物的存在和出现：存现句 (Câu tồn tại)",
+            "explanation": "处所词 + 动词 + 助词/补语 + 名词\nBiểu thị sự tồn tại và xuất hiện của người và sự vật: câu tồn tại. (Từ chỉ nơi chốn + động từ + trợ từ/bổ ngữ + danh từ)\n存现句多用于对客观事物的描述，句中宾语是未知信息，是不确指的。所以，不能说：*楼下下来了王老师。",
+            "examples": [
+              {
+                "hanzi": "楼下上来一个人。",
+                "pinyin": "Lóuxià shànglái yí gè rén.",
+                "meaning": "Dưới lầu đi lên một người.",
+                "segments": [
+                  {
+                    "text": "楼下上来一个人。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "前面开过来一辆出租车。",
+                "pinyin": "Qiánmiàn kāi guòlái yí liàng chūzūchē.",
+                "meaning": "Phía trước chạy tới một chiếc taxi.",
+                "segments": [
+                  {
+                    "text": "前面开过来一辆出租车。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "门前种着一棵树。",
+                "pinyin": "Ménqián zhòng zhe yì kē shù.",
+                "meaning": "Trước cửa trồng một cây.",
+                "segments": [
+                  {
+                    "text": "门前种着一棵树。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "树上开着很多花。",
+                "pinyin": "Shù shàng kāi zhe hěnduō huā.",
+                "meaning": "Trên cây nở rất nhiều hoa.",
+                "segments": [
+                  {
+                    "text": "树上开着很多花。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "page": 16,
+            "title": "“越来越……”",
+            "explanation": "“越来越……” 表示事物的程度随时间的发展而变化。 “越来越……” is used to indicate that something changes in degree with the progress of time. Biểu thị mức độ của sự vật thay đổi theo thời gian.",
+            "examples": [
+              {
+                "hanzi": "课文越来越难。",
+                "pinyin": "Kèwén yuè lái yuè nán.",
+                "meaning": "Bài khóa càng ngày càng khó.",
+                "segments": [
+                  {
+                    "text": "课文",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "越来越",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "难",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "年轻人越来越会打扮了。",
+                "pinyin": "Niánqīng rén yuè lái yuè huì dǎbàn le.",
+                "meaning": "Thanh niên ngày càng biết chưng diện hơn.",
+                "segments": [
+                  {
+                    "text": "年轻人",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "越来越",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "会打扮",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "来中国学习汉语的人越来越多。",
+                "pinyin": "Lái Zhōngguó xuéxí hànyǔ de rén yuè lái yuè duō.",
+                "meaning": "Người đến Trung Quốc học tiếng Trung ngày càng nhiều.",
+                "segments": [
+                  {
+                    "text": "来中国学习汉语的",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "人",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "越来越",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "多",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          },
+          {
+            "page": 17,
+            "title": "“越……越……”",
+            "explanation": "“越……越……” 表示程度随条件的变化而变化。 “越……越……” is used to indicate that something changes in degree with the change of condition. “越……越……” biểu thị mức độ thay đổi tùy theo điều kiện. “越……越……” 已含有程度高的意义。因此不能再用程度副词来修饰谓语。 “越……越……” implies a sense of \"being high in degree\", and therefore, the predicate of the sentence may not be modified by an adverb of degree, e.g. “越……越……” đã bao hàm ý nghĩa mức độ cao, bởi vậy không thể dùng thêm phó từ để tu sức cho vị ngữ.",
+            "examples": [
+              {
+                "hanzi": "城市里大楼越盖越多了。",
+                "pinyin": "Chéngshì lǐ dàlóu yuè gài yuè duō le.",
+                "meaning": "Nhà cao tầng trong thành phố xây ngày càng nhiều.",
+                "segments": [
+                  {
+                    "text": "城市里",
+                    "role": "other"
+                  },
+                  {
+                    "text": "大楼",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "越盖越多",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他的汉语越说越好。",
+                "pinyin": "Tā de hànyǔ yuè shuō yuè hǎo.",
+                "meaning": "Tiếng Trung của anh ấy nói ngày càng tốt.",
+                "segments": [
+                  {
+                    "text": "他的汉语",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "越说越好",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你看，雨越下越大了。",
+                "pinyin": "Nǐ kàn, yǔ yuè xià yuè dà le.",
+                "meaning": "Bạn xem, mưa rơi ngày càng lớn rồi.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "雨",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "越下越大",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这本书我越看越喜欢。",
+                "pinyin": "Zhè běn shū wǒ yuè kàn yuè xǐhuān.",
+                "meaning": "Cuốn sách này tôi càng đọc càng thích.",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "other"
+                  },
+                  {
+                    "text": "本",
+                    "role": "other"
+                  },
+                  {
+                    "text": "书",
+                    "role": "object"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "越看越喜欢",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i02"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          16,
+          17
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm - Phân biệt âm, thanh điệu",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập\n(1) 语音 Phonetics Ngữ âm\n(1) 辨音辨调 Pronunciations and tones",
+        "origin": "source",
+        "items": [
+          {
+            "page": 17,
+            "prompt": "yuànzi – yuánzǐ / dǎban – dǎ fān\nsuíbiàn – suīrán / chū mén – chǔfèn\nfùmǔ – fúwù / hǎochī – hǎoshì\nhuānlè – huàn le / qìfēn – qìfèn",
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          17
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Đọc các cụm từ",
+        "sourceHeading": "(2) 朗读 Read out the following phrases",
+        "origin": "source",
+        "items": [
+          {
+            "page": 18,
+            "prompt": "别等了 别说了 别吃了 别喝了 别去了\n别吵了 别睡了 别找了 别写了 别看了",
+            "id": "b07-i01"
+          },
+          {
+            "page": 18,
+            "prompt": "别等了 别说了 别吃了 别喝了 别去了\n别吵了 别睡了 别找了 别写了 别看了\n随便说 随便谈 随便坐 随便要 随便喝\n过生日 过寒假 过暑假 过新年 过春节\n越来越热 越来越冷 越来越好 越来越流利\n越来越有意思 越来越喜欢 越来越高兴 越来越习惯\n越学越有意思 越写越好 越跳越高 越跑越快\n越练越熟 越说越流利 越说越高兴 越好越贵",
+            "id": "b07-i02"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          18
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises Bài tập thay thế",
+        "origin": "source",
+        "items": [
+          {
+            "page": 18,
+            "prompt": "Mẫu:\n前边开过来一辆空车。\nTừ thay thế: 前边/跑过来/一个人；301房间/搬走了/一个学生；我们班/来了/一个新同学；树上/掉下来/很多苹果；我们院里/搬走了/五六家；树上/落下来/几片红叶",
+            "id": "b08-i01",
+            "answer": [
+              "前边跑过来一个人。",
+              "301房间搬走了一个学生。",
+              "我们班来了一个新同学。",
+              "树上掉下来很多苹果。",
+              "我们院里搬走了五六家。",
+              "树上落下来几片红叶。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 18,
+            "prompt": "Mẫu:\n她家门前种着一棵树。\nTừ thay thế: 树上/结/很多红枣；门上/贴/一个双喜字；书架上/摆/很多书；院子里/种/一些花；楼前边/停/几辆车；墙上/挂/很多照片",
+            "id": "b08-i02",
+            "answer": [
+              "树上结着很多红枣。",
+              "门上贴着一个双喜字。",
+              "书架上摆着很多书。",
+              "院子里种着一些花。",
+              "楼前边停着几辆车。",
+              "墙上挂着很多照片。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 19,
+            "prompt": "Mẫu:\n现在住四合院的人越来越少了。\nTừ thay thế: 天气/冷；天气/暖和；学过的生词/多；我觉得/有意思；我对这儿的气候/习惯；人们的生活/丰富",
+            "id": "b08-i03",
+            "answer": [
+              "天气越来越冷了。",
+              "天气越来越暖和了。",
+              "学过的生词越来越多了。",
+              "我觉得越来越有意思了。",
+              "我对这儿的气候越来越习惯了。",
+              "人们的生活越来越丰富了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 19,
+            "prompt": "Mẫu:\n年轻人越打扮越漂亮了。\nTừ thay thế: 她/长/好看；她的汉语/说/好；这儿的高楼/盖/多；雨/下/大；风/刮/大",
+            "id": "b08-i04",
+            "answer": [
+              "她越长越好看了。",
+              "她的汉语越说越好了。",
+              "这儿的高楼越盖越多了。",
+              "雨越下越大了。",
+              "风越刮越大了。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          18,
+          19
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ trống",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in blanks",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "越来越"
+          },
+          {
+            "id": "w2",
+            "text": "四合院"
+          },
+          {
+            "id": "w3",
+            "text": "尝尝"
+          },
+          {
+            "id": "w4",
+            "text": "着"
+          },
+          {
+            "id": "w5",
+            "text": "节日"
+          },
+          {
+            "id": "w6",
+            "text": "靠"
+          },
+          {
+            "id": "w7",
+            "text": "欢乐"
+          },
+          {
+            "id": "w8",
+            "text": "越……越……"
+          }
+        ],
+        "items": [
+          {
+            "page": 19,
+            "prompt": "(1) 我家院子里种_______很多花。",
+            "answer": [
+              "着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i01"
+          },
+          {
+            "page": 19,
+            "prompt": "(2) 我觉得北京的_______是一种建筑文化。",
+            "answer": [
+              "四合院"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i02"
+          },
+          {
+            "page": 19,
+            "prompt": "(3) 这种建筑现在_______少了。",
+            "answer": [
+              "越来越"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i03"
+          },
+          {
+            "page": 19,
+            "prompt": "(4) 汉语_______学_______难，也_______学_______有意思。",
+            "answer": [
+              "越",
+              "越",
+              "越",
+              "越"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i04"
+          },
+          {
+            "page": 19,
+            "prompt": "(5) 我们全家_______父亲一个人工作生活。",
+            "answer": [
+              "靠"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i05"
+          },
+          {
+            "page": 19,
+            "prompt": "(6) 这是我做的菜，请您_______。",
+            "answer": [
+              "尝尝"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i06"
+          },
+          {
+            "page": 20,
+            "prompt": "(7) 中国最大的_______还是春节。",
+            "answer": [
+              "节日"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i07"
+          },
+          {
+            "page": 20,
+            "prompt": "(8) 有些人过圣诞节可能是因为喜欢那种_______的气氛。",
+            "answer": [
+              "欢乐"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i08"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          19,
+          20
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ trống (Phần B)",
+        "sourceHeading": "B. 睡着 贴着 放着 摆着 挂着 停着 种着 写着",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "b1",
+            "text": "睡着"
+          },
+          {
+            "id": "b2",
+            "text": "贴着"
+          },
+          {
+            "id": "b3",
+            "text": "放着"
+          },
+          {
+            "id": "b4",
+            "text": "摆着"
+          },
+          {
+            "id": "b5",
+            "text": "挂着"
+          },
+          {
+            "id": "b6",
+            "text": "停着"
+          },
+          {
+            "id": "b7",
+            "text": "种着"
+          },
+          {
+            "id": "b8",
+            "text": "写着"
+          }
+        ],
+        "items": [
+          {
+            "page": 20,
+            "prompt": "(1) 会议中心前边_______很多花。",
+            "answer": [
+              "种着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i01"
+          },
+          {
+            "page": 20,
+            "prompt": "(2) 树下_______几辆车。",
+            "answer": [
+              "停着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i02"
+          },
+          {
+            "page": 20,
+            "prompt": "(3) 墙上_______一个双喜字。",
+            "answer": [
+              "贴着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i03"
+          },
+          {
+            "page": 20,
+            "prompt": "(4) 床上_______一个孩子。",
+            "answer": [
+              "睡着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i04"
+          },
+          {
+            "page": 20,
+            "prompt": "(5) 屋子里_______两个书架。",
+            "answer": [
+              "摆着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i05"
+          },
+          {
+            "page": 20,
+            "prompt": "(6) 这本书上没有_______名字，不知道是谁的。",
+            "answer": [
+              "写着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i06"
+          },
+          {
+            "page": 20,
+            "prompt": "(7) 桌子上_______一瓶花。",
+            "answer": [
+              "放着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i07"
+          },
+          {
+            "page": 20,
+            "prompt": "(8) 教室里_______两张地图。",
+            "answer": [
+              "挂着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i08"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          20
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Hoàn thành câu",
+        "sourceHeading": "4 完成句子 Complete the following sentences Hoàn thành câu\nA. 越来越……",
+        "origin": "source",
+        "items": [
+          {
+            "page": 20,
+            "prompt": "(1) 出院后，她的身体_______了。（越来越……）",
+            "answerSource": "model-suggested",
+            "id": "b11-i01",
+            "answer": [
+              "越来越好"
+            ]
+          },
+          {
+            "page": 20,
+            "prompt": "(2) 城市的汽车_______了，城市交通_______了。（越来越……）",
+            "answerSource": "model-suggested",
+            "id": "b11-i02",
+            "answer": [
+              "越来越多",
+              "越来越拥挤"
+            ]
+          },
+          {
+            "page": 20,
+            "prompt": "(3) 冬天快来了，天_______了。（越来越……）",
+            "answerSource": "model-suggested",
+            "id": "b11-i03",
+            "answer": [
+              "越来越冷"
+            ]
+          },
+          {
+            "page": 20,
+            "prompt": "(4) 我对这儿的生活_______了。（越来越……）",
+            "answerSource": "model-suggested",
+            "id": "b11-i04",
+            "answer": [
+              "越来越习惯"
+            ]
+          },
+          {
+            "page": 20,
+            "prompt": "(5) A: 你的发音_______了。\nB: 谢谢。可是我觉得语法_______了。（越来越……）",
+            "answerSource": "model-suggested",
+            "id": "b11-i05",
+            "answer": [
+              "越来越准",
+              "越来越难"
+            ]
+          },
+          {
+            "page": 20,
+            "prompt": "(6) 来中国学汉语的外国人_______。（越来越……）",
+            "answerSource": "model-suggested",
+            "id": "b11-i06",
+            "answer": [
+              "越来越多了"
+            ]
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          20
+        ],
+        "instructions": "Dùng cấu trúc 越来越…… để hoàn thành câu. Đáp án chỉ là ví dụ."
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Hoàn thành câu (Phần B)",
+        "sourceHeading": "B. 越……越……",
+        "origin": "source",
+        "items": [
+          {
+            "page": 20,
+            "prompt": "(1) 你看，外边的雪_______。（越……越……）",
+            "answerSource": "model-suggested",
+            "id": "b12-i01",
+            "answer": [
+              "越下越大"
+            ]
+          },
+          {
+            "page": 20,
+            "prompt": "(2) 她的汉语_______了。（越……越……）",
+            "answerSource": "model-suggested",
+            "id": "b12-i02",
+            "answer": [
+              "越说越流利"
+            ]
+          },
+          {
+            "page": 21,
+            "prompt": "(3) 这本书很好，我________________________________________。",
+            "answer": [
+              "越看越喜欢"
+            ],
+            "answerSource": "open-ended",
+            "id": "b13-i01"
+          },
+          {
+            "page": 21,
+            "prompt": "(4) “出门靠朋友”，朋友______________________________________。",
+            "answer": [
+              "越多越好"
+            ],
+            "answerSource": "open-ended",
+            "id": "b13-i02"
+          },
+          {
+            "page": 21,
+            "prompt": "(5) 我觉得她________________________________________________。",
+            "answer": [
+              "越长越漂亮"
+            ],
+            "answerSource": "open-ended",
+            "id": "b13-i03"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          20,
+          21
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句 Correct the sentences Sửa câu sai",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 21,
+            "prompt": "(1) 教室里跑出来了麦克。",
+            "answer": [
+              "教室里跑出来了一个人。",
+              "麦克从教室里跑出来了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b13-i04"
+          },
+          {
+            "page": 21,
+            "prompt": "(2) 很多同学坐着在草地上。",
+            "answer": [
+              "草地上坐着很多同学。",
+              "很多同学坐在草地上。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b13-i05"
+          },
+          {
+            "page": 21,
+            "prompt": "(3) 车里坐在我和一个朋友。",
+            "answer": [
+              "我和朋友坐在车里。",
+              "车里坐着我和朋友。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b13-i06"
+          },
+          {
+            "page": 21,
+            "prompt": "(4) 前边开过来他坐的汽车。",
+            "answer": [
+              "他坐的汽车从前边开过来了。",
+              "前边开过来一辆汽车。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b13-i07"
+          },
+          {
+            "page": 21,
+            "prompt": "(5) 我们班来了这个新老师。",
+            "answer": [
+              "我们班来了一位新老师。",
+              "我们班新来了一个老师。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b13-i08"
+          },
+          {
+            "page": 21,
+            "prompt": "(6) 我的汉语越来越很流利了。",
+            "answer": [
+              "我的汉语越来越流利了。",
+              "我的汉语越说越流利了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b13-i09"
+          },
+          {
+            "page": 21,
+            "prompt": "(7) 这个歌我越听越很喜欢。",
+            "answer": [
+              "这个歌我越听越喜欢。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b13-i10"
+          },
+          {
+            "page": 21,
+            "prompt": "(8) 在床上他坐着看报纸。",
+            "answer": [
+              "他在床上坐着看报纸。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i11"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          21
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "other",
+        "title": "Trả lời câu hỏi",
+        "sourceHeading": "根据实际情况回答下列问题 Answer the questions according to actual situations Trả lời câu hỏi dưới đây theo tình hình thực tế",
+        "origin": "source",
+        "instructions": "Trả lời theo tình hình thực tế. Đáp án chỉ là ví dụ; 窗帘 nghĩa là rèm cửa, không phải bệ cửa sổ (lỗi chú giải tiếng Anh trong bản in).",
+        "items": [
+          {
+            "page": 21,
+            "prompt": "(1) 你家的门前种着什么？",
+            "answer": [
+              "我家门前种着一棵树。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b14-i01"
+          },
+          {
+            "page": 22,
+            "prompt": "(2) 教学楼门口停着什么？",
+            "answer": [
+              "教学楼门口停着几辆自行车。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b14-i02"
+          },
+          {
+            "page": 22,
+            "prompt": "(3) 你房间的墙上挂着什么？",
+            "answer": [
+              "我房间的墙上挂着一张画。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b14-i03"
+          },
+          {
+            "page": 22,
+            "prompt": "(4) 你的桌子上放着什么？",
+            "answer": [
+              "我的桌子上放着一本书。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b14-i04"
+          },
+          {
+            "page": 22,
+            "prompt": "(5) 你宿舍的窗户（chuānghu: windows）上挂着窗帘（chuānglián: windows sill）没有？",
+            "answer": [
+              "挂着窗帘。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b14-i05"
+          },
+          {
+            "page": 22,
+            "prompt": "(6) 你的窗台上摆着什么？",
+            "answer": [
+              "我的窗台上摆着一盆花。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b14-i06"
+          },
+          {
+            "page": 22,
+            "prompt": "(7) 你的书架上放着什么？",
+            "answer": [
+              "我的书架上放着很多书。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b14-i07"
+          },
+          {
+            "page": 22,
+            "prompt": "(8) 你们教室的墙上挂着什么？",
+            "answer": [
+              "我们教室的墙上挂着一张地图。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b14-i08"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          21,
+          22
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền trống",
+        "sourceHeading": "综合填空 Fill in the blanks Điền trống",
+        "origin": "source",
+        "instructions": "Điền trống",
+        "wordBank": [],
+        "items": [
+          {
+            "page": 22,
+            "prompt": "昨天我们到田芳家去做客。去的时候，雨下①______很大，不过我们一到田芳家雨就停了。田芳家住②______一个四合院里。院子里种着一棵枣树，还种着很多花，有红的，有黄的，非常漂亮。他们家的院子不太大，但是很干净，也很安静。",
+            "answer": [
+              "得",
+              "在"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b15-i01"
+          },
+          {
+            "page": 22,
+            "prompt": "田芳的爸爸妈妈一看我们来了，就走出来笑着说：“欢迎你们来我家做客，请到屋里坐吧。”田芳给我们介绍了她的爸爸妈妈。我知道田芳的爸爸妈妈都是大学教授。田芳的爸爸说，你们就叫我们田老师和黄老师吧。黄老师热情③______给我们倒茶，请我们吃水果。她说，你们跟田芳是同学，又是好朋友，到这儿来就像到自己家里一样，不要客气。",
+            "answer": [
+              "地"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b15-i02"
+          },
+          {
+            "page": 23,
+            "prompt": "田芳说，先参观参观我爸爸的书房吧。她领着我们走进了她爸爸的书房。房间不太大，周围摆着几个大书架。书架里放着很多书，有中文的，也有外文的，有文学、历史方面的，也有政治、哲学方面的。我看④______一下，很多书我都不知道，我只认识鲁迅、毛泽东和邓小平的名字，因为我在国内时读过他们的书，当然是翻译成英文的。窗前是一张写字台，写字台旁边放着一台新电脑，电脑还开⑤______呢。",
+            "answer": [
+              "了",
+              "着"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b15-i03"
+          },
+          {
+            "page": 23,
+            "prompt": "沙发后面的墙上挂着几幅字画，田芳指着这些字画给我们介绍说：“这是徐悲鸿画的画儿，那是郭沫若写的字。”田芳问我，你知道徐悲鸿和郭沫若是谁吗？我说不知道。我对中国了解得太少了。田芳告诉我，徐悲鸿是中国有名的画家，郭沫若是中国有名的历史学家。田芳说：“这些书和字画都是我爷爷留给我们的。”参观⑥______书房，田芳说：“我们到客厅坐一会儿吧，你们不是想学包饺子吗？今天，我爸爸妈妈请你们吃饺子。”",
+            "answer": [
+              "完"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b15-i04"
+          },
+          {
+            "page": 23,
+            "prompt": "我们走进客厅的时候，田芳的爸爸妈妈正准备包饺子呢。她爸爸说：“你们坐着聊天吧，我们两个包就行了。”田芳说：“我们一起来吧，麦克和玛丽还想学学呢。”我们洗了手就开始包饺子。来中国以后我吃过一两次饺子，但没有包⑦______饺子，这是第一次。我不会包，包了半天才包了一个，田芳说我包的饺子像小老鼠，说得大家都笑了。我们大家一边包一边聊天，很热闹。我很喜欢这种欢乐的家庭气氛。饺子端出来⑧______。今天的饺子真好吃，我吃了二十多个。吃完饺子，我们又坐了一会儿，就对两位老师说，我们该走了，谢谢你们，我们过得很愉快。两位老师一直送我们走出大门，对我们说：“欢迎你们常来玩儿。”",
+            "answer": [
+              "过",
+              "了"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b15-i05"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          22,
+          23
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "8 写汉字 Learn to write Viết chữ Hán",
+        "origin": "source",
+        "instructions": "Viết chữ Hán",
+        "items": [
+          {
+            "page": 24,
+            "hanzi": "富",
+            "id": "b16-i01"
+          },
+          {
+            "page": 24,
+            "hanzi": "棵",
+            "id": "b16-i02"
+          },
+          {
+            "page": 24,
+            "hanzi": "越",
+            "id": "b16-i03"
+          },
+          {
+            "page": 24,
+            "hanzi": "扮",
+            "id": "b16-i04"
+          },
+          {
+            "page": 24,
+            "hanzi": "盖",
+            "id": "b16-i05"
+          },
+          {
+            "page": 24,
+            "hanzi": "搬",
+            "id": "b16-i06"
+          },
+          {
+            "page": 24,
+            "hanzi": "随",
+            "id": "b16-i07"
+          },
+          {
+            "page": 24,
+            "hanzi": "甜",
+            "id": "b16-i08"
+          },
+          {
+            "page": 24,
+            "hanzi": "圣",
+            "id": "b16-i09"
+          },
+          {
+            "page": 24,
+            "hanzi": "诞",
+            "id": "b16-i10"
+          },
+          {
+            "page": 24,
+            "hanzi": "装",
+            "id": "b16-i11"
+          },
+          {
+            "page": 24,
+            "hanzi": "饰",
+            "id": "b16-i12"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          24
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 11,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 12,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 13,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 14,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 15,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 16,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 17,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 18,
+        "blockIds": [
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 19,
+        "blockIds": [
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 20,
+        "blockIds": [
+          "b09",
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 21,
+        "blockIds": [
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 22,
+        "blockIds": [
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 23,
+        "blockIds": [
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 24,
+        "blockIds": [
+          "b16"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v4/l11",
+    "sourceSha256": "1ce55991aeda683e6014b5a619fa6cc667727953db621d3aabb014d53e16b73b",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 301845,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 52322,
+        "endMs": 61837,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 63025,
+        "endMs": 71130,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 73465,
+        "endMs": 76025,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 77155,
+        "endMs": 102915,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 104435,
+        "endMs": 109340,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 110975,
+        "endMs": 135445,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 136465,
+        "endMs": 138235,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 138240,
+        "endMs": 149695,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 159015,
+        "endMs": 176860,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 178265,
+        "endMs": 188120,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 190015,
+        "endMs": 195995,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 197695,
+        "endMs": 200605,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 202255,
+        "endMs": 209165,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 210825,
+        "endMs": 219800,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 221315,
+        "endMs": 233160,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 234485,
+        "endMs": 250055,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 251735,
+        "endMs": 258410,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 259305,
+        "endMs": 285535,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i11",
+        "startMs": 286735,
+        "endMs": 292440,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i12",
+        "startMs": 293445,
+        "endMs": 294200,
+        "tokens": [
+          {
+            "text": "好",
+            "pinyin": "Hǎo",
+            "startMs": 293445,
+            "endMs": 293790
+          },
+          {
+            "text": "啊",
+            "pinyin": "a",
+            "startMs": 293790,
+            "endMs": 294170
+          }
+        ]
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {},
+  "notes": {},
+  "approvals": {}
+}

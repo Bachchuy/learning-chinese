@@ -18,7 +18,7 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   outputFileTracingIncludes: {
-    "/learn/hanyu/v79/*/*": ["./src/core/curriculum/v79-data/**/*", "./public/audio/hanyu-v79/**/*"],
+    "/learn/hanyu/v/*/*": ["./src/core/curriculum/hanyu-data/**/*"],
   },
   turbopack: {
     ...(linkedInsideWorkspace?{root:sharedRoot}:{}),

@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v4/l17",
+  "sourceSha256": "464354b0f7b377190b1c732258d26cd2e265d99b69675cf9b5f6e53101258d66",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 305375,
+  "cues": [
+    {
+      "itemId": "b01-i02",
+      "startMs": 14905,
+      "endMs": 17555,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 18825,
+      "endMs": 20775,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 22695,
+      "endMs": 26460,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 27575,
+      "endMs": 36500,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 37735,
+      "endMs": 44990,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 46115,
+      "endMs": 52800,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 54005,
+      "endMs": 55625,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 57185,
+      "endMs": 60465,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 61855,
+      "endMs": 64160,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i11",
+      "startMs": 65185,
+      "endMs": 68950,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i12",
+      "startMs": 69915,
+      "endMs": 77160,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i13",
+      "startMs": 78085,
+      "endMs": 79905,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i14",
+      "startMs": 81415,
+      "endMs": 84645,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i15",
+      "startMs": 85735,
+      "endMs": 86515,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i17",
+      "startMs": 101525,
+      "endMs": 102230,
+      "tokens": [
+        {
+          "text": "好",
+          "pinyin": "Hǎo",
+          "startMs": 101525,
+          "endMs": 101830
+        },
+        {
+          "text": "啊",
+          "pinyin": "a",
+          "startMs": 101830,
+          "endMs": 102170
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i18",
+      "startMs": 103325,
+      "endMs": 107775,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i19",
+      "startMs": 109325,
+      "endMs": 112135,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i20",
+      "startMs": 113865,
+      "endMs": 121120,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i21",
+      "startMs": 122225,
+      "endMs": 141235,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i22",
+      "startMs": 142305,
+      "endMs": 142870,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 150805,
+      "endMs": 157325,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 158045,
+      "endMs": 169425,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 171285,
+      "endMs": 180540,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 181195,
+      "endMs": 185210,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 186595,
+      "endMs": 195345,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 197335,
+      "endMs": 214350,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i08",
+      "startMs": 215525,
+      "endMs": 224520,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i09",
+      "startMs": 226075,
+      "endMs": 255770,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i10",
+      "startMs": 256875,
+      "endMs": 265590,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i11",
+      "startMs": 267015,
+      "endMs": 276535,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i12",
+      "startMs": 277555,
+      "endMs": 284425,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i13",
+      "startMs": 285635,
+      "endMs": 299715,
+      "tokens": []
+    }
+  ]
+}

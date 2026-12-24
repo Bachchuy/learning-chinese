@@ -1,0 +1,1359 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v1/l6",
+    "titleHanzi": "我学习汉语",
+    "titleVi": "Tôi học tiếng Hán",
+    "pdfStart": 64,
+    "pdfEnd": 73,
+    "goals": [
+      "Hỏi và trả lời về họ tên, quốc tịch",
+      "Nói về việc học tiếng Hán",
+      "Tìm hiểu về cách đặt tên của người Trung Quốc"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc - (一) 我学习汉语",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "items": [
+          {
+            "page": 64,
+            "speaker": "麦克",
+            "hanzi": "请问，你贵姓？",
+            "pinyin": "Qǐngwèn, nǐ guìxìng?",
+            "meaning": "Xin hỏi, anh/chị họ gì?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 64,
+            "speaker": "张东",
+            "hanzi": "我姓张。",
+            "pinyin": "Zhāng Dōng: Wǒ xìng Zhāng.",
+            "meaning": "Tôi họ Trương.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 64,
+            "speaker": "麦克",
+            "hanzi": "你叫什么名字？",
+            "pinyin": "Màikè: Nǐ jiào shénme míngzi?",
+            "meaning": "Bạn tên là gì?",
+            "id": "b01-i03"
+          },
+          {
+            "page": 64,
+            "speaker": "张东",
+            "hanzi": "我叫张东。",
+            "pinyin": "Zhāng Dōng: Wǒ jiào Zhāng Dōng.",
+            "meaning": "Tôi tên là Trương Đông.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 64,
+            "speaker": "麦克",
+            "hanzi": "你是哪国人？",
+            "pinyin": "Màikè: Nǐ shì nǎ guó rén?",
+            "meaning": "Bạn là người nước nào?",
+            "id": "b01-i05"
+          },
+          {
+            "page": 64,
+            "speaker": "张东",
+            "hanzi": "我是中国人。你是哪国人？",
+            "pinyin": "Zhāng Dōng: Wǒ shì Zhōngguó rén. Nǐ shì nǎ guó rén?",
+            "meaning": "Tôi là người Trung Quốc. Bạn là người nước nào?",
+            "id": "b01-i06"
+          },
+          {
+            "page": 65,
+            "speaker": "麦克",
+            "hanzi": "我是美国人。",
+            "pinyin": "Màikè: Wǒ shì Měiguó rén.",
+            "meaning": "Tôi là người Mỹ.",
+            "id": "b01-i07"
+          },
+          {
+            "page": 65,
+            "speaker": "张东",
+            "hanzi": "你学习什么？",
+            "pinyin": "Zhāng Dōng: Nǐ xuéxí shénme?",
+            "meaning": "Bạn học cái gì?",
+            "id": "b01-i08"
+          },
+          {
+            "page": 65,
+            "speaker": "麦克",
+            "hanzi": "我学习汉语。",
+            "pinyin": "Màikè: Wǒ xuéxí Hànyǔ.",
+            "meaning": "Tôi học tiếng Hán.",
+            "id": "b01-i09"
+          },
+          {
+            "page": 65,
+            "speaker": "张东",
+            "hanzi": "汉语难吗？",
+            "pinyin": "Zhāng Dōng: Hànyǔ nán ma?",
+            "meaning": "Tiếng Hán khó không?",
+            "id": "b01-i10"
+          },
+          {
+            "page": 65,
+            "speaker": "麦克",
+            "hanzi": "汉字很难，发音不太难。",
+            "pinyin": "Hànzì hěn nán, fāyīn bú tài nán.",
+            "meaning": "Hán tự rất khó, phát âm không quá khó.",
+            "id": "b01-i11"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          64,
+          65
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc - (二) 这是什么书",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "items": [
+          {
+            "id": "b02-i13",
+            "page": 65,
+            "hanzi": "（桌子上有两个邮包）",
+            "meaning": "Hai bưu kiện đặt trên bàn"
+          },
+          {
+            "page": 65,
+            "speaker": "A",
+            "hanzi": "这是什么？",
+            "pinyin": "Zhè shì shénme?",
+            "meaning": "Đây là cái gì?",
+            "id": "b02-i01"
+          },
+          {
+            "page": 65,
+            "speaker": "B",
+            "hanzi": "这是书。",
+            "pinyin": "Zhè shì shū.",
+            "meaning": "Đây là sách.",
+            "id": "b02-i02"
+          },
+          {
+            "page": 65,
+            "speaker": "A",
+            "hanzi": "这是什么书？",
+            "pinyin": "Zhè shì shénme shū?",
+            "meaning": "Đây là sách gì?",
+            "id": "b02-i03"
+          },
+          {
+            "page": 65,
+            "speaker": "B",
+            "hanzi": "这是中文书。",
+            "pinyin": "Zhè shì Zhōngwén shū.",
+            "meaning": "Đây là sách tiếng Trung.",
+            "id": "b02-i04"
+          },
+          {
+            "page": 65,
+            "speaker": "A",
+            "hanzi": "这是谁的书？",
+            "pinyin": "Zhè shì shéi de shū?",
+            "meaning": "Đây là sách của ai?",
+            "id": "b02-i05"
+          },
+          {
+            "page": 66,
+            "speaker": "B",
+            "hanzi": "这是老师的书。",
+            "pinyin": "Zhè shì lǎoshī de shū.",
+            "meaning": "Đây là sách của cô giáo/thầy giáo.",
+            "id": "b02-i06"
+          },
+          {
+            "page": 66,
+            "speaker": "A",
+            "hanzi": "那是什么？",
+            "pinyin": "Nà shì shénme?",
+            "meaning": "Kia là cái gì?",
+            "id": "b02-i07"
+          },
+          {
+            "page": 66,
+            "speaker": "B",
+            "hanzi": "那是杂志。",
+            "pinyin": "Nà shì zázhì.",
+            "meaning": "Kia là tạp chí.",
+            "id": "b02-i08"
+          },
+          {
+            "page": 66,
+            "speaker": "A",
+            "hanzi": "那是什么杂志？",
+            "pinyin": "Nà shì shénme zázhì?",
+            "meaning": "Kia là tạp chí gì?",
+            "id": "b02-i09"
+          },
+          {
+            "page": 66,
+            "speaker": "B",
+            "hanzi": "那是英文杂志。",
+            "pinyin": "Nà shì Yīngwén zázhì.",
+            "meaning": "Kia là tạp chí tiếng Anh.",
+            "id": "b02-i10"
+          },
+          {
+            "page": 66,
+            "speaker": "A",
+            "hanzi": "那是谁的杂志？",
+            "pinyin": "Nà shì shéi de zázhì?",
+            "meaning": "Kia là tạp chí của ai?",
+            "id": "b02-i11"
+          },
+          {
+            "page": 66,
+            "speaker": "B",
+            "hanzi": "那是我朋友的杂志。",
+            "pinyin": "Nà shì wǒ péngyou de zázhì.",
+            "meaning": "Kia là tạp chí của bạn tôi.",
+            "id": "b02-i12"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          65,
+          66
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí New Words - Từ mới",
+        "origin": "source",
+        "items": [
+          {
+            "page": 66,
+            "hanzi": "请问",
+            "pinyin": "qǐngwèn",
+            "hanViet": "thỉnh vấn",
+            "wordType": "động từ",
+            "meaning": "xin hỏi",
+            "id": "b03-i01"
+          },
+          {
+            "page": 66,
+            "hanzi": "问",
+            "pinyin": "wèn",
+            "hanViet": "vấn",
+            "wordType": "động từ",
+            "meaning": "hỏi, tìm hiểu",
+            "id": "b03-i02"
+          },
+          {
+            "page": 66,
+            "hanzi": "贵姓",
+            "pinyin": "guìxìng",
+            "hanViet": "quý tính",
+            "wordType": "danh từ",
+            "meaning": "quý danh",
+            "id": "b03-i03"
+          },
+          {
+            "page": 66,
+            "hanzi": "姓",
+            "pinyin": "xìng",
+            "hanViet": "tính",
+            "wordType": "động từ, danh từ",
+            "meaning": "họ",
+            "id": "b03-i04"
+          },
+          {
+            "page": 66,
+            "hanzi": "叫",
+            "pinyin": "jiào",
+            "hanViet": "khiếu",
+            "wordType": "động từ",
+            "meaning": "gọi, tên là",
+            "id": "b03-i05"
+          },
+          {
+            "page": 66,
+            "hanzi": "名字",
+            "pinyin": "míngzi",
+            "hanViet": "danh tự",
+            "wordType": "danh từ",
+            "meaning": "tên",
+            "id": "b03-i06"
+          },
+          {
+            "page": 66,
+            "hanzi": "哪",
+            "pinyin": "nǎ",
+            "hanViet": "ná",
+            "wordType": "đại từ",
+            "meaning": "nào",
+            "id": "b03-i07"
+          },
+          {
+            "page": 66,
+            "hanzi": "国",
+            "pinyin": "guó",
+            "hanViet": "quốc",
+            "wordType": "danh từ",
+            "meaning": "quốc gia",
+            "id": "b03-i08"
+          },
+          {
+            "page": 67,
+            "hanzi": "中国",
+            "pinyin": "Zhōngguó",
+            "hanViet": "Trung Quốc",
+            "wordType": "danh từ",
+            "meaning": "Trung Quốc",
+            "id": "b03-i09"
+          },
+          {
+            "page": 67,
+            "hanzi": "德国",
+            "pinyin": "Déguó",
+            "hanViet": "Đức quốc",
+            "wordType": "danh từ",
+            "meaning": "nước Đức",
+            "id": "b03-i10"
+          },
+          {
+            "page": 67,
+            "hanzi": "俄国",
+            "pinyin": "Éguó",
+            "hanViet": "Nga quốc",
+            "wordType": "danh từ",
+            "meaning": "nước Nga",
+            "id": "b03-i11"
+          },
+          {
+            "page": 67,
+            "hanzi": "法国",
+            "pinyin": "Fǎguó",
+            "hanViet": "Pháp quốc",
+            "wordType": "danh từ",
+            "meaning": "nước Pháp",
+            "id": "b03-i12"
+          },
+          {
+            "page": 67,
+            "hanzi": "韩国",
+            "pinyin": "Hánguó",
+            "hanViet": "Hàn Quốc",
+            "wordType": "danh từ",
+            "meaning": "Hàn Quốc",
+            "id": "b03-i13"
+          },
+          {
+            "page": 67,
+            "hanzi": "美国",
+            "pinyin": "Měiguó",
+            "hanViet": "Mỹ quốc",
+            "wordType": "danh từ",
+            "meaning": "nước Mỹ",
+            "id": "b03-i14"
+          },
+          {
+            "page": 67,
+            "hanzi": "日本（国）",
+            "pinyin": "Rìběn (guó)",
+            "hanViet": "Nhật Bản",
+            "wordType": "danh từ",
+            "meaning": "nước Nhật",
+            "id": "b03-i15"
+          },
+          {
+            "page": 67,
+            "hanzi": "英国",
+            "pinyin": "Yīngguó",
+            "hanViet": "Anh quốc",
+            "wordType": "danh từ",
+            "meaning": "nước Anh",
+            "id": "b03-i16"
+          },
+          {
+            "page": 67,
+            "hanzi": "人",
+            "pinyin": "rén",
+            "hanViet": "nhân",
+            "wordType": "danh từ",
+            "meaning": "người",
+            "id": "b03-i17"
+          },
+          {
+            "page": 67,
+            "hanzi": "学习",
+            "pinyin": "xuéxí",
+            "hanViet": "học tập",
+            "wordType": "động từ",
+            "meaning": "học tập, học",
+            "id": "b03-i18"
+          },
+          {
+            "page": 67,
+            "hanzi": "汉字",
+            "pinyin": "Hànzì",
+            "hanViet": "Hán tự",
+            "wordType": "danh từ",
+            "meaning": "chữ Hán",
+            "id": "b03-i19"
+          },
+          {
+            "page": 67,
+            "hanzi": "发音",
+            "pinyin": "fāyīn",
+            "hanViet": "phát âm",
+            "wordType": "danh từ, động từ",
+            "meaning": "phát âm",
+            "id": "b03-i20"
+          },
+          {
+            "page": 67,
+            "hanzi": "什么",
+            "pinyin": "shénme",
+            "hanViet": "thập ma",
+            "wordType": "đại từ",
+            "meaning": "cái gì",
+            "id": "b03-i21"
+          },
+          {
+            "page": 67,
+            "hanzi": "书",
+            "pinyin": "shū",
+            "hanViet": "thư",
+            "wordType": "danh từ",
+            "meaning": "sách",
+            "id": "b03-i22"
+          },
+          {
+            "page": 67,
+            "hanzi": "谁",
+            "pinyin": "shéi / shuí",
+            "hanViet": "thùy",
+            "wordType": "đại từ",
+            "meaning": "ai",
+            "id": "b03-i23"
+          },
+          {
+            "page": 67,
+            "hanzi": "的",
+            "pinyin": "de",
+            "hanViet": "đích",
+            "wordType": "trợ từ",
+            "meaning": "trợ từ kết cấu biểu thị quan hệ sở hữu (của)",
+            "id": "b03-i24"
+          },
+          {
+            "page": 67,
+            "hanzi": "那",
+            "pinyin": "nà",
+            "hanViet": "ná",
+            "wordType": "đại từ",
+            "meaning": "đó, đấy, kia",
+            "id": "b03-i25"
+          },
+          {
+            "page": 67,
+            "hanzi": "杂志",
+            "pinyin": "zázhì",
+            "hanViet": "tạp chí",
+            "wordType": "danh từ",
+            "meaning": "tạp chí",
+            "id": "b03-i26"
+          },
+          {
+            "page": 67,
+            "hanzi": "…文",
+            "pinyin": "…wén",
+            "hanViet": "văn",
+            "wordType": "danh từ",
+            "meaning": "văn tự, ngôn ngữ (tiếng...)",
+            "id": "b03-i27"
+          },
+          {
+            "page": 67,
+            "hanzi": "中文",
+            "pinyin": "Zhōngwén",
+            "hanViet": "Trung văn",
+            "wordType": "danh từ",
+            "meaning": "Trung văn",
+            "id": "b03-i28"
+          },
+          {
+            "page": 67,
+            "hanzi": "阿拉伯文",
+            "pinyin": "Ālābówén",
+            "hanViet": "A Lạp Bá văn",
+            "wordType": "danh từ",
+            "meaning": "tiếng Ả Rập",
+            "id": "b03-i29"
+          },
+          {
+            "page": 67,
+            "hanzi": "德文",
+            "pinyin": "Déwén",
+            "hanViet": "Đức văn",
+            "wordType": "danh từ",
+            "meaning": "tiếng Đức",
+            "id": "b03-i30"
+          },
+          {
+            "page": 67,
+            "hanzi": "俄文",
+            "pinyin": "Éwén",
+            "hanViet": "Nga văn",
+            "wordType": "danh từ",
+            "meaning": "tiếng Nga",
+            "id": "b03-i31"
+          },
+          {
+            "page": 67,
+            "hanzi": "法文",
+            "pinyin": "Fǎwén",
+            "hanViet": "Pháp văn",
+            "wordType": "danh từ",
+            "meaning": "tiếng Pháp",
+            "id": "b03-i32"
+          },
+          {
+            "page": 67,
+            "hanzi": "韩文",
+            "pinyin": "Hánwén",
+            "hanViet": "Hàn văn",
+            "wordType": "danh từ",
+            "meaning": "tiếng Hàn",
+            "id": "b03-i33"
+          },
+          {
+            "page": 68,
+            "hanzi": "日文",
+            "pinyin": "Rìwén",
+            "hanViet": "Nhật văn",
+            "wordType": "danh từ",
+            "meaning": "tiếng Nhật",
+            "id": "b03-i34"
+          },
+          {
+            "page": 68,
+            "hanzi": "西班牙文",
+            "pinyin": "Xībānyáwén",
+            "hanViet": "Tây Ban Nha văn",
+            "wordType": "danh từ",
+            "meaning": "tiếng Tây Ban Nha",
+            "id": "b03-i35"
+          },
+          {
+            "page": 68,
+            "hanzi": "英文",
+            "pinyin": "Yīngwén",
+            "hanViet": "Anh văn",
+            "wordType": "danh từ",
+            "meaning": "tiếng Anh",
+            "id": "b03-i36"
+          },
+          {
+            "page": 68,
+            "hanzi": "朋友",
+            "pinyin": "péngyou",
+            "hanViet": "bằng hữu",
+            "wordType": "danh từ",
+            "meaning": "bạn bè",
+            "id": "b03-i37"
+          },
+          {
+            "page": 68,
+            "hanzi": "麦克",
+            "pinyin": "Màikè",
+            "hanViet": "Mạch Khắc",
+            "wordType": "danh từ",
+            "meaning": "Mạch Khắc (tên riêng)",
+            "id": "b03-i38"
+          },
+          {
+            "page": 68,
+            "hanzi": "张东",
+            "pinyin": "Zhāng Dōng",
+            "hanViet": "Trương Đông",
+            "wordType": "danh từ",
+            "meaning": "Trương Đông (tên người Trung Quốc)",
+            "id": "b03-i39"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          66,
+          67,
+          68
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì Notes - Chú thích",
+        "origin": "source",
+        "items": [
+          {
+            "page": 68,
+            "title": "中国人的姓名",
+            "explanation": "中国人的名字分姓和名两部分，姓在前，名在后，姓多为一个汉字，少数为两个汉字；名有两个汉字的，也有一个汉字的。\n\nTên của người Trung Quốc gồm hai phần: phần họ và phần tên, họ đứng trước, tên đứng sau, thông thường họ có một chữ Hán, một số ít họ gồm hai chữ; tên gồm hai chữ Hán, cũng có thể là một chữ Hán.",
+            "id": "b04-i01",
+            "rows": [
+              [
+                "姓 family name",
+                "名 first name"
+              ],
+              [
+                "王 Wáng",
+                "伟国 Wěiguó"
+              ],
+              [
+                "张 Zhāng",
+                "东 Dōng"
+              ],
+              [
+                "田 Tián",
+                "芳 Fāng"
+              ]
+            ]
+          },
+          {
+            "page": 68,
+            "title": "贵姓",
+            "explanation": "询问姓名时用的敬辞。\n\nĐây là cách nói kính trọng (thể lịch sự) khi hỏi họ tên.",
+            "id": "b04-i02"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          68
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Trọng âm từ",
+        "sourceHeading": "四 语音 Yǔyīn Phonetics - Ngữ âm",
+        "origin": "source",
+        "items": [
+          {
+            "page": 69,
+            "title": "词重音 (1)",
+            "explanation": "汉语双音节词和多音节词中总有一个音节读得重一些，这个重读音节就叫词重音。大部分词的重音在最后一个音节上，本书用音节下面加黑点来表示词重音。\nTrong từ song âm tiết hoặc đa âm tiết có một âm tiết đọc nhấn mạnh hơn. Âm tiết ấy gọi là trọng âm từ. Phần lớn từ có trọng âm ở âm tiết cuối. Sách đánh dấu chấm bên dưới âm tiết được nhấn.\n也有一些词的重音在第一个音节上。\nMột số từ có trọng âm ở âm tiết đầu tiên.",
+            "id": "b05-i01",
+            "columns": [
+              "Vị trí trọng âm",
+              "Ví dụ"
+            ],
+            "rows": [
+              [
+                "Âm tiết cuối",
+                "Hànyǔ, fāyīn, Yīngyǔ, xīngqī, dàxué, wénhuà"
+              ],
+              [
+                "Âm tiết đầu",
+                "míngzi, dàifu, xuésheng"
+              ]
+            ]
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          69
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Bài tập phát âm và ngữ âm",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "items": [
+          {
+            "page": 69,
+            "prompt": "1 语音 Phonetics Ngữ âm - (1) 辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu",
+            "rows": [
+              [
+                "dàxué",
+                "dà xuě",
+                "xuéxí",
+                "xuéqī"
+              ],
+              [
+                "Yīngyǔ",
+                "yīnyuè",
+                "Fǎyǔ",
+                "fānyì"
+              ],
+              [
+                "Rìyǔ",
+                "lìyú",
+                "yān jiǔ",
+                "yánjiū"
+              ]
+            ],
+            "id": "b06-i01"
+          },
+          {
+            "page": 69,
+            "prompt": "1 语音 Phonetics Ngữ âm - (2) 三声变调 The Modulations of the 3rd tone Biến điệu của thanh ba",
+            "rows": [
+              [
+                "qǐng chī",
+                "qǐng hē",
+                "qǐng tīng",
+                "qǐng shuō"
+              ],
+              [
+                "hěn nán",
+                "hěn máng",
+                "hěn hóng",
+                "hěn téng"
+              ]
+            ],
+            "id": "b06-i02"
+          },
+          {
+            "page": 70,
+            "prompt": "1 语音 Phonetics Ngữ âm - (2) 三声变调 (tiếp theo)",
+            "rows": [
+              [
+                "hěn lěng",
+                "hěn kě",
+                "měihǎo",
+                "shǒubiǎo"
+              ],
+              [
+                "hěn dà",
+                "wǒ pà",
+                "hěn màn",
+                "hěn è"
+              ],
+              [
+                "hǎo ma",
+                "xiǎo ma",
+                "lǎo de",
+                "shǎo le"
+              ]
+            ],
+            "id": "b06-i03"
+          },
+          {
+            "page": 70,
+            "prompt": "1 语音 Phonetics Ngữ âm - (3) 轻声 The neutral tone Thanh nhẹ",
+            "rows": [
+              [
+                "zhuōzi",
+                "duōshao",
+                "duōme",
+                "qīngchu"
+              ],
+              [
+                "liángkuai",
+                "zánmen",
+                "máfan",
+                "míngzi"
+              ],
+              [
+                "dǒng ma",
+                "lěng ma",
+                "zěnme",
+                "nuǎnhuo"
+              ],
+              [
+                "wèile",
+                "tòngkuai",
+                "dàifu",
+                "tàidu"
+              ]
+            ],
+            "id": "b06-i04"
+          },
+          {
+            "page": 70,
+            "prompt": "1 语音 Phonetics Ngữ âm - (4) 声调搭配 Collocations of tones Phối hợp thanh điệu",
+            "rows": [
+              [
+                "fēijī",
+                "xīngqī",
+                "gōngjīn",
+                "kāfēi"
+              ],
+              [
+                "xīnwén",
+                "yāoqiú",
+                "qīngnián",
+                "kēxué"
+              ],
+              [
+                "gāngbǐ",
+                "hēibǎn",
+                "tīngxiě",
+                "gōnglǐ"
+              ],
+              [
+                "fānyì",
+                "tiānqì",
+                "gānjìng",
+                "gāoxìng"
+              ],
+              [
+                "tāmen",
+                "xiūxi",
+                "dōngxi",
+                "xiāoxi"
+              ]
+            ],
+            "id": "b06-i05"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          69,
+          70
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Trả lời câu hỏi",
+        "sourceHeading": "2 回答问题 Answer the questions Trả lời câu hỏi",
+        "origin": "source",
+        "items": [
+          {
+            "page": 70,
+            "prompt": "(1) Nǐ jiào shénme míngzi?",
+            "answerSource": "model-suggested",
+            "id": "b07-i01",
+            "answer": [
+              "Wǒ jiào Ānnà."
+            ]
+          },
+          {
+            "page": 70,
+            "prompt": "(2) Nǐ shì nǎ guó rén?",
+            "answerSource": "model-suggested",
+            "id": "b07-i02",
+            "answer": [
+              "Wǒ shì Yuènán rén."
+            ]
+          },
+          {
+            "page": 70,
+            "prompt": "(3) Nǐ xuéxí shénme?",
+            "answerSource": "model-suggested",
+            "id": "b07-i03",
+            "answer": [
+              "Wǒ xuéxí Hànyǔ."
+            ]
+          },
+          {
+            "page": 70,
+            "prompt": "(4) Hànyǔ nán ma?",
+            "answerSource": "model-suggested",
+            "id": "b07-i04",
+            "answer": [
+              "Hànyǔ yǒu diǎnr nán."
+            ]
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          70
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành bài đàm thoại",
+        "sourceHeading": "3 完成会话 Complete the following dialogues Hoàn thành bài đàm thoại",
+        "origin": "source",
+        "items": [
+          {
+            "page": 70,
+            "prompt": "(1) A: _______________? B: Wǒ xìng Zhāng. A: _______________ míngzi? B: Wǒ jiào Zhāng Dōng. A: _______________? B: Wǒ shì Zhōngguó rén. Nǐ shì nǎ guó rén?",
+            "answerSource": "model-suggested",
+            "id": "b08-i01",
+            "answer": [
+              "Nǐ guìxìng",
+              "Nǐ jiào shénme",
+              "Nǐ shì nǎ guó rén"
+            ]
+          },
+          {
+            "page": 71,
+            "prompt": "A: Wǒ shì _______________ rén. B: _______________? A: Wǒ xuéxí Hànyǔ. A: _______________? B: Fāyīn bú tài nán, Hànzì hěn nán.",
+            "answerSource": "model-suggested",
+            "id": "b08-i02",
+            "answer": [
+              "Yuènán",
+              "Nǐ xuéxí shénme",
+              "Hànyǔ nán ma"
+            ]
+          },
+          {
+            "page": 71,
+            "prompt": "(2) A: Zhè shì shénme? B: _______________｡ A: _______________ shū? B: Zhè shì Zhōngwén shū. A: _______________? B: Zhè shì lǎoshī de shū.",
+            "answerSource": "model-suggested",
+            "id": "b08-i03",
+            "answer": [
+              "Zhè shì shū",
+              "Zhè shì shénme",
+              "Zhè shì shéi de shū"
+            ]
+          },
+          {
+            "page": 71,
+            "prompt": "(3) A: _______________? B: Nà shì zázhì. A: _______________ zázhì? B: Nà shì Yīngwén zázhì. A: _______________ zázhì? B: Nà shì wǒ de zázhì.",
+            "answerSource": "model-suggested",
+            "id": "b08-i04",
+            "answer": [
+              "Nà shì shénme",
+              "Nà shì shénme",
+              "Nà shì shéi de"
+            ]
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          70,
+          71
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "4 替换 Substitution exercises Bài tập thay thế",
+        "origin": "source",
+        "items": [
+          {
+            "page": 71,
+            "prompt": "Mẫu:\nA: Nǐ shì nǎ guó rén?\nB: Wǒ shì Zhōngguó rén.\nTừ/cụm từ thay thế (lần lượt): Měiguó；Hánguó；Yīngguó；Déguó；Rìběn；Fǎguó",
+            "answerSource": "model-suggested",
+            "id": "b09-i01",
+            "answer": [
+              "A: Nǐ shì nǎ guó rén?\nB: Wǒ shì Měiguó rén.",
+              "A: Nǐ shì nǎ guó rén?\nB: Wǒ shì Hánguó rén.",
+              "A: Nǐ shì nǎ guó rén?\nB: Wǒ shì Yīngguó rén.",
+              "A: Nǐ shì nǎ guó rén?\nB: Wǒ shì Déguó rén.",
+              "A: Nǐ shì nǎ guó rén?\nB: Wǒ shì Rìběn rén.",
+              "A: Nǐ shì nǎ guó rén?\nB: Wǒ shì Fǎguó rén."
+            ]
+          },
+          {
+            "page": 71,
+            "prompt": "Mẫu:\nA: Nǐ xuéxí shénme?\nB: Wǒ xuéxí Hànyǔ.\nTừ/cụm từ thay thế (lần lượt): Yīngyǔ；Éyǔ；Fǎyǔ；Déyǔ；Hányǔ；Rìyǔ",
+            "answerSource": "model-suggested",
+            "id": "b09-i02",
+            "answer": [
+              "A: Nǐ xuéxí shénme?\nB: Wǒ xuéxí Yīngyǔ.",
+              "A: Nǐ xuéxí shénme?\nB: Wǒ xuéxí Éyǔ.",
+              "A: Nǐ xuéxí shénme?\nB: Wǒ xuéxí Fǎyǔ.",
+              "A: Nǐ xuéxí shénme?\nB: Wǒ xuéxí Déyǔ.",
+              "A: Nǐ xuéxí shénme?\nB: Wǒ xuéxí Hányǔ.",
+              "A: Nǐ xuéxí shénme?\nB: Wǒ xuéxí Rìyǔ."
+            ]
+          },
+          {
+            "page": 72,
+            "prompt": "Mẫu:\nA: Zhè shì shénme shū?\nB: Zhè shì Yīngwén zázhì.\nTừ/cụm từ thay thế (lần lượt): Déwén；Fǎwén；Zhōngwén；Éwén；Hánwén；Rìwén",
+            "answerSource": "model-suggested",
+            "id": "b09-i03",
+            "answer": [
+              "A: Zhè shì shénme shū?\nB: Zhè shì Déwén zázhì.",
+              "A: Zhè shì shénme shū?\nB: Zhè shì Fǎwén zázhì.",
+              "A: Zhè shì shénme shū?\nB: Zhè shì Zhōngwén zázhì.",
+              "A: Zhè shì shénme shū?\nB: Zhè shì Éwén zázhì.",
+              "A: Zhè shì shénme shū?\nB: Zhè shì Hánwén zázhì.",
+              "A: Zhè shì shénme shū?\nB: Zhè shì Rìwén zázhì."
+            ]
+          },
+          {
+            "page": 72,
+            "prompt": "Mẫu:\nA: Nà shì shéi de shū?\nB: Nà shì Wáng lǎoshī de shū.\nTừ/cụm từ thay thế (lần lượt): tā；Zhāng lǎoshī；wǒ péngyou",
+            "answerSource": "model-suggested",
+            "id": "b09-i04",
+            "answer": [
+              "A: Nà shì shéi de shū?\nB: Nà shì tā de shū.",
+              "A: Nà shì shéi de shū?\nB: Nà shì Zhāng lǎoshī de shū.",
+              "A: Nà shì shéi de shū?\nB: Nà shì wǒ péngyou de shū."
+            ]
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          71,
+          72
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "open-writing",
+        "title": "Diễn đạt thành đoạn",
+        "sourceHeading": "5 成段表达 Express yourself Diễn đạt thành đoạn",
+        "origin": "source",
+        "items": [
+          {
+            "page": 72,
+            "hanzi": "我叫_______。_______国人。我学习汉语。汉语的发音不太难，汉字很难。他叫张东，是中国人，他学习英语。",
+            "prompt": "Điền tên và quốc tịch của mình vào hai chỗ trống; phần về Trương Đông là nội dung cho sẵn.\n我叫_______。_______国人。我学习汉语。汉语的发音不太难，汉字很难。他叫张东，是中国人，他学习英语。",
+            "answerSource": "open-ended",
+            "id": "b10-i01"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          72
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "6 写汉字 Learn to write Tập viết chữ Hán",
+        "origin": "source",
+        "items": [
+          {
+            "page": 73,
+            "hanzi": "人",
+            "id": "b11-i01"
+          },
+          {
+            "page": 73,
+            "hanzi": "问",
+            "id": "b11-i02"
+          },
+          {
+            "page": 73,
+            "hanzi": "叫",
+            "id": "b11-i03"
+          },
+          {
+            "page": 73,
+            "hanzi": "名",
+            "id": "b11-i04"
+          },
+          {
+            "page": 73,
+            "hanzi": "字",
+            "id": "b11-i05"
+          },
+          {
+            "page": 73,
+            "hanzi": "国",
+            "id": "b11-i06"
+          },
+          {
+            "page": 73,
+            "hanzi": "中",
+            "id": "b11-i07"
+          },
+          {
+            "page": 73,
+            "hanzi": "文",
+            "id": "b11-i08"
+          },
+          {
+            "page": 73,
+            "hanzi": "习",
+            "id": "b11-i09"
+          },
+          {
+            "page": 73,
+            "hanzi": "发",
+            "id": "b11-i10"
+          },
+          {
+            "page": 73,
+            "hanzi": "音",
+            "id": "b11-i11"
+          },
+          {
+            "page": 73,
+            "hanzi": "朋",
+            "id": "b11-i12"
+          },
+          {
+            "page": 73,
+            "hanzi": "友",
+            "id": "b11-i13"
+          },
+          {
+            "page": 73,
+            "hanzi": "书",
+            "id": "b11-i14"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          73
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 64,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 65,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 66,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 67,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 68,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 69,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 70,
+        "blockIds": [
+          "b06",
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 71,
+        "blockIds": [
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 72,
+        "blockIds": [
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 73,
+        "blockIds": [
+          "b11"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v1/l6",
+    "sourceSha256": "297d6362829abaa07d1af4041c2cac8080763b95089aed1e176410be3ace0117",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 103595,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 17125,
+        "endMs": 20235,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 21695,
+        "endMs": 22770,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 24305,
+        "endMs": 26165,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 27175,
+        "endMs": 28870,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 36595,
+        "endMs": 38230,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 33300,
+        "endMs": 38300,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 39405,
+        "endMs": 41490,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 43075,
+        "endMs": 44800,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 46345,
+        "endMs": 48700,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 49805,
+        "endMs": 51380,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 52385,
+        "endMs": 57465,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 64135,
+        "endMs": 65450,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 66475,
+        "endMs": 67840,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 69105,
+        "endMs": 70810,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 71965,
+        "endMs": 73860,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 74755,
+        "endMs": 76560,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 77405,
+        "endMs": 79550,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 80465,
+        "endMs": 81850,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 82735,
+        "endMs": 84385,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 88275,
+        "endMs": 90570,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i11",
+        "startMs": 91365,
+        "endMs": 93500,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i12",
+        "startMs": 94225,
+        "endMs": 97295,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b06-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i03": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i04": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i05": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

@@ -1,0 +1,1426 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v1/l10",
+    "titleHanzi": "他住哪儿",
+    "titleVi": "Ông ấy sống ở đâu",
+    "pdfStart": 94,
+    "pdfEnd": 103,
+    "goals": [
+      "Hỏi về địa chỉ, số phòng, số điện thoại",
+      "Tìm hiểu về trật tự từ cơ bản trong câu tiếng Hán",
+      "Sử dụng câu có vị ngữ động từ"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "items": [
+          {
+            "page": 94,
+            "speaker": "李昌浩",
+            "hanzi": "请问，这是办公室吗？",
+            "pinyin": "Qǐngwèn, zhè shì bàngōngshì ma?",
+            "meaning": "Xin hỏi, đây có phải là văn phòng không?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 94,
+            "speaker": "职员",
+            "hanzi": "是。你找谁？",
+            "pinyin": "Shì. Nǐ zhǎo shéi?",
+            "meaning": "Đúng. Bạn tìm ai?",
+            "id": "b01-i02"
+          },
+          {
+            "page": 94,
+            "speaker": "李昌浩",
+            "hanzi": "王老师在吗？我是他的学生。",
+            "pinyin": "Wáng lǎoshī zài ma? Wǒ shì tā de xuésheng.",
+            "meaning": "Thầy giáo Vương có ở đây không? Em là học sinh của thầy ấy.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 94,
+            "speaker": "职员",
+            "hanzi": "他不在。他在家呢。",
+            "pinyin": "Tā bùzài. Tā zàijiā ne.",
+            "meaning": "Thầy ấy không có ở đây. Thầy ấy ở nhà.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 94,
+            "speaker": "李昌浩",
+            "hanzi": "他住哪儿？",
+            "pinyin": "Tā zhù nǎr?",
+            "meaning": "Ông ấy sống ở đâu?",
+            "id": "b01-i05"
+          },
+          {
+            "page": 94,
+            "speaker": "职员",
+            "hanzi": "他住十八楼一门，房间号是 601。",
+            "pinyin": "Tā zhù shíbā lóu yī mén, fángjiān hào shì liù líng yāo.",
+            "meaning": "Ông ấy ở tòa nhà 18, đơn nguyên 1, số phòng là 601.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 95,
+            "speaker": "李昌浩",
+            "hanzi": "您知道他的电话号码吗？",
+            "pinyin": "Nín zhīdào tā de diànhuà hàomǎ ma?",
+            "meaning": "Anh/chị có biết số điện thoại của thầy ấy không?",
+            "id": "b01-i07"
+          },
+          {
+            "page": 95,
+            "speaker": "职员",
+            "hanzi": "知道，６２９３１０７４。",
+            "pinyin": "Zhīdào, liù èr jiǔ sān yāo líng qī sì.",
+            "meaning": "Biết, 62931074.",
+            "id": "b01-i08"
+          },
+          {
+            "page": 95,
+            "speaker": "李昌浩",
+            "hanzi": "他的手机号码是多少？",
+            "pinyin": "Tā de shǒujī hàomǎ shì duōshao?",
+            "meaning": "Số điện thoại di động của thầy ấy là bao nhiêu?",
+            "id": "b01-i09"
+          },
+          {
+            "page": 95,
+            "speaker": "职员",
+            "hanzi": "不知道。",
+            "pinyin": "Bù zhīdào.",
+            "meaning": "Không biết.",
+            "id": "b01-i10"
+          },
+          {
+            "page": 95,
+            "speaker": "李昌浩",
+            "hanzi": "谢谢您。",
+            "pinyin": "Xièxie nín.",
+            "meaning": "Cảm ơn anh/chị.",
+            "id": "b01-i11"
+          },
+          {
+            "page": 95,
+            "speaker": "职员",
+            "hanzi": "不客气。",
+            "pinyin": "Bú kèqi.",
+            "meaning": "Không có gì.",
+            "id": "b01-i12"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          94,
+          95
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí New Words - Từ mới",
+        "origin": "source",
+        "items": [
+          {
+            "page": 95,
+            "hanzi": "办公室",
+            "pinyin": "bàngōngshì",
+            "hanViet": "(biện công thất)",
+            "wordType": "名",
+            "meaning": "văn phòng",
+            "id": "b02-i01"
+          },
+          {
+            "page": 95,
+            "hanzi": "办公",
+            "pinyin": "bàngōng",
+            "hanViet": "(biện công)",
+            "wordType": "动",
+            "meaning": "làm việc (tại cơ quan)",
+            "id": "b02-i02"
+          },
+          {
+            "page": 95,
+            "hanzi": "职员",
+            "pinyin": "zhíyuán",
+            "hanViet": "(chức viên)",
+            "wordType": "名",
+            "meaning": "nhân viên, viên chức",
+            "id": "b02-i03"
+          },
+          {
+            "page": 95,
+            "hanzi": "找",
+            "pinyin": "zhǎo",
+            "hanViet": "(trảo)",
+            "wordType": "动",
+            "meaning": "tìm, kiếm",
+            "id": "b02-i04"
+          },
+          {
+            "page": 95,
+            "hanzi": "在",
+            "pinyin": "zài",
+            "hanViet": "(tại)",
+            "wordType": "动、介",
+            "meaning": "ở, có mặt ở",
+            "id": "b02-i05"
+          },
+          {
+            "page": 95,
+            "hanzi": "家",
+            "pinyin": "jiā",
+            "hanViet": "(gia)",
+            "wordType": "名、量",
+            "meaning": "nhà, (tại gia đình)",
+            "id": "b02-i06"
+          },
+          {
+            "page": 95,
+            "hanzi": "呢",
+            "pinyin": "ne",
+            "hanViet": "(ni)",
+            "wordType": "助",
+            "meaning": "trợ từ ngữ khí cuối câu",
+            "id": "b02-i07"
+          },
+          {
+            "page": 96,
+            "hanzi": "住",
+            "pinyin": "zhù",
+            "hanViet": "(trú)",
+            "wordType": "动",
+            "meaning": "ở, cư trú",
+            "id": "b02-i08"
+          },
+          {
+            "page": 96,
+            "hanzi": "楼",
+            "pinyin": "lóu",
+            "hanViet": "(lầu)",
+            "wordType": "名",
+            "meaning": "tầng, nhà lầu",
+            "id": "b02-i09"
+          },
+          {
+            "page": 96,
+            "hanzi": "门",
+            "pinyin": "mén",
+            "hanViet": "(môn)",
+            "wordType": "名",
+            "meaning": "cửa, cổng",
+            "id": "b02-i10"
+          },
+          {
+            "page": 96,
+            "hanzi": "房间",
+            "pinyin": "fángjiān",
+            "hanViet": "(phòng gian)",
+            "wordType": "名",
+            "meaning": "phòng",
+            "id": "b02-i11"
+          },
+          {
+            "page": 96,
+            "hanzi": "号",
+            "pinyin": "hào",
+            "hanViet": "(hiệu)",
+            "wordType": "名",
+            "meaning": "số",
+            "id": "b02-i12"
+          },
+          {
+            "page": 96,
+            "hanzi": "知道",
+            "pinyin": "zhīdào",
+            "hanViet": "(tri đạo)",
+            "wordType": "动",
+            "meaning": "biết",
+            "id": "b02-i13"
+          },
+          {
+            "page": 96,
+            "hanzi": "电话",
+            "pinyin": "diànhuà",
+            "hanViet": "(điện thoại)",
+            "wordType": "名",
+            "meaning": "điện thoại",
+            "id": "b02-i14"
+          },
+          {
+            "page": 96,
+            "hanzi": "电",
+            "pinyin": "diàn",
+            "hanViet": "(điện)",
+            "wordType": "名",
+            "meaning": "điện",
+            "id": "b02-i15"
+          },
+          {
+            "page": 96,
+            "hanzi": "话",
+            "pinyin": "huà",
+            "hanViet": "(thoại)",
+            "wordType": "名",
+            "meaning": "lời nói",
+            "id": "b02-i16"
+          },
+          {
+            "page": 96,
+            "hanzi": "号码",
+            "pinyin": "hàomǎ",
+            "hanViet": "(hiệu mã)",
+            "wordType": "名",
+            "meaning": "số, mã số",
+            "id": "b02-i17"
+          },
+          {
+            "page": 96,
+            "hanzi": "零（○）",
+            "pinyin": "líng",
+            "hanViet": "(linh)",
+            "wordType": "数",
+            "meaning": "số không (ký hiệu trong sách: ○)",
+            "id": "b02-i18"
+          },
+          {
+            "page": 96,
+            "hanzi": "手机",
+            "pinyin": "shǒujī",
+            "hanViet": "(thủ cơ)",
+            "wordType": "名",
+            "meaning": "điện thoại di động",
+            "id": "b02-i19"
+          },
+          {
+            "page": 96,
+            "hanzi": "手",
+            "pinyin": "shǒu",
+            "hanViet": "(thủ)",
+            "wordType": "名",
+            "meaning": "tay",
+            "id": "b02-i20"
+          },
+          {
+            "page": 96,
+            "hanzi": "李昌浩",
+            "pinyin": "Lǐ Chānghào",
+            "hanViet": "(Lý Xương Hạo)",
+            "wordType": "专名",
+            "meaning": "Lý Xương Hạo",
+            "id": "b02-i21"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          95,
+          96
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì Notes - Chú thích",
+        "origin": "source",
+        "items": [
+          {
+            "page": 96,
+            "title": "请问",
+            "explanation": "向别人询问事情时常说“请问，……？” When we ask a stranger about something, we usually begin with “请问，……？” Khi hỏi người khác một sự việc gì, thường nói “请问, ...”",
+            "id": "b03-i01"
+          },
+          {
+            "page": 96,
+            "title": "他在家呢",
+            "explanation": "“呢”用在陈述句尾，表示肯定的语气以确认事实。 “呢” is used at the tail of an indicative sentence to express an affirmative tone about a fact. “呢” dùng ở cuối câu trần thuật, biểu thị ngữ khí khẳng định để xác nhận một sự thật.",
+            "id": "b03-i02"
+          },
+          {
+            "page": 97,
+            "title": "您",
+            "explanation": "是人称代词“你”的敬称：老师，您好。 A term of respect the pronoun “你”, e.g. “老师，您好。” Là cách xưng hô kính trọng của đại từ nhân xưng “你”, ví dụ: “老师，您好。”",
+            "id": "b03-i03"
+          },
+          {
+            "page": 97,
+            "title": "“0”",
+            "explanation": "汉语读“líng”，汉字写作“零（０）”。 In Chinese this is pronounced as “líng”, and written as 零（０）. Tiếng Hán đọc là “líng”, chữ Hán viết là 零（０）.",
+            "id": "b03-i04"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          96,
+          97
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp",
+        "sourceHeading": "语法 Yǔfǎ Grammar - Ngữ pháp",
+        "origin": "source",
+        "items": [
+          {
+            "page": 97,
+            "title": "汉语句子的语序",
+            "explanation": "Trật tự ngữ pháp trong câu tiếng Hán. Trong tiếng Hán không có sự biến đổi nghiêm ngặt về mặt hình thái, trật tự từ là phương thức ngữ pháp chủ yếu trong tiếng Hán. Câu tiếng Hán do sáu thành phần cấu tạo thành: chủ ngữ, vị ngữ, tân ngữ, định ngữ, trạng ngữ, bổ ngữ. Theo thứ tự thường là chủ ngữ đứng trước, vị ngữ đứng sau. Thành phần chính của vị ngữ là động từ, tân ngữ là thành phần liên đới của động từ, trạng ngữ bổ nghĩa cho động từ hoặc hình dung từ, bổ ngữ đứng sau động từ hoặc hình dung từ, bổ nghĩa hoặc làm rõ cho động từ hay hình dung từ đó, định ngữ đứng trước chủ ngữ danh từ tính hoặc tân ngữ, có tác dụng tu sức cho chúng. Ví dụ:",
+            "columns": [
+              "主语 (s) 主 ngữ",
+              "谓语 (P) 动 (V) + 宾 (O) / 形 Vị ngữ"
+            ],
+            "rows": [
+              [
+                "定 + 名",
+                "状语 + 动 + 补 + 定 + 宾 (O) / 形"
+              ],
+              [
+                "我朋友",
+                "下午去银行。"
+              ],
+              [
+                "我",
+                "换人民币。"
+              ],
+              [
+                "汉语",
+                "不太难。"
+              ]
+            ],
+            "id": "b04-i01"
+          },
+          {
+            "page": 98,
+            "title": "动词谓语句",
+            "explanation": "动词作谓语主要成分的句子叫动词谓语句。语序是： A sentence with a verb as its predicate is one in which the verb is the main element of the predicate. The grammatical order is: Câu có động từ làm thành phần chủ yếu của vị ngữ gọi là câu vị ngữ động từ. Trật tự của câu vị ngữ động từ:",
+            "formula": [
+              {
+                "text": "主语",
+                "role": "subject"
+              },
+              {
+                "text": "+ 谓语 (动词)",
+                "role": "verb"
+              },
+              {
+                "text": "+ 宾语",
+                "role": "object"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "我学习汉语。",
+                "pinyin": "Wǒ xuéxí hànyǔ.",
+                "meaning": "Tôi học tiếng Hán.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "学习",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她吃米饭。",
+                "pinyin": "Tā chī mǐfàn.",
+                "meaning": "Cô ấy ăn cơm.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "吃",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "米饭",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "王老师住十八楼。",
+                "pinyin": "Wáng lǎoshī zhù shíbā lóu.",
+                "meaning": "Thầy giáo Vương ở tòa nhà 18.",
+                "segments": [
+                  {
+                    "text": "王老师",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "住",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "十八楼",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我不去图书馆。",
+                "pinyin": "Wǒ bú qù túshūguǎn.",
+                "meaning": "Tôi không đi thư viện.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "图书馆",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i02"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          97,
+          98
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Cách đọc các con số",
+        "sourceHeading": "(三) 号码的读法 How to read numbers Cách đọc các con số",
+        "origin": "source",
+        "instructions": "Chữ số trong số hiệu (mã số, con số...) đọc theo cách đọc các số cơ bản, bất kể có bao nhiêu con số đều phải đọc từng con số một. Ví dụ: số điện thoại, số nhà, số hộ chiếu, biển số xe, ô tô v. v...",
+        "items": [
+          {
+            "page": 99,
+            "title": "Cách đọc số một (一)",
+            "explanation": "“一” trong mã số thường đọc thành “yāo”. Ví dụ: 181号 → yāo bā yāo hào",
+            "examples": [
+              {
+                "hanzi": "181号",
+                "pinyin": "yāo bā yāo hào",
+                "meaning": "số 181",
+                "segments": [
+                  {
+                    "text": "181",
+                    "role": "other"
+                  },
+                  {
+                    "text": "号",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01",
+            "rows": [
+              [
+                "6 2 3 1 0 8 9 4",
+                "→",
+                "liù èr sān yāo líng bā jiǔ sì"
+              ],
+              [
+                "18 楼 4 门 8 号",
+                "→",
+                "shíbā lóu sì mén bā hào"
+              ]
+            ]
+          },
+          {
+            "page": 99,
+            "title": "Cách đọc số hai (二)",
+            "explanation": "“二” trong mã số thường đọc là “èr”, không đọc “liǎng”. Ví dụ: 212号 → èr yāo èr hào",
+            "examples": [
+              {
+                "hanzi": "212号",
+                "pinyin": "èr yāo èr hào",
+                "meaning": "số 212",
+                "segments": [
+                  {
+                    "text": "212",
+                    "role": "other"
+                  },
+                  {
+                    "text": "号",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i02"
+          },
+          {
+            "page": 99,
+            "title": "Cách đọc số giống nhau",
+            "explanation": "Các số giống nhau phải lần lượt đọc ra từng con số. Ví dụ: 66004112号 → liù liù líng líng sì yāo yāo èr hào",
+            "examples": [
+              {
+                "hanzi": "66004112号",
+                "pinyin": "liù liù líng líng sì yāo yāo èr hào",
+                "meaning": "số 66004112",
+                "segments": [
+                  {
+                    "text": "66004112",
+                    "role": "other"
+                  },
+                  {
+                    "text": "号",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i03"
+          },
+          {
+            "page": 99,
+            "title": "Cách hỏi về mã số",
+            "explanation": "Khi hỏi về mã số phải hỏi: 几号 hoặc “...号码是多少?”. Ví dụ: Nǐ zhù jǐ hào? Nǐ de diànhuà hàomǎ shì duōshao?",
+            "examples": [
+              {
+                "hanzi": "你住几号？",
+                "pinyin": "Nǐ zhù jǐ hào?",
+                "meaning": "Bạn ở số mấy?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "住",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "几",
+                    "role": "object"
+                  },
+                  {
+                    "text": "号",
+                    "role": "object"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你的电话号码是多少？",
+                "pinyin": "Nǐ de diànhuà hàomǎ shì duōshao?",
+                "meaning": "Số điện thoại của bạn là bao nhiêu?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "电话号码",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "多少",
+                    "role": "object"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i04"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          99
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "(1) 语音 Phonetics Ngữ âm",
+        "items": [
+          {
+            "page": 100,
+            "prompt": "Phân biệt âm, thanh điệu",
+            "columns": [
+              "dú shū",
+              "túshū",
+              "jiè shū",
+              "xiě shū",
+              "qiāo mén",
+              "jiào rén",
+              "bù kě",
+              "bǔ kè",
+              "kèqi",
+              "kěqì",
+              "búguò",
+              "bǔ guò"
+            ],
+            "rows": [
+              [
+                "dú shū",
+                "túshū",
+                "jiè shū",
+                "xiě shū"
+              ],
+              [
+                "qiāo mén",
+                "jiào rén",
+                "bù kě",
+                "bǔ kè"
+              ],
+              [
+                "kèqi",
+                "kěqì",
+                "búguò",
+                "bǔ guò"
+              ]
+            ],
+            "id": "b06-i01"
+          },
+          {
+            "page": 100,
+            "prompt": "Vần có âm uốn lưỡi",
+            "columns": [
+              "yìdiǎnr",
+              "yíxiàr",
+              "chàdiǎnr",
+              "yǒudiǎnr",
+              "zhù nǎr",
+              "zhù zhèr",
+              "pángbiānr",
+              "hǎo diǎnr"
+            ],
+            "rows": [
+              [
+                "yìdiǎnr",
+                "yíxiàr",
+                "chàdiǎnr",
+                "yǒudiǎnr"
+              ],
+              [
+                "zhù nǎr",
+                "zhù zhèr",
+                "pángbiānr",
+                "hǎo diǎnr"
+              ]
+            ],
+            "id": "b06-i02"
+          },
+          {
+            "page": 100,
+            "prompt": "Biến điệu của 一",
+            "columns": [
+              "yì zhī",
+              "yì bāo",
+              "yì bǎ",
+              "yì wǎn",
+              "yí kè",
+              "yí jiàn",
+              "yí cì",
+              "yí piàn"
+            ],
+            "rows": [
+              [
+                "yì zhī",
+                "yì bāo",
+                "yì bǎ",
+                "yì wǎn"
+              ],
+              [
+                "yí kè",
+                "yí jiàn",
+                "yí cì",
+                "yí piàn"
+              ]
+            ],
+            "id": "b06-i03"
+          },
+          {
+            "page": 100,
+            "prompt": "Thanh nhẹ",
+            "columns": [
+              "bízi",
+              "sǎngzi",
+              "dùzi",
+              "kùzi",
+              "qúnzi",
+              "bèizi",
+              "běnzi",
+              "lèi ma",
+              "lèi la",
+              "è ma",
+              "è le",
+              "kě ma",
+              "kě le",
+              "lěng le",
+              "dǒng le",
+              "xiǎo le",
+              "shǎo le",
+              "duō le",
+              "pǎo le",
+              "kū le",
+              "xiào le"
+            ],
+            "rows": [
+              [
+                "bízi",
+                "sǎngzi",
+                "dùzi",
+                "kùzi",
+                "qúnzi",
+                "bèizi",
+                "běnzi"
+              ],
+              [
+                "lèi ma",
+                "lèi la",
+                "è ma",
+                "è le",
+                "kě ma",
+                "kě le",
+                "lěng le"
+              ],
+              [
+                "dǒng le",
+                "xiǎo le",
+                "shǎo le",
+                "duō le",
+                "pǎo le",
+                "kū le",
+                "xiào le"
+              ]
+            ],
+            "id": "b06-i04"
+          },
+          {
+            "page": 100,
+            "prompt": "Biến điệu của thanh 3",
+            "columns": [
+              "qǐng hē",
+              "nǐ tīng",
+              "kěnéng",
+              "hěn téng",
+              "hǎo lěng",
+              "hǎo dǒng",
+              "měihǎo",
+              "shǒubiǎo",
+              "hěn dà",
+              "kěpà",
+              "hěn màn",
+              "hǎokàn"
+            ],
+            "rows": [
+              [
+                "qǐng hē",
+                "nǐ tīng",
+                "kěnéng",
+                "hěn téng"
+              ],
+              [
+                "hǎo lěng",
+                "hǎo dǒng",
+                "měihǎo",
+                "shǒubiǎo"
+              ],
+              [
+                "hěn dà",
+                "kěpà",
+                "hěn màn",
+                "hǎokàn"
+              ]
+            ],
+            "id": "b06-i05"
+          },
+          {
+            "page": 100,
+            "prompt": "Đọc liền nhiều âm tiết",
+            "columns": [
+              "jì shēngcí",
+              "xiě Hànzì",
+              "dú kèwén",
+              "tīng lùyīn",
+              "tīng yīnyuè",
+              "zuò liànxí",
+              "qù shāngdiàn",
+              "mǎi dōngxi",
+              "kàn diànyǐng",
+              "kàn diànshì",
+              "dǎ wǎngqiú",
+              "tī zúqiú"
+            ],
+            "rows": [
+              [
+                "jì shēngcí",
+                "xiě Hànzì",
+                "dú kèwén"
+              ],
+              [
+                "tīng lùyīn",
+                "tīng yīnyuè",
+                "zuò liànxí"
+              ],
+              [
+                "qù shāngdiàn",
+                "mǎi dōngxi",
+                "kàn diànyǐng"
+              ],
+              [
+                "kàn diànshì",
+                "dǎ wǎngqiú",
+                "tī zúqiú"
+              ]
+            ],
+            "id": "b06-i06"
+          },
+          {
+            "page": 101,
+            "prompt": "Phối hợp thanh điệu",
+            "columns": [
+              "xiānsheng",
+              "gūniang",
+              "gānjing",
+              "qīngchu",
+              "shénme",
+              "shíhou",
+              "liángkuai",
+              "míngzi",
+              "nǐmen",
+              "wǒmen",
+              "zǎoshang",
+              "wǎnshang",
+              "zhège",
+              "dìfang",
+              "zhème",
+              "piàoliang"
+            ],
+            "rows": [
+              [
+                "xiānsheng",
+                "gūniang",
+                "gānjing",
+                "qīngchu"
+              ],
+              [
+                "shénme",
+                "shíhou",
+                "liángkuai",
+                "míngzi"
+              ],
+              [
+                "nǐmen",
+                "wǒmen",
+                "zǎoshang",
+                "wǎnshang"
+              ],
+              [
+                "zhège",
+                "dìfang",
+                "zhème",
+                "piàoliang"
+              ]
+            ],
+            "id": "b06-i07"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          100,
+          101
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "vocabulary",
+        "title": "Nhận biết chữ Hán và đọc",
+        "sourceHeading": "2 认读 Read and learn Nhận biết chữ Hán và đọc",
+        "origin": "source",
+        "items": [
+          {
+            "page": 101,
+            "hanzi": "找老师  找同学  找朋友  找书  找食堂",
+            "id": "b07-i01",
+            "pinyin": "zhǎo lǎoshī, zhǎo tóngxué, zhǎo péngyou, zhǎo shū, zhǎo shítáng",
+            "meaning": "tìm thầy giáo, tìm bạn học, tìm bạn bè, tìm sách, tìm nhà ăn"
+          },
+          {
+            "page": 101,
+            "hanzi": "在家  在学校  在食堂  在八楼  在办公室",
+            "id": "b07-i02",
+            "pinyin": "zài jiā, zài xuéxiào, zài shítáng, zài bā lóu, zài bàngōngshì",
+            "meaning": "ở nhà, ở trường học, ở nhà ăn, ở tầng tám, ở văn phòng"
+          },
+          {
+            "page": 101,
+            "hanzi": "我知道  你知道  他知道  不知道  知道吗",
+            "id": "b07-i03",
+            "pinyin": "wǒ zhīdào, nǐ zhīdào, tā zhīdào, bù zhīdào, zhīdào ma",
+            "meaning": "tôi biết, bạn biết, anh ấy biết, không biết, biết không"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          101
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "open-writing",
+        "title": "Trả lời câu hỏi",
+        "sourceHeading": "3 回答问题 Answer the following questions Trả lời câu hỏi",
+        "origin": "source",
+        "items": [
+          {
+            "page": 101,
+            "prompt": "Nǐ shì liúxuéshēng ma?",
+            "id": "b08-i01",
+            "answer": [
+              "Shì, wǒ shì liúxuéshēng."
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 101,
+            "prompt": "Nǐ xuéxí shénme?",
+            "id": "b08-i02",
+            "answer": [
+              "Wǒ xuéxí Hànyǔ."
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 101,
+            "prompt": "Nǐ zhù nǎr?",
+            "id": "b08-i03",
+            "answer": [
+              "Wǒ zhù xuéxiào de sùshè."
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 101,
+            "prompt": "Nǐ zhù duōshao hào?",
+            "id": "b08-i04",
+            "answer": [
+              "Wǒ zhù sān líng èr hào."
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 101,
+            "prompt": "Nǐ de shǒujī hàomǎ shì duōshao?",
+            "id": "b08-i05",
+            "answer": [
+              "Wǒ méiyǒu shǒujī."
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          101
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Diễn đạt thành đoạn",
+        "sourceHeading": "4 成段表达 Express yourself Diễn đạt thành đoạn",
+        "origin": "source",
+        "items": [
+          {
+            "page": 101,
+            "hanzi": "我去办公室找王老师，办公室的老师说，王老师不在，他在家呢。王老师住 18 楼 1 门 601 号，他家的电话是 62931074。",
+            "id": "b09-i01",
+            "pinyin": "Wǒ qù bàngōngshì zhǎo Wáng lǎoshī, bàngōngshì de lǎoshī shuō, Wáng lǎoshī bú zài, tā zài jiā ne. Wáng lǎoshī zhù shíbā lóu yī mén liù líng yāo hào, tā jiā de diànhuà shì liù èr jiǔ sān yāo líng qī sì.",
+            "meaning": "Tôi đến văn phòng tìm thầy Vương, thầy giáo ở văn phòng nói thầy Vương không có ở đây, thầy ấy đang ở nhà. Thầy Vương ở số phòng 601, cửa 1, tòa nhà 18, điện thoại nhà thầy là 62931074."
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          101
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "5 写汉字 Learn to write Tập viết chữ Hán",
+        "origin": "source",
+        "items": [
+          {
+            "page": 102,
+            "hanzi": "住",
+            "id": "b10-i01"
+          },
+          {
+            "page": 102,
+            "hanzi": "办",
+            "id": "b10-i02"
+          },
+          {
+            "page": 102,
+            "hanzi": "公",
+            "id": "b10-i03"
+          },
+          {
+            "page": 102,
+            "hanzi": "室",
+            "id": "b10-i04"
+          },
+          {
+            "page": 102,
+            "hanzi": "在",
+            "id": "b10-i05"
+          },
+          {
+            "page": 102,
+            "hanzi": "家",
+            "id": "b10-i06"
+          },
+          {
+            "page": 102,
+            "hanzi": "呢",
+            "id": "b10-i07"
+          },
+          {
+            "page": 102,
+            "hanzi": "知",
+            "id": "b10-i08"
+          },
+          {
+            "page": 102,
+            "hanzi": "道",
+            "id": "b10-i09"
+          },
+          {
+            "page": 102,
+            "hanzi": "电",
+            "id": "b10-i10"
+          },
+          {
+            "page": 102,
+            "hanzi": "话",
+            "id": "b10-i11"
+          },
+          {
+            "page": 102,
+            "hanzi": "号",
+            "id": "b10-i12"
+          },
+          {
+            "page": 102,
+            "hanzi": "手",
+            "id": "b10-i13"
+          },
+          {
+            "page": 102,
+            "hanzi": "机",
+            "id": "b10-i14"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          102
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Số điện thoại thường dùng",
+        "sourceHeading": "常用电话号码 Some useful telephone numbers Số điện thoại thường dùng ( bên Trung Quốc )",
+        "origin": "source",
+        "items": [
+          {
+            "page": 103,
+            "hanzi": "查号台：114",
+            "meaning": "Tổng đài hỏi số điện thoại: 114",
+            "id": "b11-i01",
+            "pinyin": "cháhàotái: yāo yāo sì",
+            "hanViet": "tra hiệu đài"
+          },
+          {
+            "page": 103,
+            "hanzi": "匪警电话：110",
+            "meaning": "Điện thoại báo cảnh sát: 110",
+            "id": "b11-i02",
+            "pinyin": "fěijǐng diànhuà: yāo yāo líng",
+            "hanViet": "phỉ cảnh điện thoại"
+          },
+          {
+            "page": 103,
+            "hanzi": "天气预报：121",
+            "meaning": "Dự báo thời tiết: 121",
+            "id": "b11-i03",
+            "pinyin": "tiānqì yùbào: yāo èr yāo",
+            "hanViet": "thiên khí dự báo"
+          },
+          {
+            "page": 103,
+            "hanzi": "火警电话：119",
+            "meaning": "Điện thoại báo cháy: 119",
+            "id": "b11-i04",
+            "pinyin": "huǒjǐng diànhuà: yāo yāo jiǔ",
+            "hanViet": "hỏa cảnh điện thoại"
+          },
+          {
+            "page": 103,
+            "hanzi": "急救电话：120",
+            "meaning": "Điện thoại cấp cứu: 120",
+            "id": "b11-i05",
+            "pinyin": "jíjiù diànhuà: yāo èr líng",
+            "hanViet": "cấp cứu điện thoại"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          103
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 94,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 95,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 96,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 97,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 98,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 99,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 100,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 101,
+        "blockIds": [
+          "b06",
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 102,
+        "blockIds": [
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 103,
+        "blockIds": [
+          "b11"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v1/l10",
+    "sourceSha256": "9a014b1928ec3702736195f3dc822b9c852d598643d81ea330ccba5a45b5f05c",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 59355,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 8435,
+        "endMs": 12060,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 13135,
+        "endMs": 15470,
+        "tokens": [
+          {
+            "text": "是",
+            "pinyin": "Shì",
+            "startMs": 13135,
+            "endMs": 13480
+          },
+          {
+            "text": "你",
+            "pinyin": "Nǐ",
+            "startMs": 14560,
+            "endMs": 14780
+          },
+          {
+            "text": "找",
+            "pinyin": "zhǎo",
+            "startMs": 14780,
+            "endMs": 14980
+          },
+          {
+            "text": "谁",
+            "pinyin": "shéi",
+            "startMs": 14980,
+            "endMs": 15260
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 16615,
+        "endMs": 20230,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 21345,
+        "endMs": 24430,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 25535,
+        "endMs": 26770,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 27665,
+        "endMs": 33350,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 34325,
+        "endMs": 37415,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 38375,
+        "endMs": 43645,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 45425,
+        "endMs": 47910,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 48945,
+        "endMs": 49600,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 50965,
+        "endMs": 51820,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i12",
+        "startMs": 52785,
+        "endMs": 53610,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {},
+  "notes": {},
+  "approvals": {}
+}

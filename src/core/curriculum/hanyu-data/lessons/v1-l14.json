@@ -1,0 +1,2025 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v1/l14",
+    "titleHanzi": "你的车是新的还是旧的",
+    "titleVi": "Xe của bạn mới hay cũ",
+    "pdfStart": 142,
+    "pdfEnd": 154,
+    "goals": [
+      "Hỏi và trả lời về đồ vật mới hay cũ, màu sắc của đồ vật.",
+      "Học mẫu câu vị ngữ chủ vị và câu hỏi lựa chọn."
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1: Sức khỏe của bạn thế nào",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Đọc bài khóa",
+        "items": [
+          {
+            "page": 142,
+            "speaker": "关经理",
+            "hanzi": "王老师，好久不见了。",
+            "pinyin": "Wáng lǎoshī, hǎojiǔ bú jiàn le.",
+            "id": "b01-i01",
+            "meaning": "Thầy Vương, lâu rồi không gặp."
+          },
+          {
+            "page": 142,
+            "speaker": "王老师",
+            "hanzi": "啊！关经理，欢迎，欢迎！",
+            "pinyin": "À! Guān jīnglǐ, huānyíng, huānyíng!",
+            "id": "b01-i02",
+            "meaning": "À! Giám đốc Quan, hoan nghênh, hoan nghênh!"
+          },
+          {
+            "page": 142,
+            "speaker": "关经理",
+            "hanzi": "您身体好吗？",
+            "pinyin": "Nín shēntǐ hǎo ma?",
+            "id": "b01-i03",
+            "meaning": "Sức khỏe thầy tốt chứ ạ?"
+          },
+          {
+            "page": 142,
+            "speaker": "王老师",
+            "hanzi": "很好。您身体怎么样？",
+            "pinyin": "Hěn hǎo. Nín shēntǐ zěnmeyàng?",
+            "id": "b01-i04",
+            "meaning": "Rất tốt. Sức khỏe anh thế nào?"
+          },
+          {
+            "page": 142,
+            "speaker": "关经理",
+            "hanzi": "马马虎虎。",
+            "pinyin": "Mǎmahūhū.",
+            "id": "b01-i05",
+            "meaning": "Tàm tạm thôi."
+          },
+          {
+            "page": 142,
+            "speaker": "王老师",
+            "hanzi": "最近工作忙不忙？",
+            "pinyin": "Zuìjìn gōngzuò máng bu máng?",
+            "id": "b01-i06",
+            "meaning": "Dạo này công việc có bận không?"
+          },
+          {
+            "page": 143,
+            "speaker": "关经理",
+            "hanzi": "不太忙，您呢？",
+            "pinyin": "Bú tài máng, nín ne?",
+            "id": "b01-i07",
+            "meaning": "Không bận lắm, còn thầy thì sao ạ?"
+          },
+          {
+            "page": 143,
+            "speaker": "王老师",
+            "hanzi": "刚开学，有点儿忙。喝点儿什么？茶还是咖啡？",
+            "pinyin": "Gāng kāi xué, yǒudiǎnr máng. Hē diǎnr shénme? Chá háishi kāfēi?",
+            "id": "b01-i08",
+            "meaning": "Mới khai giảng nên hơi bận một chút. Uống chút gì nhé? Trà hay cà phê?"
+          },
+          {
+            "page": 143,
+            "speaker": "关经理",
+            "hanzi": "喝杯茶吧！",
+            "pinyin": "Hē bēi chá ba!",
+            "id": "b01-i09",
+            "meaning": "Uống một tách trà đi ạ!"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          142,
+          143
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2: Xe đạp của bạn là mới hay cũ",
+        "sourceHeading": "（二）你的自行车是新的还是旧的",
+        "origin": "source",
+        "instructions": "Đọc bài khóa",
+        "items": [
+          {
+            "id": "b02-i00",
+            "page": 143,
+            "hanzi": "（楼下的自行车很多，下课后，田芳找自行车……）",
+            "pinyin": "(Lóuxià de zìxíngchē hěn duō, xià kè hòu, Tián Fāng zhǎo zìxíngchē……)",
+            "meaning": "(Dưới lầu có rất nhiều xe đạp, sau khi tan học, Điền Phương đi tìm xe đạp……)"
+          },
+          {
+            "page": 143,
+            "speaker": "田芳",
+            "hanzi": "我的车呢？",
+            "pinyin": "Wǒ de chē ne?",
+            "id": "b02-i01",
+            "meaning": "Xe của tôi đâu rồi?"
+          },
+          {
+            "page": 143,
+            "speaker": "张东",
+            "hanzi": "你的车是什么颜色的？",
+            "pinyin": "Nǐ de chē shì shénme yánsè de?",
+            "id": "b02-i02",
+            "meaning": "Xe của bạn màu gì?"
+          },
+          {
+            "page": 143,
+            "speaker": "田芳",
+            "hanzi": "蓝的。",
+            "pinyin": "Lán de.",
+            "id": "b02-i03",
+            "meaning": "Màu xanh lam."
+          },
+          {
+            "page": 143,
+            "speaker": "张东",
+            "hanzi": "是新的还是旧的？",
+            "pinyin": "Shì xīn de háishi jiù de?",
+            "id": "b02-i04",
+            "meaning": "Là xe mới hay xe cũ?"
+          },
+          {
+            "page": 143,
+            "speaker": "田芳",
+            "hanzi": "新的。",
+            "pinyin": "Xīn de.",
+            "id": "b02-i05",
+            "meaning": "Xe mới."
+          },
+          {
+            "page": 143,
+            "speaker": "张东",
+            "hanzi": "那辆蓝的是不是你的？",
+            "pinyin": "Nà liàng lán de shì bu shì nǐ de?",
+            "id": "b02-i06",
+            "meaning": "Chiếc màu xanh lam kia có phải của bạn không?"
+          },
+          {
+            "page": 144,
+            "speaker": "田芳",
+            "hanzi": "哪辆？",
+            "pinyin": "Nǎ liàng?",
+            "id": "b02-i07",
+            "meaning": "Chiếc nào cơ?"
+          },
+          {
+            "page": 144,
+            "speaker": "张东",
+            "hanzi": "那辆。",
+            "pinyin": "Nà liàng.",
+            "id": "b02-i08",
+            "meaning": "Chiếc kia kìa."
+          },
+          {
+            "page": 144,
+            "speaker": "田芳",
+            "hanzi": "不是。……啊，我的车在那儿呢。",
+            "pinyin": "Bú shì. ……À, wǒ de chē zài nàr ne.",
+            "id": "b02-i09",
+            "meaning": "Không phải. ……À, xe của tôi ở đằng kia kìa."
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          143,
+          144
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới & Tên riêng (15 từ chính · 6 từ phụ · 1 tên riêng)",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "instructions": "Học từ mới",
+        "items": [
+          {
+            "page": 144,
+            "hanzi": "经理",
+            "pinyin": "jīnglǐ",
+            "hanViet": "kinh lý",
+            "wordType": "danh từ",
+            "meaning": "giám đốc",
+            "id": "b03-i01"
+          },
+          {
+            "page": 144,
+            "hanzi": "好久",
+            "pinyin": "hǎojiǔ",
+            "hanViet": "hảo cửu",
+            "wordType": "danh từ",
+            "meaning": "đã lâu, rất lâu rồi",
+            "id": "b03-i02"
+          },
+          {
+            "page": 144,
+            "hanzi": "马马虎虎",
+            "pinyin": "mǎmahūhū",
+            "hanViet": "mã mã hổ hổ",
+            "wordType": "tính từ",
+            "meaning": "tạm, bình thường",
+            "id": "b03-i03"
+          },
+          {
+            "page": 144,
+            "hanzi": "最近",
+            "pinyin": "zuìjìn",
+            "hanViet": "tối cận",
+            "wordType": "danh từ",
+            "meaning": "gần đây, sắp tới",
+            "id": "b03-i04"
+          },
+          {
+            "page": 144,
+            "hanzi": "刚",
+            "pinyin": "gāng",
+            "hanViet": "cương",
+            "wordType": "phó từ",
+            "meaning": "vừa, mới",
+            "id": "b03-i05"
+          },
+          {
+            "page": 144,
+            "hanzi": "开学",
+            "pinyin": "kāi xué",
+            "hanViet": "khai học",
+            "wordType": "động từ",
+            "meaning": "khai giảng",
+            "id": "b03-i06"
+          },
+          {
+            "id": "b03-i16",
+            "hanzi": "开",
+            "pinyin": "kāi",
+            "hanViet": "khai",
+            "wordType": "Từ phụ · 动",
+            "meaning": "bắt đầu, mở",
+            "answerSource": "none",
+            "page": 144
+          },
+          {
+            "page": 144,
+            "hanzi": "有（一）点儿",
+            "pinyin": "yǒu (yī) diǎnr",
+            "hanViet": "hữu nhất điểm nhi",
+            "wordType": "phó từ",
+            "meaning": "hơi, một chút",
+            "id": "b03-i07"
+          },
+          {
+            "id": "b03-i17",
+            "hanzi": "点儿",
+            "pinyin": "diǎnr",
+            "hanViet": "điểm nhi",
+            "wordType": "Từ phụ · 量",
+            "meaning": "một chút, một ít",
+            "answerSource": "none",
+            "page": 144
+          },
+          {
+            "page": 144,
+            "hanzi": "还是",
+            "pinyin": "háishi",
+            "hanViet": "hoàn thị",
+            "wordType": "liên từ",
+            "meaning": "hay là",
+            "id": "b03-i08"
+          },
+          {
+            "page": 144,
+            "hanzi": "咖啡",
+            "pinyin": "kāfēi",
+            "hanViet": "ca phê",
+            "wordType": "danh từ",
+            "meaning": "cà phê",
+            "id": "b03-i09"
+          },
+          {
+            "page": 144,
+            "hanzi": "杯",
+            "pinyin": "bēi",
+            "hanViet": "bôi",
+            "wordType": "danh từ",
+            "meaning": "cốc",
+            "id": "b03-i10"
+          },
+          {
+            "page": 144,
+            "hanzi": "车",
+            "pinyin": "chē",
+            "hanViet": "xa",
+            "wordType": "danh từ",
+            "meaning": "xe",
+            "id": "b03-i11"
+          },
+          {
+            "id": "b03-i18",
+            "hanzi": "自行车",
+            "pinyin": "zìxíngchē",
+            "hanViet": "tự hành xa",
+            "wordType": "Từ phụ · 名",
+            "meaning": "xe đạp",
+            "answerSource": "none",
+            "page": 144
+          },
+          {
+            "id": "b03-i19",
+            "hanzi": "汽车",
+            "pinyin": "qìchē",
+            "hanViet": "khí xa",
+            "wordType": "Từ phụ · 名",
+            "meaning": "xe ô tô",
+            "answerSource": "none",
+            "page": 144
+          },
+          {
+            "id": "b03-i20",
+            "hanzi": "摩托车",
+            "pinyin": "mótuōchē",
+            "hanViet": "ma thác xa",
+            "wordType": "Từ phụ · 名",
+            "meaning": "xe máy",
+            "answerSource": "none",
+            "page": 144
+          },
+          {
+            "id": "b03-i21",
+            "hanzi": "出租车",
+            "pinyin": "chūzūchē",
+            "hanViet": "xuất tô xa",
+            "wordType": "Từ phụ · 名",
+            "meaning": "xe taxi",
+            "answerSource": "none",
+            "page": 144
+          },
+          {
+            "page": 145,
+            "hanzi": "颜色",
+            "pinyin": "yánsè",
+            "hanViet": "nhan sắc",
+            "wordType": "danh từ",
+            "meaning": "màu sắc",
+            "id": "b03-i12"
+          },
+          {
+            "page": 145,
+            "hanzi": "蓝",
+            "pinyin": "lán",
+            "hanViet": "lam",
+            "wordType": "tính từ",
+            "meaning": "màu xanh lam",
+            "id": "b03-i13"
+          },
+          {
+            "page": 145,
+            "hanzi": "辆",
+            "pinyin": "liàng",
+            "hanViet": "lượng",
+            "wordType": "loại từ",
+            "meaning": "chiếc, cái xe",
+            "id": "b03-i14"
+          },
+          {
+            "page": 145,
+            "hanzi": "啊",
+            "pinyin": "à",
+            "hanViet": "a",
+            "wordType": "thán từ",
+            "meaning": "thán từ dùng ở cuối câu",
+            "id": "b03-i15"
+          },
+          {
+            "id": "b03-i22",
+            "hanzi": "关",
+            "pinyin": "Guān",
+            "hanViet": "Quan",
+            "wordType": "专名 · Họ người",
+            "meaning": "Quan (họ người Trung Quốc)",
+            "answerSource": "none",
+            "page": 145
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          144,
+          145
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "instructions": "Đọc phần chú thích",
+        "items": [
+          {
+            "page": 145,
+            "title": "有（一）点儿忙",
+            "explanation": "Biểu thị chút ít, một chút (thường dùng cho sự việc không vừa ý).",
+            "id": "b04-i01",
+            "examples": [
+              {
+                "hanzi": "我最近有（一）点儿忙。",
+                "pinyin": "Wǒ zuìjìn yǒu(yì)diǎnr máng.",
+                "meaning": "Gần đây tôi hơi bận một chút.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有（一）点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "忙",
+                    "role": "adjective"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这个箱子有（一）点儿大。",
+                "pinyin": "Zhège xiāngzi yǒu(yì)diǎnr dà.",
+                "meaning": "Cái vali này hơi to một chút.",
+                "segments": [
+                  {
+                    "text": "这个箱子",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有（一）点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "大",
+                    "role": "adjective"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "page": 145,
+            "title": "啊，在那儿呢。",
+            "explanation": "Nghĩa của thán từ \"啊\" sẽ thay đổi theo sự thay đổi thanh điệu của nó. Khi phát âm ở thanh thứ 4 có nghĩa là \"đã hiểu ra\" hoặc \"đã biết\". Trợ từ ngữ khí “呢” dùng ở cuối câu trần thuật, biểu thị sự xác nhận.",
+            "id": "b04-i02",
+            "examples": [
+              {
+                "hanzi": "啊，知道了。",
+                "pinyin": "À, zhīdào le.",
+                "meaning": "À, biết rồi.",
+                "segments": [
+                  {
+                    "text": "啊",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，知道了。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我的车在那儿呢。",
+                "pinyin": "Wǒ de chē zài nàr ne.",
+                "meaning": "Xe của tôi ở đằng kia kìa.",
+                "segments": [
+                  {
+                    "text": "我的车",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "在那儿",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          145
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp 1: Câu vị ngữ chủ vị (1)",
+        "sourceHeading": "语法",
+        "origin": "source",
+        "instructions": "Tìm hiểu cấu trúc ngữ pháp",
+        "items": [
+          {
+            "page": 146,
+            "title": "主谓谓语句 (1)",
+            "explanation": "Câu có vị ngữ là cụm từ chủ vị, nói rõ hoặc miêu tả chủ ngữ gọi là câu vị ngữ chủ vị.",
+            "examples": [
+              {
+                "hanzi": "A: 你身体怎么样？ B: 我身体很好。",
+                "pinyin": "A: Nǐ shēntǐ zěnmeyàng? B: Wǒ shēntǐ hěn hǎo.",
+                "meaning": "A: Sức khỏe ông thế nào? B: Sức khỏe tôi rất tốt.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "身体",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "很好",
+                    "role": "adjective"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 她工作忙不忙？ B: 她工作不忙。",
+                "pinyin": "A: Tā gōngzuò máng bu máng? B: Tā gōngzuò bù máng.",
+                "meaning": "A: Công việc cô ấy bận không? B: Công việc cô ấy không bận.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "工作",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不忙",
+                    "role": "adjective"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01",
+            "rows": [
+              [
+                "大主语 (S)",
+                "谓语 (P) — 主语 (S')",
+                "谓语 (P) — 谓语 (P')"
+              ],
+              [
+                "我",
+                "身体",
+                "很好。"
+              ],
+              [
+                "她",
+                "工作",
+                "不忙。"
+              ]
+            ]
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          146
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp 2: Câu hỏi lựa chọn \"...还是...?\"",
+        "sourceHeading": "语法",
+        "origin": "source",
+        "instructions": "Tìm hiểu cấu trúc ngữ pháp",
+        "items": [
+          {
+            "page": 146,
+            "title": "选择问句：\"...还是...?\"",
+            "explanation": "Khi ước tính có 2 khả năng trở lên, sẽ dùng câu hỏi lựa chọn để hỏi.",
+            "examples": [
+              {
+                "hanzi": "A: 你的车是新的还是旧的？ B: 我的车是新的。",
+                "pinyin": "A: Nǐ de chē shì xīn de háishi jiù de? B: Wǒ de chē shì xīn de.",
+                "meaning": "A: Xe của bạn là xe mới hay xe cũ? B: Xe của tôi là xe mới.",
+                "segments": [
+                  {
+                    "text": "你的车",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是新的还是旧的",
+                    "role": "verb"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 你今天去还是明天去？ B: 我明天去。",
+                "pinyin": "A: Nǐ jīntiān qù háishi míngtiān qù? B: Wǒ míngtiān qù.",
+                "meaning": "A: Hôm nay bạn đi hay ngày mai đi? B: Ngày mai tôi đi.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "今天去还是明天去",
+                    "role": "verb"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这个人是男的还是女的？",
+                "pinyin": "Zhège rén shì nán de háishi nǚ de?",
+                "meaning": "Người này là nam hay nữ?",
+                "segments": [
+                  {
+                    "text": "这个人",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是男的还是女的",
+                    "role": "verb"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 你喝点儿什么，茶还是咖啡？ B: 喝点儿茶吧。",
+                "pinyin": "A: Nǐ hē diǎnr shénme, chá háishi kāfēi? B: Hē diǎnr chá ba.",
+                "meaning": "A: Ông uống chút gì, trà hay cà phê? B: Uống chút trà nhé.",
+                "segments": [
+                  {
+                    "text": "茶还是咖啡",
+                    "role": "object"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          146,
+          147
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp (tiếp): Câu hỏi tỉnh lược với \"...đâu?\"",
+        "sourceHeading": "(三) 怎么问 (5): 省略问句: “……呢?”",
+        "origin": "source",
+        "instructions": "Hỏi như thế nào (5): câu hỏi tỉnh lược \"...呢?\"",
+        "items": [
+          {
+            "page": 147,
+            "title": "Trong trường hợp không có câu văn trước và sau, hỏi về địa điểm.",
+            "explanation": "Trong trường hợp không có câu văn trước và sau, hỏi về địa điểm.",
+            "examples": [
+              {
+                "hanzi": "我的书呢？（= 我的书在哪儿？）",
+                "pinyin": "Wǒ de shū ne?",
+                "meaning": "Sách của tôi đâu? (= Sách của tôi ở đâu?)",
+                "segments": [
+                  {
+                    "text": "我的书",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我的自行车呢？（= 我的自行车在哪儿？）",
+                "pinyin": "Wǒ de zìxíngchē ne?",
+                "meaning": "Xe đạp của tôi đâu? (= Xe đạp của tôi ở đâu?)",
+                "segments": [
+                  {
+                    "text": "我的自行车",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          },
+          {
+            "page": 147,
+            "title": "Khi có câu văn trước và sau, ngữ nghĩa quyết định dựa theo câu văn trước và sau đó.",
+            "explanation": "Khi có câu văn trước và sau, ngữ nghĩa quyết định dựa theo câu văn trước và sau đó.",
+            "examples": [
+              {
+                "hanzi": "A: 这是谁的包？ B: 我的。 A: 那个呢？（那个包是谁的？） B: 我朋友的。",
+                "pinyin": "A: Zhè shì shéi de bāo? B: Wǒ de. A: Nàge ne? B: Wǒ péngyou de.",
+                "meaning": "A: Đây là túi của ai? B: Của tôi. A: Cái kia thì sao? B: Của bạn tôi.",
+                "segments": [
+                  {
+                    "text": "那个",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 你是哪国人？ B: 我是英国人。你呢？（= 你是哪国人？） A: 我是日本人。",
+                "pinyin": "A: Nǐ shì nǎ guó rén? B: Wǒ shì Yīngguórén. Nǐ ne? A: Wǒ shì Rìběnrén.",
+                "meaning": "A: Bạn là người nước nào? B: Tôi là người Anh. Còn bạn? A: Tôi là người Nhật.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 最近工作忙不忙？ B: 不太忙，您呢？（= 您忙吗？）",
+                "pinyin": "A: Zuìjìn gōngzuò máng bu máng? B: Bú tài máng, nín ne?",
+                "meaning": "A: Gần đây công việc bận không? B: Không bận lắm, còn ông?",
+                "segments": [
+                  {
+                    "text": "您",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i02"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          147
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "tone",
+        "title": "Ngữ điệu câu hỏi lựa chọn",
+        "sourceHeading": "(一) 选择问句的语调 The tones of the alternative questions",
+        "origin": "source",
+        "instructions": "Ngữ điệu câu hỏi lựa chọn The tones of the alternative questions",
+        "items": [
+          {
+            "page": 147,
+            "prompt": "选择问句的语调较高，语速慢，供选择的部分重读，连词“还是”轻读，“还是”前读升调，“还是”后读降调。",
+            "answerSource": "none",
+            "id": "b08-i01",
+            "explanation": "Ngữ điệu của câu hỏi lựa chọn khá cao, tốc độ chậm. Nhấn mạnh phần lựa chọn, trước liên từ “还是” lên giọng, phần sau “还是” xuống giọng.",
+            "examples": [
+              {
+                "hanzi": "你的车是'新的还是'旧的？ ↓",
+                "pinyin": "Nǐ de chē shì 'xīn de háishi 'jiù de? ↓",
+                "meaning": "Xe của bạn là mới hay cũ?",
+                "segments": [
+                  {
+                    "text": "新的还是旧的",
+                    "role": "verb"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你'今天去还是'明天去？ ↓",
+                "pinyin": "Nǐ 'jīntiān qù háishi 'míngtiān qù? ↓",
+                "meaning": "Bạn hôm nay đi hay ngày mai đi?",
+                "segments": [
+                  {
+                    "text": "今天去还是明天去",
+                    "role": "verb"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          147,
+          148
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "tone",
+        "title": "Ngữ điệu của câu hỏi tỉnh lược",
+        "sourceHeading": "(二) 省略问句的语调 The tones of the elliptical questions",
+        "origin": "source",
+        "instructions": "用“呢”的省略问句，“呢”前的单音节词要重读，句尾降调。",
+        "items": [
+          {
+            "page": 148,
+            "prompt": "用“呢”的省略问句，“呢”前的单音节词要重读，句尾读降调。例如：",
+            "answerSource": "none",
+            "id": "b09-i01",
+            "explanation": "Câu hỏi tỉnh lược dùng “呢”, từ đơn âm tiết trước “呢” cần nhấn mạnh. Cuối câu xuống giọng.",
+            "examples": [
+              {
+                "hanzi": "'笔呢？",
+                "pinyin": "'Bǐ ne?",
+                "meaning": "Bút đâu rồi?",
+                "segments": [
+                  {
+                    "text": "笔",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我去银行，'你呢？",
+                "pinyin": "Wǒ qù yínháng, 'nǐ ne?",
+                "meaning": "Tôi đi ngân hàng, còn bạn?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          148
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Bài tập ngữ âm",
+        "sourceHeading": "六 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "1 语音 Phonetics Ngữ âm",
+        "items": [
+          {
+            "page": 148,
+            "prompt": "(1) 辨音辨调 Pronunciations and tones",
+            "columns": [
+              "Âm 1",
+              "Âm 2",
+              "Âm 3",
+              "Âm 4"
+            ],
+            "rows": [
+              [
+                "gōngzuò",
+                "dòngzuò",
+                "qìchē",
+                "qí chē"
+              ],
+              [
+                "háishi",
+                "háizi",
+                "zuìjìn",
+                "shuǐjīn"
+              ],
+              [
+                "yánsè",
+                "yǎnsè",
+                "huòzhě",
+                "huǒchē"
+              ]
+            ],
+            "answerSource": "none",
+            "id": "b10-i01"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          148
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Đọc liền nhiều âm tiết",
+        "sourceHeading": "六 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "(2) 多音节连读 Multisyllabic liaison",
+        "items": [
+          {
+            "page": 148,
+            "prompt": "(2) 多音节连读",
+            "rows": [
+              [
+                "zìxíngchē",
+                "chūzūchē",
+                "jípǔchē",
+                "mótuōchē"
+              ],
+              [
+                "gōnggòng qìchē",
+                "wúguǐ diànchē",
+                "qīngguǐ diànchē"
+              ]
+            ],
+            "answerSource": "none",
+            "id": "b11-i01"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          148
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Đọc các cụm từ",
+        "sourceHeading": "六 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "(3) 朗读 Read out the following phrases",
+        "items": [
+          {
+            "page": 148,
+            "hanzi": "新书 新车 新词典 新地图 新毛衣 新雨伞\n旧书 旧车 旧词典 旧地图 旧毛衣 旧雨伞\n有点儿大 有点儿小 有点儿重 有点儿轻\n有点儿贵 有点儿难 有点儿多 有点儿少",
+            "pinyin": "xīn shū, xīn chē, xīn cídiǎn, xīn dìtú, xīn máoyī, xīn yǔsǎn\njiù shū, jiù chē, jiù cídiǎn, jiù dìtú, jiù máoyī, jiù yǔsǎn\nyǒudiǎnr dà, yǒudiǎnr xiǎo, yǒudiǎnr zhòng, yǒudiǎnr qīng\nyǒudiǎnr guì, yǒudiǎnr nán, yǒudiǎnr duō, yǒudiǎnr shǎo",
+            "meaning": "Sách mới, xe mới, từ điển mới, bản đồ mới, áo len mới, ô mới...\nSách cũ, xe cũ, từ điển cũ, bản đồ cũ, áo len cũ, ô cũ...",
+            "answerSource": "none",
+            "id": "b12-i01"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          148,
+          149
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词 Supplementary words Từ bổ sung",
+        "origin": "source",
+        "items": [
+          {
+            "page": 149,
+            "hanzi": "累",
+            "pinyin": "lèi",
+            "hanViet": "lũy",
+            "wordType": "Tính từ",
+            "meaning": "mệt",
+            "id": "b13-i01"
+          },
+          {
+            "page": 149,
+            "hanzi": "困",
+            "pinyin": "kùn",
+            "hanViet": "khốn",
+            "wordType": "Tính từ",
+            "meaning": "buồn ngủ",
+            "id": "b13-i02"
+          },
+          {
+            "page": 149,
+            "hanzi": "饿",
+            "pinyin": "è",
+            "hanViet": "ngạ",
+            "wordType": "Tính từ",
+            "meaning": "đói",
+            "id": "b13-i03"
+          },
+          {
+            "page": 149,
+            "hanzi": "冷",
+            "pinyin": "lěng",
+            "hanViet": "lãnh",
+            "wordType": "Tính từ",
+            "meaning": "lạnh",
+            "id": "b13-i04"
+          },
+          {
+            "page": 149,
+            "hanzi": "渴",
+            "pinyin": "kě",
+            "hanViet": "khát",
+            "wordType": "Tính từ",
+            "meaning": "khát nước",
+            "id": "b13-i05"
+          },
+          {
+            "page": 149,
+            "hanzi": "衬衣",
+            "pinyin": "chènyī",
+            "hanViet": "sấm y",
+            "wordType": "Danh từ",
+            "meaning": "áo sơ mi",
+            "id": "b13-i06"
+          },
+          {
+            "page": 149,
+            "hanzi": "毛衣",
+            "pinyin": "máoyī",
+            "hanViet": "mao y",
+            "wordType": "Danh từ",
+            "meaning": "áo len",
+            "id": "b13-i07"
+          },
+          {
+            "page": 149,
+            "hanzi": "黄",
+            "pinyin": "huáng",
+            "hanViet": "hoàng",
+            "wordType": "Tính từ",
+            "meaning": "màu vàng",
+            "id": "b13-i08"
+          },
+          {
+            "page": 149,
+            "hanzi": "灰",
+            "pinyin": "huī",
+            "hanViet": "hôi",
+            "wordType": "Tính từ",
+            "meaning": "màu xám",
+            "id": "b13-i09"
+          },
+          {
+            "page": 149,
+            "hanzi": "绿",
+            "pinyin": "lǜ",
+            "hanViet": "lục",
+            "wordType": "Tính từ",
+            "meaning": "màu xanh",
+            "id": "b13-i10"
+          },
+          {
+            "page": 149,
+            "hanzi": "照相机",
+            "pinyin": "zhàoxiàngjī",
+            "hanViet": "chiếu tương cơ",
+            "wordType": "Danh từ",
+            "meaning": "máy ảnh",
+            "id": "b13-i11"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          149
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises Bài tập thay thế",
+        "origin": "source",
+        "items": [
+          {
+            "page": 149,
+            "prompt": "Mẫu:\nA: 你身体怎么样？\nB: 很好。（我身体很好。）\nTừ/cụm từ thay thế (lần lượt): 她；爸爸；妈妈；王老师；你妈妈；我朋友",
+            "answerSource": "model-suggested",
+            "id": "b14-i01",
+            "answer": [
+              "A: 她身体怎么样？\nB: 很好。",
+              "A: 爸爸身体怎么样？\nB: 很好。",
+              "A: 妈妈身体怎么样？\nB: 很好。",
+              "A: 王老师身体怎么样？\nB: 很好。",
+              "A: 你妈妈身体怎么样？\nB: 很好。",
+              "A: 我朋友身体怎么样？\nB: 很好。"
+            ]
+          },
+          {
+            "page": 149,
+            "prompt": "Mẫu:\nA: 忙不忙？\nB: 很忙。（我很忙。）\nTừ/cụm từ thay thế (lần lượt): 累；困；饿；冷；渴",
+            "answerSource": "model-suggested",
+            "id": "b14-i02",
+            "answer": [
+              "A: 累不累？\nB: 很累。",
+              "A: 困不困？\nB: 很困。",
+              "A: 饿不饿？\nB: 很饿。",
+              "A: 冷不冷？\nB: 很冷。",
+              "A: 渴不渴？\nB: 很渴。"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "Mẫu:\nA: 你的自行车是什么颜色的？\nB: 蓝的。（我的自行车是蓝的。）\nTừ/cụm từ thay thế (lần lượt): 衬衣/白；毛衣/红；包/灰；雨伞/黄；箱子/绿；鞋/黑",
+            "answerSource": "model-suggested",
+            "id": "b14-i03",
+            "answer": [
+              "A: 你的衬衣是什么颜色的？\nB: 白的。",
+              "A: 你的毛衣是什么颜色的？\nB: 红的。",
+              "A: 你的包是什么颜色的？\nB: 灰的。",
+              "A: 你的雨伞是什么颜色的？\nB: 黄的。",
+              "A: 你的箱子是什么颜色的？\nB: 绿的。",
+              "A: 你的鞋是什么颜色的？\nB: 黑的。"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "Mẫu:\nA: 你的车是新的还是旧的？\nB: 新的。（我的车是新的。）\nTừ/cụm từ thay thế (lần lượt): 包；词典；箱子；本子；照相机；书",
+            "answerSource": "model-suggested",
+            "id": "b14-i04",
+            "answer": [
+              "A: 你的包是新的还是旧的？\nB: 新的。",
+              "A: 你的词典是新的还是旧的？\nB: 新的。",
+              "A: 你的箱子是新的还是旧的？\nB: 新的。",
+              "A: 你的本子是新的还是旧的？\nB: 新的。",
+              "A: 你的照相机是新的还是旧的？\nB: 新的。",
+              "A: 你的书是新的还是旧的？\nB: 新的。"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "Mẫu:\nA: 你喝茶还是喝咖啡？\nB: 咖啡。\nTừ/cụm từ thay thế (lần lượt): 吃米饭/吃馒头；喝啤酒/喝水；去邮局/去银行；买苹果/买橘子；买杂志/买报纸",
+            "answerSource": "model-suggested",
+            "id": "b14-i05",
+            "answer": [
+              "A: 你吃米饭还是吃馒头？\nB: 吃馒头。",
+              "A: 你喝啤酒还是喝水？\nB: 喝水。",
+              "A: 你去邮局还是去银行？\nB: 去银行。",
+              "A: 你买苹果还是买橘子？\nB: 买橘子。",
+              "A: 你买杂志还是买报纸？\nB: 买报纸。"
+            ]
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          149,
+          150
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Đặt câu hỏi",
+        "sourceHeading": "3 提问 Ask questions Đặt câu hỏi",
+        "origin": "source",
+        "instructions": "用“还是”提问 questions with “还是” Đặt câu hỏi với “还是”",
+        "items": [
+          {
+            "page": 151,
+            "prompt": "例: 你买苹果还是买橘子？",
+            "id": "b15-i01"
+          },
+          {
+            "page": 151,
+            "prompt": "(1) 去银行   去邮局",
+            "id": "b15-i02",
+            "answer": [
+              "你去银行还是去邮局？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 151,
+            "prompt": "(2) 蓝自行车   黑自行车",
+            "id": "b15-i03",
+            "answer": [
+              "你要蓝自行车还是黑自行车？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 151,
+            "prompt": "(3) 喝水   喝啤酒",
+            "id": "b15-i04",
+            "answer": [
+              "你喝水还是喝啤酒？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 151,
+            "prompt": "(4) 学习英语   学习法语",
+            "id": "b15-i05",
+            "answer": [
+              "你学习英语还是学习法语？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 151,
+            "prompt": "(5) 是学生   是老师",
+            "id": "b15-i06",
+            "answer": [
+              "你是学生还是老师？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 151,
+            "prompt": "(6) 新照相机   旧照相机",
+            "id": "b15-i07",
+            "answer": [
+              "你要新照相机还是旧照相机？"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          151
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Đặt câu hỏi với “..呢”",
+        "sourceHeading": "用“……呢”提问 questions with “……呢” Đặt câu hỏi với “..呢”",
+        "origin": "source",
+        "instructions": "用“……呢”提问 questions with “……呢” Đặt câu hỏi với “..呢”",
+        "items": [
+          {
+            "page": 151,
+            "prompt": "例: A: 我喝茶，你呢？\nB: 我也喝茶。",
+            "id": "b16-i01"
+          },
+          {
+            "page": 151,
+            "prompt": "(1) A: 麦克是美国人，________________?\nB: 玛丽是英国人。",
+            "id": "b16-i02",
+            "answer": [
+              "玛丽呢"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 151,
+            "prompt": "(2) A: 这是我的词典，________________?\nB: 我的在这儿呢。",
+            "id": "b16-i03",
+            "answer": [
+              "你的呢"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 151,
+            "prompt": "(3) A: 田芳学习英语，________________?\nB: 张东也学习英语。",
+            "id": "b16-i04",
+            "answer": [
+              "张东呢"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 151,
+            "prompt": "(4) A: 我骑车去学校，________________?\nB: 我也骑车去。",
+            "id": "b16-i05",
+            "answer": [
+              "你呢"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 151,
+            "prompt": "(5) A: 这些是中药，________________?\nB: 那些是酒。",
+            "id": "b16-i06",
+            "answer": [
+              "那些呢"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 152,
+            "prompt": "(6) A: 我的车是蓝的，________________?\nB: 黑的。",
+            "id": "b16-i07",
+            "answer": [
+              "你的呢"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          151,
+          152
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sắp xếp thành câu",
+        "sourceHeading": "4 组句 Construct sentences Sắp xếp thành câu",
+        "origin": "source",
+        "instructions": "Construct sentences Sắp xếp thành câu",
+        "items": [
+          {
+            "page": 152,
+            "prompt": "例: 他 日本 是 韩国 学生 还是\n→ 他是日本学生还是韩国学生？",
+            "id": "b17-i01"
+          },
+          {
+            "page": 152,
+            "prompt": "(1) 你的 蓝的 车 是 还是 红的\n→",
+            "id": "b17-i02",
+            "answer": [
+              "你的车是蓝的还是红的？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 152,
+            "prompt": "(2) 这辆 车 是 还是 你的 田芳的\n→",
+            "id": "b17-i03",
+            "answer": [
+              "这辆车是你的还是田芳的？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 152,
+            "prompt": "(3) 张东 日语 英语 学习 还是\n→",
+            "id": "b17-i04",
+            "answer": [
+              "张东学习日语还是英语？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 152,
+            "prompt": "(4) 还是 他的 自行车 旧的 新的 是\n→",
+            "id": "b17-i05",
+            "answer": [
+              "他的自行车是旧的还是新的？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 152,
+            "prompt": "(5) 你 喝 茶 咖啡 喝 还是\n→",
+            "id": "b17-i06",
+            "answer": [
+              "你喝茶还是喝咖啡？"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          152
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Luyện tập theo câu mẫu",
+        "sourceHeading": "5 按照例句作练习 Rephrase the sentences after the model given Luyện tập theo câu mẫu",
+        "origin": "source",
+        "instructions": "Rephrase the sentences after the model given Luyện tập theo câu mẫu",
+        "items": [
+          {
+            "page": 152,
+            "prompt": "例: 这是我的箱子。→ 这个箱子是我的。",
+            "id": "b18-i01"
+          },
+          {
+            "page": 152,
+            "prompt": "(1) 这是一件红毛衣。\n→",
+            "id": "b18-i02",
+            "answer": [
+              "这件毛衣是红的。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 152,
+            "prompt": "(2) 这是王老师的书。\n→",
+            "id": "b18-i03",
+            "answer": [
+              "这本书是王老师的。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 152,
+            "prompt": "(3) 这是一本法文词典。\n→",
+            "id": "b18-i04",
+            "answer": [
+              "这本词典是法文的。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 153,
+            "prompt": "(4) 这是一辆新车。\n→",
+            "id": "b18-i05",
+            "answer": [
+              "这辆车是新的。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 153,
+            "prompt": "(5) 那是田芳的手机。\n→",
+            "id": "b18-i06",
+            "answer": [
+              "那个手机是田芳的。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 153,
+            "prompt": "(6) 这是一个旧照相机。\n→",
+            "id": "b18-i07",
+            "answer": [
+              "这个照相机是旧的。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          152,
+          153
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Diễn đạt thành đoạn văn",
+        "sourceHeading": "6 成段表达 Express yourself Diễn đạt thành đoạn văn",
+        "origin": "source",
+        "instructions": "Express yourself Diễn đạt thành đoạn văn",
+        "items": [
+          {
+            "page": 153,
+            "hanzi": "(1) 教学楼前边的自行车很多。田芳下课后要找自己的自行车。田芳的自行车是新的。张东问她，你的自行车是什么颜色的？田芳说是蓝的。张东说，那辆蓝车是不是你的？田芳说，我的自行车是新的，不是旧的，那辆不是我的。忽然，田芳看见了自己的自行车，她说，啊，我的自行车在那儿呢。",
+            "meaning": "(1) Xe đạp ở phía trước tòa nhà dạy học rất nhiều. Sau giờ học, Điền Phương muốn tìm xe đạp của mình. Xe đạp của Điền Phương là xe mới. Trương Đông hỏi cô ấy, xe đạp của cậu màu gì? Điền Phương nói màu xanh. Trương Đông nói, chiếc xe màu xanh kia có phải của cậu không? Điền Phương nói, xe đạp của tớ là xe mới, không phải xe cũ, chiếc kia không phải của tớ. Bỗng nhiên, Điền Phương nhìn thấy xe đạp của mình, cô ấy nói, á, xe đạp của tớ ở đằng kia kìa.",
+            "id": "b19-i01",
+            "pinyin": "(1) Jiàoxuélóu qiánbiān de zìxíngchē hěn duō. Tián Fāng xiàkè hòu yào zhǎo zìjǐ de zìxíngchē. Tián Fāng de zìxíngchē shì xīn de. Zhāng Dōng wèn tā, nǐ de zìxíngchē shì shénme yánsè de? Tián Fāng shuō shì lán de. Zhāng Dōng shuō, nà liàng lán chē shì bu shì nǐ de? Tián Fāng shuō, wǒ de zìxíngchē shì xīn de, bú shì jiù de, nà liàng bú shì wǒ de. Hūrán, Tián Fāng kànjiàn le zìjǐ de zìxíngchē, tā shuō, à, wǒ de zìxíngchē zài nàr ne."
+          },
+          {
+            "page": 153,
+            "hanzi": "(2) 我也有一辆自行车，但不是蓝的，是黑的。我的车不新，是一辆旧车。它不是我买的，是一个朋友送的。这辆车不好看，但是很轻，很好骑，我每天骑车来学校。",
+            "meaning": "(2) Tôi cũng có một chiếc xe đạp, nhưng không phải màu xanh, mà là màu đen. Xe của tôi không mới, là một chiếc xe cũ. Nó không phải do tôi mua, là một người bạn tặng. Chiếc xe này trông không đẹp, nhưng rất nhẹ, rất dễ đi, ngày nào tôi cũng đạp xe đến trường.",
+            "id": "b19-i02",
+            "pinyin": "(2) Wǒ yě yǒu yí liàng zìxíngchē, dàn bú shì lán de, shì hēi de. Wǒ de chē bù xīn, shì yí liàng jiù chē. Tā bú shì wǒ mǎi de, shì yí ge péngyou sòng de. Zhè liàng chē bù hǎokàn, dànshì hěn qīng, hěn hǎo qí, wǒ měi tiān qíchē lái xuéxiào."
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          153
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词 Supplementary words Từ bổ sung",
+        "origin": "source",
+        "items": [
+          {
+            "page": 153,
+            "hanzi": "忽然",
+            "pinyin": "hūrán",
+            "meaning": "đột nhiên",
+            "id": "b20-i01",
+            "hanViet": "hốt nhiên"
+          },
+          {
+            "page": 153,
+            "hanzi": "看见",
+            "pinyin": "kànjiàn",
+            "meaning": "nhìn thấy",
+            "id": "b20-i02",
+            "hanViet": "khán kiến"
+          },
+          {
+            "page": 153,
+            "hanzi": "它",
+            "pinyin": "tā",
+            "meaning": "nó",
+            "id": "b20-i03",
+            "hanViet": "tha"
+          },
+          {
+            "page": 153,
+            "hanzi": "送",
+            "pinyin": "sòng",
+            "meaning": "tặng",
+            "id": "b20-i04",
+            "hanViet": "tống"
+          },
+          {
+            "page": 153,
+            "hanzi": "好看",
+            "pinyin": "hǎokàn",
+            "meaning": "đẹp, ưa nhìn",
+            "id": "b20-i05",
+            "hanViet": "hảo khán"
+          },
+          {
+            "page": 153,
+            "hanzi": "好骑",
+            "pinyin": "hǎo qí",
+            "meaning": "dễ đi (xe)",
+            "id": "b20-i06",
+            "hanViet": "hảo kỵ"
+          },
+          {
+            "page": 153,
+            "hanzi": "骑",
+            "pinyin": "qí",
+            "meaning": "đi xe, cưỡi",
+            "id": "b20-i07",
+            "hanViet": "kỵ"
+          },
+          {
+            "page": 153,
+            "hanzi": "每天",
+            "pinyin": "měi tiān",
+            "meaning": "hàng ngày",
+            "id": "b20-i08",
+            "hanViet": "mỗi thiên"
+          },
+          {
+            "page": 153,
+            "hanzi": "来",
+            "pinyin": "lái",
+            "meaning": "đến",
+            "id": "b20-i09",
+            "hanViet": "lai"
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          153
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "7 写汉字 Learn to write Tập viết chữ Hán",
+        "origin": "source",
+        "instructions": "Learn to write Tập viết chữ Hán",
+        "items": [
+          {
+            "page": 154,
+            "hanzi": "刚",
+            "id": "b21-i01"
+          },
+          {
+            "page": 154,
+            "hanzi": "近",
+            "id": "b21-i02"
+          },
+          {
+            "page": 154,
+            "hanzi": "欢",
+            "id": "b21-i03"
+          },
+          {
+            "page": 154,
+            "hanzi": "迎",
+            "id": "b21-i04"
+          },
+          {
+            "page": 154,
+            "hanzi": "开",
+            "id": "b21-i05"
+          },
+          {
+            "page": 154,
+            "hanzi": "点",
+            "id": "b21-i06"
+          },
+          {
+            "page": 154,
+            "hanzi": "儿",
+            "id": "b21-i07"
+          },
+          {
+            "page": 154,
+            "hanzi": "喝",
+            "id": "b21-i08"
+          },
+          {
+            "page": 154,
+            "hanzi": "自",
+            "id": "b21-i09"
+          },
+          {
+            "page": 154,
+            "hanzi": "车",
+            "id": "b21-i10"
+          },
+          {
+            "page": 154,
+            "hanzi": "色",
+            "id": "b21-i11"
+          },
+          {
+            "page": 154,
+            "hanzi": "蓝",
+            "id": "b21-i12"
+          }
+        ],
+        "id": "b21",
+        "pages": [
+          154
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 142,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 143,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 144,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 145,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 146,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 147,
+        "blockIds": [
+          "b06",
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 148,
+        "blockIds": [
+          "b08",
+          "b09",
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 149,
+        "blockIds": [
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 150,
+        "blockIds": [
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 151,
+        "blockIds": [
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 152,
+        "blockIds": [
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 153,
+        "blockIds": [
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 154,
+        "blockIds": [
+          "b21"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v1/l14",
+    "sourceSha256": "ef25fe1449e8878de9848618977f2d381347df101c7deafbd527416b184bd694",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 90815,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 17775,
+        "endMs": 20590,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 21395,
+        "endMs": 25285,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 26255,
+        "endMs": 28000,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 28815,
+        "endMs": 32235,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 32955,
+        "endMs": 33905,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 34905,
+        "endMs": 37735,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 38715,
+        "endMs": 40480,
+        "tokens": [
+          {
+            "text": "不",
+            "pinyin": "Bú",
+            "startMs": 38715,
+            "endMs": 38890
+          },
+          {
+            "text": "太",
+            "pinyin": "tài",
+            "startMs": 38890,
+            "endMs": 39130
+          },
+          {
+            "text": "忙",
+            "pinyin": "máng",
+            "startMs": 39130,
+            "endMs": 39370
+          },
+          {
+            "text": "您",
+            "pinyin": "nín",
+            "startMs": 39930,
+            "endMs": 40170
+          },
+          {
+            "text": "呢",
+            "pinyin": "ne",
+            "startMs": 40170,
+            "endMs": 40410
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 41265,
+        "endMs": 47585,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 48485,
+        "endMs": 49470,
+        "tokens": [
+          {
+            "text": "喝",
+            "pinyin": "Hē",
+            "startMs": 48485,
+            "endMs": 48670
+          },
+          {
+            "text": "杯",
+            "pinyin": "bēi",
+            "startMs": 48670,
+            "endMs": 48850
+          },
+          {
+            "text": "茶",
+            "pinyin": "chá",
+            "startMs": 48850,
+            "endMs": 49170
+          },
+          {
+            "text": "吧",
+            "pinyin": "ba",
+            "startMs": 49170,
+            "endMs": 49470
+          }
+        ]
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 58355,
+        "endMs": 59555,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 60805,
+        "endMs": 63855,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 65125,
+        "endMs": 65790,
+        "tokens": [
+          {
+            "text": "蓝",
+            "pinyin": "Lán",
+            "startMs": 65210,
+            "endMs": 65470
+          },
+          {
+            "text": "的",
+            "pinyin": "de",
+            "startMs": 65470,
+            "endMs": 65790
+          }
+        ]
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 66475,
+        "endMs": 69425,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 70455,
+        "endMs": 71220,
+        "tokens": [
+          {
+            "text": "新",
+            "pinyin": "Xīn",
+            "startMs": 70455,
+            "endMs": 70810
+          },
+          {
+            "text": "的",
+            "pinyin": "de",
+            "startMs": 70810,
+            "endMs": 71190
+          }
+        ]
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 72195,
+        "endMs": 75450,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 76165,
+        "endMs": 76915,
+        "tokens": [
+          {
+            "text": "哪",
+            "pinyin": "Nǎ",
+            "startMs": 76230,
+            "endMs": 76450
+          },
+          {
+            "text": "辆",
+            "pinyin": "liàng",
+            "startMs": 76450,
+            "endMs": 76790
+          }
+        ]
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 77745,
+        "endMs": 78505,
+        "tokens": [
+          {
+            "text": "那",
+            "pinyin": "Nà",
+            "startMs": 77745,
+            "endMs": 78050
+          },
+          {
+            "text": "辆",
+            "pinyin": "liàng",
+            "startMs": 78050,
+            "endMs": 78490
+          }
+        ]
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 79405,
+        "endMs": 84395,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b10-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b11-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b12-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b15-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b16-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b17-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b18-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

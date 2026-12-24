@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v1/l8",
+  "sourceSha256": "b250177e2f1c0fd503195f0561158e766ba22cae29e6311f0dffc05290916564",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 58525,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 10445,
+      "endMs": 11620,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 12595,
+      "endMs": 18240,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 19065,
+      "endMs": 19850,
+      "tokens": [
+        {
+          "text": "三",
+          "pinyin": "Sān",
+          "startMs": 19065,
+          "endMs": 19360
+        },
+        {
+          "text": "块",
+          "pinyin": "kuài",
+          "startMs": 19360,
+          "endMs": 19740
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 20695,
+      "endMs": 25190,
+      "tokens": [
+        {
+          "text": "三",
+          "pinyin": "Sān",
+          "startMs": 20695,
+          "endMs": 21040
+        },
+        {
+          "text": "块",
+          "pinyin": "kuài",
+          "startMs": 21040,
+          "endMs": 21440
+        },
+        {
+          "text": "太",
+          "pinyin": "Tài",
+          "startMs": 22220,
+          "endMs": 22640
+        },
+        {
+          "text": "贵",
+          "pinyin": "guì",
+          "startMs": 22640,
+          "endMs": 22940
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "startMs": 22940,
+          "endMs": 23180
+        },
+        {
+          "text": "两",
+          "pinyin": "Liǎng",
+          "startMs": 24060,
+          "endMs": 24280
+        },
+        {
+          "text": "块",
+          "pinyin": "kuài",
+          "startMs": 24280,
+          "endMs": 24640
+        },
+        {
+          "text": "五",
+          "pinyin": "wǔ",
+          "startMs": 24640,
+          "endMs": 24900
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba",
+          "startMs": 24900,
+          "endMs": 25120
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 26025,
+      "endMs": 27330,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 28145,
+      "endMs": 29645,
+      "tokens": [
+        {
+          "text": "我",
+          "pinyin": "Wǒ",
+          "startMs": 28145,
+          "endMs": 28400
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "startMs": 28400,
+          "endMs": 28760
+        },
+        {
+          "text": "五",
+          "pinyin": "wǔ",
+          "startMs": 28760,
+          "endMs": 29200
+        },
+        {
+          "text": "斤",
+          "pinyin": "jīn",
+          "startMs": 29200,
+          "endMs": 29500
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 30305,
+      "endMs": 31855,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 32625,
+      "endMs": 34455,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 35385,
+      "endMs": 36190,
+      "tokens": [
+        {
+          "text": "两",
+          "pinyin": "Liǎng",
+          "startMs": 35385,
+          "endMs": 35660
+        },
+        {
+          "text": "块",
+          "pinyin": "kuài",
+          "startMs": 35660,
+          "endMs": 36080
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 36935,
+      "endMs": 40820,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i11",
+      "startMs": 41315,
+      "endMs": 45895,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i12",
+      "startMs": 46545,
+      "endMs": 47440,
+      "tokens": [
+        {
+          "text": "给",
+          "pinyin": "Gěi",
+          "startMs": 46545,
+          "endMs": 46740
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "startMs": 46740,
+          "endMs": 46940
+        },
+        {
+          "text": "钱",
+          "pinyin": "qián",
+          "startMs": 46940,
+          "endMs": 47280
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i13",
+      "startMs": 48035,
+      "endMs": 51660,
+      "tokens": []
+    }
+  ]
+}

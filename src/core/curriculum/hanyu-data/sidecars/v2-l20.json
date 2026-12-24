@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v2/l20",
+  "sourceSha256": "0bdfdab4af89953f3acfd47ba6fbb1cc5cc203a5e5ea209c135d3c491ead1a95",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 97135,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 17175,
+      "endMs": 20010,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 21225,
+      "endMs": 23740,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 25475,
+      "endMs": 29450,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 30965,
+      "endMs": 32465,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 33905,
+      "endMs": 35215,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 36375,
+      "endMs": 37385,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 44695,
+      "endMs": 47850,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 48935,
+      "endMs": 56625,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 57985,
+      "endMs": 61265,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 62255,
+      "endMs": 70340,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 71445,
+      "endMs": 73300,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 74415,
+      "endMs": 77505,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 78765,
+      "endMs": 79495,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i08",
+      "startMs": 80605,
+      "endMs": 82740,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i09",
+      "startMs": 84025,
+      "endMs": 88595,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i10",
+      "startMs": 89285,
+      "endMs": 90070,
+      "tokens": []
+    }
+  ]
+}

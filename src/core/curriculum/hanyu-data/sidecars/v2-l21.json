@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v2/l21",
+  "sourceSha256": "9a1f002f7904f4a64526c7c263ae20f5ed6a11f4a7875d129544527ef49489c0",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 148765,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 17235,
+      "endMs": 22955,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 29955,
+      "endMs": 35290,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 36745,
+      "endMs": 39870,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 40875,
+      "endMs": 45655,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 46775,
+      "endMs": 57115,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 58155,
+      "endMs": 62245,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 63905,
+      "endMs": 67355,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 68755,
+      "endMs": 77070,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 78585,
+      "endMs": 92050,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 99925,
+      "endMs": 104000,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 104925,
+      "endMs": 108840,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 109485,
+      "endMs": 114490,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 115705,
+      "endMs": 118025,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 119715,
+      "endMs": 128670,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 129795,
+      "endMs": 131220,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 132115,
+      "endMs": 135110,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i08",
+      "startMs": 136355,
+      "endMs": 137870,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i09",
+      "startMs": 139075,
+      "endMs": 140590,
+      "tokens": []
+    }
+  ]
+}

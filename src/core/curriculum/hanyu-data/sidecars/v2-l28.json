@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v2/l28",
+  "sourceSha256": "75e03df5fb98abbf7ef74e927aaf7245f2f14aca4e333cf6aeda8bee89f40e77",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 185745,
+  "cues": [
+    {
+      "itemId": "b01-i02",
+      "startMs": 17045,
+      "endMs": 19460,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 20145,
+      "endMs": 29605,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 30475,
+      "endMs": 38900,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 39665,
+      "endMs": 42175,
+      "tokens": [
+        {
+          "text": "我",
+          "pinyin": "Wǒ",
+          "startMs": 39665,
+          "endMs": 39910
+        },
+        {
+          "text": "再",
+          "pinyin": "zài",
+          "startMs": 39910,
+          "endMs": 40370
+        },
+        {
+          "text": "带",
+          "pinyin": "dài",
+          "startMs": 40370,
+          "endMs": 40590
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "startMs": 40590,
+          "endMs": 40830
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "startMs": 40830,
+          "endMs": 41110
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "startMs": 41110,
+          "endMs": 41410
+        },
+        {
+          "text": "几",
+          "pinyin": "jǐ",
+          "startMs": 41410,
+          "endMs": 41630
+        },
+        {
+          "text": "套",
+          "pinyin": "tào",
+          "startMs": 41630,
+          "endMs": 41890
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba",
+          "startMs": 41890,
+          "endMs": 42150
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 42945,
+      "endMs": 54835,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 56945,
+      "endMs": 64875,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 66235,
+      "endMs": 70410,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i11",
+      "startMs": 71085,
+      "endMs": 71680,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i12",
+      "startMs": 72855,
+      "endMs": 77430,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i14",
+      "startMs": 85555,
+      "endMs": 87640,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i15",
+      "startMs": 88615,
+      "endMs": 101350,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i16",
+      "startMs": 102795,
+      "endMs": 105530,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i17",
+      "startMs": 107025,
+      "endMs": 121800,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i18",
+      "startMs": 123145,
+      "endMs": 124930,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i19",
+      "startMs": 125915,
+      "endMs": 127770,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i20",
+      "startMs": 128375,
+      "endMs": 129700,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i21",
+      "startMs": 130715,
+      "endMs": 134940,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i22",
+      "startMs": 135865,
+      "endMs": 137900,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i23",
+      "startMs": 139135,
+      "endMs": 154375,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i24",
+      "startMs": 155475,
+      "endMs": 157700,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i25",
+      "startMs": 158785,
+      "endMs": 179485,
+      "tokens": []
+    }
+  ]
+}

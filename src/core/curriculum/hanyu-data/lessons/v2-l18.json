@@ -1,0 +1,1987 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v2/l18",
+    "titleHanzi": "第十八课 我去邮局寄包裹",
+    "titleVi": "BÀI 18: TÔI ĐI BƯU ĐIỆN GỬI BƯU PHẨM",
+    "pdfStart": 40,
+    "pdfEnd": 51,
+    "goals": [],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc - (一) 我去邮局寄包裹",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "instructions": "(田芳在楼门口遇见张东) (Điền Phương gặp Trương Đông ở trước cửa)",
+        "items": [
+          {
+            "page": 40,
+            "speaker": "田芳",
+            "hanzi": "张东，你要去哪儿？",
+            "pinyin": "Zhāng Dōng, nǐ yào qù nǎr?",
+            "meaning": "Trương Đông, bạn đi đâu thế?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 40,
+            "speaker": "张东",
+            "hanzi": "我去邮局寄包裹，顺便去书店买一本书。你去吗？",
+            "pinyin": "Wǒ qù yóujú jì bāoguǒ, shùnbiàn qù shūdiàn mǎi yì běn shū. Nǐ qù ma?",
+            "meaning": "Tôi đi bưu điện gửi bưu phẩm, tiện thể ghé hiệu sách mua một cuốn sách. Bạn đi không?",
+            "id": "b01-i02"
+          },
+          {
+            "page": 40,
+            "speaker": "田芳",
+            "hanzi": "不去，一会儿玛丽来找我。你顺便替我买几张邮票和一份青年报吧。",
+            "pinyin": "Bú qù, yíhuìr Mǎlì lái zhǎo wǒ. Nǐ shùnbiàn tì wǒ mǎi jǐ zhāng yóupiào hé yí fèn Qīngniánbào ba.",
+            "meaning": "Không đi, lát nữa Mary tới tìm tôi. Bạn tiện thể mua giúp tôi mấy cái tem và một tờ Thanh niên báo nhé.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 40,
+            "speaker": "张东",
+            "hanzi": "好的。",
+            "pinyin": "Hǎo de.",
+            "meaning": "Được thôi.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 41,
+            "speaker": "田芳",
+            "hanzi": "我给你拿钱。",
+            "pinyin": "Wǒ gěi nǐ ná qián.",
+            "meaning": "Tôi đưa tiền cho bạn.",
+            "id": "b01-i05"
+          },
+          {
+            "page": 41,
+            "speaker": "张东",
+            "hanzi": "不用，先用我的钱买吧。",
+            "pinyin": "Búyòng, xiān yòng wǒ de qián mǎi ba.",
+            "meaning": "Khỏi cần, cứ dùng tiền của tôi mua đi.",
+            "id": "b01-i06"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          40,
+          41
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc - (二) 外贸代表团明天去上海参观",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "instructions": "(珍妮来宿舍找玛丽) (Trân Ni tới ký túc xá tìm Ma-li)",
+        "items": [
+          {
+            "page": 41,
+            "speaker": "珍妮",
+            "hanzi": "玛丽，我明天去上海。",
+            "pinyin": "Zhēnní: Mǎlì, wǒ míngtiān qù Shànghǎi.",
+            "meaning": "Ma-li, ngày mai tôi đi Thượng Hải.",
+            "id": "b02-i01"
+          },
+          {
+            "page": 41,
+            "speaker": "玛丽",
+            "hanzi": "你去上海旅行吗？",
+            "pinyin": "Mǎlì: Nǐ qù Shànghǎi lǚxíng ma?",
+            "meaning": "Bạn đi Thượng Hải du lịch à?",
+            "id": "b02-i02"
+          },
+          {
+            "page": 41,
+            "speaker": "珍妮",
+            "hanzi": "不，明天一个外贸代表团去上海参观，我去给他们当翻译。",
+            "pinyin": "Bù, míngtiān yí ge wàimào dàibiǎotuán qù Shànghǎi cānguān, wǒ qù gěi tāmen dāng fānyì.",
+            "meaning": "Không, ngày mai một đoàn đại biểu ngoại thương đi Thượng Hải tham quan, tôi đi làm phiên dịch cho họ.",
+            "id": "b02-i03"
+          },
+          {
+            "page": 41,
+            "speaker": "玛丽",
+            "hanzi": "坐飞机去还是坐火车去？",
+            "pinyin": "Zuò fēijī qù háishi zuò huǒchē qù?",
+            "meaning": "Đi máy bay hay đi tàu hỏa?",
+            "id": "b02-i04"
+          },
+          {
+            "page": 41,
+            "speaker": "珍妮",
+            "hanzi": "坐飞机去。",
+            "pinyin": "Zuò fēijī qù.",
+            "meaning": "Đi máy bay.",
+            "id": "b02-i05"
+          },
+          {
+            "page": 41,
+            "speaker": "玛丽",
+            "hanzi": "什么时候回来？",
+            "pinyin": "Shénme shíhou huílai?",
+            "meaning": "Bao giờ thì về?",
+            "id": "b02-i06"
+          },
+          {
+            "page": 41,
+            "speaker": "珍妮",
+            "hanzi": "八号回来。替我办一件事，行吗？",
+            "pinyin": "Bā hào huílai. Tì wǒ bàn yí jiàn shì, xíng ma?",
+            "meaning": "Mùng 8 về. Giúp tôi làm một việc được không?",
+            "id": "b02-i07"
+          },
+          {
+            "page": 42,
+            "speaker": "玛丽",
+            "hanzi": "什么事？你说吧。",
+            "pinyin": "Shénme shì? Nǐ shuō ba.",
+            "meaning": "Việc gì thế? Bạn nói đi.",
+            "id": "b02-i08"
+          },
+          {
+            "page": 42,
+            "speaker": "珍妮",
+            "hanzi": "帮我浇一下儿花。",
+            "pinyin": "Bāng wǒ jiāo yíxiàr huā.",
+            "meaning": "Giúp tôi tưới hoa chút nhé.",
+            "id": "b02-i09"
+          },
+          {
+            "page": 42,
+            "speaker": "玛丽",
+            "hanzi": "行，没问题。",
+            "pinyin": "Xíng, méi wèntí.",
+            "meaning": "Được, không vấn đề gì.",
+            "id": "b02-i10"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          41,
+          42
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí New Words - Từ mới",
+        "origin": "source",
+        "items": [
+          {
+            "page": 42,
+            "hanzi": "包裹",
+            "pinyin": "bāoguǒ",
+            "hanViet": "bao khỏa",
+            "wordType": "名",
+            "meaning": "bưu phẩm, bưu kiện",
+            "id": "b03-i01"
+          },
+          {
+            "page": 42,
+            "hanzi": "顺便",
+            "pinyin": "shùnbiàn",
+            "hanViet": "thuận tiện",
+            "wordType": "副",
+            "meaning": "nhân tiện, tiện thể",
+            "id": "b03-i02"
+          },
+          {
+            "page": 42,
+            "hanzi": "替",
+            "pinyin": "tì",
+            "hanViet": "thế",
+            "wordType": "介",
+            "meaning": "thế, thay thế",
+            "id": "b03-i03"
+          },
+          {
+            "page": 42,
+            "hanzi": "邮票",
+            "pinyin": "yóupiào",
+            "hanViet": "bưu phiếu",
+            "wordType": "名",
+            "meaning": "tem thư",
+            "id": "b03-i04"
+          },
+          {
+            "page": 42,
+            "hanzi": "份",
+            "pinyin": "fèn",
+            "hanViet": "phần, phận",
+            "wordType": "量",
+            "meaning": "phần, số, bản",
+            "id": "b03-i05"
+          },
+          {
+            "page": 42,
+            "hanzi": "青年",
+            "pinyin": "qīngnián",
+            "hanViet": "thanh niên",
+            "wordType": "名",
+            "meaning": "thanh niên",
+            "id": "b03-i06"
+          },
+          {
+            "page": 42,
+            "hanzi": "报",
+            "pinyin": "bào",
+            "hanViet": "báo",
+            "wordType": "名",
+            "meaning": "báo",
+            "id": "b03-i07"
+          },
+          {
+            "page": 42,
+            "hanzi": "报纸",
+            "pinyin": "bàozhǐ",
+            "hanViet": "báo chỉ",
+            "wordType": "名",
+            "meaning": "báo chí, giấy in báo",
+            "id": "b03-i08"
+          },
+          {
+            "page": 42,
+            "hanzi": "拿",
+            "pinyin": "ná",
+            "hanViet": "nã",
+            "wordType": "动",
+            "meaning": "cầm, lấy, nhặt",
+            "id": "b03-i09"
+          },
+          {
+            "page": 42,
+            "hanzi": "不用",
+            "pinyin": "búyòng",
+            "hanViet": "bất dụng",
+            "wordType": "副",
+            "meaning": "không cần, không dùng",
+            "id": "b03-i10"
+          },
+          {
+            "page": 42,
+            "hanzi": "用",
+            "pinyin": "yòng",
+            "hanViet": "dụng",
+            "wordType": "动",
+            "meaning": "dùng",
+            "id": "b03-i11"
+          },
+          {
+            "page": 42,
+            "hanzi": "旅行",
+            "pinyin": "lǚxíng",
+            "hanViet": "lữ hành",
+            "wordType": "动",
+            "meaning": "du lịch",
+            "id": "b03-i12"
+          },
+          {
+            "page": 42,
+            "hanzi": "代表",
+            "pinyin": "dàibiǎo",
+            "hanViet": "đại biểu",
+            "wordType": "名、动",
+            "meaning": "đại biểu, đại diện",
+            "id": "b03-i13"
+          },
+          {
+            "page": 42,
+            "hanzi": "团",
+            "pinyin": "tuán",
+            "hanViet": "đoàn",
+            "wordType": "名、量",
+            "meaning": "đoàn",
+            "id": "b03-i14"
+          },
+          {
+            "page": 42,
+            "hanzi": "参观",
+            "pinyin": "cānguān",
+            "hanViet": "tham quan",
+            "wordType": "动",
+            "meaning": "tham quan",
+            "id": "b03-i15"
+          },
+          {
+            "page": 42,
+            "hanzi": "当",
+            "pinyin": "dāng",
+            "hanViet": "đương",
+            "wordType": "动",
+            "meaning": "làm",
+            "id": "b03-i16"
+          },
+          {
+            "page": 43,
+            "hanzi": "翻译",
+            "pinyin": "fānyì",
+            "hanViet": "phiên dịch",
+            "wordType": "名、动",
+            "meaning": "phiên dịch",
+            "id": "b03-i17"
+          },
+          {
+            "page": 43,
+            "hanzi": "飞机",
+            "pinyin": "fēijī",
+            "hanViet": "phi cơ",
+            "wordType": "名",
+            "meaning": "máy bay",
+            "id": "b03-i18"
+          },
+          {
+            "page": 43,
+            "hanzi": "飞",
+            "pinyin": "fēi",
+            "hanViet": "phi",
+            "wordType": "动",
+            "meaning": "bay",
+            "id": "b03-i19"
+          },
+          {
+            "page": 43,
+            "hanzi": "火车",
+            "pinyin": "huǒchē",
+            "hanViet": "hỏa xa",
+            "wordType": "名",
+            "meaning": "tàu hỏa",
+            "id": "b03-i20"
+          },
+          {
+            "page": 43,
+            "hanzi": "回来",
+            "pinyin": "huílai",
+            "hanViet": "hồi lai",
+            "wordType": "动",
+            "meaning": "về, trở về",
+            "id": "b03-i21"
+          },
+          {
+            "page": 43,
+            "hanzi": "办",
+            "pinyin": "bàn",
+            "hanViet": "biện",
+            "wordType": "动",
+            "meaning": "làm",
+            "id": "b03-i22"
+          },
+          {
+            "page": 43,
+            "hanzi": "帮",
+            "pinyin": "bāng",
+            "hanViet": "bang",
+            "wordType": "动",
+            "meaning": "giúp, giúp đỡ",
+            "id": "b03-i23"
+          },
+          {
+            "page": 43,
+            "hanzi": "浇",
+            "pinyin": "jiāo",
+            "hanViet": "kiêu",
+            "wordType": "动",
+            "meaning": "tưới, dội, đổ",
+            "id": "b03-i24"
+          },
+          {
+            "page": 43,
+            "hanzi": "花",
+            "pinyin": "huā",
+            "hanViet": "hoa",
+            "wordType": "名",
+            "meaning": "hoa",
+            "id": "b03-i25"
+          },
+          {
+            "page": 43,
+            "hanzi": "没问题",
+            "pinyin": "méi wèntí",
+            "hanViet": "một vấn đề",
+            "wordType": "",
+            "meaning": "không việc gì, không sao",
+            "id": "b03-i26"
+          },
+          {
+            "page": 43,
+            "hanzi": "问题",
+            "pinyin": "wèntí",
+            "hanViet": "vấn đề",
+            "wordType": "名",
+            "meaning": "vấn đề, câu hỏi",
+            "id": "b03-i27"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          42,
+          43
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Tên riêng",
+        "sourceHeading": "专名 Zhuānmíng Proper names - Tên riêng",
+        "origin": "source",
+        "items": [
+          {
+            "page": 43,
+            "hanzi": "上海",
+            "pinyin": "Shànghǎi",
+            "hanViet": "Thượng Hải",
+            "meaning": "Thượng Hải",
+            "id": "b04-i01"
+          },
+          {
+            "page": 43,
+            "hanzi": "珍妮",
+            "pinyin": "Zhēnní",
+            "hanViet": "Trân Ni",
+            "meaning": "Janet",
+            "id": "b04-i02"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          43
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "三 注释 Zhùshì Notes - Chú thích",
+        "origin": "source",
+        "items": [
+          {
+            "page": 43,
+            "title": "顺便替我买几张邮票吧",
+            "explanation": "Will you please buy me a few stamps and a piece of Youth Newspaper, by the way?\nTiện thể mua giúp tôi mấy cái tem nhé.",
+            "id": "b05-i01"
+          },
+          {
+            "page": 43,
+            "title": "没问题",
+            "explanation": "No problem. Không vấn đề gì\n回答别人请求时说的话。\nUsed to give a positive answer to a request.\nCách nói khi đồng ý với thỉnh cầu, đề nghị của người khác.",
+            "id": "b05-i02"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          43
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp - Câu liên động",
+        "sourceHeading": "四 语法 Yǔfǎ Grammar - Ngữ pháp",
+        "origin": "source",
+        "items": [
+          {
+            "page": 43,
+            "title": "连动句 The sentence with verb constructions in series",
+            "explanation": "连动句表达动作行为的目的和动作方式。Câu liên động biểu đạt mục đích của hành vi động tác và phương thức tiến hành động tác.",
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          43
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Biểu đạt mục đích của hành vi động tác",
+        "sourceHeading": "1. 表达动作行为的目的：“去/来+ (什么地方) + 做什么”",
+        "origin": "source",
+        "instructions": "Indicate the purpose of an action: “go to /come to + (a place) + to do something”",
+        "items": [
+          {
+            "page": 44,
+            "title": "Biểu đạt mục đích của hành vi động tác",
+            "explanation": "Biểu đạt mục đích của hành vi động tác: “去/来+ địa phương nào đó+ làm gì đó.”",
+            "examples": [
+              {
+                "hanzi": "外贸代表团明天去上海参观。",
+                "pinyin": "Wàimào dàibiǎotuán míngtiān qù Shànghǎi cānguān.",
+                "meaning": "Đoàn đại biểu ngoại thương ngày mai đi Thượng Hải tham quan.",
+                "segments": [
+                  {
+                    "text": "外贸",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "代表团",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "明天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上海",
+                    "role": "object"
+                  },
+                  {
+                    "text": "参观",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我来中国学汉语。",
+                "pinyin": "Wǒ lái Zhōngguó xué hànyǔ.",
+                "meaning": "Tôi đến Trung Quốc học tiếng Hán.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "中国",
+                    "role": "object"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          44
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Làm việc gì bằng cách nào",
+        "sourceHeading": "2. 怎么做某事 How to do something/how something is done",
+        "origin": "source",
+        "instructions": "Làm việc gì bằng cách nào",
+        "items": [
+          {
+            "page": 44,
+            "title": "Làm việc gì bằng cách nào",
+            "explanation": "Diễn tả phương thức hành động",
+            "examples": [
+              {
+                "hanzi": "我们坐飞机去上海。",
+                "pinyin": "Wǒmen zuò fēijī qù Shànghǎi.",
+                "meaning": "Chúng tôi đi máy bay đến Thượng Hải.",
+                "segments": [
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "坐",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "飞机",
+                    "role": "object"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上海",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他骑车去寄包裹。",
+                "pinyin": "Tā qíchē qù jì bāoguǒ.",
+                "meaning": "Anh ấy đi xe đạp đi gửi bưu phẩm.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "骑车",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "寄",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "包裹",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们用汉语聊天儿。",
+                "pinyin": "Wǒmen yòng hànyǔ liáotiānr.",
+                "meaning": "Chúng tôi trò chuyện bằng tiếng Trung.",
+                "segments": [
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "用",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "聊天儿",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          44
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "stress",
+        "title": "Trọng âm logic",
+        "sourceHeading": "五 语音 Yǔyīn Phonetics - Ngữ âm 逻辑重音 The logical stress Trọng âm logic",
+        "origin": "source",
+        "instructions": "Sometimes we want to stress a word or phrase to emphasize a particular meaning of an utterance. This stress is called the logical stress...",
+        "items": [
+          {
+            "page": 44,
+            "title": "Trọng âm logic",
+            "explanation": "说话时，为了强调句子的某种特殊含义，往往重读某个词语，这种重音叫逻辑重音。同一句话，强调的重心不同，逻辑重音的位置就不同。\nKhi nói, để nhấn mạnh một hàm nghĩa đặc biệt nào đó trong câu, thường đọc nhấn mạnh một từ hoặc cụm từ, loại trọng âm này gọi là trọng âm logic. Cùng một câu nhưng trọng tâm nhấn mạnh khác nhau thì vị trí trọng âm logic cũng khác nhau.",
+            "examples": [
+              {
+                "hanzi": "珍妮明天坐飞机去上海参观。",
+                "pinyin": "Zhēnnī míngtiān zuò fēijī qù Shànghǎi cānguān.",
+                "meaning": "Jenny ngày mai đi máy bay đến Thượng Hải tham quan.",
+                "segments": [
+                  {
+                    "text": "珍妮",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "明天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "坐",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "飞机",
+                    "role": "object"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上海",
+                    "role": "object"
+                  },
+                  {
+                    "text": "参观",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i01"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          44
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "dialogue",
+        "title": "Ngữ điệu trọng âm logic",
+        "sourceHeading": "Ngữ điệu trọng âm logic",
+        "origin": "source",
+        "items": [
+          {
+            "page": 45,
+            "speaker": "A",
+            "hanzi": "谁明天坐飞机去上海参观？",
+            "pinyin": "Shéi míngtiān zuò fēijī qù Shànghǎi cānguān?",
+            "id": "b10-i01"
+          },
+          {
+            "page": 45,
+            "speaker": "B",
+            "hanzi": "‘珍妮明天坐飞机去上海参观。",
+            "pinyin": "‘Zhēnní míngtiān zuò fēijī qù Shànghǎi cānguān.",
+            "id": "b10-i02"
+          },
+          {
+            "page": 45,
+            "speaker": "A",
+            "hanzi": "珍妮什么时候坐飞机去上海参观？",
+            "pinyin": "Zhēnní shénme shíhou zuò fēijī qù Shànghǎi cānguān?",
+            "id": "b10-i03"
+          },
+          {
+            "page": 45,
+            "speaker": "B",
+            "hanzi": "珍妮‘明天坐飞机去上海参观。",
+            "pinyin": "Zhēnní ‘míngtiān zuò fēijī qù Shànghǎi cānguān.",
+            "id": "b10-i04"
+          },
+          {
+            "page": 45,
+            "speaker": "A",
+            "hanzi": "珍妮明天怎么去上海？",
+            "pinyin": "Zhēnní míngtiān zěnme qù Shànghǎi?",
+            "id": "b10-i05"
+          },
+          {
+            "page": 45,
+            "speaker": "B",
+            "hanzi": "珍妮明天‘坐飞机去上海。",
+            "pinyin": "Zhēnní míngtiān ‘zuò fēijī qù Shànghǎi.",
+            "id": "b10-i06"
+          },
+          {
+            "page": 45,
+            "speaker": "A",
+            "hanzi": "珍妮明天坐飞机去哪儿参观？",
+            "pinyin": "Zhēnní míngtiān zuò fēijī qù nǎr cānguān?",
+            "id": "b10-i07"
+          },
+          {
+            "page": 45,
+            "speaker": "B",
+            "hanzi": "珍妮明天坐飞机去‘上海参观。",
+            "pinyin": "Zhēnní míngtiān zuò fēijī qù ‘Shànghǎi cānguān.",
+            "id": "b10-i08"
+          },
+          {
+            "page": 45,
+            "speaker": "A",
+            "hanzi": "珍妮明天坐飞机去上海做什么？",
+            "pinyin": "Zhēnní míngtiān zuò fēijī qù Shànghǎi zuò shénme?",
+            "id": "b10-i09"
+          },
+          {
+            "page": 45,
+            "speaker": "B",
+            "hanzi": "珍妮明天坐飞机去上海‘参观。",
+            "pinyin": "Zhēnní míngtiān zuò fēijī qù Shànghǎi ‘cānguān.",
+            "id": "b10-i10"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          45
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Phân biệt âm, thanh điệu",
+        "sourceHeading": "六 练习 Liànxí Exercises - Bài tập 1 语音 Phonetics Ngữ âm (1) 辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu",
+        "origin": "source",
+        "items": [
+          {
+            "page": 45,
+            "hanzi": "shùnbiàn - suíbiàn - jiāo huā - jiǎohuá\nlǚxíng - lǐxíng - huǒchē - huòchē",
+            "pinyin": "shùnbiàn - suíbiàn - jiāo huā - jiǎohuá\nlǚxíng - lǐxíng - huǒchē - huòchē",
+            "id": "b11-i01"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          45
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Đọc liền nhiều âm tiết",
+        "sourceHeading": "(2) 多音节连读 Multisyllabic liaison Đọc liền nhiều âm tiết",
+        "origin": "source",
+        "items": [
+          {
+            "page": 45,
+            "hanzi": "cānguāntuán - dàibiǎotuán\nlǚyóutuán - zhǔxítuán",
+            "pinyin": "cānguāntuán - dàibiǎotuán\nlǚyóutuán - zhǔxítuán",
+            "id": "b12-i01"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          45
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Đọc thành tiếng các cụm từ",
+        "sourceHeading": "(3) 朗读 Read out the following phrases Đọc thành tiếng",
+        "origin": "source",
+        "items": [
+          {
+            "page": 45,
+            "hanzi": "当老师 - 当大夫 - 当翻译 - 当律师\n替朋友借书 - 替我还书 - 给妈妈打电话 - 给代表团当翻译\n寄书 - 寄光盘 - 寄包裹 - 寄中药",
+            "pinyin": "dāng lǎoshī - dāng dàifu - dāng fānyì - dāng lǜshī\ntì péngyou jiè shū - tì wǒ huán shū - gěi māma dǎ diànhuà - gěi dàibiǎotuán dāng fānyì\njì shū - jì guāngpán - jì bāoguǒ - jì zhōngyào",
+            "id": "b13-i01"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          45
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises Bài tập thay thế",
+        "origin": "source",
+        "items": [
+          {
+            "page": 46,
+            "prompt": "Mẫu:\nA: 外贸代表团明天去哪儿？\nB: 去长城。\nTừ/cụm từ thay thế (lần lượt): 经济代表团；参观团；旅行团；玛丽和麦克；留学生",
+            "id": "b14-i01",
+            "answer": [
+              "A: 经济代表团明天去哪儿？\nB: 去长城。",
+              "A: 参观团明天去哪儿？\nB: 去长城。",
+              "A: 旅行团明天去哪儿？\nB: 去长城。",
+              "A: 玛丽和麦克明天去哪儿？\nB: 去长城。",
+              "A: 留学生明天去哪儿？\nB: 去长城。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 46,
+            "prompt": "Mẫu:\nA: 你去上海做什么？\nB: 参观。\nTừ/cụm từ thay thế (lần lượt): 中国/留学；邮局/寄包裹；图书馆/查资料；银行/换钱；书店/买词典",
+            "id": "b14-i02",
+            "answer": [
+              "A: 你去中国做什么？\nB: 留学。",
+              "A: 你去邮局做什么？\nB: 寄包裹。",
+              "A: 你去图书馆做什么？\nB: 查资料。",
+              "A: 你去银行做什么？\nB: 换钱。",
+              "A: 你去书店做什么？\nB: 买词典。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 46,
+            "prompt": "Mẫu:\nA: 你们怎么去上海？\nB: 坐飞机去。\nTừ/cụm từ thay thế (lần lượt): 去书店/坐车去；去食堂/骑车去；写信/用伊妹儿写信；练听力/听录音练；工作/用电脑工作",
+            "id": "b14-i03",
+            "answer": [
+              "A: 你们怎么去书店？\nB: 坐车去。",
+              "A: 你们怎么去食堂？\nB: 骑车去。",
+              "A: 你们怎么写信？\nB: 用伊妹儿写信。",
+              "A: 你们怎么练听力？\nB: 听录音练。",
+              "A: 你们怎么工作？\nB: 用电脑工作。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 47,
+            "prompt": "Mẫu:\nA: 给我买一张青年报，行吗？\nB: 没问题。\nTừ/cụm từ thay thế (lần lượt): 帮我/买几张邮票；给我/借一本书；帮我/浇一下儿花；给我/查一份资料；给我们/当一下儿翻译",
+            "id": "b14-i04",
+            "answer": [
+              "A: 帮我买几张邮票，行吗？\nB: 没问题。",
+              "A: 给我借一本书，行吗？\nB: 没问题。",
+              "A: 帮我浇一下儿花，行吗？\nB: 没问题。",
+              "A: 给我查一份资料，行吗？\nB: 没问题。",
+              "A: 给我们当一下儿翻译，行吗？\nB: 没问题。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 47,
+            "prompt": "Mẫu:\nA: 老师用汉语讲课还是用英语讲课？\nB: 用汉语讲课。\nTừ/cụm từ thay thế (lần lượt): 你/用电脑写信/用笔写信；你/回宿舍/去图书馆；她/用汉语翻译/用英语翻译",
+            "id": "b14-i05",
+            "answer": [
+              "A: 你用电脑写信还是用笔写信？\nB: 用电脑写信。",
+              "A: 你回宿舍还是去图书馆？\nB: 回宿舍。",
+              "A: 她用汉语翻译还是用英语翻译？\nB: 用汉语翻译。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          46,
+          47
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền vào chỗ trống",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in the blanks Chọn từ điền vào chỗ trống.",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "给"
+          },
+          {
+            "id": "2",
+            "text": "当"
+          },
+          {
+            "id": "3",
+            "text": "寄"
+          },
+          {
+            "id": "4",
+            "text": "顺便"
+          },
+          {
+            "id": "5",
+            "text": "代表"
+          },
+          {
+            "id": "6",
+            "text": "花"
+          },
+          {
+            "id": "7",
+            "text": "用"
+          },
+          {
+            "id": "8",
+            "text": "坐"
+          }
+        ],
+        "items": [
+          {
+            "page": 47,
+            "prompt": "我去邮局______包裹。",
+            "answer": [
+              "寄"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i01"
+          },
+          {
+            "page": 47,
+            "prompt": "下午老师来______我辅导。",
+            "answer": [
+              "给"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i02"
+          },
+          {
+            "page": 47,
+            "prompt": "你______给我买个本子，好吗？",
+            "answer": [
+              "顺便"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i03"
+          },
+          {
+            "page": 47,
+            "prompt": "我______伊妹儿给爸爸妈妈写信。",
+            "answer": [
+              "用"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i04"
+          },
+          {
+            "page": 47,
+            "prompt": "这些______很香。",
+            "answer": [
+              "花"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i05"
+          },
+          {
+            "page": 47,
+            "prompt": "我跟______团一起去上海参观。",
+            "answer": [
+              "代表"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i06"
+          },
+          {
+            "page": 47,
+            "prompt": "他们______飞机去北京旅行。",
+            "answer": [
+              "坐"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i07"
+          },
+          {
+            "page": 47,
+            "prompt": "我给代表团______翻译。",
+            "answer": [
+              "当"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i08"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          47
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sắp xếp từ thành câu",
+        "sourceHeading": "4 组句 Construct sentences",
+        "origin": "source",
+        "instructions": "Construct sentences Sắp xếp từ thành câu",
+        "items": [
+          {
+            "page": 48,
+            "prompt": "例：请 给 你 一下儿 我 浇 花 → 请你给我浇一下儿花。",
+            "answerSource": "none",
+            "id": "b16-i01"
+          },
+          {
+            "page": 48,
+            "prompt": "(1) 跟 我 朋友 去 东西 买 商店 一起 下午",
+            "answerSource": "model-suggested",
+            "id": "b16-i02",
+            "answer": [
+              "下午我跟朋友一起去商店买东西。"
+            ]
+          },
+          {
+            "page": 48,
+            "prompt": "(2) 代表团 飞机 去 坐 参观 上海 明天",
+            "answerSource": "model-suggested",
+            "id": "b16-i03",
+            "answer": [
+              "代表团明天坐飞机去上海参观。"
+            ]
+          },
+          {
+            "page": 48,
+            "prompt": "(3) 代表团 她 翻译 给 当",
+            "answerSource": "model-suggested",
+            "id": "b16-i04",
+            "answer": [
+              "她给代表团当翻译。"
+            ]
+          },
+          {
+            "page": 48,
+            "prompt": "(4) 我 上海 一个 朋友 去 看",
+            "answerSource": "model-suggested",
+            "id": "b16-i05",
+            "answer": [
+              "我去上海看一个朋友。"
+            ]
+          },
+          {
+            "page": 48,
+            "prompt": "(5) 常 查 上网 资料 田芳",
+            "answerSource": "model-suggested",
+            "id": "b16-i06",
+            "answer": [
+              "田芳常上网查资料。"
+            ]
+          },
+          {
+            "page": 48,
+            "prompt": "(6) 她 用 伊妹儿 写 朋友 给 信",
+            "answerSource": "model-suggested",
+            "id": "b16-i07",
+            "answer": [
+              "她用伊妹儿给朋友写信。"
+            ]
+          },
+          {
+            "page": 48,
+            "prompt": "(7) 我 上网 常 聊天儿 跟 朋友",
+            "answerSource": "model-suggested",
+            "id": "b16-i08",
+            "answer": [
+              "我常上网跟朋友聊天儿。"
+            ]
+          },
+          {
+            "page": 48,
+            "prompt": "(8) 我 张东 和 骑车 去 书店",
+            "answerSource": "model-suggested",
+            "id": "b16-i09",
+            "answer": [
+              "我和张东骑车去书店。"
+            ]
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          48
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "5 改错句 Correct the sentences",
+        "origin": "source",
+        "instructions": "Correct the sentences Sửa câu sai",
+        "items": [
+          {
+            "page": 48,
+            "prompt": "(1) 她借书去图书馆。",
+            "answerSource": "model-suggested",
+            "id": "b17-i01",
+            "answer": [
+              "她去图书馆借书。"
+            ]
+          },
+          {
+            "page": 48,
+            "prompt": "(2) 我们跟中国同学聊天儿用汉语。",
+            "answerSource": "model-suggested",
+            "id": "b17-i02",
+            "answer": [
+              "我们用汉语跟中国同学聊天儿。"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(3) 我找王老师去办公室。",
+            "answerSource": "model-suggested",
+            "id": "b17-i03",
+            "answer": [
+              "我去办公室找王老师。"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(4) 你去看电影哪儿？",
+            "answerSource": "model-suggested",
+            "id": "b17-i04",
+            "answer": [
+              "你去哪儿看电影？"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(5) 我们都学习汉语来中国。",
+            "answerSource": "model-suggested",
+            "id": "b17-i05",
+            "answer": [
+              "我们都来中国学习汉语。"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(6) 珍妮去上海坐火车。",
+            "answerSource": "model-suggested",
+            "id": "b17-i06",
+            "answer": [
+              "珍妮坐火车去上海。"
+            ]
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          48,
+          49
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "match",
+        "title": "Nối hai phần A và B thành một câu",
+        "sourceHeading": "6 将下列 A 和 B 两部分连成一个句子 Link A and B into a sentence",
+        "origin": "source",
+        "instructions": "Nối hai phần A và B thành một câu",
+        "items": [
+          {
+            "page": 49,
+            "prompt": "例: 我去老师家 · → · 问问题",
+            "answerSource": "none",
+            "id": "b18-i01"
+          },
+          {
+            "page": 49,
+            "prompt": "(1) 麦克不常去图书馆",
+            "answerSource": "model-suggested",
+            "id": "b18-i02",
+            "answer": [
+              "借书"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(2) 她来中国",
+            "answerSource": "model-suggested",
+            "id": "b18-i03",
+            "answer": [
+              "学习汉语"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(3) 我们常常去超市",
+            "answerSource": "model-suggested",
+            "id": "b18-i04",
+            "answer": [
+              "买东西"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(4) 我跟玛丽去书店",
+            "answerSource": "model-suggested",
+            "id": "b18-i05",
+            "answer": [
+              "买《汉英词典》"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(5) 山本想去北京",
+            "answerSource": "model-suggested",
+            "id": "b18-i06",
+            "answer": [
+              "旅行"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(6) 玛丽中午要去银行",
+            "answerSource": "model-suggested",
+            "id": "b18-i07",
+            "answer": [
+              "换钱"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(7) 我要去办公室",
+            "answerSource": "model-suggested",
+            "id": "b18-i08",
+            "answer": [
+              "找老师"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(8) 田芳上网收发",
+            "answerSource": "model-suggested",
+            "id": "b18-i09",
+            "answer": [
+              "伊妹儿"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(9) 张东要去邮局",
+            "answerSource": "model-suggested",
+            "id": "b18-i10",
+            "answer": [
+              "寄包裹"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(10) 明天留学生去博物馆",
+            "answerSource": "model-suggested",
+            "id": "b18-i11",
+            "answer": [
+              "参观"
+            ]
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          49
+        ],
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "参观"
+          },
+          {
+            "id": "2",
+            "text": "买东西"
+          },
+          {
+            "id": "3",
+            "text": "换钱"
+          },
+          {
+            "id": "4",
+            "text": "寄包裹"
+          },
+          {
+            "id": "5",
+            "text": "学习汉语"
+          },
+          {
+            "id": "6",
+            "text": "旅行"
+          },
+          {
+            "id": "7",
+            "text": "买《汉英词典》"
+          },
+          {
+            "id": "8",
+            "text": "找老师"
+          },
+          {
+            "id": "9",
+            "text": "借书"
+          },
+          {
+            "id": "10",
+            "text": "伊妹儿"
+          }
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "7 完成会话 Complete the following dialogues",
+        "origin": "source",
+        "instructions": "Complete the following dialogues Hoàn thành hội thoại",
+        "items": [
+          {
+            "page": 49,
+            "speaker": "A",
+            "prompt": "顺便替我办件事，行吗？",
+            "answerSource": "none",
+            "id": "b19-i01"
+          },
+          {
+            "page": 49,
+            "speaker": "B",
+            "prompt": "A: 顺便替我办件事，行吗？\nB: ______？你说吧。",
+            "answerSource": "model-suggested",
+            "id": "b19-i02",
+            "answer": [
+              "什么事"
+            ]
+          },
+          {
+            "page": 50,
+            "speaker": "A",
+            "prompt": "帮我买一本杂志。",
+            "answerSource": "none",
+            "id": "b19-i03"
+          },
+          {
+            "page": 50,
+            "speaker": "B",
+            "prompt": "A: 帮我买一本杂志。\nB: ______。",
+            "answerSource": "model-suggested",
+            "id": "b19-i04",
+            "answer": [
+              "没问题"
+            ]
+          },
+          {
+            "page": 50,
+            "speaker": "A",
+            "prompt": "A: ______？\nB: 我明天去北京。",
+            "answerSource": "model-suggested",
+            "id": "b19-i05",
+            "answer": [
+              "你明天去哪儿"
+            ]
+          },
+          {
+            "page": 50,
+            "speaker": "B",
+            "prompt": "我明天去北京。",
+            "answerSource": "none",
+            "id": "b19-i06"
+          },
+          {
+            "page": 50,
+            "speaker": "A",
+            "prompt": "A: ______？\nB: 坐飞机去。",
+            "answerSource": "model-suggested",
+            "id": "b19-i07",
+            "answer": [
+              "你怎么去"
+            ]
+          },
+          {
+            "page": 50,
+            "speaker": "B",
+            "prompt": "坐飞机去。",
+            "answerSource": "none",
+            "id": "b19-i08"
+          },
+          {
+            "page": 50,
+            "speaker": "A",
+            "prompt": "A: ______？\nB: 不，我跟代表团一起去，我给他们当翻译。",
+            "answerSource": "model-suggested",
+            "id": "b19-i09",
+            "answer": [
+              "你一个人去吗"
+            ]
+          },
+          {
+            "page": 50,
+            "speaker": "B",
+            "prompt": "不，我跟代表团一起去，我给他们当翻译。",
+            "answerSource": "none",
+            "id": "b19-i10"
+          },
+          {
+            "page": 50,
+            "speaker": "A",
+            "prompt": "A: ______？\nB: 星期一回来。",
+            "answerSource": "model-suggested",
+            "id": "b19-i11",
+            "answer": [
+              "你什么时候回来"
+            ]
+          },
+          {
+            "page": 50,
+            "speaker": "B",
+            "prompt": "星期一回来。",
+            "answerSource": "none",
+            "id": "b19-i12"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          49,
+          50
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "paragraph",
+        "title": "Diễn đạt thành đoạn văn",
+        "sourceHeading": "8 成段表达 Express yourself",
+        "origin": "source",
+        "instructions": "Express yourself Diễn đạt thành đoạn văn",
+        "items": [
+          {
+            "page": 50,
+            "hanzi": "一个外贸代表团来中国。明天他们要去上海参观。我跟他们一起去，给他们当翻译。我们坐飞机去，八号回来。我对玛丽说：“帮我浇一下儿花，行吗？”玛丽说：“行，没问题。”",
+            "answerSource": "model-suggested",
+            "id": "b20-i01",
+            "prompt": "一个外贸代表团来中国。明天他们要去上海参观。我跟他们一起去，给他们当翻译。我们坐飞机去，八号回来。我对玛丽说：“帮我浇一下儿花，行吗？”玛丽说：“行，没问题。”",
+            "answer": [
+              "一个参观团来中国。明天他们要去北京参观。我跟他们一起去，给他们当翻译。我们坐火车去，星期五回来。我请朋友帮我浇花儿，她说没问题。"
+            ]
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          50
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "9 写汉字 Learn to write",
+        "origin": "source",
+        "instructions": "Learn to write Viết chữ Hán",
+        "items": [
+          {
+            "page": 50,
+            "hanzi": "飞",
+            "id": "b21-i01"
+          },
+          {
+            "page": 50,
+            "hanzi": "火",
+            "id": "b21-i02"
+          },
+          {
+            "page": 50,
+            "hanzi": "寄",
+            "id": "b21-i03"
+          },
+          {
+            "page": 50,
+            "hanzi": "代",
+            "id": "b21-i04"
+          },
+          {
+            "page": 50,
+            "hanzi": "表",
+            "id": "b21-i05"
+          },
+          {
+            "page": 51,
+            "hanzi": "团",
+            "id": "b21-i06"
+          },
+          {
+            "page": 51,
+            "hanzi": "参",
+            "id": "b21-i07"
+          },
+          {
+            "page": 51,
+            "hanzi": "观",
+            "id": "b21-i08"
+          },
+          {
+            "page": 51,
+            "hanzi": "当",
+            "id": "b21-i09"
+          },
+          {
+            "page": 51,
+            "hanzi": "顺",
+            "id": "b21-i10"
+          },
+          {
+            "page": 51,
+            "hanzi": "便",
+            "id": "b21-i11"
+          },
+          {
+            "page": 51,
+            "hanzi": "替",
+            "id": "b21-i12"
+          },
+          {
+            "page": 51,
+            "hanzi": "拿",
+            "id": "b21-i13"
+          },
+          {
+            "page": 51,
+            "hanzi": "帮",
+            "id": "b21-i14"
+          }
+        ],
+        "id": "b21",
+        "pages": [
+          50,
+          51
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 40,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 41,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 42,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 43,
+        "blockIds": [
+          "b03",
+          "b04",
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 44,
+        "blockIds": [
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 45,
+        "blockIds": [
+          "b10",
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 46,
+        "blockIds": [
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 47,
+        "blockIds": [
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 48,
+        "blockIds": [
+          "b16",
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 49,
+        "blockIds": [
+          "b17",
+          "b18",
+          "b19"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 50,
+        "blockIds": [
+          "b19",
+          "b20",
+          "b21"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 51,
+        "blockIds": [
+          "b21"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v2/l18",
+    "sourceSha256": "337a52addbcebd0bfd2a61e61d57700fac597b6dac8044109e69ee3659c1a4a4",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 113395,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 17065,
+        "endMs": 19910,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 21115,
+        "endMs": 29530,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 30675,
+        "endMs": 43340,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 44645,
+        "endMs": 45240,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 46215,
+        "endMs": 47950,
+        "tokens": [
+          {
+            "text": "我",
+            "pinyin": "Wǒ",
+            "startMs": 46215,
+            "endMs": 46480
+          },
+          {
+            "text": "给",
+            "pinyin": "gěi",
+            "startMs": 46480,
+            "endMs": 46740
+          },
+          {
+            "text": "你",
+            "pinyin": "nǐ",
+            "startMs": 46740,
+            "endMs": 47000
+          },
+          {
+            "text": "拿",
+            "pinyin": "ná",
+            "startMs": 47000,
+            "endMs": 47300
+          },
+          {
+            "text": "钱",
+            "pinyin": "qián",
+            "startMs": 47300,
+            "endMs": 47680
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 48835,
+        "endMs": 52820,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 61905,
+        "endMs": 65750,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 66875,
+        "endMs": 69040,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 70095,
+        "endMs": 80260,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 81675,
+        "endMs": 84995,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 86215,
+        "endMs": 87810,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 89405,
+        "endMs": 90975,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 92115,
+        "endMs": 97425,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 98595,
+        "endMs": 100970,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 102315,
+        "endMs": 104775,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 105405,
+        "endMs": 107510,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b10-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b10-i02": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b10-i03": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b10-i04": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b10-i05": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b10-i06": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b10-i07": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b10-i08": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b10-i09": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b10-i10": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b11-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b12-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b13-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b16-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b18-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b19-i01": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b19-i03": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b19-i06": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b19-i08": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b19-i10": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b19-i12": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

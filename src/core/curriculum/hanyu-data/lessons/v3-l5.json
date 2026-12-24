@@ -1,0 +1,2934 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v3/l5",
+    "titleHanzi": "我听过钢琴协奏曲《黄河》",
+    "titleVi": "Tôi đã nghe bản hòa tấu piano \"Hoàng Hà\"",
+    "pdfStart": 79,
+    "pdfEnd": 96,
+    "goals": [
+      "Nói về những trải nghiệm đã qua",
+      "Sử dụng trợ động từ \"过\" (guò)"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1 - Tôi đã uống thuốc bắc",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "(山本和爱德华谈来中国后的经历……)",
+        "items": [
+          {
+            "page": 79,
+            "speaker": "爱德华",
+            "hanzi": "山本，你的感冒好了吗？",
+            "pinyin": "Shànběn, nǐ de gǎnmào hǎole ma?",
+            "meaning": "Yamamoto, bệnh cảm của bạn khỏi chưa?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 79,
+            "speaker": "山本",
+            "hanzi": "好了。来中国以后我已经得过三次感冒了。",
+            "pinyin": "Hǎole. Lái Zhōngguó yǐhòu wǒ yǐjīng déguò sāncì gǎnmào le.",
+            "meaning": "Khỏi rồi. Sau khi đến Trung Quốc, tôi đã bị cảm ba lần rồi.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 79,
+            "speaker": "爱德华",
+            "hanzi": "我一次病也没有得过。",
+            "pinyin": "Wǒ yícì bìng yě méiyǒu déguò.",
+            "meaning": "Tôi chưa từng bị bệnh lần nào.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 79,
+            "speaker": "山本",
+            "hanzi": "你身体真不错。我还住过一次院呢，看过中医，也吃过中药。",
+            "pinyin": "Nǐ shēntǐ zhēn búcuò. Wǒ hái zhùguò yícì yuàn ne, kàn guò zhōngyī, yě chī guò zhōngyào.",
+            "meaning": "Thân thể cậu thật tốt đấy. Tôi còn từng nằm viện một lần rồi, đi khám Đông y và cũng từng uống thuốc bắc.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 79,
+            "speaker": "爱德华",
+            "hanzi": "听说中药很苦，是吗？",
+            "pinyin": "Tīngshuō zhōngyào hěn kǔ, shì ma?",
+            "meaning": "Nghe nói thuốc bắc rất đắng, phải không?",
+            "id": "b01-i05"
+          },
+          {
+            "page": 79,
+            "speaker": "山本",
+            "hanzi": "有的苦，有的不苦。我喝的是中成药，甜甜的，一点儿也不苦。吃了这些中药我的病就好了。",
+            "pinyin": "Yǒu de kǔ, yǒu de bù kǔ. Wǒ hē de shì zhōngchéngyào, tiántián de, yìdiǎnr yě bù kǔ. Chīle zhèxiē zhōngyào wǒ de bìng jiù hǎole.",
+            "meaning": "Có loại đắng, có loại không đắng. Tôi uống là thuốc đông y, ngọt ngọt, một chút cũng không đắng. Uống số thuốc bắc này xong bệnh của tôi liền khỏi.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 79,
+            "speaker": "爱德华",
+            "hanzi": "我听说中医看病很有意思。",
+            "pinyin": "Wǒ tīngshuō zhōngyī kànbìng hěn yǒuyìsi.",
+            "meaning": "Tôi nghe nói Đông y khám bệnh rất thú vị.",
+            "id": "b01-i07"
+          },
+          {
+            "page": 80,
+            "speaker": "山本",
+            "hanzi": "中医看病不化验，只用手摸一摸脉就给你开药方。还用按摩、针灸等方法给病人治病。",
+            "pinyin": "Zhōngyī kànbìng bú huàyàn, zhǐ yòng shǒu mō yī mō mài jiù gěi nǐ kāi yàofāng. Hái yòng ànmó, zhēnjiǔ děng fāngfǎ gěi bìngrén zhìbìng.",
+            "meaning": "Đông y khám bệnh không xét nghiệm, chỉ dùng tay bắt mạch là cho bạn đơn thuốc. Còn dùng xoa bóp, châm cứu và các phương pháp khác để trị bệnh cho người bệnh.",
+            "id": "b01-i08"
+          },
+          {
+            "page": 80,
+            "speaker": "爱德华",
+            "hanzi": "是打针吗？",
+            "pinyin": "Shì dǎzhēn ma?",
+            "meaning": "Là tiêm à?",
+            "id": "b01-i09"
+          },
+          {
+            "page": 80,
+            "speaker": "山本",
+            "hanzi": "不是打针，是扎针。",
+            "pinyin": "Bú shì dǎzhēn, shì zhāzhēn.",
+            "meaning": "Không phải tiêm, là châm cứu (châm kim).",
+            "id": "b01-i10"
+          },
+          {
+            "page": 80,
+            "speaker": "爱德华",
+            "hanzi": "你针灸过吗？",
+            "pinyin": "Nǐ zhēnjiǔ guò ma?",
+            "meaning": "Cậu từng châm cứu bao giờ chưa?",
+            "id": "b01-i11"
+          },
+          {
+            "page": 80,
+            "speaker": "山本",
+            "hanzi": "我按摩过，没有针灸过，但是见过。",
+            "pinyin": "Wǒ ànmó guò, méiyǒu zhēnjiǔ guò, dànshì jiàn guò.",
+            "meaning": "Tôi từng xoa bóp, chưa từng châm cứu, nhưng đã nhìn thấy rồi.",
+            "id": "b01-i12"
+          },
+          {
+            "page": 80,
+            "speaker": "爱德华",
+            "hanzi": "是什么样的针呢？",
+            "pinyin": "Shì shénme yàng de zhēn ne?",
+            "meaning": "Là loại kim như thế nào vậy?",
+            "id": "b01-i13"
+          },
+          {
+            "page": 80,
+            "speaker": "山本",
+            "hanzi": "是一种很细很细的针。",
+            "pinyin": "Shì yì zhǒng hěn xì hěn xì de zhēn.",
+            "meaning": "Là loại kim rất mảnh rất mảnh.",
+            "id": "b01-i14"
+          },
+          {
+            "page": 80,
+            "speaker": "爱德华",
+            "hanzi": "没见过。",
+            "pinyin": "Méi jiàn guò.",
+            "meaning": "Chưa từng thấy.",
+            "id": "b01-i15"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          79,
+          80
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2 - Bạn đã từng đến Trung Quốc chưa",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "items": [
+          {
+            "page": 80,
+            "speaker": "罗兰",
+            "hanzi": "山本，听说你曾经来过中国，是吗？",
+            "pinyin": "Shānběn, tīngshuō nǐ céngjīng láiguò Zhōngguó, shì ma?",
+            "meaning": "Yamamoto, nghe nói bạn từng đến Trung Quốc rồi, phải không?",
+            "id": "b02-i01"
+          },
+          {
+            "page": 80,
+            "speaker": "山本",
+            "hanzi": "是啊，来过一次。你呢？",
+            "pinyin": "Shì a, láiguò yícì. Nǐ ne?",
+            "meaning": "Đúng vậy, đến một lần rồi. Còn bạn?",
+            "id": "b02-i02"
+          },
+          {
+            "page": 80,
+            "speaker": "罗兰",
+            "hanzi": "我没有来过，这是第一次。你都去过什么地方？",
+            "pinyin": "Wǒ méiyǒu láiguò, zhè shì dì yí cì. Nǐ dōu qù guò shénme dìfang?",
+            "meaning": "Tôi chưa từng đến, đây là lần đầu tiên. Bạn đã đi những đâu rồi?",
+            "id": "b02-i03"
+          },
+          {
+            "page": 80,
+            "speaker": "山本",
+            "hanzi": "我已经去过好多地方了。北边去过哈尔滨，南边到过海南岛，东边上过泰山，西边去过西安和敦煌。",
+            "pinyin": "Wǒ yǐjīng qù guò hǎoduō dìfangle. Běibiān qù guò Hā'ěrbīn, nánbiān dào guò Hǎinándǎo, dōngbiān shàng guò Tàishān, xībiān qù guò Xī'ān hé Dūnhuáng.",
+            "meaning": "Tôi đã đi rất nhiều nơi rồi. Phía bắc từng đi Cáp Nhĩ Tân, phía nam đến đảo Hải Nam, phía đông lên núi Thái Sơn, phía tây từng đi Tây An và Đôn Hoàng.",
+            "id": "b02-i04"
+          },
+          {
+            "page": 80,
+            "speaker": "罗兰",
+            "hanzi": "你去过的地方真不少。来中国以后，我只去过颐和园、故宫和长城。",
+            "pinyin": "Nǐ qù guò de dìfang zhēn bùshǎo. Lái Zhōngguó yǐhòu, wǒ zhǐ qù guò Yíhéyuán, Gùgōng hé Chángchéng.",
+            "meaning": "Nơi bạn đi qua thật không ít. Sau khi đến Trung Quốc, tôi chỉ đi Di Hòa Viên, Tử Cấm Thành và Vạn Lý Trường Thành.",
+            "id": "b02-i05"
+          },
+          {
+            "page": 81,
+            "speaker": "山本",
+            "hanzi": "习惯吃中餐了吗？",
+            "pinyin": "Xíguàn chī zhōngcān le ma?",
+            "meaning": "Quen ăn món Trung Quốc chưa?",
+            "id": "b02-i06"
+          },
+          {
+            "page": 81,
+            "speaker": "罗兰",
+            "hanzi": "早就习惯了。",
+            "pinyin": "Zǎojiù xíguànle.",
+            "meaning": "Sớm đã quen rồi.",
+            "id": "b02-i07"
+          },
+          {
+            "page": 81,
+            "speaker": "山本",
+            "hanzi": "你吃过哪些中国菜？",
+            "pinyin": "Nǐ chī guò nǎxiē Zhōngguó cài?",
+            "meaning": "Bạn đã ăn những món Trung Quốc nào rồi?",
+            "id": "b02-i08"
+          },
+          {
+            "page": 81,
+            "speaker": "罗兰",
+            "hanzi": "吃过很多。最喜欢吃的是北京烤鸭。你爱吃什么？",
+            "pinyin": "Chī guò hěnduō. Zuì xǐhuan chī de shì Běijīng kǎoyā. Nǐ ài chī shénme?",
+            "meaning": "Ăn rất nhiều. Thích nhất là vịt quay Bắc Kinh. Bạn thích ăn gì?",
+            "id": "b02-i09"
+          },
+          {
+            "page": 81,
+            "speaker": "山本",
+            "hanzi": "中国菜我都爱吃。还爱吃烤白薯、糖葫芦什么的。",
+            "pinyin": "Zhōngguó cài wǒ dōu ài chī. Hái ài chī kǎo báishǔ, tánghúlu shénmede.",
+            "meaning": "Món Trung Quốc món nào tôi cũng thích ăn. Lại còn thích ăn khoai lang nướng, kẹo hồ lô các thứ.",
+            "id": "b02-i10"
+          },
+          {
+            "page": 81,
+            "speaker": "罗兰",
+            "hanzi": "看过京剧吗？",
+            "pinyin": "Kàn guò jīngjù ma?",
+            "meaning": "Đã xem kinh kịch chưa?",
+            "id": "b02-i11"
+          },
+          {
+            "page": 81,
+            "speaker": "山本",
+            "hanzi": "没看过。听说京剧很有意思，我很想去看看。",
+            "pinyin": "Méi kàn guò. Tīngshuō jīngjù hěn yǒuyìsi, wǒ hěn xiǎng qù kànkan.",
+            "meaning": "Chưa xem. Nghe nói kinh kịch rất thú vị, tôi rất muốn đi xem.",
+            "id": "b02-i12"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          80,
+          81
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 3 - Tôi đã nghe bản hòa tấu piano Hoàng Hà",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "items": [
+          {
+            "page": 81,
+            "speaker": "田芳",
+            "hanzi": "爱德华，你说你是个音乐迷，你听过中国音乐吗？",
+            "pinyin": "Àidéhuá, nǐ shuō nǐ shì gè yīnyuè mí, nǐ tīng guò Zhōngguó yīnyuè ma?",
+            "meaning": "Edward, bạn nói bạn là một người mê âm nhạc, bạn đã nghe nhạc Trung Quốc bao giờ chưa?",
+            "id": "b03-i01"
+          },
+          {
+            "page": 81,
+            "speaker": "爱德华",
+            "hanzi": "当然听过！",
+            "pinyin": "Dāngrán tīng guò!",
+            "meaning": "Đương nhiên là nghe rồi!",
+            "id": "b03-i02"
+          },
+          {
+            "page": 81,
+            "speaker": "田芳",
+            "hanzi": "听过什么？",
+            "pinyin": "Tīng guò shénme?",
+            "meaning": "Đã nghe cái gì rồi?",
+            "id": "b03-i03"
+          },
+          {
+            "page": 81,
+            "speaker": "爱德华",
+            "hanzi": "在加拿大时，我亲耳听过一位中国钢琴家演奏的《黄河》。",
+            "pinyin": "Zài Jiānádà shí, wǒ qīn'ěr tīng guò yí wèi Zhōngguó gāngqínjiā yǎnzòu de \"Huánghé\".",
+            "meaning": "Khi ở Canada, tôi đã tận tai nghe một nghệ sĩ piano Trung Quốc biểu diễn bản \"Hoàng Hà\".",
+            "id": "b03-i04"
+          },
+          {
+            "page": 81,
+            "speaker": "田芳",
+            "hanzi": "你觉得怎么样？",
+            "pinyin": "Nǐ juéde zěnmeyàng?",
+            "meaning": "Bạn thấy thế nào?",
+            "id": "b03-i05"
+          },
+          {
+            "page": 81,
+            "speaker": "爱德华",
+            "hanzi": "好极了，真想再听一遍。",
+            "pinyin": "Hǎo jíle, zhēn xiǎng zài tīng yí biàn.",
+            "meaning": "Cực kỳ hay, rất muốn nghe lại một lần nữa.",
+            "id": "b03-i06"
+          },
+          {
+            "page": 81,
+            "speaker": "田芳",
+            "hanzi": "听过小提琴协奏曲《梁祝》吗？",
+            "pinyin": "Tīng guò xiǎotíqín xiézòuqū \"Liáng Zhù\" ma?",
+            "meaning": "Đã nghe bản hòa tấu vĩ cầm \"Lương Chúc\" chưa?",
+            "id": "b03-i07"
+          },
+          {
+            "page": 81,
+            "speaker": "爱德华",
+            "hanzi": "听说过，但是没听过。好听吗？",
+            "pinyin": "Tīngshuō guò, dànshì méi tīng guò. Hǎotīng ma?",
+            "meaning": "Từng nghe nói, nhưng chưa từng nghe. Có hay không?",
+            "id": "b03-i08"
+          },
+          {
+            "page": 82,
+            "speaker": "田芳",
+            "hanzi": "你听了就知道了。",
+            "pinyin": "Nǐ tīngle jiù zhīdàole.",
+            "meaning": "Bạn nghe rồi sẽ biết.",
+            "id": "b03-i09"
+          },
+          {
+            "page": 82,
+            "speaker": "爱德华",
+            "hanzi": "我很想听听，你这儿有光盘吗？",
+            "pinyin": "Wǒ hěn xiǎng tīngting, nǐ zhèr yǒu guāngpán ma?",
+            "meaning": "Tôi rất muốn nghe thử, ở chỗ bạn có đĩa quang không?",
+            "id": "b03-i10"
+          },
+          {
+            "page": 82,
+            "speaker": "田芳",
+            "hanzi": "有。",
+            "pinyin": "Yǒu.",
+            "meaning": "Có.",
+            "id": "b03-i11"
+          },
+          {
+            "page": 82,
+            "speaker": "爱德华",
+            "hanzi": "借给我听听吧。",
+            "pinyin": "Jiè gěi wǒ tīngting ba.",
+            "meaning": "Cho tôi mượn nghe thử đi.",
+            "id": "b03-i12"
+          },
+          {
+            "page": 82,
+            "speaker": "田芳",
+            "hanzi": "你拿去吧。听完就还给我。",
+            "pinyin": "Nǐ ná qù ba. Tīng wán jiù huán gěi wǒ.",
+            "meaning": "Bạn cầm lấy đi. Nghe xong thì trả lại cho tôi.",
+            "id": "b03-i13"
+          },
+          {
+            "page": 82,
+            "speaker": "爱德华",
+            "hanzi": "一定。好借好还，再借不难嘛。",
+            "pinyin": "Yīdìng. Hǎo jiè hǎo huán, zài jiè bù nán ma.",
+            "meaning": "Nhất định. Có mượn có trả, mượn nữa không khó mà.",
+            "id": "b03-i14"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          81,
+          82
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 82,
+            "hanzi": "经历",
+            "pinyin": "jīnglì",
+            "hanViet": "kinh lịch",
+            "wordType": "名、动",
+            "meaning": "trải qua, kinh nghiệm",
+            "id": "b04-i01"
+          },
+          {
+            "page": 82,
+            "hanzi": "过",
+            "pinyin": "guò",
+            "hanViet": "quá",
+            "wordType": "助",
+            "meaning": "đã từng",
+            "id": "b04-i02"
+          },
+          {
+            "page": 82,
+            "hanzi": "住院",
+            "pinyin": "zhù yuàn",
+            "hanViet": "trú viện",
+            "wordType": "",
+            "meaning": "nằm viện, nhập viện",
+            "id": "b04-i03"
+          },
+          {
+            "page": 82,
+            "hanzi": "中医",
+            "pinyin": "zhōngyī",
+            "hanViet": "trung y",
+            "wordType": "名",
+            "meaning": "đông y, y học cổ truyền",
+            "id": "b04-i04"
+          },
+          {
+            "page": 82,
+            "hanzi": "苦",
+            "pinyin": "kǔ",
+            "hanViet": "khổ",
+            "wordType": "形",
+            "meaning": "đắng",
+            "id": "b04-i05"
+          },
+          {
+            "page": 82,
+            "hanzi": "中成药",
+            "pinyin": "zhōngchéngyào",
+            "hanViet": "trung thành dược",
+            "wordType": "名",
+            "meaning": "thuốc đông y",
+            "id": "b04-i06"
+          },
+          {
+            "page": 82,
+            "hanzi": "甜",
+            "pinyin": "tián",
+            "hanViet": "điềm",
+            "wordType": "形",
+            "meaning": "ngọt",
+            "id": "b04-i07"
+          },
+          {
+            "page": 82,
+            "hanzi": "摸",
+            "pinyin": "mō",
+            "hanViet": "mô, mạc",
+            "wordType": "动",
+            "meaning": "sờ, mó, xoa, vuốt",
+            "id": "b04-i08"
+          },
+          {
+            "page": 82,
+            "hanzi": "脉",
+            "pinyin": "mài",
+            "hanViet": "mạch",
+            "wordType": "名",
+            "meaning": "mạch",
+            "id": "b04-i09"
+          },
+          {
+            "page": 82,
+            "hanzi": "药方",
+            "pinyin": "yàofāng",
+            "hanViet": "dược phương",
+            "wordType": "名",
+            "meaning": "đơn thuốc",
+            "id": "b04-i10"
+          },
+          {
+            "page": 83,
+            "hanzi": "按摩",
+            "pinyin": "ànmó",
+            "hanViet": "án ma",
+            "wordType": "动",
+            "meaning": "mát xa",
+            "id": "b04-i11"
+          },
+          {
+            "page": 83,
+            "hanzi": "针灸",
+            "pinyin": "zhēnjiǔ",
+            "hanViet": "châm cứu",
+            "wordType": "名、动",
+            "meaning": "châm cứu",
+            "id": "b04-i12"
+          },
+          {
+            "page": 83,
+            "hanzi": "方法",
+            "pinyin": "fāngfǎ",
+            "hanViet": "phương pháp",
+            "wordType": "名",
+            "meaning": "phương pháp",
+            "id": "b04-i13"
+          },
+          {
+            "page": 83,
+            "hanzi": "治",
+            "pinyin": "zhì",
+            "hanViet": "trị",
+            "wordType": "动",
+            "meaning": "điều trị",
+            "id": "b04-i14"
+          },
+          {
+            "page": 83,
+            "hanzi": "扎针",
+            "pinyin": "zhā zhēn",
+            "hanViet": "trát châm",
+            "wordType": "",
+            "meaning": "châm kim",
+            "id": "b04-i15"
+          },
+          {
+            "page": 83,
+            "hanzi": "细",
+            "pinyin": "xì",
+            "hanViet": "tế",
+            "wordType": "形",
+            "meaning": "nhỏ, mảnh",
+            "id": "b04-i16"
+          },
+          {
+            "page": 83,
+            "hanzi": "曾经",
+            "pinyin": "céngjīng",
+            "hanViet": "tằng kinh",
+            "wordType": "副",
+            "meaning": "đã từng",
+            "id": "b04-i17"
+          },
+          {
+            "page": 83,
+            "hanzi": "好",
+            "pinyin": "hǎo",
+            "hanViet": "hảo",
+            "wordType": "副",
+            "meaning": "được, tốt",
+            "id": "b04-i18"
+          },
+          {
+            "page": 83,
+            "hanzi": "烤鸭",
+            "pinyin": "kǎoyā",
+            "hanViet": "khảo áp",
+            "wordType": "名",
+            "meaning": "vịt quay",
+            "id": "b04-i19"
+          },
+          {
+            "page": 83,
+            "hanzi": "烤",
+            "pinyin": "kǎo",
+            "hanViet": "khảo",
+            "wordType": "动",
+            "meaning": "quay, nướng",
+            "id": "b04-i20"
+          },
+          {
+            "page": 83,
+            "hanzi": "第",
+            "pinyin": "dì",
+            "hanViet": "đệ",
+            "wordType": "头",
+            "meaning": "thứ, số thứ tự",
+            "id": "b04-i21"
+          },
+          {
+            "page": 83,
+            "hanzi": "中餐",
+            "pinyin": "zhōngcān",
+            "hanViet": "trung xan",
+            "wordType": "名",
+            "meaning": "cơm Trung Quốc",
+            "id": "b04-i22"
+          },
+          {
+            "page": 83,
+            "hanzi": "白薯",
+            "pinyin": "báishǔ",
+            "hanViet": "bạch thự",
+            "wordType": "名",
+            "meaning": "khoai lang trắng",
+            "id": "b04-i23"
+          },
+          {
+            "page": 83,
+            "hanzi": "糖葫芦",
+            "pinyin": "tánghúlu",
+            "hanViet": "đường hồ lô",
+            "wordType": "名",
+            "meaning": "kẹo hồ lô",
+            "id": "b04-i24"
+          },
+          {
+            "page": 83,
+            "hanzi": "糖",
+            "pinyin": "táng",
+            "hanViet": "đường",
+            "wordType": "名",
+            "meaning": "đường, kẹo",
+            "id": "b04-i25"
+          },
+          {
+            "page": 83,
+            "hanzi": "什么的",
+            "pinyin": "shénmede",
+            "hanViet": "thập ma đích",
+            "wordType": "助",
+            "meaning": "vân vân",
+            "id": "b04-i26"
+          },
+          {
+            "page": 83,
+            "hanzi": "亲耳",
+            "pinyin": "qīn'ěr",
+            "hanViet": "thân nhĩ",
+            "wordType": "副",
+            "meaning": "tận tai, trực tiếp nghe",
+            "id": "b04-i27"
+          },
+          {
+            "page": 83,
+            "hanzi": "钢琴",
+            "pinyin": "gāngqín",
+            "hanViet": "cương cầm",
+            "wordType": "名",
+            "meaning": "đàn piano",
+            "id": "b04-i28"
+          },
+          {
+            "page": 84,
+            "hanzi": "…家",
+            "pinyin": "jiā",
+            "hanViet": "gia",
+            "wordType": "尾",
+            "meaning": "nhà (chỉ người)",
+            "id": "b04-i29"
+          },
+          {
+            "page": 84,
+            "hanzi": "演奏",
+            "pinyin": "yǎnzòu",
+            "hanViet": "diễn tấu",
+            "wordType": "động từ",
+            "meaning": "biểu diễn (nhạc cụ), diễn tấu",
+            "id": "b04-i30"
+          },
+          {
+            "page": 84,
+            "hanzi": "极了",
+            "pinyin": "jí le",
+            "hanViet": "cực liễu",
+            "meaning": "cực kỳ, vô cùng, hết sức",
+            "id": "b04-i31"
+          },
+          {
+            "page": 84,
+            "hanzi": "小提琴",
+            "pinyin": "xiǎotíqín",
+            "hanViet": "tiểu đề cầm",
+            "wordType": "danh từ",
+            "meaning": "viôlông",
+            "id": "b04-i32"
+          },
+          {
+            "page": 84,
+            "hanzi": "协奏曲",
+            "pinyin": "xiézòuqǔ",
+            "hanViet": "hiệp tấu khúc",
+            "wordType": "danh từ",
+            "meaning": "bản hòa tấu",
+            "id": "b04-i33"
+          },
+          {
+            "page": 84,
+            "hanzi": "曲",
+            "pinyin": "qǔ",
+            "hanViet": "khúc",
+            "wordType": "danh từ",
+            "meaning": "bản hòa nhạc",
+            "id": "b04-i34"
+          },
+          {
+            "page": 84,
+            "hanzi": "好听",
+            "pinyin": "hǎotīng",
+            "hanViet": "hảo thính",
+            "wordType": "tính từ",
+            "meaning": "dễ nghe, êm tai, hay",
+            "id": "b04-i35"
+          },
+          {
+            "page": 84,
+            "hanzi": "还",
+            "pinyin": "huán",
+            "hanViet": "hoàn",
+            "wordType": "động từ",
+            "meaning": "trả lại",
+            "id": "b04-i36"
+          },
+          {
+            "page": 84,
+            "hanzi": "嘛",
+            "pinyin": "ma",
+            "hanViet": "ma",
+            "wordType": "trợ từ",
+            "meaning": "mà, đi (trợ từ ngữ khí)",
+            "id": "b04-i37"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          82,
+          83,
+          84
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Tên riêng",
+        "sourceHeading": "专名",
+        "origin": "source",
+        "items": [
+          {
+            "page": 84,
+            "hanzi": "哈尔滨",
+            "pinyin": "Hā'ěrbīn",
+            "hanViet": "Cáp Nhĩ Tân",
+            "wordType": "Danh từ riêng",
+            "meaning": "Cáp Nhĩ Tân (thủ phủ tỉnh Hắc Long Giang)",
+            "id": "b05-i01"
+          },
+          {
+            "page": 84,
+            "hanzi": "海南岛",
+            "pinyin": "Hǎinán Dǎo",
+            "hanViet": "Hải Nam đảo",
+            "wordType": "Danh từ riêng",
+            "meaning": "Đảo Hải Nam",
+            "id": "b05-i02"
+          },
+          {
+            "page": 84,
+            "hanzi": "泰山",
+            "pinyin": "Tài Shān",
+            "hanViet": "Thái Sơn",
+            "wordType": "Danh từ riêng",
+            "meaning": "Thái Sơn",
+            "id": "b05-i03"
+          },
+          {
+            "page": 84,
+            "hanzi": "西安",
+            "pinyin": "Xī'ān",
+            "hanViet": "Tây An",
+            "wordType": "Danh từ riêng",
+            "meaning": "Tây An (thủ phủ tỉnh Thiểm Tây)",
+            "id": "b05-i04"
+          },
+          {
+            "page": 84,
+            "hanzi": "敦煌",
+            "pinyin": "Dūnhuáng",
+            "hanViet": "Đôn Hoàng",
+            "wordType": "Danh từ riêng",
+            "meaning": "Đôn Hoàng (thành phố nổi tiếng trên Con đường Tơ lụa)",
+            "id": "b05-i05"
+          },
+          {
+            "page": 84,
+            "hanzi": "颐和园",
+            "pinyin": "Yíhéyuán",
+            "hanViet": "Di Hòa viên",
+            "wordType": "Danh từ riêng",
+            "meaning": "Di Hòa Viên",
+            "id": "b05-i06"
+          },
+          {
+            "page": 84,
+            "hanzi": "故宫",
+            "pinyin": "Gùgōng",
+            "hanViet": "Cố cung",
+            "wordType": "Danh từ riêng",
+            "meaning": "Cố Cung",
+            "id": "b05-i07"
+          },
+          {
+            "page": 84,
+            "hanzi": "长城",
+            "pinyin": "Chángchéng",
+            "hanViet": "Trường Thành",
+            "wordType": "Danh từ riêng",
+            "meaning": "Vạn Lý Trường Thành",
+            "id": "b05-i08"
+          },
+          {
+            "page": 84,
+            "hanzi": "黄河",
+            "pinyin": "Huáng Hé",
+            "hanViet": "Hoàng Hà",
+            "wordType": "Danh từ riêng",
+            "meaning": "Hoàng Hà",
+            "id": "b05-i09"
+          },
+          {
+            "page": 84,
+            "hanzi": "《梁祝》",
+            "pinyin": "《Liáng Zhù》",
+            "hanViet": "《Lương Trúc》",
+            "wordType": "Danh từ riêng",
+            "meaning": "Lương Chúc (tên bản hòa tấu violin)",
+            "id": "b05-i10"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          84
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 85,
+            "title": "《黄河》",
+            "explanation": "Bản hòa tấu piano được cải biên từ bài hát nổi tiếng “Hoàng Hà đại hợp xướng” (lời Trương Quang Niên, nhạc Tiền Tinh Hải) là một tác phẩm kinh điển của âm nhạc Trung Quốc.",
+            "id": "b06-i01"
+          },
+          {
+            "page": 85,
+            "title": "《梁祝》",
+            "explanation": "Tên đầy đủ là “Lương Sơn Bá, Chúc Anh Đài” là bản hòa tấu violon nổi tiếng do Hà Chiêm Hào, Trần Cương sáng tác dựa trên câu chuyện tình yêu dân gian nổi tiếng của Trung Quốc.",
+            "id": "b06-i02"
+          },
+          {
+            "page": 85,
+            "title": "……极了",
+            "explanation": "“极了” đặt sau hình dung từ và một số động từ biểu thị mức độ cao nhất. Ví dụ:\n好极了 (tốt vô cùng), 大极了 (to vô cùng), 冷极了 (lạnh vô cùng), 美极了 (đẹp vô cùng)\n高兴极了 (vui mừng khôn tả), 关心极了 (quan tâm hết mực), 喜欢极了 (thích vô cùng)",
+            "id": "b06-i03"
+          },
+          {
+            "page": 85,
+            "title": "我一次病也没得过",
+            "explanation": "Trong tiếng Hán dùng “一……也……” để nhấn mạnh sự phủ định hoàn toàn. Ví dụ:\n(1) A: 你爸爸来过中国吗？\nB: 他一次也没来过。\n(2) 我喝的中药一点儿也不苦，甜甜的。\n(3) 这个星期他一天课也没上。\n(4) 我一本中文书也没看过。",
+            "id": "b06-i04"
+          },
+          {
+            "page": 86,
+            "title": "好借好还，再借不难",
+            "explanation": "Ngạn ngữ. Ý là người ta cho mình mượn đồ thì mình phải trả đúng hẹn, lần sau muốn mượn tiếp đồ của họ thì không có khó khăn gì.",
+            "id": "b06-i05"
+          },
+          {
+            "page": 86,
+            "title": "嘛",
+            "explanation": "“嘛” dùng ở cuối câu, nhấn mạnh ngữ khí khẳng định, biểu thị sự vật vốn dĩ như vậy hoặc một lý lẽ đương nhiên.",
+            "id": "b06-i06"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          85,
+          86
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp: Động từ + 过",
+        "sourceHeading": "语法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 86,
+            "title": "经历和经验的表达：动词 + 过",
+            "explanation": "Sau động từ mang trợ từ động thái “过”, biểu thị động tác đã từng xảy ra trong quá khứ nhưng không tiếp diễn đến thời hiện tại, nhấn mạnh sự từng trải nào đó trong quá khứ. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "我以前来过中国。",
+                "pinyin": "Wǒ yǐqián lái guò Zhōngguó.",
+                "meaning": "Tôi trước đây từng đến Trung Quốc.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "以前",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "过",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "中国",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "来中国以后，我去过北京、上海和西安。",
+                "pinyin": "Lái Zhōngguó yǐhòu, wǒ qù guò Běijīng, Shànghǎi hé Xī'ān.",
+                "meaning": "Sau khi đến Trung Quốc, tôi từng đi Bắc Kinh, Thượng Hải và Tây An.",
+                "segments": [
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "中国",
+                    "role": "object"
+                  },
+                  {
+                    "text": "以后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "过",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "北京",
+                    "role": "object"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "上海",
+                    "role": "object"
+                  },
+                  {
+                    "text": "和",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "西安",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我听过中国音乐。",
+                "pinyin": "Wǒ tīng guò Zhōngguó yīnyuè.",
+                "meaning": "Tôi từng nghe nhạc Trung Quốc.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "听",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "过",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "中国",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "音乐",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我没打过针。",
+                "pinyin": "Wǒ méi dǎ guò zhēn.",
+                "meaning": "Tôi chưa từng tiêm.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "打",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "过",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "针",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我没吃过北京烤鸭。",
+                "pinyin": "Wǒ méi chī guò Běijīng kǎoyā.",
+                "meaning": "Tôi chưa từng ăn vịt quay Bắc Kinh.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "吃",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "过",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "北京烤鸭",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你以前来过中国没有？",
+                "pinyin": "Nǐ yǐqián lái guò Zhōngguó méiyǒu?",
+                "meaning": "Bạn trước đây đã từng đến Trung Quốc chưa?",
+                "segments": [
+                  {
+                    "text": "你以前",
+                    "role": "other"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "过",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "中国",
+                    "role": "other"
+                  },
+                  {
+                    "text": "没有",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你去过香港没有？",
+                "pinyin": "Nǐ qù guò Xiānggǎng méiyǒu?",
+                "meaning": "Bạn đã từng đi Hương Cảng (Hong Kong) chưa?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "other"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "过",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "香港",
+                    "role": "other"
+                  },
+                  {
+                    "text": "没有",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          },
+          {
+            "page": 87,
+            "title": "动作行为的数量：动量补语",
+            "explanation": "Bổ ngữ động lượng nói rõ số lần phát sinh hoặc tiến hành của động tác. Bổ ngữ động lượng do số từ và động lượng từ như: “次”, “遍”, “声”, “趟”...tạo thành. Trợ từ động thái “了” và “过” phải đặt sau động từ trước bổ ngữ động lượng. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "他来过两次中国。",
+                "pinyin": "Tā lái guò liǎng cì Zhōngguó.",
+                "meaning": "Anh ấy từng đến Trung Quốc hai lần.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "过",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "两次",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "中国",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他敲了一下儿门。",
+                "pinyin": "Tā qiāo le yī xiàr mén.",
+                "meaning": "Anh ấy gõ cửa một cái.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "敲",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一下儿",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "门",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这个电影我看过两遍。",
+                "pinyin": "Zhège diànyǐng wǒ kàn guò liǎng biàn.",
+                "meaning": "Bộ phim này tôi xem qua hai lượt.",
+                "segments": [
+                  {
+                    "text": "这个",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "电影",
+                    "role": "object"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "过",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "两遍",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你这么忙，还麻烦你跑一趟。",
+                "pinyin": "Nǐ zhème máng, hái máfan nǐ pǎo yī tàng.",
+                "meaning": "Bạn bận thế này, lại làm phiền bạn chạy một chuyến.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "这么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "忙",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "还",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "麻烦",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "object"
+                  },
+                  {
+                    "text": "跑",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一趟",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "不回来的同学跟我说一声。",
+                "pinyin": "Bù huílái de tóngxué gēn wǒ shuō yī shēng.",
+                "meaning": "Học sinh nào không về thì nói với tôi một tiếng.",
+                "segments": [
+                  {
+                    "text": "不回来",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "同学",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "跟",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "我",
+                    "role": "object"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一声",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i02"
+          },
+          {
+            "page": 88,
+            "title": "Vị trí của tân ngữ trong câu có bổ ngữ động lượng",
+            "explanation": "Khi tân ngữ là danh từ chỉ sự vật, thông thường đặt sau bổ ngữ động lượng. Khi tân ngữ là danh từ chỉ người, chỉ địa danh thì có thể đặt trước hoặc sau. Ví dụ:\n(6) 她住过一次医院。\n(7) 他找过你一次。\n 不说：*他找过一次你。\n(8) 山本以前来过一次中国。\n 也可以说：山本以前来过中国一次。\n(9) 我听过一遍课文录音。",
+            "examples": [],
+            "id": "b07-i03"
+          },
+          {
+            "page": 88,
+            "title": "比较：“次” 和 “遍”",
+            "explanation": "“次” và “遍” đều biểu đạt số lần phát sinh của động tác, nhưng “遍” nhấn mạnh cả quá trình của động tác từ khi bắt đầu đến khi kết thúc. Ví dụ:\n(10) 这本书很好，我已经看过两遍了。\n(11) 这个电影我看了三次也没看完一遍。",
+            "examples": [],
+            "id": "b07-i04"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          86,
+          87,
+          88
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "So sánh “过” với “了”",
+        "sourceHeading": "比较：“过”与“了”",
+        "origin": "source",
+        "instructions": "Compare: “过” and “了” So sánh: “过” và “了”",
+        "items": [
+          {
+            "page": 89,
+            "title": "否定式不同",
+            "explanation": "The negative forms differ. Hình thức phủ định không giống nhau.\n★过: 没 (有) + 动词 + 过　没 (有) + động từ + 过",
+            "examples": [
+              {
+                "hanzi": "这个电影我没看过，不知道好不好。",
+                "pinyin": "Zhè gè diànyǐng wǒ méi kàn guò, bù zhīdào hǎobù hǎo.",
+                "meaning": "Bộ phim này tôi chưa xem, không biết hay hay không.",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "other"
+                  },
+                  {
+                    "text": "个",
+                    "role": "other"
+                  },
+                  {
+                    "text": "电影",
+                    "role": "object"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "过",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "知道",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "好不好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01"
+          },
+          {
+            "page": 89,
+            "title": "否定式不同",
+            "explanation": "★了: 没 (有) + 动词 (不能有“了”)：没 (有) + động từ (không có 了)",
+            "examples": [
+              {
+                "hanzi": "昨天晚上的电影我没看，不知道好不好。",
+                "pinyin": "Zuótiān wǎnshang de diànyǐng wǒ méi kàn, bù zhīdào hǎobù hǎo.",
+                "meaning": "Bộ phim tối qua tôi không xem, không biết hay hay không.",
+                "segments": [
+                  {
+                    "text": "昨天",
+                    "role": "other"
+                  },
+                  {
+                    "text": "晚上",
+                    "role": "other"
+                  },
+                  {
+                    "text": "的",
+                    "role": "other"
+                  },
+                  {
+                    "text": "电影",
+                    "role": "object"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "知道",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "好不好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i02"
+          },
+          {
+            "page": 89,
+            "title": "句子的意思有差别",
+            "explanation": "The meanings of the sentences also differ. Ý nghĩa trong câu có sự khác nhau.",
+            "examples": [
+              {
+                "hanzi": "我学了一年汉语了。(还在学)\n我学了一年汉语。(不学了)",
+                "pinyin": "Wǒ xué le yì nián hànyǔ le. (Hái zài xué)\nWǒ xué le yì nián hànyǔ. (Bù xué le)",
+                "meaning": "Tôi đã học tiếng Hán một năm rồi. (Vẫn đang học)\nTôi đã học tiếng Hán một năm. (Không học nữa)",
+                "segments": [
+                  {
+                    "text": "我学了一年汉语了。(还在学)\n我学了一年汉语。(不学了)",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他去年跟爸爸去了中国。(现在还在中国)\n他去年跟爸爸去过中国。(现在已不在中国)",
+                "pinyin": "Tā qùnián gēn bàba qù le zhōngguó. (Xiànzài hái zài zhōngguó)\nTā qùnián gēn bàba qù guò zhōngguó. (Xiànzài yǐ bù zài zhōngguó)",
+                "meaning": "Năm ngoái anh ấy cùng bố đi Trung Quốc rồi. (Bây giờ vẫn ở Trung Quốc)\nNăm ngoái anh ấy cùng bố từng đi Trung Quốc. (Bây giờ không còn ở Trung Quốc nữa)",
+                "segments": [
+                  {
+                    "text": "他去年跟爸爸去了中国。(现在还在中国)\n他去年跟爸爸去过中国。(现在已不在中国)",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i03"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          89
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Biểu đạt thứ tự",
+        "sourceHeading": "三) 序数的表达",
+        "origin": "source",
+        "instructions": "数词前加词头“第”表示序数。\nAn ordinal number is indicated in Chinese by adding a “第” before a numeral, e. g.\nTrước số từ thêm “第” biểu thị số thứ tự.",
+        "items": [
+          {
+            "page": 89,
+            "title": "序数的表达",
+            "explanation": "第一次　第五天　第一个星期　第四十一课",
+            "examples": [
+              {
+                "hanzi": "第一次",
+                "pinyin": "dì yī cì",
+                "meaning": "lần thứ nhất",
+                "segments": [
+                  {
+                    "text": "第一",
+                    "role": "other"
+                  },
+                  {
+                    "text": "次",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i01"
+          },
+          {
+            "page": 89,
+            "title": "省略“第”",
+            "explanation": "Sometimes “第” is not added, e. g.\nCó lúc bản thân số từ cũng biểu đạt thứ tự, không cần thêm “第”. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "一月　三楼　四门",
+                "pinyin": "yī yuè, sān lóu, sì mén",
+                "meaning": "tháng một, lầu ba, cửa bốn",
+                "segments": [
+                  {
+                    "text": "一月",
+                    "role": "other"
+                  },
+                  {
+                    "text": "　",
+                    "role": "other"
+                  },
+                  {
+                    "text": "三楼",
+                    "role": "other"
+                  },
+                  {
+                    "text": "　",
+                    "role": "other"
+                  },
+                  {
+                    "text": "四门",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i02"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          89
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "语音 Phonetics Ngữ âm\n(1) 辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu.",
+        "items": [
+          {
+            "page": 89,
+            "hanzi": "jīnglì    jǐnglǐ    gǎnmào    kàn bào",
+            "pinyin": "jīnglì jǐnglǐ gǎnmào kàn bào",
+            "meaning": "Phân biệt thanh điệu",
+            "id": "b10-i01"
+          },
+          {
+            "page": 90,
+            "hanzi": "zhù yuàn    chū yuàn    zhōngyī    zhòng yì\nfāngfǎ    fàn fǎ    zhā zhēn    cházhèng\nyǎnzòu    yuánqiú    gāngqín    gāngqíng",
+            "pinyin": "zhùyuàn chūyuàn zhōngyī zhòngyì fāngfǎ fànfǎ zhāzhēn cházhèng yǎnzòu yuánqiú gāngqín gāngqíng",
+            "meaning": "Phân biệt từ vựng ngữ âm",
+            "id": "b10-i02"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          89,
+          90
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Đọc thành tiếng các cụm từ sau",
+        "sourceHeading": "(2) 朗读 Read out the following phrases",
+        "origin": "source",
+        "instructions": "Đọc thành tiếng các cụm từ sau",
+        "items": [
+          {
+            "page": 90,
+            "hanzi": "来过　去过　吃过　喝过\n好听　好看　好吃　好玩儿\n好极了　冷极了　热极了　好看极了\n第一次　第二天　第三年　第四节课\n\n来过中国　吃过馒头　学过汉语　打过篮球\n打过电话　喝过中国茶　听过中国歌　看过中国电影\n亲耳听过　亲眼见过　亲口吃过　亲手做过\n来过一次中国　吃过一次北京烤鸭　得过一次感冒\n一次也没去过　一次也没看过　一遍也没读过",
+            "pinyin": "láiguò qùguò chīguò hēguò\nhǎotīng hǎokàn hǎochī hǎowánr\nhǎojíle lěngjíle rèjíle hǎokànjíle\ndìyīcì dìèrtiān dìsānnián dìsìjiékè\nláiguò zhōngguó chīguò mántou xuéguò hànyǔ dǎguò lánqiú\ndǎguò diànhuà hēguò zhōngguó chá tīngguò zhōngguó gē kànguò zhōngguó diànyǐng\nqīn'ěr tīngguò qīnyǎn jiànguò qīnkǒu chīguò qīnshǒu zuòguò\nláiguò yí cì zhōngguó chīguò yí cì běijīng kǎoyā dé guò yí cì gǎnmào\nyí cì yě méi qù guò yí cì yě méi kàn guò yí biàn yě méi dú guò",
+            "id": "b11-i01",
+            "meaning": "từng đến · từng đi · từng ăn · từng uống\nhay (nghe) · đẹp (nhìn) · ngon (ăn) · vui (chơi)\ntốt cực kỳ · lạnh cực kỳ · nóng cực kỳ · đẹp cực kỳ\nlần thứ nhất · ngày thứ hai · năm thứ ba · tiết học thứ tư\n\ntừng đến Trung Quốc · từng ăn màn thầu · từng học tiếng Hán · từng chơi bóng rổ\ntừng gọi điện thoại · từng uống trà Trung Quốc · từng nghe nhạc Trung Quốc · từng xem phim Trung Quốc\ntận tai nghe qua · tận mắt nhìn thấy · tự miệng nếm qua · tự tay làm qua\ntừng đến Trung Quốc một lần · từng ăn vịt quay Bắc Kinh một lần · từng bị cảm một lần\nmột lần cũng chưa từng đi · một lần cũng chưa từng xem · một lượt cũng chưa từng đọc"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          90
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises",
+        "origin": "source",
+        "instructions": "Substitution exercises Bài tập thay thế",
+        "items": [
+          {
+            "page": 90,
+            "prompt": "Mẫu:\nA: 你听过中国音乐吗？\nB: 听过。/没听过。\nTừ thay thế: 吃/北京烤鸭；看/中国电影；练/气功；得/感冒；学/书法",
+            "answerSource": "model-suggested",
+            "id": "b12-i01",
+            "answer": [
+              "A: 你吃过北京烤鸭吗？\nB: 吃过。/没吃过。",
+              "A: 你看过中国电影吗？\nB: 看过。/没看过。",
+              "A: 你练过气功吗？\nB: 练过。/没练过。",
+              "A: 你得过感冒吗？\nB: 得过。/没得过。",
+              "A: 你学过书法吗？\nB: 学过。/没学过。"
+            ]
+          },
+          {
+            "page": 90,
+            "prompt": "Mẫu:\nA: 你听过几次中国音乐？\nB: 我只听过一次。\nTừ thay thế: 来/中国；吃/烤鸭；看/展览；喝/中药；得/感冒",
+            "answerSource": "model-suggested",
+            "id": "b12-i02",
+            "answer": [
+              "A: 你来过几次中国？\nB: 我只来过一次。",
+              "A: 你吃过几次烤鸭？\nB: 我只吃过一次。",
+              "A: 你看过几次展览？\nB: 我只看过一次。",
+              "A: 你喝过几次中药？\nB: 我只喝过一次。",
+              "A: 你得过几次感冒？\nB: 我只得过一次。"
+            ]
+          },
+          {
+            "page": 91,
+            "prompt": "Trang 3 substitution table (续)",
+            "options": [
+              {
+                "id": "1",
+                "text": "来 / 中国"
+              },
+              {
+                "id": "2",
+                "text": "吃 / 烤鸭"
+              },
+              {
+                "id": "3",
+                "text": "看 / 展览"
+              },
+              {
+                "id": "4",
+                "text": "喝 / 中药"
+              },
+              {
+                "id": "5",
+                "text": "得 / 感冒"
+              }
+            ],
+            "answerSource": "none",
+            "id": "b12-i03"
+          },
+          {
+            "page": 91,
+            "prompt": "Mẫu:\nA: 你参观过这个展览没有？\nB: 没有。（我没参观过这个展览。）\nTừ thay thế: 学/太极拳；去/香港；吃/饺子；看/中国电影；坐/飞机；扎/针",
+            "answerSource": "model-suggested",
+            "id": "b12-i04",
+            "answer": [
+              "A: 你学过太极拳没有？\nB: 没有。我没学过太极拳。",
+              "A: 你去过香港没有？\nB: 没有。我没去过香港。",
+              "A: 你吃过饺子没有？\nB: 没有。我没吃过饺子。",
+              "A: 你看过中国电影没有？\nB: 没有。我没看过中国电影。",
+              "A: 你坐过飞机没有？\nB: 没有。我没坐过飞机。",
+              "A: 你扎过针没有？\nB: 没有。我没扎过针。"
+            ]
+          },
+          {
+            "page": 91,
+            "prompt": "Mẫu:\nA: 你以前来/去过中国吗？\nB: 没有，这是第一次。\nTừ thay thế: 看/京剧；听/中文歌；练/太极拳；参加/唱歌比赛；当/翻译；吃/烤白薯",
+            "answerSource": "model-suggested",
+            "id": "b12-i05",
+            "answer": [
+              "A: 你以前看过京剧吗？\nB: 没有，这是第一次。",
+              "A: 你以前听过中文歌吗？\nB: 没有，这是第一次。",
+              "A: 你以前练过太极拳吗？\nB: 没有，这是第一次。",
+              "A: 你以前参加过唱歌比赛吗？\nB: 没有，这是第一次。",
+              "A: 你以前当过翻译吗？\nB: 没有，这是第一次。",
+              "A: 你以前吃过烤白薯吗？\nB: 没有，这是第一次。"
+            ]
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          90,
+          91
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in the blanks.",
+        "origin": "source",
+        "instructions": "Choose the right words to fill in the blanks. Chọn từ thích hợp điền vào chỗ trống.",
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "治"
+          },
+          {
+            "id": "w2",
+            "text": "烤鸭"
+          },
+          {
+            "id": "w3",
+            "text": "感冒"
+          },
+          {
+            "id": "w4",
+            "text": "极了"
+          },
+          {
+            "id": "w5",
+            "text": "院"
+          },
+          {
+            "id": "w6",
+            "text": "钢琴"
+          },
+          {
+            "id": "w7",
+            "text": "菜"
+          },
+          {
+            "id": "w8",
+            "text": "中药"
+          }
+        ],
+        "items": [
+          {
+            "page": 92,
+            "prompt": "A. 治 烤鸭 感冒 极了 院 钢琴 菜 中药\n(1) 她听过这支________协奏曲。",
+            "answer": [
+              "钢琴"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i01"
+          },
+          {
+            "page": 92,
+            "prompt": "(2) 我从来没有吃过这种________。",
+            "answer": [
+              "菜"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i02"
+          },
+          {
+            "page": 92,
+            "prompt": "(3) 我没有喝过________。",
+            "answer": [
+              "中药"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i03"
+          },
+          {
+            "page": 92,
+            "prompt": "(4) 他喜欢吃北京________。",
+            "answer": [
+              "烤鸭"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i04"
+          },
+          {
+            "page": 92,
+            "prompt": "(5) 按摩能________好你的病，你可以试试。",
+            "answer": [
+              "治"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i05"
+          },
+          {
+            "page": 92,
+            "prompt": "(6) 他演奏得好________。",
+            "answer": [
+              "极了"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i06"
+          },
+          {
+            "page": 92,
+            "prompt": "(7) 你住过________吗？",
+            "answer": [
+              "院"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i07"
+          },
+          {
+            "page": 92,
+            "prompt": "(8) 来中国以后我得过一次________，没得过别的病。",
+            "answer": [
+              "感冒"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i08"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          92
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "B. 次 遍",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống.",
+        "wordBank": [
+          {
+            "id": "b1",
+            "text": "次"
+          },
+          {
+            "id": "b2",
+            "text": "遍"
+          }
+        ],
+        "items": [
+          {
+            "page": 92,
+            "prompt": "(1) 我已经去过两________长城了。",
+            "answer": [
+              "次"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i01"
+          },
+          {
+            "page": 92,
+            "prompt": "(2) 那个展览我看过一________。",
+            "answer": [
+              "遍"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i02"
+          },
+          {
+            "page": 92,
+            "prompt": "(3) 这本小说我看过一________。",
+            "answer": [
+              "遍"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i03"
+          },
+          {
+            "page": 92,
+            "prompt": "(4) 今天的课文我已经读了八________了。",
+            "answer": [
+              "遍"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i04"
+          },
+          {
+            "page": 92,
+            "prompt": "(5) 去年我爸爸来/去过一________北京。",
+            "answer": [
+              "次"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i05"
+          },
+          {
+            "page": 92,
+            "prompt": "(6) 老师，让我们再听一________录音，好吗？",
+            "answer": [
+              "遍"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i06"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          92
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "C. 了 过",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống.",
+        "wordBank": [
+          {
+            "id": "c1",
+            "text": "了"
+          },
+          {
+            "id": "c2",
+            "text": "过"
+          }
+        ],
+        "items": [
+          {
+            "page": 92,
+            "prompt": "(1) 我认识李老师，她给我们上________课。",
+            "answer": [
+              "过"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i01"
+          },
+          {
+            "page": 92,
+            "prompt": "(2) 这个语法我们还没有学________。",
+            "answer": [
+              "过"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i02"
+          },
+          {
+            "page": 92,
+            "prompt": "(3) 明天上午下________课我就去医院看她。",
+            "answer": [
+              "了"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i03"
+          },
+          {
+            "page": 92,
+            "prompt": "(4) 我去________他家，知道他住在哪儿。",
+            "answer": [
+              "过"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i04"
+          },
+          {
+            "id": "b15-i06",
+            "page": 93,
+            "prompt": "(6) 他从香港给我带来________一件礼物。",
+            "answer": [
+              "了"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b15-i05",
+            "page": 93,
+            "prompt": "(5) 我只看________中国电视，没看________中国电影。",
+            "answer": [
+              "过",
+              "过"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          92,
+          93
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Theo dõi câu ví dụ",
+        "sourceHeading": "按照例句做练习",
+        "origin": "source",
+        "instructions": "Lập hội thoại theo mẫu. Ví dụ: A: 你去过美国吗？ B: 去过。 A: 你去过几次？ B: 去过一次。 A: 你去过韩国没有？ B: 一次也没去过。",
+        "items": [
+          {
+            "page": 93,
+            "prompt": "去过一次韩国 / 没去过日本",
+            "answer": [
+              "A: 你去过韩国吗？B: 去过。A: 你去过几次？B: 去过一次。A: 你去过日本没有？B: 一次也没去过。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b16-i01"
+          },
+          {
+            "page": 93,
+            "prompt": "去过两次意大利 / 没去过美国",
+            "answer": [
+              "A: 你去过意大利吗？B: 去过。A: 你去过几次？B: 去过两次。A: 你去过美国没有？B: 一次也没去过。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b16-i02"
+          },
+          {
+            "page": 93,
+            "prompt": "去过三次北京 / 没去过广州",
+            "answer": [
+              "A: 你去过北京吗？B: 去过。A: 你去过几次？B: 去过三次。A: 你去过广州没有？B: 一次也没去过。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b16-i03"
+          },
+          {
+            "page": 93,
+            "prompt": "去过一次上海 / 没去过杭州",
+            "answer": [
+              "A: 你去过上海吗？B: 去过。A: 你去过几次？B: 去过一次。A: 你去过杭州没有？B: 一次也没去过。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b16-i04"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          93
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "open-writing",
+        "title": "Trả lời câu hỏi theo tình huống thực tế",
+        "sourceHeading": "根据实际情况回答下列问题",
+        "origin": "source",
+        "instructions": "Answer the questions according to actual situations. Căn cứ tình huống thực tế trả lời các câu hỏi sau.",
+        "items": [
+          {
+            "page": 93,
+            "prompt": "来中国以前你学过汉语没有？学过多长时间？",
+            "answerSource": "model-suggested",
+            "id": "b17-i01",
+            "answer": [
+              "学过，我学过半年汉语。"
+            ]
+          },
+          {
+            "page": 93,
+            "prompt": "你以前来过中国没有？来过几次？",
+            "answerSource": "model-suggested",
+            "id": "b17-i02",
+            "answer": [
+              "以前没来过，这是第一次。"
+            ]
+          },
+          {
+            "page": 93,
+            "prompt": "你以前看过中国电影没有？看过几次？看过什么电影？",
+            "answerSource": "model-suggested",
+            "id": "b17-i03",
+            "answer": [
+              "看过两次，我看过《功夫》。"
+            ]
+          },
+          {
+            "page": 93,
+            "prompt": "你看过翻译的中国小说没有？看过什么小说？",
+            "answerSource": "model-suggested",
+            "id": "b17-i04",
+            "answer": [
+              "看过，我看过《西游记》的译本。"
+            ]
+          },
+          {
+            "page": 94,
+            "prompt": "来中国以后去过什么地方？你吃过哪些中国菜？",
+            "answerSource": "model-suggested",
+            "id": "b17-i05",
+            "answer": [
+              "我去过北京，吃过饺子和北京烤鸭。"
+            ]
+          },
+          {
+            "page": 94,
+            "prompt": "你去过哪些国家？",
+            "answerSource": "model-suggested",
+            "id": "b17-i06",
+            "answer": [
+              "我去过中国和泰国。"
+            ]
+          },
+          {
+            "page": 94,
+            "prompt": "你来中国以前工作过没有？做过什么工作？",
+            "answerSource": "model-suggested",
+            "id": "b17-i07",
+            "answer": [
+              "我没有工作过。"
+            ]
+          },
+          {
+            "page": 94,
+            "prompt": "来中国以后得过病没有？得过什么病？住过医院吗？",
+            "answerSource": "model-suggested",
+            "id": "b17-i08",
+            "answer": [
+              "我得过感冒，但没住过医院。"
+            ]
+          },
+          {
+            "page": 94,
+            "prompt": "你听过中国音乐吗？学过中国歌没有？",
+            "answerSource": "model-suggested",
+            "id": "b17-i09",
+            "answer": [
+              "我听过中国音乐，也学过中文歌。"
+            ]
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          93,
+          94
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句",
+        "origin": "source",
+        "instructions": "Correct the sentences. Sửa câu sai.",
+        "items": [
+          {
+            "page": 94,
+            "prompt": "从九月开始，我在这个大学学过汉语。",
+            "answer": [
+              "从九月开始，我开始在这个大学学汉语。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 171,
+            "id": "b18-i01"
+          },
+          {
+            "page": 94,
+            "prompt": "我每天读过一次课文。",
+            "answer": [
+              "我每天都读一遍课文。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 171,
+            "id": "b18-i02"
+          },
+          {
+            "page": 94,
+            "prompt": "来中国以后，我没有看医生过。",
+            "answer": [
+              "来中国以后，我没有看过病。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 171,
+            "id": "b18-i03"
+          },
+          {
+            "page": 94,
+            "prompt": "我朋友来中国了，上星期我去过看他。",
+            "answer": [
+              "我朋友来中国了，上星期我去看过他。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 171,
+            "id": "b18-i04"
+          },
+          {
+            "page": 94,
+            "prompt": "我们见面过一次。",
+            "answer": [
+              "我们见过一次面。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 171,
+            "id": "b18-i05"
+          },
+          {
+            "page": 94,
+            "prompt": "这个中国电影我常常看过在电视上。",
+            "answer": [
+              "这个中国电影我在电视上看过。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 171,
+            "id": "b18-i06"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          94
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "paragraph",
+        "title": "Luyện nói sau khi đọc bài khóa",
+        "sourceHeading": "读后说",
+        "origin": "source",
+        "instructions": "Read and express. Luyện nói sau khi đọc bài khóa",
+        "items": [
+          {
+            "page": 95,
+            "hanzi": "今天上课，我们学习的语法是“动词＋过”，老师要大家用这个语法，互相问答。同学们问了很多问题，“你以前来过中国没有？”“吃过中国菜没有？”“看过中国电影没有？”等等。我问山本：“你谈过恋爱没有？”山本脸一红，说当然谈过。山本问我的问题是：“你说过谎没有？”我回答，当然说过。记得小时候，有一天我不想去上学了，就给老师打电话，说：“老师，我的小麦克病了，今天不能去上课了。”老师一听我的声音，就问，你是谁呀？我说：“我是我爸爸。”山本又问马丁说过谎没有。马丁说：“没有。山本，我是世界上最老实的人，从来不说谎。也没有谈过恋爱，要是你的男朋友跟你分手了，你就做我的女朋友吧。”麦克听了大声地对山本说：“山本，你别听他的，马丁正在说谎，他谈过三次恋爱。”听了麦克的话，大家都笑了。马丁说：“听了麦克的话，你们就知道什么叫说谎了。”",
+            "pinyin": "Jīntiān shàngkè, wǒmen xuéxí de yǔfǎ shì \"dòngcí + guò\", lǎoshī yào dàjiā yòng zhège yǔfǎ, hùxiāng wèndá. Tóngxuémen wèn le hěn duō wèntí, \"Nǐ yǐqián lái guò zhōngguó méiyǒu?\" \"Chī guò zhōngguó cài méiyǒu?\" \"Kàn guò zhōngguó diànyǐng méiyǒu?\" děngděng. Wǒ wèn Shānběn: \"Nǐ tán guò liàn'ài méiyǒu?\" Shānběn liǎn yì hóng, shuō dāngrán tán guò. Shānběn wèn wǒ de wèntí shì: \"Nǐ shuō guò huǎng méiyǒu?\" Wǒ huídá, dāngrán shuō guò. Jìde xiǎo shíhou, yǒu yì tiān wǒ bù xiǎng qù shàngxué le, jiù gěi lǎoshī dǎ diànhuà, shuō: \"Lǎoshī, wǒ de xiǎo Màikè bìng le, jīntiān bù néng qù shàngxué le.\" Lǎoshī yì tīng wǒ de shēngyīn, jiù wèn, nǐ shì shéi ya? Wǒ shuō: \"Wǒ shì wǒ bàba.\" Shānběn yòu wèn Mǎdīng shuō guò huǎng méiyǒu. Mǎdīng shuō: \"Méiyǒu. Shānběn, wǒ shì shìjiè shàng zuì lǎoshi de rén, cónglái bù shuōhuǎng. Yě méiyǒu tán guò liàn'ài, yàoshi nǐ de nánpéngyou gēn nǐ fēnshǒu le, nǐ jiù zuò wǒ de nǚpéngyou ba.\" Màikè tīng le dàshēng de duì Shānběn shuō: \"Shānběn, nǐ bié tīng tā de, Mǎdīng zhèngzài shuōhuǎng, tā tán guò sān cì liàn'ài.\" Tīng le Màikè de huà, dàjiā dōu xiào le. Mǎdīng shuō: \"Tīng le Màikè de huà, nǐmen jiù zhīdào shénme jiào shuōhuǎng le.\"",
+            "meaning": "Hôm nay lên lớp, ngữ pháp chúng ta học là \"Động từ + 过\", giáo viên yêu cầu mọi người dùng ngữ pháp này để hỏi đáp lẫn nhau. Các bạn học sinh hỏi rất nhiều câu hỏi, \"Trước đây bạn đã từng đến Trung Quốc chưa?\", \"Đã từng ăn món Trung Quốc chưa?\", \"Đã từng xem phim Trung Quốc chưa?\" v.v. Tôi hỏi Yamamoto: \"Cậu đã từng yêu chưa?\" Mặt Yamamoto đỏ bừng, nói đương nhiên là từng yêu rồi. Câu hỏi Yamamoto dành cho tôi là: \"Cậu đã từng nói dối chưa?\" Tôi trả lời, đương nhiên là từng nói rồi. Nhớ hồi nhỏ, có một hôm tôi không muốn đi học, bèn gọi điện cho thầy giáo, nói: \"Thầy ơi, Tiểu Mike của em bị ốm rồi, hôm nay không thể đến lớp được.\" Thầy giáo vừa nghe thấy giọng tôi, liền hỏi, em là ai vậy? Tôi nói: \"Em là bố em.\" Yamamoto lại hỏi Martin đã từng nói dối chưa. Martin nói: \"Chưa. Yamamoto, tôi là người thật thà nhất trên thế giới, chưa bao giờ nói dối. Cũng chưa từng yêu, nếu như bạn trai của cậu chia tay với cậu, cậu làm bạn gái của tôi nhé.\" Mike nghe xong liền nói to với Yamamoto: \"Yamamoto, cậu đừng nghe anh ta nói, Martin đang nói dối đấy, anh ta đã từng yêu ba lần rồi.\" Nghe lời của Mike xong, mọi người đều bật cười. Martin nói: \"Nghe lời của Mike rồi, các cậu liền biết thế nào gọi là nói dối rồi đấy.\"",
+            "id": "b19-i01",
+            "prompt": "今天上课，我们学习的语法是“动词＋过”，老师要大家用这个语法，互相问答。同学们问了很多问题，“你以前来过中国没有？”“吃过中国菜没有？”“看过中国电影没有？”等等。我问山本：“你谈过恋爱没有？”山本脸一红，说当然谈过。山本问我的问题是：“你说过谎没有？”我回答，当然说过。记得小时候，有一天我不想去上学了，就给老师打电话，说：“老师，我的小麦克病了，今天不能去上课了。”老师一听我的声音，就问，你是谁呀？我说：“我是我爸爸。”山本又问马丁说过谎没有。马丁说：“没有。山本，我是世界上最老实的人，从来不说谎。也没有谈过恋爱，要是你的男朋友跟你分手了，你就做我的女朋友吧。”麦克听了大声地对山本说：“山本，你别听他的，马丁正在说谎，他谈过三次恋爱。”听了麦克的话，大家都笑了。马丁说：“听了麦克的话，你们就知道什么叫说谎了。”",
+            "answer": [
+              "今天老师让我们用“动词＋过”互相问答。我问同学有没有去过中国，他说去过一次。他问我有没有学过书法，我说没学过。我们还谈了以前吃过的中国菜、看过的中国电影，大家都觉得很有意思。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          95
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词",
+        "origin": "source",
+        "instructions": "Supplementary words Từ bổ sung",
+        "items": [
+          {
+            "page": 95,
+            "hanzi": "互相",
+            "pinyin": "hùxiāng",
+            "meaning": "lẫn nhau",
+            "id": "b20-i01"
+          },
+          {
+            "page": 95,
+            "hanzi": "说谎",
+            "pinyin": "shuō huǎng",
+            "meaning": "nói dối",
+            "id": "b20-i02"
+          },
+          {
+            "page": 95,
+            "hanzi": "谈恋爱",
+            "pinyin": "tán liàn'ài",
+            "meaning": "yêu, yêu nhau",
+            "id": "b20-i03"
+          },
+          {
+            "page": 95,
+            "hanzi": "恋爱",
+            "pinyin": "liàn'ài",
+            "meaning": "tình yêu; yêu nhau",
+            "id": "b20-i04"
+          },
+          {
+            "page": 95,
+            "hanzi": "老实",
+            "pinyin": "lǎoshi",
+            "meaning": "thật thà",
+            "id": "b20-i05"
+          },
+          {
+            "page": 95,
+            "hanzi": "分手",
+            "pinyin": "fēn shǒu",
+            "meaning": "chia tay",
+            "id": "b20-i06"
+          },
+          {
+            "page": 95,
+            "hanzi": "大声",
+            "pinyin": "dà shēng",
+            "meaning": "nói to",
+            "id": "b20-i07"
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          95
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "写汉字",
+        "origin": "source",
+        "instructions": "Learn to write. Viết chữ Hán.",
+        "items": [
+          {
+            "page": 96,
+            "hanzi": "摸",
+            "pinyin": "mō",
+            "meaning": "sờ",
+            "id": "b21-i01"
+          },
+          {
+            "page": 96,
+            "hanzi": "按",
+            "pinyin": "àn",
+            "meaning": "ấn, bấm",
+            "id": "b21-i02"
+          },
+          {
+            "page": 96,
+            "hanzi": "摩",
+            "pinyin": "mó",
+            "meaning": "cọ, xát",
+            "id": "b21-i03"
+          },
+          {
+            "page": 96,
+            "hanzi": "针",
+            "pinyin": "zhēn",
+            "meaning": "kim",
+            "id": "b21-i04"
+          },
+          {
+            "page": 96,
+            "hanzi": "灸",
+            "pinyin": "jiǔ",
+            "meaning": "cứu (châm cứu)",
+            "id": "b21-i05"
+          },
+          {
+            "page": 96,
+            "hanzi": "细",
+            "pinyin": "xì",
+            "meaning": "gầy, nhỏ",
+            "id": "b21-i06"
+          },
+          {
+            "page": 96,
+            "hanzi": "烤",
+            "pinyin": "kǎo",
+            "meaning": "nướng",
+            "id": "b21-i07"
+          },
+          {
+            "page": 96,
+            "hanzi": "第",
+            "pinyin": "dì",
+            "meaning": "thứ",
+            "id": "b21-i08"
+          },
+          {
+            "page": 96,
+            "hanzi": "餐",
+            "pinyin": "cān",
+            "meaning": "bữa ăn",
+            "id": "b21-i09"
+          },
+          {
+            "page": 96,
+            "hanzi": "糖",
+            "pinyin": "táng",
+            "meaning": "đường",
+            "id": "b21-i10"
+          },
+          {
+            "page": 96,
+            "hanzi": "钢",
+            "pinyin": "gāng",
+            "meaning": "thép",
+            "id": "b21-i11"
+          },
+          {
+            "page": 96,
+            "hanzi": "琴",
+            "pinyin": "qín",
+            "meaning": "đàn",
+            "id": "b21-i12"
+          },
+          {
+            "page": 96,
+            "hanzi": "耳",
+            "pinyin": "ěr",
+            "meaning": "tai",
+            "id": "b21-i13"
+          },
+          {
+            "page": 96,
+            "hanzi": "奏",
+            "pinyin": "zòu",
+            "meaning": "tấu nhạc",
+            "id": "b21-i14"
+          }
+        ],
+        "id": "b21",
+        "pages": [
+          96
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 79,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 80,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 81,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 82,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 83,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 84,
+        "blockIds": [
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 85,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 86,
+        "blockIds": [
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 87,
+        "blockIds": [
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 88,
+        "blockIds": [
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 89,
+        "blockIds": [
+          "b08",
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 90,
+        "blockIds": [
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 91,
+        "blockIds": [
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 92,
+        "blockIds": [
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 93,
+        "blockIds": [
+          "b15",
+          "b16",
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 94,
+        "blockIds": [
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 95,
+        "blockIds": [
+          "b19",
+          "b20"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 96,
+        "blockIds": [
+          "b21"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v3/l5",
+    "sourceSha256": "7cba2c510d5db5a4e2af8538761fc7156f041d93621b8ca1ab51fdb8fae417ba",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 286895,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 18015,
+        "endMs": 21265,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 22675,
+        "endMs": 29165,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 30515,
+        "endMs": 33000,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 35055,
+        "endMs": 43190,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 44945,
+        "endMs": 48180,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 49285,
+        "endMs": 63655,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 65665,
+        "endMs": 69140,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 70715,
+        "endMs": 83530,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 85135,
+        "endMs": 86480,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 87665,
+        "endMs": 90445,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 92005,
+        "endMs": 93335,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i13",
+        "startMs": 101725,
+        "endMs": 103480,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i14",
+        "startMs": 104795,
+        "endMs": 107710,
+        "tokens": [
+          {
+            "text": "是",
+            "pinyin": "Shì",
+            "startMs": 104795,
+            "endMs": 105070
+          },
+          {
+            "text": "一",
+            "pinyin": "yì",
+            "startMs": 105070,
+            "endMs": 105310
+          },
+          {
+            "text": "种",
+            "pinyin": "zhǒng",
+            "startMs": 105310,
+            "endMs": 105610
+          },
+          {
+            "text": "很",
+            "pinyin": "hěn",
+            "startMs": 105610,
+            "endMs": 106230
+          },
+          {
+            "text": "细",
+            "pinyin": "xì",
+            "startMs": 106230,
+            "endMs": 106590
+          },
+          {
+            "text": "很",
+            "pinyin": "hěn",
+            "startMs": 106590,
+            "endMs": 106890
+          },
+          {
+            "text": "细",
+            "pinyin": "xì",
+            "startMs": 106890,
+            "endMs": 107170
+          },
+          {
+            "text": "的",
+            "pinyin": "de",
+            "startMs": 107170,
+            "endMs": 107350
+          },
+          {
+            "text": "针",
+            "pinyin": "zhēn",
+            "startMs": 107350,
+            "endMs": 107570
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i15",
+        "startMs": 108995,
+        "endMs": 109850,
+        "tokens": [
+          {
+            "text": "没",
+            "pinyin": "Méi",
+            "startMs": 108995,
+            "endMs": 109230
+          },
+          {
+            "text": "见",
+            "pinyin": "jiàn",
+            "startMs": 109230,
+            "endMs": 109470
+          },
+          {
+            "text": "过",
+            "pinyin": "guò",
+            "startMs": 109470,
+            "endMs": 109750
+          }
+        ]
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 117295,
+        "endMs": 122895,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 123905,
+        "endMs": 127270,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 128475,
+        "endMs": 135460,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 136985,
+        "endMs": 154660,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 155665,
+        "endMs": 166270,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 167565,
+        "endMs": 169710,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 170765,
+        "endMs": 172100,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 173205,
+        "endMs": 175840,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 176905,
+        "endMs": 184390,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 185415,
+        "endMs": 192225,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i11",
+        "startMs": 193335,
+        "endMs": 194755,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i12",
+        "startMs": 195485,
+        "endMs": 202290,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i01",
+        "startMs": 212055,
+        "endMs": 219815,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i02",
+        "startMs": 221065,
+        "endMs": 222240,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i03",
+        "startMs": 223975,
+        "endMs": 224950,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i04",
+        "startMs": 226475,
+        "endMs": 233090,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i05",
+        "startMs": 234655,
+        "endMs": 236260,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i06",
+        "startMs": 238155,
+        "endMs": 241355,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i07",
+        "startMs": 243095,
+        "endMs": 246870,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i08",
+        "startMs": 248825,
+        "endMs": 253790,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i09",
+        "startMs": 255385,
+        "endMs": 257400,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i10",
+        "startMs": 259625,
+        "endMs": 264290,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i11",
+        "startMs": 265975,
+        "endMs": 266470,
+        "tokens": [
+          {
+            "text": "有",
+            "pinyin": "Yǒu",
+            "startMs": 265975,
+            "endMs": 266260
+          }
+        ]
+      },
+      {
+        "itemId": "b03-i12",
+        "startMs": 267965,
+        "endMs": 269495,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i13",
+        "startMs": 270855,
+        "endMs": 274755,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i14",
+        "startMs": 276945,
+        "endMs": 281380,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b12-i03": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b12-i02"
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

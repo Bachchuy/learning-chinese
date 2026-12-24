@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v1/l3",
+  "sourceSha256": "ef13f7db09ccdd5112482b657dfc0ba866802315125778b852898505eb59c29a",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 50695,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 14265,
+      "endMs": 15940,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 17075,
+      "endMs": 19400,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 20905,
+      "endMs": 22370,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 23975,
+      "endMs": 24340,
+      "tokens": [
+        {
+          "text": "对",
+          "pinyin": "Duì",
+          "startMs": 23975,
+          "endMs": 24200
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 30265,
+      "endMs": 33535,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 34545,
+      "endMs": 39655,
+      "tokens": []
+    },
+    {
+      "itemId": "b09-i10",
+      "startMs": 35085,
+      "endMs": 39650,
+      "tokens": []
+    },
+    {
+      "itemId": "b09-i11",
+      "startMs": 41185,
+      "endMs": 42250,
+      "tokens": []
+    },
+    {
+      "itemId": "b09-i12",
+      "startMs": 43655,
+      "endMs": 44820,
+      "tokens": []
+    }
+  ]
+}

@@ -1,0 +1,2403 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v4/l12",
+    "titleHanzi": "为什么把“福”字倒贴在门上",
+    "titleVi": "Tại sao lại dán chữ \"Phúc\" ngược trên cửa",
+    "pdfStart": 25,
+    "pdfEnd": 40,
+    "goals": [
+      "Hỏi và trả lời về lý do làm việc gì đó",
+      "Sử dụng câu chữ 把 (bǎ)"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1: Chúng ta trang trí phòng học thành hội trường",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "items": [
+          {
+            "page": 25,
+            "title": "(一) 我们把教室布置成了会场",
+            "hanzi": "圣诞节和新年快到了，我们班准备在圣诞节前举行一个联欢晚会，请老师们也来参加。晚会上我们要唱中文歌，用汉语讲故事，表演节目，品尝各国的特色菜。班长要求我们那天把自己亲手做的菜带到晚会上来，让大家品尝。",
+            "pinyin": "Shèngdànjié hé xīnnián kuài dào le, wǒmen bān zhǔnbèi zài Shèngdànjié qián jǔxíng yí gè liánhuān wǎnhuì, qǐng lǎoshīmen yě lái cānjiā. Wǎnhuì shàng wǒmen yào chàng zhōngwén gē, yòng hànyǔ jiǎng gùshi, biǎoyǎn jié mù, pǐncháng gè guó de tèsè cài. Bānzhǎng yàoqiú wǒmen nèitiān bǎ zìjǐ qīnshǒu zuò de cài dài dào wǎnhuì shàng lái, ràng dàjiā pǐncháng.",
+            "meaning": "Giáng sinh và năm mới sắp đến, lớp chúng ta chuẩn bị trước lễ Giáng sinh tổ chức một buổi liên hoan tối, mời các thầy cô cùng đến tham gia. Trong buổi tối liên hoan chúng ta sẽ hát tiếng Trung, kể chuyện bằng tiếng Trung, biểu diễn tiết mục, nếm các món ăn đặc sắc của các nước. Lớp trưởng yêu cầu chúng ta hôm đó mang những món ăn do chính tay mình làm đến buổi liên hoan, để mọi người cùng thưởng thức.",
+            "id": "b01-i01"
+          },
+          {
+            "page": 25,
+            "hanzi": "玛丽说：“我们最好借一个大教室，把它布置成会场。”",
+            "pinyin": "Mǎlì shuō: “Wǒmen zuì hǎo jiè yí gè dà jiàoshì, bǎ tā bùzhì chéng huìchǎng.”",
+            "meaning": "Mary nói: \"Chúng ta tốt nhất nên mượn một phòng học lớn, trang trí nó thành hội trường.\"",
+            "id": "b01-i02"
+          },
+          {
+            "page": 25,
+            "hanzi": "前天，我们找到管理员，告诉了她借教室的事，她答应把那个大教室借给我们。昨天下午服务员把教室打扫了一下儿，把门和窗户也都擦得干干净净的。",
+            "pinyin": "Qiántiān, wǒmen zhǎodào guǎnlǐyuán, gàosù le tā jiè jiàoshì de shì, tā dāying bǎ nà gè dà jiàoshì jiè gěi wǒmen. Zuótiān xiàwǔ fúwùyuán bǎ jiàoshì dǎsǎo le yíxiàr, bǎ mén hé chuānghù yě dōu cā de gāngānjìngjìng de.",
+            "meaning": "Hôm trước, chúng tôi tìm nhân viên quản lý, nói với cô ấy chuyện mượn phòng học, cô ấy đồng ý cho chúng tôi mượn phòng học lớn đó. Chiều hôm qua nhân viên phục vụ đã quét dọn phòng học một lúc, cửa ra vào và cửa sổ cũng đều lau sạch sẽ.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 25,
+            "hanzi": "我们把桌子摆成了一个大圆圈，爱德华把“圣诞—新年快乐”几个大字贴在了黑板上。",
+            "pinyin": "Wǒmen bǎ zhuōzi bǎi chéng le yí gè dà yuánquān, Àidéhuá bǎ “Shèngdàn—Xīnnián kuàilè” jǐ gè dà zì tiē zài le hēibǎn shàng.",
+            "meaning": "Chúng tôi bày bàn ghế thành một vòng tròn lớn, Edward dán mấy chữ lớn \"Chúc mừng Giáng sinh - Năm mới\" lên bảng đen.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 25,
+            "hanzi": "李美英说，晚会上她要和几个同学唱歌，跳舞，所以把音响也搬到教室里来了。爱德华昨天从商店买回来一棵圣诞树，我们把它摆在了教室的前边，用彩灯和彩带把它装饰得非常漂亮。",
+            "pinyin": "Lǐ Měiyīng shuō, wǎnhuì shàng tā yào hé jǐ gè tóngxué chànggē, tiàowǔ, suǒyǐ bǎ yīnxiǎng yě bān dào jiàoshì lǐ lái le. Àidéhuá zuótiān cóng shāngdiàn mǎi huílái yì kē shèngdànshù, wǒmen bǎ tā bǎi zài le jiàoshì de qiánbiān, yòng cǎidēng hé cǎidài bǎ tā zhuāngshì de fēicháng piàoliang.",
+            "meaning": "Lý Mỹ Anh nói, tối liên hoan cô ấy muốn cùng mấy bạn học hát, nhảy múa, cho nên loa đài cũng được chuyển vào trong phòng học rồi. Edward hôm qua mua từ cửa hàng về một cây thông Noel, chúng tôi đặt nó ở phía trước phòng học, dùng đèn màu và dải màu trang trí nó vô cùng đẹp.",
+            "id": "b01-i05"
+          },
+          {
+            "page": 26,
+            "hanzi": "安娜是我们班最小的同学，她的生日正好是十二月二十五号，所以同学们还为她准备了一份生日礼物和一个生日蛋糕，但是我们还没把这事告诉她，我们想，到晚会上再把生日礼物拿出来送给她，给她一个惊喜，让她在中国过一个快乐的生日。",
+            "pinyin": "Ānnà shì wǒmen bān zuì xiǎo de tóngxué, tā de shēngrì zhènghǎo shì shí'èr yuè èrshíwǔ hào, suǒyǐ tóngxuémen hái wèi tā zhǔnbèi le yí fèn shēngrì lǐwù hé yí gè shēngrì dàngāo, dànshì wǒmen hái méi bǎ zhè shì gàosù tā, wǒmen xiǎng, dào wǎnhuì shàng zài bǎ shēngrì lǐwù ná chūlái sòng gěi tā, gěi tā yí gè jīngxǐ, ràng tā zài Zhōngguó guò yí gè kuàilè de shēngrì.",
+            "meaning": "Anna là học sinh nhỏ tuổi nhất lớp chúng ta, sinh nhật của cô ấy đúng là ngày 25 tháng 12, cho nên các bạn học còn chuẩn bị cho cô ấy một phần quà sinh nhật và một chiếc bánh sinh nhật, nhưng chúng tôi vẫn chưa nói việc này với cô ấy, chúng tôi nghĩ, đến buổi tối liên hoan lại mang quà sinh nhật ra tặng cho cô ấy, cho cô ấy một sự bất ngờ, để cô ấy đón một sinh nhật vui vẻ ở Trung Quốc.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 26,
+            "hanzi": "我们把教室布置好以后，请老师来看了看，老师高兴地说：“你们把教室布置得真漂亮！”",
+            "pinyin": "Wǒmen bǎ jiàoshì bùzhì hǎo yǐhòu, qǐng lǎoshī lái kàn le kàn, lǎoshī gāoxìng de shuō: “Nǐmen bǎ jiàoshì bùzhì de zhēn piàoliang!”",
+            "meaning": "Sau khi chúng tôi trang trí phòng học xong, mời thầy cô đến xem thử, thầy cô vui vẻ nói: \"Các em trang trí phòng học đẹp thật!\"",
+            "id": "b01-i07"
+          },
+          {
+            "page": 26,
+            "hanzi": "为了开好这个联欢会，同学们都认真地做了准备。明天晚上六点钟，我们的晚会就要开始了，欢迎大家来参加。",
+            "pinyin": "Wèile kāi hǎo zhège liánhuānhuì, tóngxuémen dōu rènzhēn de zuò le zhǔnbèi. Míngtiān wǎnshang liù diǎnzhōng, wǒmen de wǎnhuì jiù yào kāishǐ le, huānyíng dàjiā lái cānjiā.",
+            "meaning": "Để tổ chức tốt buổi liên hoan này, các bạn học đều đã chuẩn bị rất nghiêm túc. Tối mai sáu giờ, buổi liên hoan của chúng ta sắp bắt đầu rồi, hoan nghênh mọi người đến tham gia.",
+            "id": "b01-i08"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          25,
+          26
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2: Chúng ta dán câu đối ở hai bên cửa lớn",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "items": [
+          {
+            "page": 26,
+            "title": "(二) 把对联贴在大门两边",
+            "hanzi": "（春节前，王老师和夫人高老师也在布置他们的家……）",
+            "pinyin": "(Chūnjié qián, Wáng lǎoshī hé fūrén Gāo lǎoshī yě zài bùzhì tāmen de jiā……)",
+            "meaning": "(Trước Tết Nguyên đán, thầy giáo Vương và phu nhân cô giáo Cao cũng đang trang trí nhà của họ...)",
+            "id": "b02-i01"
+          },
+          {
+            "page": 26,
+            "speaker": "高老师",
+            "hanzi": "哎，这幅画挂在什么地方比较好？",
+            "pinyin": "Āi, zhè fú huà guà zài shénme dìfang bǐjiào hǎo?",
+            "meaning": "Ê, bức tranh này treo ở chỗ nào thì tương đối tốt?",
+            "id": "b02-i02"
+          },
+          {
+            "page": 26,
+            "speaker": "王老师",
+            "hanzi": "我想把它挂在中间。对了，小林还没把水仙花送来吧？",
+            "pinyin": "Wǒ xiǎng bǎ tā guà zài zhōngjiān. Duìle, Xiǎolín hái méi bǎ shuǐxiānhuā sòng lái ba?",
+            "meaning": "Tôi muốn treo nó ở giữa. Phải rồi, Tiểu Lâm vẫn chưa đem hoa thủy tiên tới phải không?",
+            "id": "b02-i03"
+          },
+          {
+            "page": 26,
+            "speaker": "高老师",
+            "hanzi": "已经送来了，我把它摆在卧室里了。你来看，开得可好了。",
+            "pinyin": "Yǐjīng sòng lái le, wǒ bǎ tā bǎi zài wòshì lǐ le. Nǐ lái kàn, kāi de kě hǎo le.",
+            "meaning": "Đã đưa tới rồi, em đặt nó ở trong phòng ngủ rồi. Anh ra xem đi, nở đẹp lắm đấy.",
+            "id": "b02-i04"
+          },
+          {
+            "page": 26,
+            "speaker": "王老师",
+            "hanzi": "把它摆在客厅里比较好。我把“福”字贴在门上吧。",
+            "pinyin": "Bǎ tā bǎi zài kètīng lǐ bǐjiào hǎo. Wǒ bǎ ‘fú’ zì tiē zài mén shàng ba.",
+            "meaning": "Để nó ở phòng khách tương đối tốt. Anh dán chữ \"Phúc\" lên cửa nhé.",
+            "id": "b02-i05"
+          },
+          {
+            "page": 26,
+            "speaker": "高老师",
+            "hanzi": "把你写的对联也贴上去吧。（读对联）“新年新春吉祥，百行百业……”你是不是把“兴”字也写成“旺”字了？",
+            "pinyin": "Bǎ nǐ xiě de duìlián yě tiē shàng qù ba. (Dú duìlián) ‘Xīnnián xīnchūn jíxiáng, bǎiháng bǎiyè……’ Nǐ shì bú shì bǎ ‘xīng’ zì yě xiě chéng ‘wàng’ zì le?",
+            "meaning": "Anh đem câu đối anh viết dán lên đi. (Đọc câu đối) \"Năm mới xuân mới cát tường, trăm ngành trăm nghề...\" Anh có phải viết nhầm chữ \"hưng\" thành chữ \"vượng\" rồi không?",
+            "id": "b02-i06"
+          },
+          {
+            "page": 26,
+            "speaker": "王老师",
+            "hanzi": "哦，可不是嘛，写错了。应该是“新年新春吉祥，百行百业兴旺”。",
+            "pinyin": "Ò, kě bú shì ma, xiě cuò le. Yīnggāi shì ‘Xīnnián xīnchūn jíxiáng, bǎiháng bǎiyè xīngwàng’.",
+            "meaning": "Ồ, đúng thế đấy, viết nhầm rồi. Lẽ ra phải là \"Năm mới xuân mới cát tường, trăm ngành trăm nghề hưng vượng\".",
+            "id": "b02-i07"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          26
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 3: Tại sao lại dán chữ \"Phúc\" ngược trên cửa thế?",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "items": [
+          {
+            "page": 27,
+            "title": "(三) 为什么把“福”字倒着贴在门上呢？",
+            "hanzi": "（麦克看见王老师家门上贴着对联，就问田芳……）",
+            "pinyin": "(Màikè kànjiàn Wáng lǎoshī jiā mén shàng tiēzhe duìlián, jiù wèn Tián Fāng……)",
+            "meaning": "(Mike nhìn thấy nhà thầy giáo Vương dán câu đối trên cửa, liền hỏi Điền Phương...)",
+            "id": "b03-i01"
+          },
+          {
+            "page": 27,
+            "speaker": "麦克",
+            "hanzi": "田芳，这就是你说的对联吗？",
+            "pinyin": "Tián Fāng, zhè jiù shì nǐ shuō de duìlián ma?",
+            "meaning": "Điền Phương, đây chính là câu đối mà bạn nói à?",
+            "id": "b03-i02"
+          },
+          {
+            "page": 27,
+            "speaker": "田芳",
+            "hanzi": "是啊。",
+            "pinyin": "Shì a.",
+            "meaning": "Đúng vậy.",
+            "id": "b03-i03"
+          },
+          {
+            "page": 27,
+            "speaker": "麦克",
+            "hanzi": "门上这个字怎么念？",
+            "pinyin": "Mén shàng zhège zì zěnme niàn?",
+            "meaning": "Chữ trên cửa này đọc thế nào?",
+            "id": "b03-i04"
+          },
+          {
+            "page": 27,
+            "speaker": "田芳",
+            "hanzi": "你仔细看看，认识不认识？",
+            "pinyin": "Nǐ zìxì kànkan, rènshi bú rènshi?",
+            "meaning": "Cậu nhìn cho kỹ xem, có nhận ra không?",
+            "id": "b03-i05"
+          },
+          {
+            "page": 27,
+            "speaker": "麦克",
+            "hanzi": "没学过。",
+            "pinyin": "Méi xué guò.",
+            "meaning": "Chưa học qua.",
+            "id": "b03-i06"
+          },
+          {
+            "page": 27,
+            "speaker": "田芳",
+            "hanzi": "这不是幸福的“福”字吗？过春节的时候，差不多家家都贴“福”字。",
+            "pinyin": "Zhè bú shì xìngfú de ‘fú’ zì ma? Guò Chūnjié de shíhòu, chàbuduō jiājiā dōu tiē ‘fú’ zì.",
+            "meaning": "Đây chẳng phải chữ \"Phúc\" trong hạnh phúc sao? Khi qua Tết Nguyên đán, hầu như nhà nào cũng dán chữ \"Phúc\".",
+            "id": "b03-i07"
+          },
+          {
+            "page": 27,
+            "speaker": "麦克",
+            "hanzi": "这是幸福的“福”字？为什么把“福”字倒着贴在门上呢？",
+            "pinyin": "Zhè shì xìngfú de ‘fú’ zì? Wèishénme bǎ ‘fú’ zì dàozhe tiē zài mén shàng ne?",
+            "meaning": "Đây là chữ \"Phúc\" hạnh phúc ư? Tại sao lại dán chữ \"Phúc\" ngược lên cửa thế?",
+            "id": "b03-i08"
+          },
+          {
+            "page": 27,
+            "speaker": "田芳",
+            "hanzi": "这样，人们一看见就会说“福倒了”，听声音就是“福到了”。",
+            "pinyin": "Zhèyàng, rénmen yí kànjiàn jiù huì shuō ‘fú dào le’, tīng shēngyīn jiù shì ‘fú dào le’.",
+            "meaning": "Như thế này, mọi người hễ nhìn thấy liền sẽ nói \"Phúc đổ rồi\", nghe âm thanh chính là \"Phúc đến rồi\".",
+            "id": "b03-i09"
+          },
+          {
+            "page": 27,
+            "speaker": "麦克",
+            "hanzi": "哦，那我也去买一些“福”字来，把它倒着贴在门上、床上、桌子上、椅子上、沙发上、冰箱上、洗衣机上、空调上……等着幸福来找我。",
+            "pinyin": "Ò, nà wǒ yě qù mǎi yìxiē ‘fú’ zì lái, bǎ tā dàozhe tiē zài mén shàng, chuáng shàng, zhuōzi shàng, yǐzi shàng, shāfā shàng, bīngxiāng shàng, xǐyījī shàng, kōngtiáo shàng…… děngzhe xìngfú lái zhǎo wǒ.",
+            "meaning": "Ồ, thế thì tôi cũng đi mua một ít chữ \"Phúc\" về, dán ngược nó lên cửa, lên giường, lên bàn, lên ghế, lên ghế sô-pha, lên tủ lạnh, lên máy giặt, lên điều hòa... chờ hạnh phúc đến tìm tôi.",
+            "id": "b03-i10"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          27
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí New Words - Từ mới",
+        "origin": "source",
+        "items": [
+          {
+            "page": 27,
+            "hanzi": "品尝",
+            "pinyin": "pǐncháng",
+            "hanViet": "phẩm thường",
+            "wordType": "động từ",
+            "meaning": "nếm, thưởng thức",
+            "id": "b04-i01"
+          },
+          {
+            "page": 27,
+            "hanzi": "特色",
+            "pinyin": "tèsè",
+            "hanViet": "đặc sắc",
+            "wordType": "danh từ",
+            "meaning": "sắc thái riêng",
+            "id": "b04-i02"
+          },
+          {
+            "page": 27,
+            "hanzi": "亲手",
+            "pinyin": "qīnshǒu",
+            "hanViet": "thân thủ",
+            "wordType": "phó từ",
+            "meaning": "tự tay, đích thân",
+            "id": "b04-i03"
+          },
+          {
+            "page": 28,
+            "hanzi": "最好",
+            "pinyin": "zuìhǎo",
+            "hanViet": "tối hảo",
+            "wordType": "phó từ",
+            "meaning": "tốt nhất",
+            "id": "b04-i04"
+          },
+          {
+            "page": 28,
+            "hanzi": "把",
+            "pinyin": "bǎ",
+            "hanViet": "bả",
+            "wordType": "giới từ",
+            "meaning": "cầm, nắm giữ",
+            "id": "b04-i05"
+          },
+          {
+            "page": 28,
+            "hanzi": "它",
+            "pinyin": "tā",
+            "hanViet": "tha",
+            "wordType": "đại từ",
+            "meaning": "nó (dùng cho đồ vật, con vật)",
+            "id": "b04-i06"
+          },
+          {
+            "page": 28,
+            "hanzi": "布置",
+            "pinyin": "bùzhì",
+            "hanViet": "bố trí",
+            "wordType": "động từ",
+            "meaning": "bố trí, sắp xếp",
+            "id": "b04-i07"
+          },
+          {
+            "page": 28,
+            "hanzi": "会场",
+            "pinyin": "huìchǎng",
+            "hanViet": "hội trường",
+            "wordType": "danh từ",
+            "meaning": "hội trường",
+            "id": "b04-i08"
+          },
+          {
+            "page": 28,
+            "hanzi": "管理员",
+            "pinyin": "guǎnlǐyuán",
+            "hanViet": "quản lý viên",
+            "wordType": "danh từ",
+            "meaning": "nhân viên quản lý",
+            "id": "b04-i09"
+          },
+          {
+            "page": 28,
+            "hanzi": "管理",
+            "pinyin": "guǎnlǐ",
+            "hanViet": "quản lý",
+            "wordType": "động từ",
+            "meaning": "quản lý",
+            "id": "b04-i10"
+          },
+          {
+            "page": 28,
+            "hanzi": "告诉",
+            "pinyin": "gàosu",
+            "hanViet": "cáo tố",
+            "wordType": "động từ",
+            "meaning": "bảo, nói",
+            "id": "b04-i11"
+          },
+          {
+            "page": 28,
+            "hanzi": "答应",
+            "pinyin": "dāying",
+            "hanViet": "đáp ứng",
+            "wordType": "động từ",
+            "meaning": "đáp ứng, đồng ý",
+            "id": "b04-i12"
+          },
+          {
+            "page": 28,
+            "hanzi": "打扫",
+            "pinyin": "dǎsǎo",
+            "hanViet": "đả tảo",
+            "wordType": "động từ",
+            "meaning": "quét tước, thu dọn",
+            "id": "b04-i13"
+          },
+          {
+            "page": 28,
+            "hanzi": "窗户",
+            "pinyin": "chuānghu",
+            "hanViet": "song hộ",
+            "wordType": "danh từ",
+            "meaning": "cửa sổ",
+            "id": "b04-i14"
+          },
+          {
+            "page": 28,
+            "hanzi": "窗",
+            "pinyin": "chuāng",
+            "hanViet": "song",
+            "wordType": "danh từ",
+            "meaning": "cửa sổ",
+            "id": "b04-i15"
+          },
+          {
+            "page": 28,
+            "hanzi": "擦",
+            "pinyin": "cā",
+            "hanViet": "sát",
+            "wordType": "động từ",
+            "meaning": "cọ, lau, chùi",
+            "id": "b04-i16"
+          },
+          {
+            "page": 28,
+            "hanzi": "桌子",
+            "pinyin": "zhuōzi",
+            "hanViet": "trác tử",
+            "wordType": "danh từ",
+            "meaning": "cái bàn",
+            "id": "b04-i17"
+          },
+          {
+            "page": 28,
+            "hanzi": "圆圈",
+            "pinyin": "yuánquān",
+            "hanViet": "viên khuôn",
+            "wordType": "danh từ",
+            "meaning": "vòng tròn",
+            "id": "b04-i18"
+          },
+          {
+            "page": 28,
+            "hanzi": "黑板",
+            "pinyin": "hēibǎn",
+            "hanViet": "hắc bản",
+            "wordType": "danh từ",
+            "meaning": "bảng đen",
+            "id": "b04-i19"
+          },
+          {
+            "page": 28,
+            "hanzi": "音响",
+            "pinyin": "yīnxiǎng",
+            "hanViet": "âm hưởng",
+            "wordType": "danh từ",
+            "meaning": "loa, dàn âm thanh",
+            "id": "b04-i20"
+          },
+          {
+            "page": 28,
+            "hanzi": "彩灯",
+            "pinyin": "cǎidēng",
+            "hanViet": "thái đăng",
+            "wordType": "danh từ",
+            "meaning": "đèn điện, đèn màu",
+            "id": "b04-i21"
+          },
+          {
+            "page": 28,
+            "hanzi": "彩带",
+            "pinyin": "cǎidài",
+            "hanViet": "thái đới",
+            "wordType": "danh từ",
+            "meaning": "dây màu",
+            "id": "b04-i22"
+          },
+          {
+            "page": 28,
+            "hanzi": "惊喜",
+            "pinyin": "jīngxǐ",
+            "hanViet": "kinh hỉ",
+            "wordType": "danh từ",
+            "meaning": "niềm vui bất ngờ",
+            "id": "b04-i23"
+          },
+          {
+            "page": 28,
+            "hanzi": "宾馆",
+            "pinyin": "bīnguǎn",
+            "hanViet": "tân quán",
+            "wordType": "danh từ",
+            "meaning": "khách sạn, nhà nghỉ",
+            "id": "b04-i24"
+          },
+          {
+            "page": 28,
+            "hanzi": "夫人",
+            "pinyin": "fūren",
+            "hanViet": "phu nhân",
+            "wordType": "danh từ",
+            "meaning": "phu nhân, vợ",
+            "id": "b04-i25"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          27,
+          28
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ vựng",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 29,
+            "hanzi": "幅",
+            "pinyin": "fú",
+            "hanViet": "bức",
+            "wordType": "lượng từ",
+            "meaning": "bức, tấm (tranh)",
+            "id": "b05-i01"
+          },
+          {
+            "page": 29,
+            "hanzi": "水仙",
+            "pinyin": "shuǐxiān",
+            "hanViet": "thủy tiên",
+            "wordType": "danh từ",
+            "meaning": "thủy tiên, hoa thủy tiên",
+            "id": "b05-i02"
+          },
+          {
+            "page": 29,
+            "hanzi": "开",
+            "pinyin": "kāi",
+            "hanViet": "khai",
+            "wordType": "động từ",
+            "meaning": "nở (hoa)",
+            "id": "b05-i03"
+          },
+          {
+            "page": 29,
+            "hanzi": "福",
+            "pinyin": "fú",
+            "hanViet": "phúc",
+            "wordType": "danh từ",
+            "meaning": "hạnh phúc",
+            "id": "b05-i04"
+          },
+          {
+            "page": 29,
+            "hanzi": "字",
+            "pinyin": "zì",
+            "hanViet": "tự",
+            "wordType": "danh từ",
+            "meaning": "chữ",
+            "id": "b05-i05"
+          },
+          {
+            "page": 29,
+            "hanzi": "对联",
+            "pinyin": "duìlián",
+            "hanViet": "đối liên",
+            "wordType": "danh từ",
+            "meaning": "câu đối",
+            "id": "b05-i06"
+          },
+          {
+            "page": 29,
+            "hanzi": "新春",
+            "pinyin": "xīnchūn",
+            "hanViet": "tân xuân",
+            "wordType": "danh từ",
+            "meaning": "tân xuân, mùa xuân",
+            "id": "b05-i07"
+          },
+          {
+            "page": 29,
+            "hanzi": "吉祥",
+            "pinyin": "jíxiáng",
+            "hanViet": "cát tường",
+            "wordType": "tính từ",
+            "meaning": "vận may, tốt lành",
+            "id": "b05-i08"
+          },
+          {
+            "page": 29,
+            "hanzi": "行业",
+            "pinyin": "hángyè",
+            "hanViet": "hàng nghiệp",
+            "wordType": "danh từ",
+            "meaning": "nghề nghiệp",
+            "id": "b05-i09"
+          },
+          {
+            "page": 29,
+            "hanzi": "兴旺",
+            "pinyin": "xīngwàng",
+            "hanViet": "hưng vượng",
+            "wordType": "tính từ",
+            "meaning": "thịnh vượng",
+            "id": "b05-i10"
+          },
+          {
+            "page": 29,
+            "hanzi": "哦",
+            "pinyin": "ò",
+            "hanViet": "nga",
+            "wordType": "thán từ",
+            "meaning": "à, ồ",
+            "id": "b05-i11"
+          },
+          {
+            "page": 29,
+            "hanzi": "可不是",
+            "pinyin": "kěbúshì",
+            "hanViet": "khả bất thị",
+            "wordType": "phó từ",
+            "meaning": "đúng thế, đúng vậy",
+            "id": "b05-i12"
+          },
+          {
+            "page": 29,
+            "hanzi": "仔细",
+            "pinyin": "zǐxì",
+            "hanViet": "tử tế",
+            "wordType": "tính từ",
+            "meaning": "tỉ mỉ, kỹ lưỡng",
+            "id": "b05-i13"
+          },
+          {
+            "page": 29,
+            "hanzi": "认识",
+            "pinyin": "rènshi",
+            "hanViet": "nhận thức",
+            "wordType": "động từ",
+            "meaning": "quen, biết, nhận thức",
+            "id": "b05-i14"
+          },
+          {
+            "page": 29,
+            "hanzi": "声音",
+            "pinyin": "shēngyīn",
+            "hanViet": "thanh âm",
+            "wordType": "danh từ",
+            "meaning": "tiếng, âm thanh",
+            "id": "b05-i15"
+          },
+          {
+            "page": 29,
+            "hanzi": "椅子",
+            "pinyin": "yǐzi",
+            "hanViet": "ỷ tử",
+            "wordType": "danh từ",
+            "meaning": "ghế",
+            "id": "b05-i16"
+          },
+          {
+            "page": 29,
+            "hanzi": "幸福",
+            "pinyin": "xìngfú",
+            "hanViet": "hạnh phúc",
+            "wordType": "tính từ",
+            "meaning": "hạnh phúc",
+            "id": "b05-i17"
+          },
+          {
+            "page": 29,
+            "hanzi": "倒",
+            "pinyin": "dào",
+            "hanViet": "đảo",
+            "wordType": "động từ",
+            "meaning": "đảo, ngược",
+            "id": "b05-i18"
+          },
+          {
+            "page": 29,
+            "hanzi": "沙发",
+            "pinyin": "shāfā",
+            "hanViet": "sa phát",
+            "wordType": "danh từ",
+            "meaning": "sô pha, sa lông",
+            "id": "b05-i19"
+          },
+          {
+            "page": 29,
+            "hanzi": "冰箱",
+            "pinyin": "bīngxiāng",
+            "hanViet": "băng tương",
+            "wordType": "danh từ",
+            "meaning": "tủ lạnh",
+            "id": "b05-i20"
+          },
+          {
+            "page": 29,
+            "hanzi": "洗衣机",
+            "pinyin": "xǐyījī",
+            "hanViet": "tẩy y cơ",
+            "wordType": "danh từ",
+            "meaning": "máy giặt",
+            "id": "b05-i21"
+          },
+          {
+            "page": 29,
+            "hanzi": "空调",
+            "pinyin": "kōngtiáo",
+            "hanViet": "không điều",
+            "wordType": "danh từ",
+            "meaning": "điều hòa",
+            "id": "b05-i22"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          29
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 30,
+            "title": "过春节的时候，差不多家家都贴“福”字",
+            "explanation": "Trong tiếng Hán có một số danh từ đơn âm tiết có thể lặp lại khi sử dụng, sau khi lặp lại biểu thị ý nghĩa “mỗi” / “mọi”. Ví dụ:\n家家 = 每家\n天天 = 每天\n人人 = 每人",
+            "id": "b06-i01"
+          },
+          {
+            "page": 30,
+            "title": "哦，可不是",
+            "explanation": "“哦” là thán từ, biểu thị ý nghĩa tỉnh ngộ, thức tỉnh, lĩnh hội.",
+            "id": "b06-i02"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          30
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp: Câu chữ “把” (1)",
+        "sourceHeading": "语法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 30,
+            "title": "把-sentence (1)",
+            "explanation": "Câu chữ “ 把 ” là câu vị ngữ động từ có giới từ “ 把 ” và tân ngữ của nó làm trạng ngữ. Ngữ pháp tiếng Hán, động từ vị ngữ và bổ ngữ kết quả kết hợp chặt chẽ với nhau, ở giữa không thể xen các thành phần khác. Khi động từ vị ngữ kết hợp với các bổ ngữ chỉ kết quả như “ 在 ” 、 “ 到 ” 、 “ 给 ” và “ 成 ” thì tân ngữ của chúng sẽ đứng ngay phía sau. Nếu động từ vị ngữ mang tân ngữ, thì tân ngữ này không được đặt sau động từ, cũng không được đặt sau bổ ngữ chỉ kết quả, và càng không thể đứng sau tân ngữ của kết cấu “ động từ + 在 / 到 / 给 / 成 ”. Bởi vậy, buộc phải dùng “ 把 ” để đưa tân ngữ trước vị ngữ động từ, tạo thành câu chữ “ 把 ”.",
+            "id": "b07-i01"
+          },
+          {
+            "page": 32,
+            "title": "Kết cấu cơ bản của câu chữ “把”",
+            "explanation": "Biểu thị thông qua động tác làm cho sự vật được xác định (tân ngữ của “把”) phát sinh sự biến đổi hoặc kết quả nào đó.",
+            "formula": [
+              {
+                "text": "主语",
+                "role": "subject"
+              },
+              {
+                "text": "把",
+                "role": "marker"
+              },
+              {
+                "text": "宾语",
+                "role": "object"
+              },
+              {
+                "text": "动词",
+                "role": "verb"
+              },
+              {
+                "text": "在/到/给/成",
+                "role": "complement"
+              },
+              {
+                "text": "宾语",
+                "role": "object"
+              },
+              {
+                "text": "了",
+                "role": "other"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "我把毛衣放到箱子里去了。",
+                "pinyin": "Wǒ bǎ máoyī fàng dào xiāngzi lǐ qù le.",
+                "meaning": "Tôi cất áo len vào trong thùng rồi.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "毛衣",
+                    "role": "object"
+                  },
+                  {
+                    "text": "放",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "到",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "箱子里",
+                    "role": "object"
+                  },
+                  {
+                    "text": "去了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她把花儿摆在卧室里了。",
+                "pinyin": "Tā bǎ huār bǎi zài wòshì lǐ le.",
+                "meaning": "Cô ấy bày hoa trong phòng ngủ rồi.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "花儿",
+                    "role": "object"
+                  },
+                  {
+                    "text": "摆",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "在",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "卧室里",
+                    "role": "object"
+                  },
+                  {
+                    "text": "了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我把作业交给老师了。",
+                "pinyin": "Wǒ bǎ zuòyè jiāo gěi lǎoshī le.",
+                "meaning": "Tôi nộp bài tập cho giáo viên rồi.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "作业",
+                    "role": "object"
+                  },
+                  {
+                    "text": "交",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "给",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "老师",
+                    "role": "object"
+                  },
+                  {
+                    "text": "了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她把这篇课文翻译成了英文。",
+                "pinyin": "Tā bǎ zhè piān kèwén fānyì chéng le yīngwén.",
+                "meaning": "Cô ấy dịch bài khóa này thành tiếng Anh.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "这篇课文",
+                    "role": "object"
+                  },
+                  {
+                    "text": "翻译",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "成",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "英文",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i02"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          30,
+          31,
+          32
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "tone",
+        "title": "Ngữ âm: Phân biệt âm, thanh điệu",
+        "sourceHeading": "练习",
+        "origin": "source",
+        "items": [
+          {
+            "page": 32,
+            "prompt": "辨音辨调",
+            "columns": [
+              "Col 1",
+              "Col 2"
+            ],
+            "rows": [
+              [
+                "xīngwàng",
+                "xìng Wáng"
+              ],
+              [
+                "bùzhì",
+                "búshì"
+              ],
+              [
+                "dǎsǎo",
+                "dàsǎo"
+              ],
+              [
+                "pǐncháng",
+                "píngcháng"
+              ],
+              [
+                "xìngfú",
+                "xīnkǔ"
+              ],
+              [
+                "jíxiáng",
+                "jīxiàng"
+              ]
+            ],
+            "id": "b08-i01"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          32
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Đọc rõ ràng",
+        "sourceHeading": "(2) 朗读 Read out the following phrases",
+        "origin": "source",
+        "instructions": "Đọc rõ ràng",
+        "items": [
+          {
+            "page": 33,
+            "hanzi": "把那瓶花放在桌子上",
+            "pinyin": "bǎ nà píng huā fàng zài zhuōzi shàng",
+            "id": "b09-i01"
+          },
+          {
+            "page": 33,
+            "hanzi": "把名字写在本子上",
+            "pinyin": "bǎ míngzi xiě zài běnzi shàng",
+            "id": "b09-i02"
+          },
+          {
+            "page": 33,
+            "hanzi": "把书摆在书架上",
+            "pinyin": "bǎ shū bǎi zài shūjià shàng",
+            "id": "b09-i03"
+          },
+          {
+            "page": 33,
+            "hanzi": "把对联贴在门两边",
+            "pinyin": "bǎ duìlián tiē zài mén liǎngbiān",
+            "id": "b09-i04"
+          },
+          {
+            "page": 33,
+            "hanzi": "把车开到学校去",
+            "pinyin": "bǎ chē kāi dào xuéxiào qù",
+            "id": "b09-i05"
+          },
+          {
+            "page": 33,
+            "hanzi": "把菜放到冰箱里",
+            "pinyin": "bǎ cài fàng dào bīngxiāng lǐ",
+            "id": "b09-i06"
+          },
+          {
+            "page": 33,
+            "hanzi": "把椅子搬到楼上",
+            "pinyin": "bǎ yǐzi bān dào lóu shàng",
+            "id": "b09-i07"
+          },
+          {
+            "page": 33,
+            "hanzi": "把她送到机场",
+            "pinyin": "bǎ tā sòng dào jīchǎng",
+            "id": "b09-i08"
+          },
+          {
+            "page": 33,
+            "hanzi": "把教室借给我们",
+            "pinyin": "bǎ jiàoshì jiè gěi wǒmen",
+            "id": "b09-i09"
+          },
+          {
+            "page": 33,
+            "hanzi": "把照片寄给妈妈",
+            "pinyin": "bǎ zhàopiàn jì gěi māma",
+            "id": "b09-i10"
+          },
+          {
+            "page": 33,
+            "hanzi": "把作业交给老师",
+            "pinyin": "bǎ zuòyè jiāo gěi lǎoshī",
+            "id": "b09-i11"
+          },
+          {
+            "page": 33,
+            "hanzi": "把信带给王老师",
+            "pinyin": "bǎ xìn dài gěi wáng lǎoshī",
+            "id": "b09-i12"
+          },
+          {
+            "page": 33,
+            "hanzi": "把生词翻译成英语",
+            "pinyin": "bǎ shēngcí fānyì chéng yīngyǔ",
+            "id": "b09-i13"
+          },
+          {
+            "page": 33,
+            "hanzi": "把小说拍成电影",
+            "pinyin": "bǎ xiǎoshuō pāi chéng diànyǐng",
+            "id": "b09-i14"
+          },
+          {
+            "page": 33,
+            "hanzi": "把美元换成人民币",
+            "pinyin": "bǎ měiyuán huàn chéng rénmínbì",
+            "id": "b09-i15"
+          },
+          {
+            "page": 33,
+            "hanzi": "把教室布置成会场",
+            "pinyin": "bǎ jiàoshì bùzhì chéng huìchǎng",
+            "id": "b09-i16"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          33
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "matrix",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises",
+        "origin": "source",
+        "instructions": "Bài tập thay thế",
+        "items": [
+          {
+            "page": 33,
+            "prompt": "Mẫu:\nA: 把这瓶花摆在哪儿？\nB: 把它摆在客厅里吧。\nTừ thay thế: 这张照片/挂/墙上；这幅画儿/挂/书房里；这张“福”字/贴/门上；车/停/门口；这些电话号码/写/本子上；这些书/放/书架上",
+            "columns": [
+              "Obj",
+              "Verb",
+              "Place"
+            ],
+            "rows": [
+              [
+                "这张照片",
+                "挂",
+                "墙上"
+              ],
+              [
+                "这幅画儿",
+                "挂",
+                "书房里"
+              ],
+              [
+                "这张“福”字",
+                "贴",
+                "门上"
+              ],
+              [
+                "车",
+                "停",
+                "门口"
+              ],
+              [
+                "这些电话号码",
+                "写",
+                "本子上"
+              ],
+              [
+                "这些书",
+                "放",
+                "书架上"
+              ]
+            ],
+            "id": "b10-i01",
+            "answer": [
+              "A: 把这张照片挂在哪儿？\nB: 把这张照片挂在墙上吧。",
+              "A: 把这幅画儿挂在哪儿？\nB: 把这幅画儿挂在书房里吧。",
+              "A: 把这张“福”字贴在哪儿？\nB: 把这张“福”字贴在门上吧。",
+              "A: 把车停在哪儿？\nB: 把车停在门口吧。",
+              "A: 把这些电话号码写在哪儿？\nB: 把这些电话号码写在本子上吧。",
+              "A: 把这些书放在哪儿？\nB: 把这些书放在书架上吧。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 33,
+            "prompt": "Mẫu:\n她把音响搬到了教室。\nTừ thay thế: 妈妈/送/医院；毛衣/放/箱子里；车/开/学校；孩子/带/国外；照片/放/书里；花/摆/客厅",
+            "columns": [
+              "Obj",
+              "Verb",
+              "Place"
+            ],
+            "rows": [
+              [
+                "妈妈",
+                "送",
+                "医院"
+              ],
+              [
+                "毛衣",
+                "放",
+                "箱子里"
+              ],
+              [
+                "车",
+                "开",
+                "学校"
+              ],
+              [
+                "孩子",
+                "带",
+                "国外"
+              ],
+              [
+                "照片",
+                "放",
+                "书里"
+              ],
+              [
+                "花",
+                "摆",
+                "客厅"
+              ]
+            ],
+            "id": "b10-i02",
+            "answer": [
+              "她把妈妈送到了医院。",
+              "她把毛衣放到了箱子里。",
+              "她把车开到了学校。",
+              "她把孩子带到了国外。",
+              "她把照片放到了书里。",
+              "她把花摆到了客厅。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 34,
+            "prompt": "Mẫu:\n把这件礼物送给安娜。\nTừ thay thế: 这张照片/交/王老师；这张光盘/寄/弟弟；这本书/还/图书馆；这块蛋糕/送/女朋友；这些东西/带/我妈妈；这些钱/借/他",
+            "columns": [
+              "Obj",
+              "Verb",
+              "Receiver"
+            ],
+            "rows": [
+              [
+                "这张照片",
+                "交",
+                "王老师"
+              ],
+              [
+                "这张光盘",
+                "寄",
+                "弟弟"
+              ],
+              [
+                "这本书",
+                "还",
+                "图书馆"
+              ],
+              [
+                "这块蛋糕",
+                "送",
+                "女朋友"
+              ],
+              [
+                "这些东西",
+                "带",
+                "我妈妈"
+              ],
+              [
+                "这些钱",
+                "借",
+                "他"
+              ]
+            ],
+            "id": "b10-i03",
+            "answer": [
+              "把这张照片交给王老师。",
+              "把这张光盘寄给弟弟。",
+              "把这本书还给图书馆。",
+              "把这块蛋糕送给女朋友。",
+              "把这些东西带给我妈妈。",
+              "把这些钱借给他。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 34,
+            "prompt": "Mẫu:\nA: 你是不是想把这个教室布置成会场？\nB: 对。\nTừ thay thế: 这个句子/翻译/英文；这本小说/拍/电影；这个屋子/布置/卧室；这本书/做/光盘；这个故事/写/一本书",
+            "columns": [
+              "Obj",
+              "Verb",
+              "Result"
+            ],
+            "rows": [
+              [
+                "这个句子",
+                "翻译",
+                "英文"
+              ],
+              [
+                "这本小说",
+                "拍",
+                "电影"
+              ],
+              [
+                "这个屋子",
+                "布置",
+                "卧室"
+              ],
+              [
+                "这本书",
+                "做",
+                "光盘"
+              ],
+              [
+                "这个故事",
+                "写",
+                "一本书"
+              ]
+            ],
+            "id": "b10-i04",
+            "answer": [
+              "A: 你是不是想把这个句子翻译成英文？\nB: 对。我想把这个句子翻译成英文。",
+              "A: 你是不是想把这本小说拍成电影？\nB: 对。我想把这本小说拍成电影。",
+              "A: 你是不是想把这个屋子布置成卧室？\nB: 对。我想把这个屋子布置成卧室。",
+              "A: 你是不是想把这本书做成光盘？\nB: 对。我想把这本书做成光盘。",
+              "A: 你是不是想把这个故事写成一本书？\nB: 对。我想把这个故事写成一本书。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          33,
+          34
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền trống",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in blanks",
+        "origin": "source",
+        "instructions": "Chọn từ điền trống",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "对联"
+          },
+          {
+            "id": "2",
+            "text": "品尝"
+          },
+          {
+            "id": "3",
+            "text": "摆"
+          },
+          {
+            "id": "4",
+            "text": "倒"
+          },
+          {
+            "id": "5",
+            "text": "幅"
+          },
+          {
+            "id": "6",
+            "text": "最好"
+          },
+          {
+            "id": "7",
+            "text": "打扫"
+          },
+          {
+            "id": "8",
+            "text": "亲手"
+          }
+        ],
+        "items": [
+          {
+            "page": 34,
+            "prompt": "(1) 这是我亲手做的家乡菜，请您 ______ 一下。",
+            "answer": [
+              "品尝"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i01"
+          },
+          {
+            "page": 34,
+            "prompt": "(2) 上课以前，______ 把课文和生词都预习一下。",
+            "answer": [
+              "最好"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i02"
+          },
+          {
+            "page": 34,
+            "prompt": "(3) 我们把房间 ______ 一下吧。",
+            "answer": [
+              "打扫"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i03"
+          },
+          {
+            "page": 34,
+            "prompt": "(4) 把“福”字 ______ 着贴，我觉得很有意思。",
+            "answer": [
+              "倒"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i04"
+          },
+          {
+            "page": 34,
+            "prompt": "(5) 这件棉袄是妈妈 ______ 给我做的，不是买的。",
+            "answer": [
+              "亲手"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i05"
+          },
+          {
+            "page": 34,
+            "prompt": "(6) 把这瓶鲜花 ______ 在客厅里吧。",
+            "answer": [
+              "摆"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i06"
+          },
+          {
+            "page": 35,
+            "prompt": "(7) 把这 ______ 画挂在那边墙上。",
+            "answer": [
+              "幅"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i07"
+          },
+          {
+            "page": 35,
+            "prompt": "(8) 把买来的 ______ 贴在大门两边吧。",
+            "answer": [
+              "对联"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i08"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          34,
+          35
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền “在”、“到”、“给” or “成”",
+        "sourceHeading": "4 用“在、到、给、成”填空 Fill in the blanks with “在”, “到”, “给” or “成”",
+        "origin": "source",
+        "instructions": "Dùng “在”, “到”, “给” or “成” điền trống",
+        "items": [
+          {
+            "page": 35,
+            "prompt": "(1) 请帮我把这封信翻译 ______ 英文，好吗？",
+            "answer": [
+              "成"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i01"
+          },
+          {
+            "page": 35,
+            "prompt": "(2) 我要把这块蛋糕送 ______ 朋友作生日礼物。",
+            "answer": [
+              "给"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i02"
+          },
+          {
+            "page": 35,
+            "prompt": "(3) 我把她送 ______ 机场就回来了。",
+            "answer": [
+              "到"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i03"
+          },
+          {
+            "page": 35,
+            "prompt": "(4) 把这幅画挂 ______ 那儿不太好。",
+            "answer": [
+              "在"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i04"
+          },
+          {
+            "page": 35,
+            "prompt": "(5) 把这张桌子搬 ______ 外屋去吧。",
+            "answer": [
+              "到"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i05"
+          },
+          {
+            "page": 35,
+            "prompt": "(6) 你把我的护照放 ______ 哪儿了？",
+            "answer": [
+              "在"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i06"
+          },
+          {
+            "page": 35,
+            "prompt": "(7) “眼睛”的“睛”左边是“目”，你把它写 ______ “日”了。",
+            "answer": [
+              "成"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i07"
+          },
+          {
+            "page": 35,
+            "prompt": "(8) 我的发音还不太好，常常把“是不是”说 ______ “四不四”。",
+            "answer": [
+              "成"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i08"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          35
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Đặt câu hỏi cho từ gạch chân",
+        "sourceHeading": "5 根据划线部分用疑问代词提问 Use interrogative pronouns to ask questions about the underlined parts",
+        "origin": "source",
+        "instructions": "Đặt câu hỏi cho từ gạch chân",
+        "items": [
+          {
+            "page": 35,
+            "prompt": "例：我把自行车放在门口了。\n→ 你把自行车放在什么地方了（哪儿）了？",
+            "id": "b13-i01"
+          },
+          {
+            "page": 35,
+            "prompt": "(1) 我把钥匙放在【大衣口袋里】了。\n→",
+            "id": "b13-i02",
+            "answer": [
+              "你把钥匙放在哪儿了？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 35,
+            "prompt": "(2) 我把那本书借给【玛丽】了。\n→",
+            "id": "b13-i03",
+            "answer": [
+              "你把那本书借给谁了？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 35,
+            "prompt": "(3) 她已经把礼物寄给【男朋友】了。\n→",
+            "id": "b13-i04",
+            "answer": [
+              "她已经把礼物寄给谁了？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 35,
+            "prompt": "(4) 她打算把买来的画挂在【宿舍的墙上】。\n→",
+            "id": "b13-i05",
+            "answer": [
+              "她打算把买来的画挂在哪儿？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 36,
+            "prompt": "(5) 麦克还没把这封信翻译成【英文】呢。\n→",
+            "id": "b13-i06",
+            "answer": [
+              "麦克还没把这封信翻译成什么语言呢？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 36,
+            "prompt": "(6) 把你的手机号给我写在【这儿】吧。\n→",
+            "id": "b13-i07",
+            "answer": [
+              "把你的手机号给我写在哪儿？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 36,
+            "prompt": "(7) 我想把【这张照片】送给她。\n→",
+            "id": "b13-i08",
+            "answer": [
+              "你想把哪张照片送给她？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 36,
+            "prompt": "(8) 咱们把【这棵树】种在院子里吧。\n→",
+            "id": "b13-i09",
+            "answer": [
+              "咱们把哪棵树种在院子里？"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          35,
+          36
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Chuyển câu khẳng định sang câu phủ định",
+        "sourceHeading": "6 把下列肯定句改成否定句 Change the following into negative sentences",
+        "origin": "source",
+        "instructions": "Chuyển câu khẳng định sang câu phủ định",
+        "items": [
+          {
+            "page": 36,
+            "prompt": "例：他已经把书还给我了。\n→ 他没把书还给我。",
+            "id": "b14-i01"
+          },
+          {
+            "page": 36,
+            "prompt": "(1) 他把那张画挂在大厅里了。\n→",
+            "id": "b14-i02",
+            "answer": [
+              "他没把那张画挂在大厅里。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 36,
+            "prompt": "(2) 我把那本词典放在书架上了。\n→",
+            "id": "b14-i03",
+            "answer": [
+              "我没把那本词典放在书架上。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 36,
+            "prompt": "(3) 他把新买的 DVD 放在书柜里了。\n→",
+            "id": "b14-i04",
+            "answer": [
+              "他没把新买的DVD放在书柜里。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 36,
+            "prompt": "(4) 玛丽把自行车放在楼前边了。\n→",
+            "id": "b14-i05",
+            "answer": [
+              "玛丽没把自行车放在楼前边。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 36,
+            "prompt": "(5) 我已经把作业交给老师了。\n→",
+            "id": "b14-i06",
+            "answer": [
+              "我还没把作业交给老师。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 36,
+            "prompt": "(6) 我想把这些钱借给他。\n→",
+            "id": "b14-i07",
+            "answer": [
+              "我不想把这些钱借给他。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b14-i08",
+            "page": 37,
+            "prompt": "(7) 他要把这篇文章翻译成中文。\n→",
+            "answer": [
+              "他不想把这篇文章翻译成中文。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b14-i09",
+            "page": 37,
+            "prompt": "(8) 我把那些日元都换成人民币了。\n→",
+            "answer": [
+              "我没把那些日元都换成人民币。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          36,
+          37
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Đặt câu chữ 把",
+        "sourceHeading": "造“把”字句 Make 把-sentences Dùng từ cho sẵn đặt câu chữ “把”",
+        "origin": "source",
+        "instructions": "Dùng từ cho sẵn đặt câu chữ “把”",
+        "items": [
+          {
+            "page": 37,
+            "prompt": "书 放 书架",
+            "answer": [
+              "我把书放在书架上了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b15-i01"
+          },
+          {
+            "page": 37,
+            "prompt": "椅子 搬 楼上",
+            "answer": [
+              "我把椅子搬到楼上去了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b15-i02"
+          },
+          {
+            "page": 37,
+            "prompt": "车 停 家门口",
+            "answer": [
+              "他把车停在家门口了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b15-i03"
+          },
+          {
+            "page": 37,
+            "prompt": "画儿 挂 墙",
+            "answer": [
+              "我把画儿挂在墙上了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b15-i04"
+          },
+          {
+            "page": 37,
+            "prompt": "作业 交 老师",
+            "answer": [
+              "学生把作业交给老师了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b15-i05"
+          },
+          {
+            "page": 37,
+            "prompt": "礼物 送 安娜",
+            "answer": [
+              "我把礼物送给安娜了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b15-i06"
+          },
+          {
+            "page": 37,
+            "prompt": "照片 寄 朋友",
+            "answer": [
+              "我把照片寄给朋友了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b15-i07"
+          },
+          {
+            "page": 37,
+            "prompt": "句子 翻译 汉语",
+            "answer": [
+              "我把句子翻译成汉语了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b15-i08"
+          },
+          {
+            "page": 37,
+            "prompt": "美元 换 人民币",
+            "answer": [
+              "我把美元换成人民币了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b15-i09"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          37
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句 Correct the sentences Sửa câu sai",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 38,
+            "prompt": "我在书包里把词典放了。",
+            "answer": [
+              "我把词典放在书包里了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b16-i01"
+          },
+          {
+            "page": 38,
+            "prompt": "我应该送这个礼物给她。",
+            "answer": [
+              "我应该把这件礼物送给她。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b16-i02"
+          },
+          {
+            "page": 38,
+            "prompt": "我用了两天的时间翻译这篇小说成英文。",
+            "answer": [
+              "我用了两天的时间把这篇小说翻译成了英文。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b16-i03"
+          },
+          {
+            "page": 38,
+            "prompt": "我常常把晚饭吃在饭店里。",
+            "answer": [
+              "我常常在饭店吃晚饭。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b16-i04"
+          },
+          {
+            "page": 38,
+            "prompt": "我挂新买的画儿在宿舍的墙上。",
+            "answer": [
+              "我把新买的画儿挂在宿舍的墙上了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b16-i05"
+          },
+          {
+            "page": 38,
+            "prompt": "我已经寄那张照片给妈妈了。",
+            "answer": [
+              "我已经把那张照片寄给妈妈了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 167,
+            "id": "b16-i06"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          38
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "open-writing",
+        "title": "Nói theo tình huống",
+        "sourceHeading": "遇到下列情况怎么说（用“把”字句）\nWhat should you say in the following situations ( using 把-sentences)\nDùng câu chữ “把” nói theo tình huống",
+        "origin": "source",
+        "instructions": "Dùng câu chữ “把” nói theo tình huống",
+        "items": [
+          {
+            "page": 38,
+            "prompt": "你买了一幅画，想挂在屋子里，你怎么和家人商量挂在什么地方？",
+            "answerSource": "model-suggested",
+            "id": "b17-i01",
+            "answer": [
+              "我们把这幅画挂在哪儿好呢？"
+            ]
+          },
+          {
+            "page": 38,
+            "prompt": "你想借你同学的手机用一下，怎么对他说？",
+            "answerSource": "model-suggested",
+            "id": "b17-i02",
+            "answer": [
+              "你能把手机借给我用一下吗？"
+            ]
+          },
+          {
+            "page": 38,
+            "prompt": "你在旅馆，要去住的房间，让服务员搬箱子到房间去。",
+            "answerSource": "model-suggested",
+            "id": "b17-i03",
+            "answer": [
+              "麻烦您把这个箱子搬到我的房间去。"
+            ]
+          },
+          {
+            "page": 38,
+            "prompt": "你想买一个手机，让营业员拿给你看看。",
+            "answerSource": "model-suggested",
+            "id": "b17-i04",
+            "answer": [
+              "请把这个手机拿给我看看。"
+            ]
+          },
+          {
+            "page": 38,
+            "prompt": "玛丽要去医院看安娜，你想请玛丽带一束 (shù; bunch) 鲜花儿给她。",
+            "answerSource": "model-suggested",
+            "id": "b17-i05",
+            "answer": [
+              "玛丽，请你把这束鲜花带给安娜。"
+            ]
+          },
+          {
+            "page": 38,
+            "prompt": "在出租车里，你告诉司机在你的宿舍门口停车。",
+            "answerSource": "model-suggested",
+            "id": "b17-i06",
+            "answer": [
+              "师傅，请把车停在我的宿舍门口。"
+            ]
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          38
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Đọc xong nói",
+        "sourceHeading": "读后说 Read and express Đọc xong nói",
+        "origin": "source",
+        "items": [
+          {
+            "page": 39,
+            "hanzi": "爸爸带着三岁的儿子坐火车去看奶奶。在火车上，儿子喜欢把头伸到窗外去。爸爸对他说：“儿子，小心点儿，别把头伸到窗外去。”可是男孩不听爸爸的话，还是把头伸到窗外。这时爸爸悄悄地把儿子的帽子摘了下来，放在自己身后，然后对他说：“你看，风把你的帽子刮跑了。”儿子急得哭了，哭着要他的帽子。",
+            "pinyin": "Bàba dàizhe sānsuì de érzi zuò huǒchē qù kàn nǎinai. Zài huǒchē shàng, érzi xǐhuan bǎ tóu shēn dào chuāng wài qù. Bàba duì tā shuō: \"Érzi, xiǎoxīn diǎn'r, bié bǎ tóu shēn dào chuāng wài qù.\" Kěshì nánhái bù tīng bàba de huà, háishì bǎ tóu shēn dào chuāng wài. Zhèshí bàba qiāoqiāo de bǎ érzi de màozi zhāi le xiàlái, fàng zài zìjǐ shēnhòu, ránhòu duì tā shuō: \"Nǐ kàn, fēng bǎ nǐ de màozi guā pǎo le.\" Érzi jí de kū le, kū zhe yào tā de màozi.",
+            "meaning": "Bố đưa cậu con trai 3 tuổi đi tàu hỏa thăm bà. Trên tàu, con trai thích thò đầu ra ngoài cửa sổ. Bố nói với cậu bé: \"Con trai, cẩn thận chút, đừng thò đầu ra ngoài cửa sổ.\" Nhưng cậu bé không nghe lời bố, vẫn thò đầu ra ngoài. Lúc này bố lén lấy chiếc mũ của con xuống, để đằng sau lưng mình, rồi nói với con: \"Con nhìn kìa, gió thổi mất mũ của con rồi.\" Cậu con trai vội đến mức khóc thét lên, khóc đòi mũ.",
+            "id": "b18-i01"
+          },
+          {
+            "page": 39,
+            "hanzi": "爸爸说：“好，你对着窗口吹一口气，帽子就回来了。”\n儿子就对着窗口吹了一口气，爸爸很快把帽子戴到他的头上。\n儿子笑了，他想，这太有意思了，就一下子把爸爸的帽子摘了下来，扔到车窗外边去了，然后高兴地对爸爸说：“爸爸，快！现在该你吹气了。”",
+            "pinyin": "Bàba shuō: \"Hǎo, nǐ duìzhe chuāngkǒu chuī yī kǒuqì, màozi jiù huílái le.\"\nÉrzi jiù duìzhe chuāngkǒu chuī le yī kǒuqì, bàba hěn kuài bǎ màozi dài dào tā de tóu shàng.\nÉrzi xiào le, tā xiǎng, zhè tài yǒuyìsi le, jiù yīxiàzi bǎ bàba de màozi zhāi le xiàlái, rēng dào chē chuāng wàibiān qù le, ránhòu gāoxìng de duì bàba shuō: \"Bàba, kuài! Xiànzài gāi nǐ chuī qì le.\"",
+            "meaning": "Bố nói: \"Được, con thổi một hơi vào cửa sổ, mũ sẽ quay lại.\" Cậu con trai liền thổi một hơi vào cửa sổ, bố nhanh chóng đội mũ lên đầu con. Con trai cười, nó nghĩ, thú vị quá, liền giật ngay mũ của bố xuống, ném ra ngoài cửa sổ xe, rồi vui vẻ nói với bố: \"Bố, mau! Bây giờ đến lượt bố thổi hơi đấy.\"",
+            "id": "b18-i02"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          39
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充词语 Supplemen tary words Từ bổ sung",
+        "origin": "source",
+        "items": [
+          {
+            "page": 39,
+            "hanzi": "伸",
+            "pinyin": "shēn",
+            "meaning": "thò ra, duỗi ra",
+            "id": "b19-i01"
+          },
+          {
+            "page": 39,
+            "hanzi": "悄悄",
+            "pinyin": "qiāoqiāo",
+            "meaning": "lặng lẽ",
+            "id": "b19-i02"
+          },
+          {
+            "page": 39,
+            "hanzi": "帽子",
+            "pinyin": "màozi",
+            "meaning": "cái mũ",
+            "id": "b19-i03"
+          },
+          {
+            "page": 39,
+            "hanzi": "摘",
+            "pinyin": "zhāi",
+            "meaning": "tháo ra, hái, gỡ bỏ",
+            "id": "b19-i04"
+          },
+          {
+            "page": 39,
+            "hanzi": "吹气",
+            "pinyin": "chuī qì",
+            "meaning": "thổi hơi, hà hơi",
+            "id": "b19-i05"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          39
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "写汉字 Learn to write Viết chữ Hán",
+        "origin": "source",
+        "items": [
+          {
+            "page": 39,
+            "hanzi": "联",
+            "id": "b20-i01"
+          },
+          {
+            "page": 39,
+            "hanzi": "置",
+            "id": "b20-i02"
+          },
+          {
+            "page": 40,
+            "hanzi": "诉",
+            "id": "b20-i03"
+          },
+          {
+            "page": 40,
+            "hanzi": "管",
+            "id": "b20-i04"
+          },
+          {
+            "page": 40,
+            "hanzi": "理",
+            "id": "b20-i05"
+          },
+          {
+            "page": 40,
+            "hanzi": "擦",
+            "id": "b20-i06"
+          },
+          {
+            "page": 40,
+            "hanzi": "圆",
+            "id": "b20-i07"
+          },
+          {
+            "page": 40,
+            "hanzi": "板",
+            "id": "b20-i08"
+          },
+          {
+            "page": 40,
+            "hanzi": "窗",
+            "id": "b20-i09"
+          },
+          {
+            "page": 40,
+            "hanzi": "祥",
+            "id": "b20-i10"
+          },
+          {
+            "page": 40,
+            "hanzi": "旺",
+            "id": "b20-i11"
+          },
+          {
+            "page": 40,
+            "hanzi": "幸",
+            "id": "b20-i12"
+          },
+          {
+            "page": 40,
+            "hanzi": "福",
+            "id": "b20-i13"
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          39,
+          40
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 25,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 26,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 27,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 28,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 29,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 30,
+        "blockIds": [
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 31,
+        "blockIds": [
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 32,
+        "blockIds": [
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 33,
+        "blockIds": [
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 34,
+        "blockIds": [
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 35,
+        "blockIds": [
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 36,
+        "blockIds": [
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 37,
+        "blockIds": [
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 38,
+        "blockIds": [
+          "b16",
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 39,
+        "blockIds": [
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 40,
+        "blockIds": [
+          "b20"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v4/l12",
+    "sourceSha256": "448400824fbe7fefd82a7780045966b3a530ef686f8a0c3b7c362744ba0963ca",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 338025,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 19775,
+        "endMs": 54490,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 55765,
+        "endMs": 62340,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 63145,
+        "endMs": 84965,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 86405,
+        "endMs": 96850,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 97705,
+        "endMs": 124685,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 126025,
+        "endMs": 159975,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 161875,
+        "endMs": 174050,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 175385,
+        "endMs": 190255,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 198145,
+        "endMs": 202965,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 203495,
+        "endMs": 211655,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 212695,
+        "endMs": 222120,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 223525,
+        "endMs": 230570,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 231368,
+        "endMs": 249114,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 248735,
+        "endMs": 261365,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i02",
+        "startMs": 270925,
+        "endMs": 274295,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i03",
+        "startMs": 275175,
+        "endMs": 275900,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i04",
+        "startMs": 276965,
+        "endMs": 279075,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i05",
+        "startMs": 279965,
+        "endMs": 283385,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i06",
+        "startMs": 284425,
+        "endMs": 285275,
+        "tokens": [
+          {
+            "text": "没",
+            "pinyin": "Méi",
+            "startMs": 284425,
+            "endMs": 284670
+          },
+          {
+            "text": "学",
+            "pinyin": "xué",
+            "startMs": 284670,
+            "endMs": 284910
+          },
+          {
+            "text": "过",
+            "pinyin": "guò",
+            "startMs": 284910,
+            "endMs": 285250
+          }
+        ]
+      },
+      {
+        "itemId": "b03-i07",
+        "startMs": 286505,
+        "endMs": 295930,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i08",
+        "startMs": 297035,
+        "endMs": 303510,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i09",
+        "startMs": 304585,
+        "endMs": 314130,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i10",
+        "startMs": 315105,
+        "endMs": 332035,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b13-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b14-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

@@ -1,0 +1,2449 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v2/l19",
+    "titleHanzi": "第十九课 可以试试吗",
+    "titleVi": "Bài 19: Có thể thử được không",
+    "pdfStart": 52,
+    "pdfEnd": 65,
+    "goals": [
+      "Hỏi về kích cỡ, màu sắc và giá cả",
+      "Mặc cả khi mua sắm"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1: Có thể thử được không",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "instructions": "（玛丽在商店买羽绒服）(Mary ở cửa hàng mua áo lông vũ)",
+        "items": [
+          {
+            "page": 52,
+            "speaker": "玛丽",
+            "hanzi": "我看看羽绒服。",
+            "pinyin": "Wǒ kànkan yǔróngfú.",
+            "meaning": "Tôi xem áo lông vũ.",
+            "id": "b01-i01"
+          },
+          {
+            "page": 52,
+            "speaker": "售货员",
+            "hanzi": "你看看这件怎么样？又好又便宜。",
+            "pinyin": "Nǐ kànkan zhè jiàn zěnmeyàng? Yòu hǎo yòu piányi.",
+            "meaning": "Bạn xem chiếc này thế nào? Vừa đẹp vừa rẻ.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 53,
+            "speaker": "玛丽",
+            "hanzi": "这件有一点儿长。有短一点儿的吗？",
+            "pinyin": "Zhè jiàn yǒu yìdiǎnr cháng. Yǒu duǎn yìdiǎnr de ma?",
+            "meaning": "Chiếc này hơi dài. Có chiếc nào ngắn hơn một chút không?",
+            "id": "b01-i03"
+          },
+          {
+            "page": 53,
+            "speaker": "售货员",
+            "hanzi": "你要深颜色的还是要浅颜色的？",
+            "pinyin": "Nǐ yào shēn yánsè de háishi yào qiǎn yánsè de?",
+            "meaning": "Bạn muốn màu đậm hay màu nhạt?",
+            "id": "b01-i04"
+          },
+          {
+            "page": 53,
+            "speaker": "玛丽",
+            "hanzi": "浅颜色的。……我试试可以吗？",
+            "pinyin": "Qiǎn yánsè de. ...... Wǒ shìshi kěyǐ ma?",
+            "meaning": "Màu nhạt. ...... Tôi thử có được không?",
+            "id": "b01-i05"
+          },
+          {
+            "page": 53,
+            "speaker": "售货员",
+            "hanzi": "当然可以。",
+            "pinyin": "Dāngrán kěyǐ.",
+            "meaning": "Đương nhiên có thể.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 53,
+            "speaker": "玛丽",
+            "hanzi": "这件太肥了，有没有瘦一点儿的？",
+            "pinyin": "Zhè jiàn tài féi le, yǒu méiyǒu shòu yìdiǎnr de?",
+            "meaning": "Chiếc này rộng quá, có chiếc nào nhỏ hơn một chút không?",
+            "id": "b01-i07"
+          },
+          {
+            "page": 53,
+            "speaker": "售货员",
+            "hanzi": "你再试试这一件。",
+            "pinyin": "Nǐ zài shìshi zhè yí jiàn.",
+            "meaning": "Bạn thử lại chiếc này đi.",
+            "id": "b01-i08"
+          },
+          {
+            "page": 53,
+            "speaker": "玛丽",
+            "hanzi": "这件不大不小，正合适，颜色也很好看。",
+            "pinyin": "Zhè jiàn bú dà bù xiǎo, zhèng héshì, yánsè yě hěn hǎokàn.",
+            "meaning": "Chiếc này không to không nhỏ, rất vừa vặn, màu sắc cũng rất đẹp.",
+            "id": "b01-i09"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          52,
+          53
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2: Rẻ một chút đi nhé",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "items": [
+          {
+            "page": 53,
+            "speaker": "玛丽",
+            "hanzi": "这种羽绒服怎么卖？",
+            "pinyin": "Zhè zhǒng yǔróngfú zěnme mài?",
+            "meaning": "Loại áo lông vũ này bán thế nào?",
+            "id": "b02-i01"
+          },
+          {
+            "page": 53,
+            "speaker": "售货员",
+            "hanzi": "一件四百块。",
+            "pinyin": "Yí jiàn sìbǎi kuài.",
+            "meaning": "Một chiếc bốn trăm tệ.",
+            "id": "b02-i02"
+          },
+          {
+            "page": 54,
+            "speaker": "玛丽",
+            "hanzi": "太贵了。便宜一点儿吧，二百怎么样？",
+            "pinyin": "Tài guì le. Piányi yìdiǎnr ba, èrbǎi zěnmeyàng?",
+            "meaning": "Đắt quá. Rẻ một chút đi, hai trăm thế nào?",
+            "id": "b02-i03"
+          },
+          {
+            "page": 54,
+            "speaker": "售货员",
+            "hanzi": "二百太少了，不卖。可以打八折，你给三百二吧。",
+            "pinyin": "Èrbǎi tài shǎo le, bú mài. Kěyǐ dǎ bā zhé, nǐ gěi sānbǎi èr ba.",
+            "meaning": "Hai trăm ít quá, không bán. Có thể giảm giá 20%, bạn đưa ba trăm hai đi.",
+            "id": "b02-i04"
+          },
+          {
+            "page": 54,
+            "speaker": "玛丽",
+            "hanzi": "三百行不行？",
+            "pinyin": "Sānbǎi xíng bù xíng?",
+            "meaning": "Ba trăm được không?",
+            "id": "b02-i05"
+          },
+          {
+            "page": 54,
+            "speaker": "售货员",
+            "hanzi": "给你吧。",
+            "pinyin": "Gěi nǐ ba.",
+            "meaning": "Đưa cho bạn đấy.",
+            "id": "b02-i06"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          53,
+          54
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí",
+        "origin": "source",
+        "items": [
+          {
+            "page": 54,
+            "hanzi": "羽绒服",
+            "pinyin": "yǔróngfú",
+            "hanViet": "vũ nhung phục",
+            "wordType": "名",
+            "meaning": "áo lông vũ",
+            "id": "b03-i01"
+          },
+          {
+            "page": 54,
+            "hanzi": "又…又…",
+            "pinyin": "yòu...yòu...",
+            "hanViet": "hựu...hựu...",
+            "wordType": "",
+            "meaning": "vừa... vừa...",
+            "id": "b03-i02"
+          },
+          {
+            "page": 54,
+            "hanzi": "便宜",
+            "pinyin": "piányi",
+            "hanViet": "tiện nghi",
+            "wordType": "形",
+            "meaning": "rẻ",
+            "id": "b03-i03"
+          },
+          {
+            "page": 54,
+            "hanzi": "长",
+            "pinyin": "cháng",
+            "hanViet": "trường",
+            "wordType": "形",
+            "meaning": "dài",
+            "id": "b03-i04"
+          },
+          {
+            "page": 54,
+            "hanzi": "一点儿",
+            "pinyin": "yìdiǎnr",
+            "hanViet": "nhất điểm nhi",
+            "wordType": "数量",
+            "meaning": "một chút",
+            "id": "b03-i05"
+          },
+          {
+            "page": 54,
+            "hanzi": "短",
+            "pinyin": "duǎn",
+            "hanViet": "đoản",
+            "wordType": "形",
+            "meaning": "ngắn",
+            "id": "b03-i06"
+          },
+          {
+            "page": 54,
+            "hanzi": "深",
+            "pinyin": "shēn",
+            "hanViet": "thâm",
+            "wordType": "形",
+            "meaning": "thẫm, sâu",
+            "id": "b03-i07"
+          },
+          {
+            "page": 54,
+            "hanzi": "浅",
+            "pinyin": "qiǎn",
+            "hanViet": "thiển",
+            "wordType": "形",
+            "meaning": "nhạt, cạn",
+            "id": "b03-i08"
+          },
+          {
+            "page": 54,
+            "hanzi": "试",
+            "pinyin": "shì",
+            "hanViet": "thí",
+            "wordType": "动",
+            "meaning": "thử, thi",
+            "id": "b03-i09"
+          },
+          {
+            "page": 54,
+            "hanzi": "可以",
+            "pinyin": "kěyǐ",
+            "hanViet": "khả dĩ",
+            "wordType": "能愿",
+            "meaning": "có thể",
+            "id": "b03-i10"
+          },
+          {
+            "page": 54,
+            "hanzi": "当然",
+            "pinyin": "dāngrán",
+            "hanViet": "đương nhiên",
+            "wordType": "副",
+            "meaning": "tất nhiên, dĩ nhiên",
+            "id": "b03-i11"
+          },
+          {
+            "page": 54,
+            "hanzi": "肥",
+            "pinyin": "féi",
+            "hanViet": "phi",
+            "wordType": "形",
+            "meaning": "to, béo, rộng",
+            "id": "b03-i12"
+          },
+          {
+            "page": 54,
+            "hanzi": "胖",
+            "pinyin": "pàng",
+            "hanViet": "bạng",
+            "wordType": "形",
+            "meaning": "béo, mập",
+            "id": "b03-i13"
+          },
+          {
+            "page": 55,
+            "hanzi": "瘦",
+            "pinyin": "shòu",
+            "hanViet": "sấu",
+            "wordType": "形",
+            "meaning": "nhỏ, gầy, chật, hẹp",
+            "id": "b03-i14"
+          },
+          {
+            "page": 55,
+            "hanzi": "合适",
+            "pinyin": "héshì",
+            "hanViet": "hợp thích",
+            "wordType": "形",
+            "meaning": "thích hợp, vừa vặn",
+            "id": "b03-i15"
+          },
+          {
+            "page": 55,
+            "hanzi": "好看",
+            "pinyin": "hǎokàn",
+            "hanViet": "hảo khán",
+            "wordType": "形",
+            "meaning": "đẹp, xinh, ưa nhìn",
+            "id": "b03-i16"
+          },
+          {
+            "page": 55,
+            "hanzi": "种",
+            "pinyin": "zhǒng",
+            "hanViet": "chủng",
+            "wordType": "量",
+            "meaning": "chủng loại, loại",
+            "id": "b03-i17"
+          },
+          {
+            "page": 55,
+            "hanzi": "打折",
+            "pinyin": "dǎ zhé",
+            "hanViet": "đả chiết",
+            "wordType": "",
+            "meaning": "giảm giá, chiết khấu",
+            "id": "b03-i18"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          54,
+          55
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Đơn vị tính của đồng nhân dân tệ",
+        "sourceHeading": "注释 Zhùshì",
+        "origin": "source",
+        "items": [
+          {
+            "page": 55,
+            "title": "人民币的单位",
+            "explanation": "Đơn vị tính của đồng nhân dân tệ là “元”, “角”, “分”, khẩu ngữ thường nói: “块”, “毛”, “分”. Đơn vị cuối cùng có thể không nói, nhưng nếu giữa có hai số không trở lên thì đơn vị cuối cùng bắt buộc phải nói ra. Nếu chỉ có một đơn vị là “块”, “毛”, “分” thì trong khẩu ngữ thì phần cuối cùng thêm “钱”.",
+            "id": "b04-i01",
+            "examples": [
+              {
+                "hanzi": "1.50 元 → 一块五（毛）",
+                "pinyin": "yí kuài wǔ (máo)",
+                "meaning": "1 đồng 5 hào",
+                "segments": [
+                  {
+                    "text": "一块五",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "15.85 元 → 十五块八毛五（分）",
+                "pinyin": "shíwǔ kuài bā máo wǔ (fēn)",
+                "meaning": "15 đồng 8 hào 5 xu",
+                "segments": [
+                  {
+                    "text": "十五块八毛五",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "10.05 元 → 十块零五分",
+                "pinyin": "shí kuài líng wǔ fēn",
+                "meaning": "10 đồng lẻ 5 xu",
+                "segments": [
+                  {
+                    "text": "十块零五分",
+                    "role": "other"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          55
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "太…了",
+        "sourceHeading": "注释 Zhùshì",
+        "origin": "source",
+        "items": [
+          {
+            "page": 56,
+            "title": "太 + 形容词 (adj) + 了",
+            "explanation": "Biểu thị mức độ vượt quá mức cần thiết hoặc mức độ cao. Trường hợp phía trước dùng để biểu đạt không vừa ý, trường hợp sau dùng để tỏ ý tán thành.",
+            "examples": [
+              {
+                "hanzi": "太大了！",
+                "pinyin": "tài dà le!",
+                "meaning": "To quá!",
+                "segments": [
+                  {
+                    "text": "太",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "大",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "太小了！",
+                "pinyin": "tài xiǎo le!",
+                "meaning": "Nhỏ quá!",
+                "segments": [
+                  {
+                    "text": "太",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "小",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "太肥了！",
+                "pinyin": "tài féi le!",
+                "meaning": "Rộng quá!",
+                "segments": [
+                  {
+                    "text": "太",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "肥",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "太瘦了！",
+                "pinyin": "tài shòu le!",
+                "meaning": "Chật quá!",
+                "segments": [
+                  {
+                    "text": "太",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "瘦",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "太好了！",
+                "pinyin": "tài hǎo le!",
+                "meaning": "Tốt quá!",
+                "segments": [
+                  {
+                    "text": "太",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "太合适了！",
+                "pinyin": "tài héshì le!",
+                "meaning": "Vừa vặn quá!",
+                "segments": [
+                  {
+                    "text": "太",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "合适",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          56
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Động từ trùng lặp",
+        "sourceHeading": "语法 Yǔfǎ",
+        "origin": "source",
+        "items": [
+          {
+            "page": 56,
+            "title": "动词重叠",
+            "explanation": "Trong tiếng Hán khi biểu thị ý nghĩa thời gian ngắn, động tác xảy ra nhanh thì dùng hình thức trùng lặp động từ: V+V. Động từ láy lại thường đọc nhẹ đi. Khi sử dụng cách thức này thì ngữ khí của câu nói nhẹ nhàng, tự nhiên, thường dùng trong khẩu ngữ.",
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          56
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Hình thức lặp lại của động từ",
+        "sourceHeading": "Hình thức lặp lại của động từ",
+        "origin": "source",
+        "instructions": "Hình thức lặp lại của động từ đơn âm tiết là: \"A A\" hoặc \"A 一 A\", hình thức lặp lại của động từ song âm tiết là: \"ABAB\" ở giữa không thêm \"-\".",
+        "items": [
+          {
+            "page": 57,
+            "title": "Hình thức lặp lại của động từ",
+            "explanation": "Hình thức lặp lại của động từ đơn âm tiết là: \"A A\" hoặc \"A 一 A\", hình thức lặp lại của động từ song âm tiết là: \"ABAB\" ở giữa không thêm \"-\".",
+            "examples": [
+              {
+                "hanzi": "你看看这本词典怎么样？",
+                "pinyin": "Nǐ kànkan zhè běn cídiǎn zěnmeyàng?",
+                "meaning": "Bạn xem thử từ điển này thế nào?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "看看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "这本词典",
+                    "role": "object"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你听听这个句子是什么意思？",
+                "pinyin": "Nǐ tīngting zhège jùzi shì shénme yìsi?",
+                "meaning": "Bạn nghe thử câu này có ý nghĩa gì?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "听听",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "这个",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "句子",
+                    "role": "object"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "什么",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "意思",
+                    "role": "object"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我试一试，可以吗？",
+                "pinyin": "Wǒ shì yí shì, kěyǐ ma?",
+                "meaning": "Tôi thử một chút, được không?",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "试一试",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "可以",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "吗",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01",
+            "rows": [
+              [
+                "单音节",
+                "A A",
+                "A 一 A"
+              ],
+              [
+                "试",
+                "试试",
+                "试一试"
+              ],
+              [
+                "双音节",
+                "AB AB",
+                "—"
+              ],
+              [
+                "介绍",
+                "介绍介绍",
+                "—"
+              ]
+            ]
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          57
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Động từ đã xảy ra hoặc hoàn thành",
+        "sourceHeading": "Nếu động từ biểu thị động tác đã xảy ra hoặc đã hoàn thành...",
+        "origin": "source",
+        "instructions": "Nếu động từ biểu thị động tác đã xảy ra hoặc đã hoàn thành, thì hình thức lặp lại là: \"A + 了 + A\" hoặc \"A B 了 A B\".",
+        "items": [
+          {
+            "page": 57,
+            "title": "Động từ biểu thị đã xảy ra",
+            "explanation": "\"有\"、\"在\"、\"是\" 等不表示动作的动词不能重叠. Verbs that do not denote an action cannot be reduplicated. 表示正在进行动作的动词不能重叠 (Các động từ biểu thị động tác đang tiến hành không thể lặp lại).",
+            "examples": [
+              {
+                "hanzi": "试了试",
+                "pinyin": "shì le shì",
+                "meaning": "thử rồi",
+                "segments": [
+                  {
+                    "text": "试了试",
+                    "role": "verb"
+                  }
+                ]
+              },
+              {
+                "hanzi": "看了看",
+                "pinyin": "kàn le kàn",
+                "meaning": "xem rồi",
+                "segments": [
+                  {
+                    "text": "看了看",
+                    "role": "verb"
+                  }
+                ]
+              },
+              {
+                "hanzi": "复习了复习",
+                "pinyin": "fùxí le fùxí",
+                "meaning": "ôn tập rồi",
+                "segments": [
+                  {
+                    "text": "复习了复习",
+                    "role": "verb"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01",
+            "rows": [
+              [
+                "A 了 A",
+                "AB 了 AB"
+              ],
+              [
+                "试试→试了试",
+                "复习→复习了复习"
+              ],
+              [
+                "看看→看了看",
+                "预习→预习了预习"
+              ]
+            ],
+            "constraints": [
+              "不能说：* 我正在听听录音呢。"
+            ]
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          57
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "又……又……",
+        "sourceHeading": "(二) 又……又……",
+        "origin": "source",
+        "instructions": "\"又……又……\" 用来连接并列的形容词、动词或动词、形容词词组，表达两种情况或状态同时存在。",
+        "items": [
+          {
+            "page": 57,
+            "title": "又……又……",
+            "explanation": "\"又……又……\" (not only... but also...) is used to connect adjectives, verbs, verbal phrases or adjectival phrases to denote simultaneous existence of two conditions or states of affairs.",
+            "examples": [
+              {
+                "hanzi": "这件羽绒服又好又便宜。",
+                "pinyin": "Zhè jiàn yǔróngfú yòu hǎo yòu piányi.",
+                "meaning": "Chiếc áo lông vũ này vừa tốt vừa rẻ.",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "件",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "羽绒服",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "又",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "又",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "便宜",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们教室又安静又干净。",
+                "pinyin": "Wǒmen jiàoshì yòu ānjìng yòu gānjìng.",
+                "meaning": "Phòng học của chúng tôi vừa yên tĩnh vừa sạch sẽ.",
+                "segments": [
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "教室",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "又",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "安静",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "又",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "干净",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "那个箱子又小又旧。",
+                "pinyin": "Nàge xiāngzi yòu xiǎo yòu jiù.",
+                "meaning": "Cái vali kia vừa nhỏ vừa cũ.",
+                "segments": [
+                  {
+                    "text": "那个",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "箱子",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "又",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "小",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "又",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "旧",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他去银行又取钱又换钱。",
+                "pinyin": "Tā qù yínháng yòu qǔ qián yòu huàn qián.",
+                "meaning": "Anh ấy đến ngân hàng vừa rút tiền vừa đổi tiền.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "银行",
+                    "role": "object"
+                  },
+                  {
+                    "text": "又",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "取",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "钱",
+                    "role": "object"
+                  },
+                  {
+                    "text": "又",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "换",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "钱",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i01"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          57
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "\"一点儿\" 和 \"有(一)点儿\"",
+        "sourceHeading": "(三) \"一点儿\" 和 \"有(一)点儿\"",
+        "origin": "source",
+        "instructions": "Phân biệt \"一点儿\" và \"有(一)点儿\"",
+        "items": [
+          {
+            "page": 58,
+            "title": "\"一点儿\"",
+            "explanation": "\"一点儿\" 可以作定语. \"一点儿\" can be used by itself as an attribute. “一点儿”用在形容词后边，表示比较 (“一点儿” dùng phía sau hình dung từ, biểu thị sự so sánh).",
+            "examples": [
+              {
+                "hanzi": "他会一点儿汉语。",
+                "pinyin": "Tā huì yìdiǎnr hànyǔ.",
+                "meaning": "Anh ấy biết một chút tiếng Trung.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "会",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一点儿",
+                    "role": "object"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "请给我一点儿啤酒吧。",
+                "pinyin": "Qǐng gěi wǒ yìdiǎnr píjiǔ ba.",
+                "meaning": "Xin cho tôi ít bia nhé.",
+                "segments": [
+                  {
+                    "text": "请",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "给",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "object"
+                  },
+                  {
+                    "text": "一点儿",
+                    "role": "object"
+                  },
+                  {
+                    "text": "啤酒",
+                    "role": "object"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "有没有长一点儿的？",
+                "pinyin": "Yǒu méiyǒu cháng yìdiǎnr de?",
+                "meaning": "Có cái nào dài hơn một chút không?",
+                "segments": [
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "没有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "长",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "一点儿",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这件颜色有点儿深，我要浅一点儿的。",
+                "pinyin": "Zhè jiàn yánsè yǒudiǎnr shēn, wǒ yào qiǎn yìdiǎnr de.",
+                "meaning": "Màu sắc chiếc này hơi đậm, tôi muốn cái nhạt hơn một chút.",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "件",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "颜色",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "深",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "浅",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "一点儿",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b10-i01"
+          },
+          {
+            "page": 58,
+            "title": "\"有(一)点儿\"",
+            "explanation": "\"有 (一) 点儿\" 作状语，用在形容词前，多用于表达不如意的事情。 \"有 (一) 点儿\" is used as an adverbial before an adjective; expressing that something is undesirable or dissatisfying.",
+            "examples": [
+              {
+                "hanzi": "这件有(一)点儿长。(也可以说：这件有一点儿短。)",
+                "pinyin": "Zhè jiàn yǒu(yì)diǎnr cháng. (Yě kěyǐ shuō: Zhè jiàn yǒu yìdiǎnr duǎn.)",
+                "meaning": "Chiếc này hơi dài. (Cũng có thể nói: Chiếc này hơi ngắn.)",
+                "segments": [
+                  {
+                    "text": "这件",
+                    "role": "other"
+                  },
+                  {
+                    "text": "有(一)点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "长",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。(也可以说：这件",
+                    "role": "other"
+                  },
+                  {
+                    "text": "有一点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "短",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。)",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这件颜色有(一)点儿深，有没有浅一点儿的？",
+                "pinyin": "Zhè jiàn yánsè yǒu(yì)diǎnr shēn, yǒu méiyǒu qiǎn yìdiǎnr de?",
+                "meaning": "Màu sắc chiếc này hơi đậm, có cái nào nhạt hơn một chút không?",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "件",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "颜色",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有(一)点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "深",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "没有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "浅",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "一点儿",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这件羽绒服有点儿不合适。(不说：*这件羽绒服有点儿合适。)",
+                "pinyin": "Zhè jiàn yǔróngfú yǒudiǎnr bù héshì. (Bù shuō: *Zhè jiàn yǔróngfú yǒudiǎnr héshì.)",
+                "meaning": "Chiếc áo lông vũ này hơi không thích hợp.",
+                "segments": [
+                  {
+                    "text": "这件羽绒服",
+                    "role": "other"
+                  },
+                  {
+                    "text": "有点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不合适",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。(不说：*这件羽绒服",
+                    "role": "other"
+                  },
+                  {
+                    "text": "有点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "合适",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。)",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b10-i02"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          58
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "stress",
+        "title": "Ngữ âm",
+        "sourceHeading": "五 语音 Yǔyīn Phonetics - Ngữ âm",
+        "origin": "source",
+        "instructions": "Phân tích trọng âm từ và ngữ điệu.",
+        "items": [
+          {
+            "page": 59,
+            "title": "词重音 Word stress Trọng âm từ",
+            "explanation": "单音动词重叠时，前一个音节要重读；第二个音节以及夹在重叠动词中间的“一”要读轻声。双音节动词的重叠式为：ABAB。其中“A”要重读。",
+            "id": "b11-i01",
+            "rows": [
+              [
+                "试试",
+                "看看",
+                "听听",
+                "读读"
+              ],
+              [
+                "试一试",
+                "看一看",
+                "写一写",
+                "听一听"
+              ],
+              [
+                "介绍介绍",
+                "休息休息",
+                "复习复习",
+                ""
+              ]
+            ]
+          },
+          {
+            "page": 59,
+            "title": "语调 Intonation Ngữ điệu",
+            "explanation": "感叹句句末为下降语调。",
+            "id": "b11-i02",
+            "examples": [
+              {
+                "hanzi": "太好了！↓",
+                "pinyin": "Tài hǎo le! ↓",
+                "meaning": "Tuyệt quá!",
+                "segments": [
+                  {
+                    "text": "太好了",
+                    "role": "adjective"
+                  }
+                ]
+              },
+              {
+                "hanzi": "太贵了！↓",
+                "pinyin": "Tài guì le! ↓",
+                "meaning": "Đắt quá!",
+                "segments": [
+                  {
+                    "text": "太贵了",
+                    "role": "adjective"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          59
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Bài tập phát âm",
+        "sourceHeading": "六 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "Phân biệt âm, thanh điệu và đọc liên nhiều âm tiết",
+        "items": [
+          {
+            "page": 59,
+            "prompt": "辨音辨调 Pronunciations and tones",
+            "rows": [
+              [
+                "dāngrán",
+                "tǎnrán",
+                "shìshi",
+                "shíshí"
+              ],
+              [
+                "héshì",
+                "héshí",
+                "piányi",
+                "biànlǐ"
+              ]
+            ],
+            "id": "b12-i01"
+          },
+          {
+            "page": 59,
+            "prompt": "多音节连读 Multisyllabic liaison",
+            "rows": [
+              [
+                "tài guì le",
+                "tài duì le",
+                "tài hǎo le",
+                "tài měi le"
+              ],
+              [
+                "tài shòu le",
+                "tài féi le",
+                "tài yuǎn le",
+                "tài dà le"
+              ]
+            ],
+            "id": "b12-i02"
+          },
+          {
+            "page": 60,
+            "prompt": "朗读 Read out the following phrases",
+            "rows": [
+              [
+                "试试",
+                "看看",
+                "听听",
+                "读读"
+              ],
+              [
+                "试一试",
+                "看一看",
+                "听一听",
+                "读一读"
+              ],
+              [
+                "又饿又渴",
+                "又冷又累",
+                "又好又便宜",
+                "又贵又不好"
+              ],
+              [
+                "不大不小",
+                "不肥不瘦",
+                "不深不浅",
+                "不长不短"
+              ]
+            ],
+            "id": "b12-i03"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          59,
+          60
+        ]
+      },
+      {
+        "id": "b13-supplement",
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词 Supplementary words",
+        "origin": "source",
+        "pages": [
+          60
+        ],
+        "items": [
+          {
+            "id": "b13-supplement-i01",
+            "page": 60,
+            "hanzi": "面包",
+            "pinyin": "miànbāo",
+            "meaning": "bánh mì",
+            "hanViet": "miện bao"
+          },
+          {
+            "id": "b13-supplement-i02",
+            "page": 60,
+            "hanzi": "鞋",
+            "pinyin": "xié",
+            "meaning": "giày",
+            "hanViet": "hài"
+          },
+          {
+            "id": "b13-supplement-i03",
+            "page": 60,
+            "hanzi": "双",
+            "pinyin": "shuāng",
+            "meaning": "đôi",
+            "hanViet": "song"
+          },
+          {
+            "id": "b13-supplement-i04",
+            "page": 60,
+            "hanzi": "毛衣",
+            "pinyin": "máoyī",
+            "meaning": "áo len",
+            "hanViet": "mao y"
+          }
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises Bài tập thay thế",
+        "origin": "source",
+        "instructions": "Thay thế từ ngữ vào đoạn hội thoại.",
+        "items": [
+          {
+            "page": 60,
+            "prompt": "Mẫu:\nA: 我试试可以吗？\nB: 可以。\nTừ/cụm từ thay thế (lần lượt): 看看；听听；用用；换换",
+            "id": "b13-i01",
+            "answer": [
+              "A: 我看看可以吗？\nB: 可以。",
+              "A: 我听听可以吗？\nB: 可以。",
+              "A: 我用用可以吗？\nB: 可以。",
+              "A: 我换换可以吗？\nB: 可以。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 60,
+            "prompt": "Mẫu:\nA: 这种羽绒服怎么卖？（多少钱一件？）\nB: 一件三百二十块。\nTừ/cụm từ thay thế (lần lượt): 毛衣/一件/120元；苹果/一斤/3.5元；面包/一个/1.8元；咖啡/一杯/28元；鞋/一双/235元；自行车/一辆/950元",
+            "id": "b13-i02",
+            "answer": [
+              "A: 这种毛衣怎么卖？\nB: 一件一百二十块。",
+              "A: 这种苹果怎么卖？\nB: 一斤三块五毛。",
+              "A: 这种面包怎么卖？\nB: 一个一块八毛。",
+              "A: 这种咖啡怎么卖？\nB: 一杯二十八块。",
+              "A: 这种鞋怎么卖？\nB: 一双二百三十五块。",
+              "A: 这种自行车怎么卖？\nB: 一辆九百五十块。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 61,
+            "prompt": "Mẫu:\nA: 这件羽绒服怎么样？\nB: 这件有一点儿长，有没有短一点儿的？\nTừ/cụm từ thay thế (lần lượt): 贵/便宜；肥/瘦；长/短；大/小；深/浅",
+            "id": "b13-i03",
+            "answer": [
+              "A: 这件羽绒服怎么样？\nB: 这件有一点儿贵，有没有便宜一点儿的？",
+              "A: 这件羽绒服怎么样？\nB: 这件有一点儿肥，有没有瘦一点儿的？",
+              "A: 这件羽绒服怎么样？\nB: 这件有一点儿长，有没有短一点儿的？",
+              "A: 这件羽绒服怎么样？\nB: 这件有一点儿大，有没有小一点儿的？",
+              "A: 这件羽绒服怎么样？\nB: 这件有一点儿深，有没有浅一点儿的？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 61,
+            "prompt": "Mẫu:\nA: 你要白的还是要红的？\nB: 我要白的。\nTừ/cụm từ thay thế (lần lượt): 便宜/贵；大/小；深/浅；长/短；肥/瘦",
+            "id": "b13-i04",
+            "answer": [
+              "A: 你要便宜的还是要贵的？\nB: 我要便宜的。",
+              "A: 你要大的还是要小的？\nB: 我要大的。",
+              "A: 你要深的还是要浅的？\nB: 我要深的。",
+              "A: 你要长的还是要短的？\nB: 我要长的。",
+              "A: 你要肥的还是要瘦的？\nB: 我要肥的。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          60,
+          61
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Đọc số tiền",
+        "sourceHeading": "3 读下列钱数 Read out the following amount Đọc các số tiền",
+        "origin": "source",
+        "instructions": "元 = 块 (yuán = kuài)",
+        "items": [
+          {
+            "page": 61,
+            "prompt": "Đọc các số tiền sau theo thứ tự từng hàng (元 = 块):\n0.05元，0.26元，0.98元\n3.08元，8.88元，10.05元\n35.00元，46.05元，56.90元\n77.55元，89.50元，105.90元\n117.80元，206.02元，558.40元\n880.00元，997.44元，1038.95元",
+            "rows": [
+              [
+                "0.05元",
+                "0.26元",
+                "0.98元"
+              ],
+              [
+                "3.08元",
+                "8.88元",
+                "10.05元"
+              ],
+              [
+                "35.00元",
+                "46.05元",
+                "56.90元"
+              ],
+              [
+                "77.55元",
+                "89.50元",
+                "105.90元"
+              ],
+              [
+                "117.80元",
+                "206.02元",
+                "558.40元"
+              ],
+              [
+                "880.00元",
+                "997.44元",
+                "1038.95元"
+              ]
+            ],
+            "id": "b14-i01",
+            "answer": [
+              "五分",
+              "两角六分",
+              "九角八分",
+              "三元零八分",
+              "八元八角八分",
+              "十元零五分",
+              "三十五元",
+              "四十六元零五分",
+              "五十六元九角",
+              "七十七元五角五分",
+              "八十九元五角",
+              "一百零五元九角",
+              "一百一十七元八角",
+              "二百零六元零二分",
+              "五百五十八元四角",
+              "八百八十元",
+              "九百九十七元四角四分",
+              "一千零三十八元九角五分"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          61
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "选词填空",
+        "origin": "source",
+        "instructions": "Choose the right words to fill in the blanks",
+        "wordBank": [
+          {
+            "id": "A",
+            "text": "当然"
+          },
+          {
+            "id": "B",
+            "text": "件"
+          },
+          {
+            "id": "C",
+            "text": "种"
+          },
+          {
+            "id": "D",
+            "text": "胖"
+          },
+          {
+            "id": "E",
+            "text": "深"
+          },
+          {
+            "id": "F",
+            "text": "又…又…"
+          },
+          {
+            "id": "G",
+            "text": "便宜"
+          }
+        ],
+        "items": [
+          {
+            "page": 62,
+            "prompt": "(1) A: 我试试这_____羽绒服可以吗? B: _____可以。",
+            "answer": [
+              "件",
+              "当然"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i01"
+          },
+          {
+            "page": 62,
+            "prompt": "(2) 这_____羽绒服多少钱一件?",
+            "answer": [
+              "种"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i02"
+          },
+          {
+            "page": 62,
+            "prompt": "(3) 我太_____了, 这件衣服有点儿瘦, 不太合适。",
+            "answer": [
+              "胖"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i03"
+          },
+          {
+            "page": 62,
+            "prompt": "(4) 有没有颜色浅一点儿的? 这件颜色有点儿_____。",
+            "answer": [
+              "深"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i04"
+          },
+          {
+            "page": 62,
+            "prompt": "(5) _____一点儿怎么样?",
+            "answer": [
+              "便宜"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i05"
+          },
+          {
+            "page": 62,
+            "prompt": "(6) 这件毛衣_____便宜_____好。",
+            "answer": [
+              "又",
+              "又"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i06"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          62
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền vào chỗ trống",
+        "sourceHeading": "选词填空",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "A",
+            "text": "有点儿"
+          },
+          {
+            "id": "B",
+            "text": "一点儿"
+          }
+        ],
+        "items": [
+          {
+            "page": 62,
+            "prompt": "(1) 这件衣服_____肥, 有没有瘦_____的?",
+            "answer": [
+              "有点儿",
+              "一点儿"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i01"
+          },
+          {
+            "page": 62,
+            "prompt": "(2) 这本书_____难, 那本容易_____。",
+            "answer": [
+              "有点儿",
+              "一点儿"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i02"
+          },
+          {
+            "page": 62,
+            "prompt": "(3) 这课的生词_____多。",
+            "answer": [
+              "有点儿"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i03"
+          },
+          {
+            "page": 62,
+            "prompt": "(4) 这个房间_____小。",
+            "answer": [
+              "有点儿"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i04"
+          },
+          {
+            "page": 62,
+            "prompt": "(5) 这件_____贵, 那件便宜_____。",
+            "answer": [
+              "有点儿",
+              "一点儿"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i05"
+          },
+          {
+            "page": 62,
+            "prompt": "(6) 这双鞋_____大, 我想看看小_____的。",
+            "answer": [
+              "有点儿",
+              "一点儿"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i06"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          62
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền vào chỗ trống",
+        "sourceHeading": "选词填空",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "A",
+            "text": "怎么"
+          },
+          {
+            "id": "B",
+            "text": "怎么样"
+          }
+        ],
+        "items": [
+          {
+            "page": 62,
+            "prompt": "(1) 我们明天_____去?",
+            "answer": [
+              "怎么"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i01"
+          },
+          {
+            "page": 62,
+            "prompt": "(2) 这本词典_____?",
+            "answer": [
+              "怎么样"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i02"
+          },
+          {
+            "page": 62,
+            "prompt": "(3) 老师, 这个词_____读?",
+            "answer": [
+              "怎么"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i03"
+          },
+          {
+            "page": 62,
+            "prompt": "(4) 你试试这件_____?",
+            "answer": [
+              "怎么样"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i04"
+          },
+          {
+            "page": 62,
+            "prompt": "(5) 她的学习_____?",
+            "answer": [
+              "怎么样"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i05"
+          },
+          {
+            "page": 62,
+            "prompt": "(6) 这个字_____写?",
+            "answer": [
+              "怎么"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i06"
+          },
+          {
+            "page": 62,
+            "prompt": "(7) 我们骑车去, _____?",
+            "answer": [
+              "怎么样"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i07"
+          },
+          {
+            "page": 62,
+            "prompt": "(8) 苹果_____卖?",
+            "answer": [
+              "怎么"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i08"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          62
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "你是A, 请求B同意自己的要求, 应该怎么说?",
+        "origin": "source",
+        "instructions": "You are A and you want B to agree to your request. What should you say? Bạn là A, muốn đề nghị B thực hiện yêu cầu của mình, bạn phải nói như thế nào?",
+        "items": [
+          {
+            "page": 63,
+            "prompt": "(1) A: ____________________? (看看) B: 你看吧。",
+            "answer": [
+              "我看看行吗"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i01"
+          },
+          {
+            "page": 63,
+            "prompt": "(2) A: ____________________? (用用) B: 你用吧。",
+            "answer": [
+              "我用用行吗"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i02"
+          },
+          {
+            "page": 63,
+            "prompt": "(3) A: ____________________? (试试) B: 当然可以。",
+            "answer": [
+              "我试试行吗"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i03"
+          },
+          {
+            "page": 63,
+            "prompt": "(4) A: ____________________? (听听) B: 好吧。",
+            "answer": [
+              "我听听行吗"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i04"
+          },
+          {
+            "page": 63,
+            "prompt": "(5) A: ____________________? (骑骑) B: 可以。",
+            "answer": [
+              "我骑骑行吗"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i05"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          63
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句",
+        "origin": "source",
+        "instructions": "Correct the sentences Sửa câu sai",
+        "items": [
+          {
+            "page": 63,
+            "prompt": "(1) 你试试的这件衣服怎么样?",
+            "answer": [
+              "你试的这件衣服怎么样？"
+            ],
+            "answerSource": "open-ended",
+            "id": "b19-i01"
+          },
+          {
+            "page": 63,
+            "prompt": "(2) 我觉得写写汉字很难。",
+            "answer": [
+              "我觉得写汉字很难。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b19-i02"
+          },
+          {
+            "page": 63,
+            "prompt": "(3) 这课课文一点儿难。",
+            "answer": [
+              "这课课文有点儿难。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b19-i03"
+          },
+          {
+            "page": 63,
+            "prompt": "(4) 我去商店买买一件衣服。",
+            "answer": [
+              "我去商店买一件衣服。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b19-i04"
+          },
+          {
+            "page": 63,
+            "prompt": "(5) 这件衣服一点儿深颜色, 我不喜欢。",
+            "answer": [
+              "这件衣服颜色有点儿深，我不喜欢。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b19-i05"
+          },
+          {
+            "page": 63,
+            "prompt": "(6) 你应该写信你妈妈。",
+            "answer": [
+              "你应该给你妈妈写信。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b19-i06"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          63
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Diễn đạt thành đoạn văn",
+        "sourceHeading": "成段表达 Express yourself",
+        "origin": "source",
+        "items": [
+          {
+            "page": 64,
+            "title": "去商店买衣服",
+            "hanzi": "听说这里的冬天很冷, 我还没有羽绒服呢, 想去买一件。麦克说, 有一家商店, 那里的衣服又好又便宜。我说, 明天我们一起去吧。麦克说: “对不起, 明天我一个朋友来中国旅行, 我要去机场接他, 不能跟你一起去。”我说: “没关系。我可以一个人去。”玛丽听说我要去买衣服, 说: “我也想买羽绒服。我跟你一起去, 好吗?”我说: “当然好啊！ 我正想找人跟我一起去呢。”\n我问玛丽: “明天我们几点出发?”\n玛丽说: “明天是星期天, 坐车的人一定很多, 我们早点儿去吧。八点走怎么样?”\n我说: “好吧。那个商店离学校不太远, 我们不用坐车去, 可以骑车去。”\n“行!” 玛丽说, “听说有一个展览很好看, 我很想去看看, 你想不想看?”\n我说: “我也想去看。我们一起去吧。”\n玛丽说: “好, 我跟你一起买衣服, 你跟我一起去看展览。”",
+            "pinyin": "Tīngshuō zhèlǐ de dōngtiān hěn lěng, wǒ hái méiyǒu yǔróngfú ne, xiǎng qù mǎi yī jiàn. Màikè shuō, yǒu yī jiā shāngdiàn, nàlǐ de yīfu yòu hǎo yòu piányi. Wǒ shuō, míngtiān wǒmen yīqǐ qù ba. Màikè shuō: “Duìbùqǐ, míngtiān wǒ yī gè péngyǒu lái Zhōngguó lǚxíng, wǒ yào qù jīchǎng jiē tā, bùnéng gēn nǐ yīqǐ qù.” Wǒ shuō: “Méiguānxi. Wǒ kěyǐ yī gè rén qù.” Mǎlì tīngshuō wǒ yào qù mǎi yīfu, shuō: “Wǒ yě xiǎng mǎi yǔróngfú. Wǒ gēn nǐ yīqǐ qù, hǎo ma?” Wǒ shuō: “Dāngrán hǎo a! Wǒ zhèngxiǎng zhǎo rén gēn wǒ yīqǐ qù ne.” Wǒ wèn Mǎlì: “Míngtiān wǒmen jǐ diǎn chūfā?” Mǎlì shuō: “Míngtiān shì xīngqítiān, zuò chē de rén yīdìng hěnduō, wǒmen zǎodiǎnr qù ba. Bā diǎn zǒu zěnmeyàng?” Wǒ shuō: “Hǎo ba. Nà gè shāngdiàn lí xuéxiào bùtàiyuǎn, wǒmen búyòng zuò chē, kěyǐ qíchē qù.” “Xíng!” Mǎlì shuō, “Tīngshuō yǒu yī gè zhǎnlǎn hěn hǎokàn, wǒ hěn xiǎng qù kànkan, nǐ xiǎng bù xiǎng kàn?” Wǒ shuō: “Wǒ yě xiǎng qù kàn. Wǒmen yīqǐ qù ba.” Mǎlì shuō: “Hǎo, wǒ gēn nǐ yīqǐ mǎi yīfu, wǒ gēn nǐ yīqǐ qù kàn zhǎnlǎn.”",
+            "meaning": "Nghe nói mùa đông ở đây rất lạnh, tôi vẫn chưa có áo khoác lông vũ, muốn đi mua một chiếc. Mike nói, có một cửa hàng, quần áo ở đó vừa đẹp vừa rẻ. Tôi nói, ngày mai chúng ta cùng đi nhé. Mike nói: \"Xin lỗi, ngày mai tôi có một người bạn đến Trung Quốc du lịch, tôi phải ra sân bay đón anh ấy, không thể cùng đi với bạn được.\" Tôi nói: \"Không sao. Tôi có thể đi một mình.\" Mary nghe nói tôi muốn đi mua áo khoác lông vũ, liền nói: \"Tôi cũng muốn mua áo khoác lông vũ. Tôi đi cùng bạn nhé?\" Tôi nói: \"Đương nhiên là tốt rồi! Tôi đang muốn tìm người đi cùng đây.\nTôi hỏi Mary: \"Ngày mai chúng ta mấy giờ xuất phát?\"\nMary nói: \"Ngày mai là chủ nhật, người đi xe chắc chắn rất nhiều, chúng ta đi sớm một chút nhé. Tám giờ đi thì thế nào?\"\nTôi nói: \"Được thôi. Cửa hàng đó cách trường không xa lắm, chúng ta không cần ngồi xe, có thể đạp xe đi.\"\n\"Được!\" Mary nói, \"Nghe nói có một buổi triển lãm rất đẹp, tôi rất muốn đi xem, bạn có muốn xem không?\"\nTôi nói: \"Tôi cũng muốn đi xem. Chúng ta cùng đi nhé.\"\nMary nói: \"Được, bạn cùng tôi đi mua quần áo, bạn cùng tôi đi xem triển lãm.\"",
+            "id": "b20-i01"
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          64
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词 Supplementary words",
+        "origin": "source",
+        "items": [
+          {
+            "page": 64,
+            "hanzi": "听说",
+            "pinyin": "tīngshuō",
+            "hanViet": "thính thuyết",
+            "wordType": "Động từ",
+            "meaning": "nghe nói",
+            "id": "b21-i01"
+          },
+          {
+            "page": 64,
+            "hanzi": "冬天",
+            "pinyin": "dōngtiān",
+            "hanViet": "đông thiên",
+            "wordType": "Danh từ",
+            "meaning": "mùa đông",
+            "id": "b21-i02"
+          },
+          {
+            "page": 64,
+            "hanzi": "冷",
+            "pinyin": "lěng",
+            "hanViet": "lãnh",
+            "wordType": "Tính từ",
+            "meaning": "lạnh",
+            "id": "b21-i03"
+          },
+          {
+            "page": 64,
+            "hanzi": "机场",
+            "pinyin": "jīchǎng",
+            "hanViet": "cơ trường",
+            "wordType": "Danh từ",
+            "meaning": "sân bay",
+            "id": "b21-i04"
+          },
+          {
+            "page": 64,
+            "hanzi": "接",
+            "pinyin": "jiē",
+            "hanViet": "tiếp",
+            "wordType": "Động từ",
+            "meaning": "đón, tiếp",
+            "id": "b21-i05"
+          },
+          {
+            "page": 64,
+            "hanzi": "能",
+            "pinyin": "néng",
+            "hanViet": "năng",
+            "wordType": "Động từ năng nguyện",
+            "meaning": "có thể",
+            "id": "b21-i06"
+          },
+          {
+            "page": 64,
+            "hanzi": "展览",
+            "pinyin": "zhǎnlǎn",
+            "hanViet": "triển lãm",
+            "wordType": "Danh từ/Động từ",
+            "meaning": "triển lãm",
+            "id": "b21-i07"
+          }
+        ],
+        "id": "b21",
+        "pages": [
+          64
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "写汉字 Learn to write",
+        "origin": "source",
+        "items": [
+          {
+            "page": 65,
+            "hanzi": "又",
+            "pinyin": "yòu",
+            "id": "b22-i01"
+          },
+          {
+            "page": 65,
+            "hanzi": "可",
+            "pinyin": "kě",
+            "id": "b22-i02"
+          },
+          {
+            "page": 65,
+            "hanzi": "以",
+            "pinyin": "yǐ",
+            "id": "b22-i03"
+          },
+          {
+            "page": 65,
+            "hanzi": "试",
+            "pinyin": "shì",
+            "id": "b22-i04"
+          },
+          {
+            "page": 65,
+            "hanzi": "羽",
+            "pinyin": "yǔ",
+            "id": "b22-i05"
+          },
+          {
+            "page": 65,
+            "hanzi": "然",
+            "pinyin": "rán",
+            "id": "b22-i06"
+          },
+          {
+            "page": 65,
+            "hanzi": "适",
+            "pinyin": "shì",
+            "id": "b22-i07"
+          },
+          {
+            "page": 65,
+            "hanzi": "短",
+            "pinyin": "duǎn",
+            "id": "b22-i08"
+          },
+          {
+            "page": 65,
+            "hanzi": "种",
+            "pinyin": "zhǒng",
+            "id": "b22-i09"
+          },
+          {
+            "page": 65,
+            "hanzi": "贵",
+            "pinyin": "guì",
+            "id": "b22-i10"
+          },
+          {
+            "page": 65,
+            "hanzi": "宜",
+            "pinyin": "yí",
+            "id": "b22-i11"
+          },
+          {
+            "page": 65,
+            "hanzi": "深",
+            "pinyin": "shēn",
+            "id": "b22-i12"
+          },
+          {
+            "page": 65,
+            "hanzi": "浅",
+            "pinyin": "qiǎn",
+            "id": "b22-i13"
+          },
+          {
+            "page": 65,
+            "hanzi": "肥",
+            "pinyin": "féi",
+            "id": "b22-i14"
+          }
+        ],
+        "id": "b22",
+        "pages": [
+          65
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 52,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 53,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 54,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 55,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 56,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 57,
+        "blockIds": [
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 58,
+        "blockIds": [
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 59,
+        "blockIds": [
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 60,
+        "blockIds": [
+          "b12",
+          "b13-supplement",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 61,
+        "blockIds": [
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 62,
+        "blockIds": [
+          "b15",
+          "b16",
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 63,
+        "blockIds": [
+          "b18",
+          "b19"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 64,
+        "blockIds": [
+          "b20",
+          "b21"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 65,
+        "blockIds": [
+          "b22"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v2/l19",
+    "sourceSha256": "8362dafa265ef72d9a4d064530e10081944d64d6046a9740be4c5c65177c162d",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 100315,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 14805,
+        "endMs": 16765,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 18105,
+        "endMs": 24295,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 25415,
+        "endMs": 29930,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 31425,
+        "endMs": 36640,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 37775,
+        "endMs": 42080,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 43295,
+        "endMs": 44450,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 45555,
+        "endMs": 50390,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 51695,
+        "endMs": 54230,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 55255,
+        "endMs": 62520,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 69215,
+        "endMs": 71705,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 73085,
+        "endMs": 75145,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 76075,
+        "endMs": 81205,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 82445,
+        "endMs": 89945,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 91095,
+        "endMs": 92930,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 94035,
+        "endMs": 94740,
+        "tokens": [
+          {
+            "text": "给",
+            "pinyin": "Gěi",
+            "startMs": 94035,
+            "endMs": 94220
+          },
+          {
+            "text": "你",
+            "pinyin": "nǐ",
+            "startMs": 94220,
+            "endMs": 94380
+          },
+          {
+            "text": "吧",
+            "pinyin": "ba",
+            "startMs": 94380,
+            "endMs": 94700
+          }
+        ]
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b12-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b12-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b12-i03": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

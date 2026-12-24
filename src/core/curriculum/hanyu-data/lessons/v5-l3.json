@@ -1,0 +1,3118 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v5/l3",
+    "titleHanzi": "第三课 北京的四季",
+    "titleVi": "Bốn mùa ở Bắc Kinh",
+    "pdfStart": 42,
+    "pdfEnd": 52,
+    "goals": [
+      "Hiểu và kể lại được về đặc điểm bốn mùa ở Bắc Kinh.",
+      "Học thêm từ vựng và cấu trúc miêu tả thời tiết, phong cảnh."
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Bài đọc",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "instructions": "Đọc bài khóa",
+        "items": [
+          {
+            "page": 42,
+            "hanzi": "中国的大部分地区，一年都有春、夏、秋、冬四个季节。就拿首都北京来说吧，从三月到五月是春季，六月到八月是夏季，九月到十一月是秋季，十二月到第二年的二月是冬季。",
+            "pinyin": "Zhōngguó de dà bùfen dìqū, yìnián dōu yǒu chūn, xià, qiū, dōng sì gè jìjié. Jiù ná shǒudū Běijīng lái shuō ba, cóng sān yuè dào wǔ yuè shì chūnjì, liù yuè dào bā yuè shì xiàjì, jiǔ yuè dào shíyī yuè shì qiūjì, shí'èr yuè dào dì èr nián de èr yuè shì dōngjì.",
+            "meaning": "Phần lớn các vùng của Trung Quốc, một năm đều có bốn mùa xuân, hạ, thu, đông. Lấy thủ đô Bắc Kinh mà nói, từ tháng 3 đến tháng 5 là mùa xuân, từ tháng 6 đến tháng 8 là mùa hạ, từ tháng 9 đến tháng 11 là mùa thu, từ tháng 12 đến tháng 2 năm sau là mùa đông.",
+            "id": "b01-i01"
+          },
+          {
+            "page": 42,
+            "hanzi": "春天来了，树绿了，花开了，天气暖和了。人们脱下冬衣，换上春装。姑娘和小伙子们打扮得漂漂亮亮的，他们在湖上划船，在花前照相，公园里充满了年轻人的歌声和笑声。颐和园、北海、香山、长城和十三陵……到处可以看到来自世界各地的游人。",
+            "pinyin": "Chūntiān lái le, shù lǜ le, huā kāi le, tiānqì nuǎnhuo le. Rénmen tuō xià dōngyī, huàn shàng chūnzhuāng. Gūniang hé xiǎohuǒzi men dǎbàn de piàopiàoliàngliàng de, tāmen zài hú shàng huáchuán, zài huā qián zhàoxiàng, gōngyuán lǐ chōngmǎn le niánqīngrén de gēshēng hé xiàoshēng. Yíhéyuán, Běihǎi, Xiāngshān, Chángchéng hé Shísānlíng...... dàochù kěyǐ kàn dào láizì shìjiè gèdì de yóurén.",
+            "meaning": "Mùa xuân đến rồi, cây xanh rồi, hoa nở rồi, thời tiết ấm áp rồi. Mọi người cởi áo đông, thay trang phục xuân. Các cô gái và chàng trai ăn mặc rất đẹp, họ chèo thuyền trên hồ, chụp ảnh trước hoa, trong công viên tràn ngập tiếng ca và tiếng cười của người trẻ tuổi. Di Hòa Viên, Bắc Hải, Hương Sơn, Trường Thành và Thập Tam Lăng... đi đâu cũng có thể nhìn thấy du khách từ khắp nơi trên thế giới.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 42,
+            "hanzi": "夏天来了，天气热了。人们常常去游泳。吃完晚饭，工作了一天的人们喜欢到外边散步、聊天儿。马路边、公园里都有散步的人。",
+            "pinyin": "Xiàtiān lái le, tiānqì rè le. Rénmen chángcháng qù yóuyǒng. Chī wán wǎnfàn, gōngzuò le yì tiān de rénmen xǐhuan dào wàibiān sànbù, liáotiānr. Mǎlù biān, gōngyuán lǐ dōu yǒu sànbù de rén.",
+            "meaning": "Mùa hè đến rồi, thời tiết nóng lên. Mọi người thường hay đi bơi. Ăn tối xong, những người làm việc một ngày thích ra ngoài đi dạo, trò chuyện. Bên lề đường, trong công viên đều có những người đi dạo.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 43,
+            "hanzi": "他们一边走一边聊，显得愉快而轻松。",
+            "pinyin": "Tāmen yìbiān zǒu yìbiān liáo, xiǎnde yúkuài ér qīngsōng.",
+            "meaning": "Họ vừa đi vừa trò chuyện, trông thật vui vẻ và thoải mái.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 43,
+            "hanzi": "北京的冬天比较冷，但是暖气一开，屋子里很暖和。到了冬天，人们喜欢吃“火锅”，一家几口人或三五个朋友，高高兴兴地围坐在火锅旁边，边吃，边喝，边聊，这情景让人羡慕和向往。",
+            "pinyin": "Běijīng de dōngtiān bǐjiào lěng, dànshì nuǎnqì yì kāi, wūzi lǐ hěn nuǎnhuo. Dào le dōngtiān, rénmen xǐhuan chī \"huǒguō\", yì jiā jǐ kǒu rén huò sān wǔ gè péngyou, gāogāoxìngxìng de wéizuò zài huǒguō pángbiān, biān chī, biān hē, biān liáo, zhè qíngjǐng ràng rén xiànmù hé xiàngwǎng.",
+            "meaning": "Mùa đông Bắc Kinh tương đối lạnh, nhưng hễ lò sưởi mở lên, trong phòng rất ấm áp. Đến mùa đông, mọi người thích ăn \"lẩu\", một nhà mấy khẩu hoặc ba năm người bạn, vui vẻ quây quần bên nồi lẩu, vừa ăn, vừa uống, vừa trò chuyện, cảnh tượng này khiến người ta ngưỡng mộ và hướng tới.",
+            "id": "b01-i05"
+          },
+          {
+            "page": 43,
+            "hanzi": "北京的冬天不常下雪，但是，要是下了雪，人们就会像过节一样高兴。冬天最美的风光就是雪景了。很多人会带上照相机去外边照相。孩子们一点儿也不怕冷，在雪地上跑啊跳啊，堆雪人，打雪仗，小脸和小手冻得红红的，玩得可高兴了。北京人喜欢雪。瑞雪兆丰年，冬天要是下几场大雪，第二年一定会有好收成。",
+            "pinyin": "Běijīng de dōngtiān bù cháng xià xuě, dànshì, yào shì xià le xuě, rénmen jiù huì xiàng guòjié yíyàng gāoxìng. Dōngtiān zuì měi de fēngguāng jiù shì xuějǐng le. Hěnduō rén huì dài shàng zhàoxiàngjī qù wàibian zhàoxiàng. Háizimen yìdiǎnr yě bú pà lěng, zài xuědì shàng pǎo a tiào a, duī xuěrén, dǎ xuězhàng, xiǎo liǎn hé xiǎo shǒu dòng de hónghóng de, wán de kě gāoxìng le. Běijīng rén xǐhuan xuě. Ruì xuě zhào fēngnián, dōngtiān yào shì xià jǐ chǎng dà xuě, dì èr nián yídìng huì yǒu hǎo shōucheng.",
+            "meaning": "Mùa đông Bắc Kinh không thường xuyên có tuyết, nhưng nếu có tuyết rơi, mọi người sẽ vui mừng như đi hội. Phong cảnh đẹp nhất mùa đông chính là cảnh tuyết. Rất nhiều người sẽ mang theo máy ảnh ra ngoài chụp ảnh. Bọn trẻ không sợ lạnh chút nào, chạy nhảy trên tuyết, đắp người tuyết, ném bóng tuyết, mặt và tay nhỏ lạnh đỏ bừng, chơi vui vô cùng. Người Bắc Kinh thích tuyết. Tuyết lành báo hiệu năm được mùa, mùa đông nếu có mấy trận tuyết lớn, năm sau nhất định sẽ có vụ thu hoạch tốt.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 43,
+            "hanzi": "北京一年中最好的季节要数秋天了。天气不冷也不热，不常下雨，也很少刮风。大街上到处是鲜花，到处是瓜果。每到周末，人们都喜欢到郊外去玩。那满山的红叶是秋天最美的景色。爬香山、看红叶，是北京人最喜欢的活动。",
+            "pinyin": "Běijīng yìnián zhōng zuì hǎo de jìjié yào shǔ qiūtiān le. Tiānqì bù lěng yě bú rè, bù cháng xià yǔ, yě hěn shǎo guā fēng. Dàjiē shàng dàochù shì xiānhuā, dàochù shì guāguǒ. Měi dào zhōumò, rénmen dōu xǐhuan dào jiāowài qù wán. Nà mǎn shān de hóngyè shì qiūtiān zuì měi de jǐngsè. Pá Xiāngshān, kàn hóngyè, shì Běijīng rén zuì xǐhuan de huódòng.",
+            "meaning": "Mùa đẹp nhất trong năm ở Bắc Kinh phải kể đến mùa thu. Thời tiết không lạnh không nóng, không hay mưa, cũng ít gió. Trên đường lớn đâu đâu cũng là hoa tươi, đâu đâu cũng là hoa quả. Mỗi dịp cuối tuần, mọi người đều thích ra ngoại ô chơi. Lá đỏ ngập núi kia là phong cảnh đẹp nhất của mùa thu. Trèo Hương Sơn, ngắm lá đỏ, là hoạt động yêu thích nhất của người Bắc Kinh.",
+            "id": "b01-i07"
+          },
+          {
+            "page": 43,
+            "hanzi": "国庆节放假期间，正是北京一年中风景最美的时候。每到国庆节，全国各地很多游人都会利用假期到北京来旅游。要是你能到天安门广场去看看，就会知道，这个古老的国家如今显得多么年轻，你就会感到，勤劳善良、热爱和平的中国人是多么热情。也许你会爱上这个美丽的城市，爱上这些热情友好的人们。",
+            "pinyin": "Guóqìngjié fàngjià qījiān, zhèng shì Běijīng yìnián zhōng fēngjǐng zuì měi de shíhòu. Měi dào Guóqìngjié, quánguó gèdì hěnduō yóurén dōu huì lìyòng jiàqī dào Běijīng lái lǚyóu. Yào shì nǐ néng dào Tiān'ānmén guǎngchǎng qù kànkan, jiù huì zhīdào, zhège gǔlǎo de guójiā rújīn xiǎnde duōme niánqīng, nǐ jiù huì gǎndào, qínláo shànliáng, rè'ài hépíng de Zhōngguórén shì duōme rèqíng. Yěxǔ nǐ huì ài shàng zhège měilì de chéngshì, ài shàng zhèxiē rèqíng yǒuhǎo de rénmen.",
+            "meaning": "Trong thời gian nghỉ lễ Quốc khánh, chính là lúc phong cảnh Bắc Kinh đẹp nhất trong năm. Mỗi dịp Quốc khánh, rất nhiều du khách khắp nơi trên toàn quốc đều tranh thủ kỳ nghỉ đến Bắc Kinh du lịch. Nếu bạn có thể đến quảng trường Thiên An Môn xem thử, sẽ biết đất nước cổ kính này nay trông trẻ trung biết bao, bạn sẽ cảm thấy những con người Trung Quốc chăm chỉ, lương thiện, yêu hòa bình nhiệt tình biết bao. Có lẽ bạn sẽ yêu thành phố xinh đẹp này, yêu những con người nhiệt tình thân thiện này.",
+            "id": "b01-i08"
+          },
+          {
+            "page": 43,
+            "hanzi": "亲爱的朋友，愿你们在北京、在中国生活得平安快乐。",
+            "pinyin": "Qīn'ài de péngyou, yuàn nǐmen zài Běijīng, zài Zhōngguó shēnghuó de píng'ān kuàilè.",
+            "meaning": "Những người bạn thân mến, chúc các bạn ở Bắc Kinh, ở Trung Quốc cuộc sống bình an vui vẻ.",
+            "id": "b01-i09"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          42,
+          43
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "comprehension",
+        "title": "Trả lời câu hỏi theo bài học",
+        "sourceHeading": "回答课文问题 Answer the questions according to the text",
+        "origin": "source",
+        "instructions": "Trả lời câu hỏi dựa vào bài khóa.",
+        "items": [
+          {
+            "page": 44,
+            "prompt": "(1) 北京一年有几个季节？每个季节从几月到几月？你们国家呢？",
+            "readingRef": "1",
+            "id": "b02-i01",
+            "answer": [
+              "北京一年有四个季节：三月至五月是春季，六月至八月是夏季，九月至十一月是秋季，十二月至次年二月是冬季。例如，我的家乡也有四个季节。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 44,
+            "prompt": "(2) 北京的春天怎么样？",
+            "readingRef": "1",
+            "id": "b02-i02",
+            "answer": [
+              "春天天气暖和，树绿了，花开了，人们喜欢到公园划船、照相。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 44,
+            "prompt": "(3) 北京的夏天怎么样？",
+            "readingRef": "1",
+            "id": "b02-i03",
+            "answer": [
+              "夏天天气热，人们喜欢游泳，晚饭后常到外边散步、聊天儿。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 44,
+            "prompt": "(4) 北京的冬天怎么样？",
+            "readingRef": "1",
+            "id": "b02-i04",
+            "answer": [
+              "冬天比较冷，但屋里有暖气，人们喜欢吃火锅，下雪时喜欢赏雪、玩雪。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 44,
+            "prompt": "(5) 北京的秋天怎么样？",
+            "readingRef": "1",
+            "id": "b02-i05",
+            "answer": [
+              "秋天不冷不热，少雨少风，有鲜花、瓜果和红叶，人们喜欢到郊外玩。课文认为秋天是北京最好的季节。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 44,
+            "prompt": "(6) 你们国家或家乡的四季怎么样？请写出来并说一说。",
+            "readingRef": "1",
+            "id": "b02-i06",
+            "answer": [
+              "例如：我的家乡春天暖和，夏天炎热多雨，秋天比较凉爽，冬天比较冷。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          44
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới & Tên riêng (40 từ chính · 4 từ phụ · 3 địa danh)",
+        "sourceHeading": "生词 Shēngcí New Words",
+        "origin": "source",
+        "items": [
+          {
+            "page": 44,
+            "hanzi": "部分",
+            "pinyin": "bùfen",
+            "hanViet": "bộ phận",
+            "wordType": "名",
+            "meaning": "bộ phận, một phần",
+            "id": "b03-i01"
+          },
+          {
+            "page": 44,
+            "hanzi": "地区",
+            "pinyin": "dìqū",
+            "hanViet": "địa khu",
+            "wordType": "名",
+            "meaning": "khu vực, địa phương, vùng",
+            "id": "b03-i02"
+          },
+          {
+            "page": 44,
+            "hanzi": "脱",
+            "pinyin": "tuō",
+            "hanViet": "thoát",
+            "wordType": "动",
+            "meaning": "cởi (quần áo, giày dép)",
+            "id": "b03-i03"
+          },
+          {
+            "page": 44,
+            "hanzi": "冬衣",
+            "pinyin": "dōngyī",
+            "hanViet": "đông y",
+            "wordType": "名",
+            "meaning": "quần áo mùa đông",
+            "id": "b03-i04"
+          },
+          {
+            "page": 44,
+            "hanzi": "春装",
+            "pinyin": "chūnzhuāng",
+            "hanViet": "xuân trang",
+            "wordType": "名",
+            "meaning": "quần áo mùa xuân",
+            "id": "b03-i05"
+          },
+          {
+            "page": 44,
+            "hanzi": "姑娘",
+            "pinyin": "gūniang",
+            "hanViet": "cô nương",
+            "wordType": "名",
+            "meaning": "cô gái",
+            "id": "b03-i06"
+          },
+          {
+            "page": 44,
+            "hanzi": "湖",
+            "pinyin": "hú",
+            "hanViet": "hồ",
+            "wordType": "名",
+            "meaning": "hồ",
+            "id": "b03-i07"
+          },
+          {
+            "page": 44,
+            "hanzi": "划船",
+            "pinyin": "huáchuán",
+            "hanViet": "hoạch thuyền",
+            "wordType": "动",
+            "meaning": "chèo thuyền",
+            "id": "b03-i08"
+          },
+          {
+            "id": "b03-i41",
+            "hanzi": "划",
+            "pinyin": "huá",
+            "hanViet": "hoạch",
+            "wordType": "Từ phụ · 动",
+            "meaning": "chèo",
+            "answerSource": "none",
+            "page": 44
+          },
+          {
+            "id": "b03-i42",
+            "hanzi": "船",
+            "pinyin": "chuán",
+            "hanViet": "thuyền",
+            "wordType": "Từ phụ · 名",
+            "meaning": "thuyền, xuồng, đò",
+            "answerSource": "none",
+            "page": 44
+          },
+          {
+            "page": 44,
+            "hanzi": "充满",
+            "pinyin": "chōngmǎn",
+            "hanViet": "sung mãn",
+            "wordType": "动",
+            "meaning": "tràn đầy, chứa đầy",
+            "id": "b03-i09"
+          },
+          {
+            "page": 44,
+            "hanzi": "游人",
+            "pinyin": "yóurén",
+            "hanViet": "du nhân",
+            "wordType": "名",
+            "meaning": "du khách, khách tham quan",
+            "id": "b03-i10"
+          },
+          {
+            "page": 44,
+            "hanzi": "显得",
+            "pinyin": "xiǎnde",
+            "hanViet": "hiển đắc",
+            "wordType": "动",
+            "meaning": "tỏ ra, trông có vẻ",
+            "id": "b03-i11"
+          },
+          {
+            "page": 44,
+            "hanzi": "轻松",
+            "pinyin": "qīngsōng",
+            "hanViet": "khinh tùng",
+            "wordType": "形",
+            "meaning": "nhẹ nhàng, thoải mái, thư thái",
+            "id": "b03-i12"
+          },
+          {
+            "page": 44,
+            "hanzi": "火锅",
+            "pinyin": "huǒguō",
+            "hanViet": "hỏa oa",
+            "wordType": "名",
+            "meaning": "lẩu, nồi lẩu",
+            "id": "b03-i13"
+          },
+          {
+            "page": 44,
+            "hanzi": "围",
+            "pinyin": "wéi",
+            "hanViet": "vi",
+            "wordType": "动",
+            "meaning": "vây quanh, quây quần",
+            "id": "b03-i14"
+          },
+          {
+            "page": 44,
+            "hanzi": "向往",
+            "pinyin": "xiàngwǎng",
+            "hanViet": "hướng vãng",
+            "wordType": "动",
+            "meaning": "hướng tới, mong ước, khao khát",
+            "id": "b03-i15"
+          },
+          {
+            "page": 44,
+            "hanzi": "堆雪人",
+            "pinyin": "duī xuěrén",
+            "hanViet": "đôi tuyết nhân",
+            "wordType": "动",
+            "meaning": "đắp người tuyết",
+            "id": "b03-i16"
+          },
+          {
+            "id": "b03-i43",
+            "hanzi": "堆",
+            "pinyin": "duī",
+            "hanViet": "đôi",
+            "wordType": "Từ phụ · 动",
+            "meaning": "đắp, chất đống, đánh đống",
+            "answerSource": "none",
+            "page": 45
+          },
+          {
+            "page": 45,
+            "hanzi": "打雪仗",
+            "pinyin": "dǎ xuězhàng",
+            "hanViet": "đả tuyết trượng",
+            "wordType": "动",
+            "meaning": "ném tuyết, đánh trận tuyết",
+            "id": "b03-i17"
+          },
+          {
+            "id": "b03-i44",
+            "hanzi": "打",
+            "pinyin": "dǎ",
+            "hanViet": "đả",
+            "wordType": "Từ phụ · 动",
+            "meaning": "đánh, chơi",
+            "answerSource": "none",
+            "page": 45
+          },
+          {
+            "page": 45,
+            "hanzi": "冻",
+            "pinyin": "dòng",
+            "hanViet": "đống",
+            "wordType": "动",
+            "meaning": "đông cứng, lạnh cóng, cóng",
+            "id": "b03-i18"
+          },
+          {
+            "page": 45,
+            "hanzi": "瑞雪兆丰年",
+            "pinyin": "ruì xuě zhào fēngnián",
+            "hanViet": "thụy tuyết triệu phong niên",
+            "wordType": "成",
+            "meaning": "tuyết lành báo hiệu năm được mùa",
+            "id": "b03-i19"
+          },
+          {
+            "page": 45,
+            "hanzi": "场",
+            "pinyin": "chǎng",
+            "hanViet": "trường",
+            "wordType": "量",
+            "meaning": "trận, cơn (lượng từ cho trận đấu, cơn mưa/tuyết)",
+            "id": "b03-i20"
+          },
+          {
+            "page": 45,
+            "hanzi": "收成",
+            "pinyin": "shōucheng",
+            "hanViet": "thu thành",
+            "wordType": "名",
+            "meaning": "thu hoạch, mùa màng",
+            "id": "b03-i21"
+          },
+          {
+            "page": 45,
+            "hanzi": "数",
+            "pinyin": "shǔ",
+            "hanViet": "số",
+            "wordType": "动",
+            "meaning": "tính ra, kể đến (nhất)",
+            "id": "b03-i22"
+          },
+          {
+            "page": 45,
+            "hanzi": "大街",
+            "pinyin": "dàjiē",
+            "hanViet": "đại nhai",
+            "wordType": "名",
+            "meaning": "đại lộ, phố lớn",
+            "id": "b03-i23"
+          },
+          {
+            "page": 45,
+            "hanzi": "鲜花",
+            "pinyin": "xiānhuā",
+            "hanViet": "tiên hoa",
+            "wordType": "名",
+            "meaning": "hoa tươi",
+            "id": "b03-i24"
+          },
+          {
+            "page": 45,
+            "hanzi": "每",
+            "pinyin": "měi",
+            "hanViet": "mỗi",
+            "wordType": "副",
+            "meaning": "mỗi khi, cứ mỗi",
+            "id": "b03-i25"
+          },
+          {
+            "page": 45,
+            "hanzi": "瓜",
+            "pinyin": "guā",
+            "hanViet": "qua",
+            "wordType": "名",
+            "meaning": "dưa",
+            "id": "b03-i26"
+          },
+          {
+            "page": 45,
+            "hanzi": "果",
+            "pinyin": "guǒ",
+            "hanViet": "quả",
+            "wordType": "名",
+            "meaning": "quả, trái cây",
+            "id": "b03-i27"
+          },
+          {
+            "page": 45,
+            "hanzi": "郊外",
+            "pinyin": "jiāowài",
+            "hanViet": "giao ngoại",
+            "wordType": "名",
+            "meaning": "ngoại ô, vùng ven thành phố",
+            "id": "b03-i28"
+          },
+          {
+            "page": 45,
+            "hanzi": "美丽",
+            "pinyin": "měilì",
+            "hanViet": "mỹ lệ",
+            "wordType": "形",
+            "meaning": "xinh đẹp, tươi đẹp",
+            "id": "b03-i29"
+          },
+          {
+            "page": 45,
+            "hanzi": "景色",
+            "pinyin": "jǐngsè",
+            "hanViet": "cảnh sắc",
+            "wordType": "名",
+            "meaning": "phong cảnh, cảnh sắc",
+            "id": "b03-i30"
+          },
+          {
+            "page": 45,
+            "hanzi": "国庆节",
+            "pinyin": "Guóqìng Jié",
+            "hanViet": "quốc khánh tiết",
+            "wordType": "专",
+            "meaning": "Ngày Quốc khánh",
+            "id": "b03-i31"
+          },
+          {
+            "page": 45,
+            "hanzi": "多么",
+            "pinyin": "duōme",
+            "hanViet": "đa ma",
+            "wordType": "副",
+            "meaning": "biết bao, xiết bao, thật là",
+            "id": "b03-i32"
+          },
+          {
+            "page": 45,
+            "hanzi": "如今",
+            "pinyin": "rújīn",
+            "hanViet": "như kim",
+            "wordType": "名",
+            "meaning": "ngày nay, hiện nay",
+            "id": "b03-i33"
+          },
+          {
+            "page": 45,
+            "hanzi": "勤劳",
+            "pinyin": "qínláo",
+            "hanViet": "cần lao",
+            "wordType": "形",
+            "meaning": "cần cù, chăm chỉ",
+            "id": "b03-i34"
+          },
+          {
+            "page": 45,
+            "hanzi": "善良",
+            "pinyin": "shànliáng",
+            "hanViet": "thiện lương",
+            "wordType": "形",
+            "meaning": "lương thiện, hiền lành",
+            "id": "b03-i35"
+          },
+          {
+            "page": 45,
+            "hanzi": "热爱",
+            "pinyin": "rè'ài",
+            "hanViet": "nhiệt ái",
+            "wordType": "动",
+            "meaning": "yêu tha thiết, nhiệt tình yêu mến",
+            "id": "b03-i36"
+          },
+          {
+            "page": 45,
+            "hanzi": "友好",
+            "pinyin": "yǒuhǎo",
+            "hanViet": "hữu hảo",
+            "wordType": "形",
+            "meaning": "hữu nghị, thân thiện",
+            "id": "b03-i37"
+          },
+          {
+            "id": "b03-i38",
+            "hanzi": "亲爱",
+            "pinyin": "qīn'ài",
+            "hanViet": "thân ái",
+            "wordType": "形",
+            "meaning": "thân yêu, thân mến",
+            "answerSource": "none",
+            "page": 46
+          },
+          {
+            "id": "b03-i39",
+            "hanzi": "愿",
+            "pinyin": "yuàn",
+            "hanViet": "nguyện",
+            "wordType": "动",
+            "meaning": "mong, nguyện, chúc",
+            "answerSource": "none",
+            "page": 46
+          },
+          {
+            "id": "b03-i40",
+            "hanzi": "平安",
+            "pinyin": "píng'ān",
+            "hanViet": "bình an",
+            "wordType": "形",
+            "meaning": "bình an, yên ổn",
+            "answerSource": "none",
+            "page": 46
+          },
+          {
+            "id": "b03-i45",
+            "hanzi": "北海",
+            "pinyin": "Běihǎi",
+            "hanViet": "Bắc Hải",
+            "wordType": "专名 · Địa danh",
+            "meaning": "Bắc Hải (Công viên Bắc Hải, Bắc Kinh)",
+            "answerSource": "none",
+            "page": 46
+          },
+          {
+            "id": "b03-i46",
+            "hanzi": "香山",
+            "pinyin": "Xiāng Shān",
+            "hanViet": "Hương Sơn",
+            "wordType": "专名 · Địa danh",
+            "meaning": "Hương Sơn (Núi Hương Sơn, Bắc Kinh)",
+            "answerSource": "none",
+            "page": 46
+          },
+          {
+            "id": "b03-i47",
+            "hanzi": "十三陵",
+            "pinyin": "Shísānlíng",
+            "hanViet": "Thập Tam Lăng",
+            "wordType": "专名 · Địa danh",
+            "meaning": "Thập Tam Lăng (Lăng mộ 13 vua nhà Minh)",
+            "answerSource": "none",
+            "page": 46
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          44,
+          45,
+          46
+        ]
+      },
+      {
+        "kind": "wordUsage",
+        "format": "word-usage",
+        "title": "Ngữ pháp",
+        "sourceHeading": "词语用法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 46,
+            "title": "拿 + danh từ + 来 + động từ",
+            "explanation": "Cấu trúc “拿 + danh từ + 来 + động từ” dùng để giới thiệu một chủ đề muốn nói đến. Chỉ dùng hạn chế với các động từ “说, 看, 讲” hoặc “比, 比较, 分析” v.v...",
+            "examples": [
+              {
+                "hanzi": "就拿首都北京来说吧，就和全国大部分地区一样，都有春夏秋冬四个季节。",
+                "pinyin": "Jiù ná shǒudū Běijīng lái shuō ba, jiù hé quánguó dà bùfen dìqū yíyàng, dōu yǒu chūn xià qiū dōng sì gè jìjié.",
+                "meaning": "Lấy thủ đô Bắc Kinh mà nói, cũng giống như đại đa số các khu vực trên toàn quốc, đều có bốn mùa xuân hạ thu đông.",
+                "segments": [
+                  {
+                    "text": "就拿",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "首都北京",
+                    "role": "object"
+                  },
+                  {
+                    "text": "来说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "和",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "全国大部分地区",
+                    "role": "object"
+                  },
+                  {
+                    "text": "一样",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "春夏秋冬四个季节",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "汉语的一些语法对于外国学习者是比较难的，拿“了”和“把”字句的用法来说，很多人虽然学了，但是还是不知道怎么用。",
+                "pinyin": "Hànyǔ de yīxiē yǔfǎ duìyú wàiguó xuéxí zhě shì bǐjiào nán de, ná “le” hé “bǎ” zì jù de yòngfǎ lái shuō, hěn duō rén suīrán xué le, dànshì háishi bù zhīdào zěnme yòng.",
+                "meaning": "Một số ngữ pháp tiếng Trung đối với người học nước ngoài là khá khó, lấy cách dùng của chữ “了” và câu chữ “把” mà nói, rất nhiều người mặc dù đã học rồi, nhưng vẫn không biết cách dùng.",
+                "segments": [
+                  {
+                    "text": "汉语的一些语法",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "对于",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "外国学习者",
+                    "role": "object"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "比较",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "难",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "拿",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "“了”和“把”字句的用法",
+                    "role": "object"
+                  },
+                  {
+                    "text": "来说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "很多人",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "虽然",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "但是",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "还是",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不知道",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "怎么用",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "拿人民生活水平来说，提高还是很快的。",
+                "pinyin": "Ná rénmín shēnghuó shuǐpíng lái shuō, tígāo háishi hěn kuài de.",
+                "meaning": "Lấy mức sống của nhân dân mà nói, việc nâng cao vẫn là rất nhanh.",
+                "segments": [
+                  {
+                    "text": "拿",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "人民生活水平",
+                    "role": "object"
+                  },
+                  {
+                    "text": "来说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "提高",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "还是",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "快",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i01"
+          },
+          {
+            "page": 46,
+            "title": "动词 + 下",
+            "explanation": "Biểu thị động tác hoàn thành mang ý nghĩa thoát ra khỏi.",
+            "examples": [
+              {
+                "hanzi": "一到春天人们都脱下冬衣，换上春装。",
+                "pinyin": "Yī dào chūntiān rénmen dōu tuō xià dōngyī, huàn shàng chūnzhuāng.",
+                "meaning": "Hễ đến mùa xuân mọi người đều cởi bỏ áo đông, đổi sang mặc trang phục mùa xuân.",
+                "segments": [
+                  {
+                    "text": "一",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "到",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "春天",
+                    "role": "object"
+                  },
+                  {
+                    "text": "人们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "脱",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "下",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "冬衣",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "换",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "春装",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她一进屋就脱下皮鞋，换上拖鞋。",
+                "pinyin": "Tā yī jìn wū jiù tuō xià píxié, huàn shàng tuōxié.",
+                "meaning": "Cô ấy vừa vào phòng liền cởi giày da ra, đổi sang đi dép lê.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "一",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "进",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "屋",
+                    "role": "object"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "脱",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "下",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "皮鞋",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "换",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "拖鞋",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i02"
+          },
+          {
+            "page": 47,
+            "title": "动词 + 下 (2)",
+            "explanation": "Biểu thị người hoặc vật di chuyển từ cao xuống thấp hoặc phương hướng từ cao xuống thấp.",
+            "examples": [
+              {
+                "hanzi": "请同学们快坐下，我们上课了。",
+                "pinyin": "Qǐng tóngxuémen kuài zuò xià, wǒmen shàngkè le.",
+                "meaning": "Mời các bạn học sinh mau ngồi xuống, chúng ta vào bài học.",
+                "segments": [
+                  {
+                    "text": "请",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "同学们",
+                    "role": "object"
+                  },
+                  {
+                    "text": "快",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "坐",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "下",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "上课",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她感动得流下了眼泪。",
+                "pinyin": "Tā gǎndòng de liú xià le yǎnlèi.",
+                "meaning": "Cô ấy cảm động đến mức rơi cả nước mắt.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "感动",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "流",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "下",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "眼泪",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们从这里走下山去吧。",
+                "pinyin": "Wǒmen cóng zhèlǐ zǒu xià shān qù ba.",
+                "meaning": "Chúng ta đi từ đây xuống núi nhé.",
+                "segments": [
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "从这里",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "走",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "下",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "山",
+                    "role": "object"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他跳下水去把孩子救了上来。",
+                "pinyin": "Tā tiào xià shuǐ qù bǎ háizi jiù le shàng lái.",
+                "meaning": "Anh ấy nhảy xuống nước để cứu đứa bé lên.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "跳",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "下",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "水",
+                    "role": "object"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "孩子",
+                    "role": "object"
+                  },
+                  {
+                    "text": "救",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "上来",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i03"
+          },
+          {
+            "page": 47,
+            "title": "动词 + 上",
+            "explanation": "Biểu thị kết quả của hành động, đôi khi mang nghĩa “tiếp xúc lại với nhau”.",
+            "examples": [
+              {
+                "hanzi": "一到春天，人们都脱下冬衣，换上春装。",
+                "pinyin": "Yī dào chūntiān, rénmen dōu tuō xià dōngyī, huàn shàng chūnzhuāng.",
+                "meaning": "Hễ đến mùa xuân, mọi người đều cởi bỏ áo đông, đổi sang mặc trang phục mùa xuân.",
+                "segments": [
+                  {
+                    "text": "一",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "到",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "春天",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "人们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "脱",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "下",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "冬衣",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "换",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "春装",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我把窗户关上，锁上门，咱们就走。",
+                "pinyin": "Wǒ bǎ chuānghù guān shàng, suǒ shàng mén, zánmen jiù zǒu.",
+                "meaning": "Tôi đóng cửa sổ lại, khóa cửa vào, chúng ta đi thôi.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "窗户",
+                    "role": "object"
+                  },
+                  {
+                    "text": "关",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "锁",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "门",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "咱们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "走",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "刚来时不习惯，一年后她已经爱上了这个地方，不愿意离开了。",
+                "pinyin": "Gāng lái shí bù xíguàn, yī nián hòu tā yǐjīng ài shàng le zhège dìfāng, bù yuànyì líkāi le.",
+                "meaning": "Mới đến không quen, một năm sau cô ấy đã yêu nơi này, không muốn rời đi nữa.",
+                "segments": [
+                  {
+                    "text": "刚来时",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "习惯",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "一年后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "已经",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "爱",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "这个地方",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不愿意",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "离开",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i04"
+          },
+          {
+            "page": 47,
+            "title": "动词 + 上 (2)",
+            "explanation": "Biểu thị người hoặc vật di chuyển từ thấp lên cao, hoặc đạt được một mục đích nhất định nào đó.",
+            "examples": [
+              {
+                "hanzi": "我看见他骑上自行车出去了。",
+                "pinyin": "Wǒ kànjiàn tā qí shàng zìxíngchē chū qù le.",
+                "meaning": "Tôi nhìn thấy anh ấy lên xe đạp đi ra ngoài rồi.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "看见",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "他",
+                    "role": "object"
+                  },
+                  {
+                    "text": "骑",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "自行车",
+                    "role": "object"
+                  },
+                  {
+                    "text": "出去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他提着书爬上了十层楼。",
+                "pinyin": "Tā tí zhe shū pá shàng le shí céng lóu.",
+                "meaning": "Cậu ấy xách sách trèo lên tầng mười.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "提",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "书",
+                    "role": "object"
+                  },
+                  {
+                    "text": "爬",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "十层楼",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她今年终于考上了大学。",
+                "pinyin": "Tā jīnnián zhōngyú kǎo shàng le dàxué.",
+                "meaning": "Năm nay cô ấy cuối cùng cũng thi đỗ đại học.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "今年",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "终于",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "考",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "大学",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i05"
+          },
+          {
+            "page": 47,
+            "title": "多么 Biết bao",
+            "explanation": "“多么” thường được dùng nhiều trong câu cảm thán biểu thị mức độ rất cao. Sử dụng khá tương tự với “多”.",
+            "examples": [
+              {
+                "hanzi": "要是你能到天安门广场去看看，就会知道，这个古老的国家如今显得多么年轻。",
+                "pinyin": "Yào shì nǐ néng dào Tiān'ānmén guǎngchǎng qù kànkan, jiù huì zhīdào, zhège gǔlǎo de guójiā rújīn xiǎnde duōme niánqīng.",
+                "meaning": "Nếu như bạn có thể đến quảng trường Thiên An Môn để xem, thì sẽ biết, đất nước cổ kính này giờ đây trông trẻ trung biết bao.",
+                "segments": [
+                  {
+                    "text": "要是",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "能",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "到",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "天安门广场",
+                    "role": "object"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "看看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "会",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "知道",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "这个古老的国家",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "如今",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "显得",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "多么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "年轻",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你去了就会知道，那里的风景有多么美。",
+                "pinyin": "Nǐ qù le jiù huì zhīdào, nàlǐ de fēngjǐng yǒu duōme měi.",
+                "meaning": "Bạn đi rồi sẽ biết, phong cảnh ở đó đẹp biết bao.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "会",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "知道",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "那里",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "风景",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "多么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "美",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "多么有意思啊！",
+                "pinyin": "Duōme yǒu yìsi a!",
+                "meaning": "Thật là thú vị biết bao!",
+                "segments": [
+                  {
+                    "text": "多么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "有意思",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "啊",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "能出国学习多么不容易啊！",
+                "pinyin": "Néng chūguó xuéxí duōme bù róngyì a!",
+                "meaning": "Có thể ra nước ngoài học tập thật không dễ dàng chút nào!",
+                "segments": [
+                  {
+                    "text": "能",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "出国学习",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "多么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不容易",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "啊",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i06"
+          },
+          {
+            "page": 48,
+            "title": "也许 Có thể",
+            "explanation": "“也许” mang nghĩa phán đoán chưa khẳng định, thường đặt trước động từ, hình dung từ hoặc chủ ngữ để làm trạng ngữ.",
+            "examples": [
+              {
+                "hanzi": "去了以后，也许你会爱上这个美丽的城市。",
+                "pinyin": "Qù le yǐhòu, yěxǔ nǐ huì ài shàng zhège měilì de chéngshì.",
+                "meaning": "Đi rồi, có lẽ bạn sẽ yêu thành phố xinh đẹp này.",
+                "segments": [
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "以后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "也许",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "会",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "爱",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "这个美丽的城市",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "看样子，也许要下雨。还是带上雨伞吧。",
+                "pinyin": "Kàn yàngzi, yěxǔ yào xià yǔ. Háishi dài shàng yǔsǎn ba.",
+                "meaning": "Xem chừng, có lẽ sắp mưa rồi. Vẫn nên mang theo ô đi.",
+                "segments": [
+                  {
+                    "text": "看样子",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "也许",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "下雨",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  },
+                  {
+                    "text": "还是",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "带",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "雨伞",
+                    "role": "object"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "喝了吧，把这些中药喝了，你的病也许就好了。",
+                "pinyin": "Hē le ba, bǎ zhèxiē zhōngyào hē le, nǐ de bìng yěxǔ jiù hǎo le.",
+                "meaning": "Uống đi, uống hết số thuốc bắc này đi, bệnh của bạn có lẽ sẽ khỏi đấy.",
+                "segments": [
+                  {
+                    "text": "喝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "这些中药",
+                    "role": "object"
+                  },
+                  {
+                    "text": "喝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "病",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "也许",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "到现在他还没来，也许就不来了，我们不要等他了。",
+                "pinyin": "Dào xiànzài tā hái méi lái, yěxǔ jiù bù lái le, wǒmen bú yào děng tā le.",
+                "meaning": "Đến bây giờ anh ấy vẫn chưa đến, có lẽ sẽ không đến nữa đâu, chúng ta đừng đợi anh ấy nữa.",
+                "segments": [
+                  {
+                    "text": "到现在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "还",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "也许",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "等",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "他",
+                    "role": "object"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "也许你会爱上这个美丽的城市，爱上这些热情友好的人们。",
+                "pinyin": "Yěxǔ nǐ huì ài shàng zhège měilì de chéngshì, ài shàng zhèxiē rèqíng yǒuhǎo de rénmen.",
+                "meaning": "Có lẽ bạn sẽ yêu thành phố xinh đẹp này, yêu những con người nhiệt tình thân thiện này.",
+                "segments": [
+                  {
+                    "text": "也许",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "会",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "爱",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "这个美丽的城市",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "爱",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "这些热情友好的人们",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i07"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          46,
+          47,
+          48
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm",
+        "sourceHeading": "语音",
+        "origin": "source",
+        "instructions": "Phân biệt âm, thanh điệu",
+        "items": [
+          {
+            "page": 48,
+            "hanzi": "部分 - 不分",
+            "pinyin": "bùfen - bù fēn",
+            "id": "b05-i01"
+          },
+          {
+            "page": 48,
+            "hanzi": "旅游 - 理由",
+            "pinyin": "lǚyóu - lǐyóu",
+            "id": "b05-i02"
+          },
+          {
+            "page": 48,
+            "hanzi": "善良 - 商量",
+            "pinyin": "shànliáng - shāngliang",
+            "id": "b05-i03"
+          },
+          {
+            "page": 48,
+            "hanzi": "鲜花 - 闲话",
+            "pinyin": "xiānhuā - xiánhuà",
+            "id": "b05-i04"
+          },
+          {
+            "page": 48,
+            "hanzi": "和平 - 合并",
+            "pinyin": "hépíng - hébìng",
+            "id": "b05-i05"
+          },
+          {
+            "page": 48,
+            "hanzi": "广场 - 工厂",
+            "pinyin": "guǎngchǎng - gōngchǎng",
+            "id": "b05-i06"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          48
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Đọc thành tiếng",
+        "sourceHeading": "朗读",
+        "origin": "source",
+        "instructions": "Đọc thành tiếng",
+        "items": [
+          {
+            "page": 49,
+            "hanzi": "鸟语花香",
+            "pinyin": "niǎo yǔ huā xiāng",
+            "id": "b06-i01"
+          },
+          {
+            "page": 49,
+            "hanzi": "烈日高照",
+            "pinyin": "liè rì gāo zhào",
+            "id": "b06-i02"
+          },
+          {
+            "page": 49,
+            "hanzi": "秋高气爽",
+            "pinyin": "qiū gāo qì shuǎng",
+            "id": "b06-i03"
+          },
+          {
+            "page": 49,
+            "hanzi": "万里雪飘",
+            "pinyin": "wàn lǐ xuě piāo",
+            "id": "b06-i04"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          49
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ vựng",
+        "sourceHeading": "词语",
+        "origin": "source",
+        "instructions": "Đọc liền nhiều âm tiết",
+        "items": [
+          {
+            "page": 49,
+            "hanzi": "大部分",
+            "pinyin": "dà bùfen",
+            "meaning": "phần lớn",
+            "id": "b07-i01",
+            "hanViet": "đại bộ phận"
+          },
+          {
+            "page": 49,
+            "hanzi": "一部分",
+            "pinyin": "yībùfen",
+            "meaning": "một phần",
+            "id": "b07-i02",
+            "hanViet": "nhất bộ phận"
+          },
+          {
+            "page": 49,
+            "hanzi": "部分地区",
+            "pinyin": "bùfen dìqū",
+            "meaning": "một số khu vực, vùng miền",
+            "id": "b07-i03",
+            "hanViet": "bộ phận địa khu"
+          },
+          {
+            "page": 49,
+            "hanzi": "部分学校",
+            "pinyin": "bùfen xuéxiào",
+            "meaning": "một số trường học",
+            "id": "b07-i04",
+            "hanViet": "bộ phận học hiệu"
+          },
+          {
+            "page": 49,
+            "hanzi": "充满信心",
+            "pinyin": "chōngmǎn xìnxīn",
+            "meaning": "tràn đầy tự tin",
+            "id": "b07-i05",
+            "hanViet": "sung mãn tín tâm"
+          },
+          {
+            "page": 49,
+            "hanzi": "充满希望",
+            "pinyin": "chōngmǎn xīwàng",
+            "meaning": "tràn đầy hy vọng",
+            "id": "b07-i06",
+            "hanViet": "sung mãn hy vọng"
+          },
+          {
+            "page": 49,
+            "hanzi": "充满欢乐",
+            "pinyin": "chōngmǎn huānlè",
+            "meaning": "tràn đầy niềm vui",
+            "id": "b07-i07",
+            "hanViet": "sung mãn hoan lạc"
+          },
+          {
+            "page": 49,
+            "hanzi": "充满感情",
+            "pinyin": "chōngmǎn gǎnqíng",
+            "meaning": "tràn đầy tình cảm",
+            "id": "b07-i08",
+            "hanViet": "sung mãn cảm tình"
+          },
+          {
+            "page": 49,
+            "hanzi": "显得很轻松",
+            "pinyin": "xiǎnde hěn qīngsōng",
+            "meaning": "tỏ ra rất thoải mái",
+            "id": "b07-i09",
+            "hanViet": "hiển đắc ngận khinh tùng"
+          },
+          {
+            "page": 49,
+            "hanzi": "显得很高兴",
+            "pinyin": "xiǎnde hěn gāoxìng",
+            "meaning": "tỏ ra rất vui mừng",
+            "id": "b07-i10",
+            "hanViet": "hiển đắc ngận cao hứng"
+          },
+          {
+            "page": 49,
+            "hanzi": "显得很愉快",
+            "pinyin": "xiǎnde hěn yúkuài",
+            "meaning": "tỏ ra rất vui vẻ",
+            "id": "b07-i11",
+            "hanViet": "hiển đắc ngận du khoái"
+          },
+          {
+            "page": 49,
+            "hanzi": "显得很失望",
+            "pinyin": "xiǎnde hěn shīwàng",
+            "meaning": "tỏ ra rất thất vọng",
+            "id": "b07-i12",
+            "hanViet": "hiển đắc ngận thất vọng"
+          },
+          {
+            "page": 49,
+            "hanzi": "向往北京",
+            "pinyin": "xiàngwǎng Běijīng",
+            "meaning": "hướng về Bắc Kinh",
+            "id": "b07-i13",
+            "hanViet": "hướng vãng Bắc Kinh"
+          },
+          {
+            "page": 49,
+            "hanzi": "向往幸福生活",
+            "pinyin": "xiàngwǎng xìngfú shēnghuó",
+            "meaning": "hướng về cuộc sống hạnh phúc",
+            "id": "b07-i14",
+            "hanViet": "hướng vãng hạnh phúc sinh hoạt"
+          },
+          {
+            "page": 49,
+            "hanzi": "向往美好爱情",
+            "pinyin": "xiàngwǎng měihǎo àiqíng",
+            "meaning": "hướng về tình yêu tốt đẹp",
+            "id": "b07-i15",
+            "hanViet": "hướng vãng mỹ hảo ái tình"
+          },
+          {
+            "page": 49,
+            "hanzi": "向往美好未来",
+            "pinyin": "xiàngwǎng měihǎo wèilái",
+            "meaning": "hướng về tương lai tốt đẹp",
+            "id": "b07-i16",
+            "hanViet": "hướng vãng mỹ hảo vị lai"
+          },
+          {
+            "page": 49,
+            "hanzi": "数得上",
+            "pinyin": "shǔdeshàng",
+            "meaning": "kể ra được",
+            "id": "b07-i17",
+            "hanViet": "sổ đắc thượng"
+          },
+          {
+            "page": 49,
+            "hanzi": "数不上",
+            "pinyin": "shǔbushàng",
+            "meaning": "không kể ra được",
+            "id": "b07-i18",
+            "hanViet": "sổ bất thượng"
+          },
+          {
+            "page": 49,
+            "hanzi": "数他最高",
+            "pinyin": "shǔ tā zuì gāo",
+            "meaning": "tính anh ấy là cao nhất",
+            "id": "b07-i19",
+            "hanViet": "sổ tha tối cao"
+          },
+          {
+            "page": 49,
+            "hanzi": "数玛丽考得好",
+            "pinyin": "shǔ Mǎlì kǎo de hǎo",
+            "meaning": "tính Mary thi là tốt nhất",
+            "id": "b07-i20",
+            "hanViet": "sổ Mã Lệ khảo đắc hảo"
+          },
+          {
+            "page": 49,
+            "hanzi": "美丽的姑娘",
+            "pinyin": "měilì de gūniang",
+            "meaning": "cô gái xinh đẹp",
+            "id": "b07-i21",
+            "hanViet": "mỹ lệ đích cô nương"
+          },
+          {
+            "page": 49,
+            "hanzi": "美丽的地方",
+            "pinyin": "měilì de dìfang",
+            "meaning": "nơi xinh đẹp",
+            "id": "b07-i22",
+            "hanViet": "mỹ lệ đích địa phương"
+          },
+          {
+            "page": 49,
+            "hanzi": "美丽的景色",
+            "pinyin": "měilì de jǐngsè",
+            "meaning": "cảnh sắc xinh đẹp",
+            "id": "b07-i23",
+            "hanViet": "mỹ lệ đích cảnh sắc"
+          },
+          {
+            "page": 49,
+            "hanzi": "美丽的故事",
+            "pinyin": "měilì de gùshi",
+            "meaning": "câu chuyện xinh đẹp",
+            "id": "b07-i24",
+            "hanViet": "mỹ lệ đích cố sự"
+          },
+          {
+            "page": 49,
+            "hanzi": "多么热情",
+            "pinyin": "duōme rèqíng",
+            "meaning": "biết bao nhiệt tình",
+            "id": "b07-i25",
+            "hanViet": "đa ma nhiệt tình"
+          },
+          {
+            "page": 49,
+            "hanzi": "多么美好",
+            "pinyin": "duōme měihǎo",
+            "meaning": "biết bao tốt đẹp",
+            "id": "b07-i26",
+            "hanViet": "đa ma mỹ hảo"
+          },
+          {
+            "page": 49,
+            "hanzi": "多么善良",
+            "pinyin": "duōme shànliáng",
+            "meaning": "biết bao lương thiện",
+            "id": "b07-i27",
+            "hanViet": "đa ma thiện lương"
+          },
+          {
+            "page": 49,
+            "hanzi": "多么遥远的地方",
+            "pinyin": "duōme yáoyuǎn de dìfang",
+            "meaning": "nơi xa xôi biết bao",
+            "id": "b07-i28",
+            "hanViet": "đa ma dao viễn đích địa phương"
+          },
+          {
+            "page": 49,
+            "hanzi": "热爱和平",
+            "pinyin": "rè'ài hépíng",
+            "meaning": "yêu chuộng hòa bình",
+            "id": "b07-i29",
+            "hanViet": "nhiệt ái hòa bình"
+          },
+          {
+            "page": 49,
+            "hanzi": "热爱工作",
+            "pinyin": "rè'ài gōngzuò",
+            "meaning": "yêu công việc",
+            "id": "b07-i30",
+            "hanViet": "nhiệt ái công tác"
+          },
+          {
+            "page": 49,
+            "hanzi": "热爱祖国",
+            "pinyin": "rè'ài zǔguó",
+            "meaning": "yêu tổ quốc",
+            "id": "b07-i31",
+            "hanViet": "nhiệt ái tổ quốc"
+          },
+          {
+            "page": 49,
+            "hanzi": "热爱人民",
+            "pinyin": "rè'ài rénmín",
+            "meaning": "yêu nhân dân",
+            "id": "b07-i32",
+            "hanViet": "nhiệt ái nhân dân"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          49
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "选词填空",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống: 热爱、向往、脱、多么、数、也许、团圆、划船、冻、充满",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "热爱"
+          },
+          {
+            "id": "2",
+            "text": "向往"
+          },
+          {
+            "id": "3",
+            "text": "脱"
+          },
+          {
+            "id": "4",
+            "text": "多么"
+          },
+          {
+            "id": "5",
+            "text": "数"
+          },
+          {
+            "id": "6",
+            "text": "也许"
+          },
+          {
+            "id": "7",
+            "text": "团圆"
+          },
+          {
+            "id": "8",
+            "text": "划船"
+          },
+          {
+            "id": "9",
+            "text": "冻"
+          },
+          {
+            "id": "10",
+            "text": "充满"
+          }
+        ],
+        "items": [
+          {
+            "page": 49,
+            "prompt": "进屋要___鞋，觉得特麻烦。",
+            "answer": [
+              "脱"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i01"
+          },
+          {
+            "page": 49,
+            "prompt": "星期天我们去公园___吧。",
+            "answer": [
+              "划船"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i02"
+          },
+          {
+            "page": 49,
+            "prompt": "她对自己的未来___信心。",
+            "answer": [
+              "充满"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i03"
+          },
+          {
+            "page": 49,
+            "prompt": "那是个让世界各国的人都十分___的地方。",
+            "answer": [
+              "向往"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i04"
+          },
+          {
+            "page": 49,
+            "prompt": "我的手已经___得没有感觉了。",
+            "answer": [
+              "冻"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i05"
+          },
+          {
+            "page": 49,
+            "prompt": "要说发达国家，中国还___不上，它只是一个发展中国家。",
+            "answer": [
+              "数"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i06"
+          },
+          {
+            "page": 49,
+            "prompt": "没有去过云南的人，你不会知道那是一个___美丽的地方。",
+            "answer": [
+              "多么"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i07"
+          },
+          {
+            "page": 49,
+            "prompt": "我们的人民___和平，希望和世界各国人民友好相处。",
+            "answer": [
+              "热爱"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i08"
+          },
+          {
+            "page": 49,
+            "prompt": "刚去时当然会感到寂寞，会想家。但是，如果你语言通了，再交一些好朋友，___你就不想回来了。",
+            "answer": [
+              "也许"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i09"
+          },
+          {
+            "page": 49,
+            "prompt": "中国的春节跟我们的圣诞节一样，也是一个全家___的节日。",
+            "answer": [
+              "团圆"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i10"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          49
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Hoàn thành câu",
+        "sourceHeading": "完成句子",
+        "origin": "source",
+        "instructions": "Hoàn thành câu",
+        "items": [
+          {
+            "page": 50,
+            "prompt": "(1) 拿______来说吧，刚来中国时，也特别想家。",
+            "answer": [
+              "我自己"
+            ],
+            "answerSource": "open-ended",
+            "id": "b09-i01"
+          },
+          {
+            "page": 50,
+            "prompt": "(2) 不要从早到晚______，还要注意锻炼身体。(总是)",
+            "answer": [
+              "总是坐在屋里看书"
+            ],
+            "answerSource": "open-ended",
+            "id": "b09-i02"
+          },
+          {
+            "page": 50,
+            "prompt": "(3) 把大衣______吧，我给您挂在这里。（动+下）",
+            "answer": [
+              "脱下来"
+            ],
+            "answerSource": "open-ended",
+            "id": "b09-i03"
+          },
+          {
+            "page": 50,
+            "prompt": "(4) 你是不是______了，要不，为什么常常去找她?(动+上)",
+            "answer": [
+              "看上她"
+            ],
+            "answerSource": "open-ended",
+            "id": "b09-i04"
+          },
+          {
+            "page": 50,
+            "prompt": "(5) 我弟弟今年______北京大学了。(动+上)",
+            "answer": [
+              "考上"
+            ],
+            "answerSource": "open-ended",
+            "id": "b09-i05"
+          },
+          {
+            "page": 50,
+            "prompt": "(6) 你不知道，我爸爸妈妈听到这个消息是______。(多么)",
+            "answer": [
+              "多么高兴啊"
+            ],
+            "answerSource": "open-ended",
+            "id": "b09-i06"
+          },
+          {
+            "page": 50,
+            "prompt": "(7) 他们个子都很高，______麦克。(数)",
+            "answer": [
+              "个子最高的要数"
+            ],
+            "answerSource": "open-ended",
+            "id": "b09-i07"
+          },
+          {
+            "page": 50,
+            "prompt": "(8) 我们再等他一会吧，______。(也许)",
+            "answer": [
+              "也许他一会儿就来"
+            ],
+            "answerSource": "open-ended",
+            "id": "b09-i08"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          50
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành bài hội thoại",
+        "sourceHeading": "完成会话",
+        "origin": "source",
+        "instructions": "Hoàn thành bài hội thoại",
+        "items": [
+          {
+            "page": 50,
+            "prompt": "(1) A: 他学习怎么样？\nB: ______。(数)",
+            "answer": [
+              "在我们班，数他学得最好"
+            ],
+            "answerSource": "open-ended",
+            "id": "b10-i01"
+          },
+          {
+            "page": 50,
+            "prompt": "(2) A: 那是个什么样的地方？\nB: ______。(向往)",
+            "answer": [
+              "是一个令人向往的地方"
+            ],
+            "answerSource": "open-ended",
+            "id": "b10-i02"
+          },
+          {
+            "page": 50,
+            "prompt": "(3) A: 我的电脑不知道为什么，最近总死机。\nB: ______。(也许)",
+            "answer": [
+              "也许是中了病毒"
+            ],
+            "answerSource": "open-ended",
+            "id": "b10-i03"
+          },
+          {
+            "page": 50,
+            "prompt": "(4) A: 你们班这次考试考得怎么样？\nB: ______。(大部分)",
+            "answer": [
+              "大部分同学都考得不错"
+            ],
+            "answerSource": "open-ended",
+            "id": "b10-i04"
+          },
+          {
+            "page": 50,
+            "prompt": "(5) A: 你现在对这里的生活习惯了吗？\nB: 早习惯了，我______。(动+上)",
+            "answer": [
+              "爱上了这里的生活"
+            ],
+            "answerSource": "open-ended",
+            "id": "b10-i05"
+          },
+          {
+            "page": 50,
+            "prompt": "(6) A: 这个电影怎么样？你看了吗？\nB: 看了，非常好。很多人______。(动+下)",
+            "answer": [
+              "把它录下来了"
+            ],
+            "answerSource": "open-ended",
+            "id": "b10-i06"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          50
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "ordering",
+        "title": "Liên kết câu thành đoạn văn",
+        "sourceHeading": "连句成段",
+        "origin": "source",
+        "instructions": "Liên kết câu thành đoạn văn",
+        "items": [
+          {
+            "page": 51,
+            "prompt": "(1) A. 让你感到既新奇又有点儿担心\nB. 我们这些老外一到北京就会看到很多很多自行车\nC. 那么多的自行车在汽车、电车和行人中间穿来穿去，来来往往\nD. 特别是上下班的时候",
+            "answer": [
+              "B",
+              "D",
+              "C",
+              "A"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "options": [
+              {
+                "id": "A",
+                "text": "让你感到既新奇又有点儿担心"
+              },
+              {
+                "id": "B",
+                "text": "我们这些老外一到北京就会看到很多很多自行车"
+              },
+              {
+                "id": "C",
+                "text": "那么多的自行车在汽车、电车和行人中间穿来穿去，来来往往"
+              },
+              {
+                "id": "D",
+                "text": "特别是上下班的时候"
+              }
+            ],
+            "id": "b11-i01"
+          },
+          {
+            "page": 51,
+            "prompt": "(2) A. 而是那些像小甲虫一样满街跑的出租车\nB. 但我要说的是，最吸引我的还不是这些自行车\nC. 因为我下边要讲的这个故事跟这出租车有关系\nD. 虽然那满大街的自行车能把我吓了一跳",
+            "answer": [
+              "D",
+              "B",
+              "A",
+              "C"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "options": [
+              {
+                "id": "A",
+                "text": "而是那些像小甲虫一样满街跑的出租车"
+              },
+              {
+                "id": "B",
+                "text": "但我要说的是，最吸引我的还不是这些自行车"
+              },
+              {
+                "id": "C",
+                "text": "因为我下边要讲的这个故事跟这出租车有关系"
+              },
+              {
+                "id": "D",
+                "text": "虽然那满大街的自行车能把我吓了一跳"
+              }
+            ],
+            "id": "b11-i02"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          51
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 51,
+            "prompt": "(1) 我很喜欢北京，大街上有很多树，很绿色。",
+            "answer": [
+              "我很喜欢北京，大街上有很多树，很绿。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "id": "b12-i01"
+          },
+          {
+            "page": 51,
+            "prompt": "(2) 中国的大街上到处充满了自行车。",
+            "answer": [
+              "中国的大街上到处是自行车。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "id": "b12-i02"
+          },
+          {
+            "page": 51,
+            "prompt": "(3) 我把房间干净了。",
+            "answer": [
+              "我把房间打扫干净了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "id": "b12-i03"
+          },
+          {
+            "page": 51,
+            "prompt": "(4) 她毛病了，可是她不要去医院打打针。",
+            "answer": [
+              "她生病了，可是她不想去医院打针。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "id": "b12-i04"
+          },
+          {
+            "page": 51,
+            "prompt": "(5) 这个星期末你想不想去旅行？",
+            "answer": [
+              "这个周末你想不想去旅行？"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "id": "b12-i05"
+          },
+          {
+            "page": 51,
+            "prompt": "(6) 我非常热爱我的女朋友。",
+            "answer": [
+              "我非常爱我的女朋友。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "id": "b12-i06"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          51
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Biểu đạt tình hình thực tế",
+        "sourceHeading": "情景表达",
+        "origin": "source",
+        "instructions": "Biểu đạt tình hình thực tế",
+        "items": [
+          {
+            "page": 52,
+            "prompt": "A. 下面的句子是在什么情景下说的？\n(1) 我们热爱和平。\n(2) 真是瑞雪兆丰年啊！\n(3) 我真羡慕他。",
+            "answerSource": "model-suggested",
+            "id": "b13-i01",
+            "answer": [
+              "（1）表达希望各国人民和平相处时。（2）冬天下大雪，期待来年丰收时。（3）看到别人取得自己也希望取得的成绩时。"
+            ]
+          },
+          {
+            "page": 52,
+            "prompt": "B. 下面的情景应该怎么说？\n(1) 和他/她在一个班学习了半年多，非常喜欢他/她。(爱上)\n(2) 很喜欢一个地方/工作/学校，怎么说？(向往)",
+            "answerSource": "model-suggested",
+            "id": "b13-i02",
+            "answer": [
+              "（1）跟她在一个班学习了半年多，我发现自己已经爱上她了。（2）我一直很向往那所大学，希望将来能在那里学习。"
+            ]
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          52
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "综合填空",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống",
+        "wordBank": [],
+        "items": [
+          {
+            "page": 52,
+            "prompt": "一把雨伞\n去年秋天的一个星期天，我和爱人带①______孩子去爬山。刚刚两岁的儿子，玩得很高兴。这时，一阵风刮来，抬头一看，刚才还是蓝蓝的天上，不知什么时候起②______黑云。很快就开始掉雨点了，我和爱人一下子着急了，从这儿往前，离车站还远，往回走，也要将近一个小时，我们又没带雨伞。③______越下越大，我抱④______儿子，不知怎么办好。正在这时，一对年轻人打着一⑤______雨伞向我们这边走来，看到我们的样子，两人一笑，马上⑥______伞送给我们，说：“孩子小，淋了雨会感冒的。”然后，⑦______俩说着笑着淋着雨跑远了。\n雨中的经历使我常想起这两个不知姓名的年轻人，只知道他们在北京工作，但是因为当时没有留下姓名和地址，⑧______这把雨伞现在还放在我们家里。",
+            "answer": [
+              "着",
+              "了",
+              "雨",
+              "起/着",
+              "把",
+              "把",
+              "他们",
+              "所以"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "id": "b14-i01"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          52
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 42,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 43,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 44,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 45,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 46,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 47,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 48,
+        "blockIds": [
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 49,
+        "blockIds": [
+          "b06",
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 50,
+        "blockIds": [
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 51,
+        "blockIds": [
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 52,
+        "blockIds": [
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v5/l3",
+    "sourceSha256": "0a703424707190972ffb76abed289c9b51fd824034d5c1f80373bd86d553f63e",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 286195,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 10725,
+        "endMs": 42310,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 44125,
+        "endMs": 83270,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 85095,
+        "endMs": 104045,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 104755,
+        "endMs": 110445,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 112215,
+        "endMs": 139235,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 141205,
+        "endMs": 191545,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 192905,
+        "endMs": 227455,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 229565,
+        "endMs": 271415,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 272785,
+        "endMs": 280545,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {},
+  "notes": {},
+  "approvals": {
+    "b11-i01": {
+      "itemId": "b11-i01",
+      "mode": "ordering",
+      "sourcePage": 188,
+      "expected": [
+        [
+          "B"
+        ],
+        [
+          "D"
+        ],
+        [
+          "C"
+        ],
+        [
+          "A"
+        ]
+      ],
+      "fingerprint": "[\"b11\",\"ordering\",\"b11-i01\",51,\"(1) A. 让你感到既新奇又有点儿担心\\nB. 我们这些老外一到北京就会看到很多很多自行车\\nC. 那么多的自行车在汽车、电车和行人中间穿来穿去，来来往往\\nD. 特别是上下班的时候\",null,[{\"id\":\"A\",\"text\":\"让你感到既新奇又有点儿担心\"},{\"id\":\"B\",\"text\":\"我们这些老外一到北京就会看到很多很多自行车\"},{\"id\":\"C\",\"text\":\"那么多的自行车在汽车、电车和行人中间穿来穿去，来来往往\"},{\"id\":\"D\",\"text\":\"特别是上下班的时候\"}],null,[\"B\",\"D\",\"C\",\"A\"],\"source-key\",188]"
+    },
+    "b11-i02": {
+      "itemId": "b11-i02",
+      "mode": "ordering",
+      "sourcePage": 188,
+      "expected": [
+        [
+          "D"
+        ],
+        [
+          "B"
+        ],
+        [
+          "A"
+        ],
+        [
+          "C"
+        ]
+      ],
+      "fingerprint": "[\"b11\",\"ordering\",\"b11-i02\",51,\"(2) A. 而是那些像小甲虫一样满街跑的出租车\\nB. 但我要说的是，最吸引我的还不是这些自行车\\nC. 因为我下边要讲的这个故事跟这出租车有关系\\nD. 虽然那满大街的自行车能把我吓了一跳\",null,[{\"id\":\"A\",\"text\":\"而是那些像小甲虫一样满街跑的出租车\"},{\"id\":\"B\",\"text\":\"但我要说的是，最吸引我的还不是这些自行车\"},{\"id\":\"C\",\"text\":\"因为我下边要讲的这个故事跟这出租车有关系\"},{\"id\":\"D\",\"text\":\"虽然那满大街的自行车能把我吓了一跳\"}],null,[\"D\",\"B\",\"A\",\"C\"],\"source-key\",188]"
+    },
+    "b14-i01": {
+      "itemId": "b14-i01",
+      "mode": "slots",
+      "sourcePage": 188,
+      "expected": [
+        [
+          "着"
+        ],
+        [
+          "了"
+        ],
+        [
+          "雨"
+        ],
+        [
+          "起",
+          "着"
+        ],
+        [
+          "把"
+        ],
+        [
+          "把"
+        ],
+        [
+          "他们"
+        ],
+        [
+          "所以"
+        ]
+      ],
+      "fingerprint": "[\"b14\",\"cloze\",\"b14-i01\",52,\"一把雨伞\\n去年秋天的一个星期天，我和爱人带①______孩子去爬山。刚刚两岁的儿子，玩得很高兴。这时，一阵风刮来，抬头一看，刚才还是蓝蓝的天上，不知什么时候起②______黑云。很快就开始掉雨点了，我和爱人一下子着急了，从这儿往前，离车站还远，往回走，也要将近一个小时，我们又没带雨伞。③______越下越大，我抱④______儿子，不知怎么办好。正在这时，一对年轻人打着一⑤______雨伞向我们这边走来，看到我们的样子，两人一笑，马上⑥______伞送给我们，说：“孩子小，淋了雨会感冒的。”然后，⑦______俩说着笑着淋着雨跑远了。\\n雨中的经历使我常想起这两个不知姓名的年轻人，只知他们在北京工作，但是因为当时没有留下姓名和地址，⑧______这把雨伞现在还放在我们家里。\",null,null,[],[\"着\",\"了\",\"雨\",\"起/着\",\"把\",\"把\",\"他们\",\"所以\"],\"source-key\",188]"
+    }
+  }
+}

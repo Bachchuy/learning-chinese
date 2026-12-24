@@ -1,0 +1,3104 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v3/l3",
+    "titleHanzi": "第三课 冬天快要到了",
+    "titleVi": "BÀI 3 MÙA ĐÔNG SẮP ĐẾN RỒI",
+    "pdfStart": 47,
+    "pdfEnd": 62,
+    "goals": [],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc - (一) 快走吧，要上课了",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "instructions": "(去教室的路上……)",
+        "items": [
+          {
+            "page": 47,
+            "speaker": "田芳",
+            "hanzi": "啊，刮风了。今天天气真冷。",
+            "pinyin": "A, guā fēng le. Jīntiān tiānqì zhēn lěng.",
+            "meaning": "A, gió thổi rồi. Thời tiết hôm nay lạnh thật.",
+            "id": "b01-i01"
+          },
+          {
+            "page": 47,
+            "speaker": "张东",
+            "hanzi": "冬天快要到了。",
+            "pinyin": "Dōngtiān kuài yào dào le.",
+            "meaning": "Mùa đông sắp đến rồi.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 47,
+            "speaker": "田芳",
+            "hanzi": "我不喜欢冬天。",
+            "pinyin": "Wǒ bù xǐhuān dōngtiān.",
+            "meaning": "Tôi không thích mùa đông.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 47,
+            "speaker": "张东",
+            "hanzi": "我喜欢冬天。我爱滑冰，也爱滑雪。我们家乡有山有水，是有名的风景区。夏天可以游泳，冬天可以滑雪，一年四季都有去旅游的人，尤其是夏天，山里很凉快，去避暑的人特别多。很多人都靠经营旅馆、饭店发了财。",
+            "pinyin": "Wǒ xǐhuān dōngtiān. Wǒ ài huábīng, yě ài huáxuě. Wǒmen jiāxiāng yǒu shān yǒu shuǐ, shì yǒumíng de fēngjǐngqū. Xiàtiān kěyǐ yóuyǒng, dōngtiān kěyǐ huáxuě, yì nián sì jì dōu yǒu qù lǚyóu de rén, yóuqí shì xiàtiān, shān lǐ hěn liángkuai, qù bìshǔ de rén tèbié duō. Hěn duō rén dōu kào jīngyíng lǚguǎn, fàndiàn fā le cái.",
+            "meaning": "Tôi thích mùa đông. Tôi thích trượt băng, cũng thích trượt tuyết. Quê hương chúng tôi có núi có nước, là khu phong cảnh nổi tiếng. Mùa hè có thể bơi lội, mùa đông có thể trượt tuyết, bốn mùa trong năm đều có người đi du lịch, nhất là mùa hè, trong núi rất mát mẻ, người đi tránh nắng vô cùng nhiều. Rất nhiều người đều nhờ kinh doanh khách sạn, nhà hàng mà phát tài rồi.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 47,
+            "speaker": "田芳",
+            "hanzi": "我只会滑冰，不会滑雪。我真想到你们家乡去学学滑雪。你看，树叶都红了！红叶多漂亮。等一下，我去捡几片红叶。",
+            "pinyin": "Wǒ zhǐ huì huábīng, bú huì huáxuě. Wǒ zhēn xiǎng dào nǐmen jiāxiāng qù xuéxué huáxuě. Nǐ kàn, shùyè dōu hóng le! Hóngyè duō piàoliang. Děng yíxià, wǒ qù jiǎn jǐ piàn hóngyè.",
+            "meaning": "Tôi chỉ biết trượt băng, không biết trượt tuyết. Tôi rất muốn đến quê các bạn để học trượt tuyết. Bạn xem, lá cây đỏ hết rồi! Lá đỏ đẹp làm sao. Đợi một lát, tôi đi nhặt mấy chiếc lá đỏ.",
+            "id": "b01-i05"
+          },
+          {
+            "page": 48,
+            "speaker": "张东",
+            "hanzi": "别捡了，快走吧，要上课了。",
+            "pinyin": "Bié jiǎn le, kuài zǒu ba, yào shàng kè le.",
+            "meaning": "Đừng nhặt nữa, mau đi đi, sắp lên lớp rồi.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 48,
+            "speaker": "田芳",
+            "hanzi": "着什么急，还早着呢。",
+            "pinyin": "Zháo shénme jí, hái zǎozhene.",
+            "meaning": "Vội cái gì chứ, vẫn còn sớm chán.",
+            "id": "b01-i07"
+          },
+          {
+            "page": 48,
+            "speaker": "张东",
+            "hanzi": "你看看表，几点了？",
+            "pinyin": "Nǐ kànkan biǎo, jǐ diǎn le?",
+            "meaning": "Cậu nhìn đồng hồ xem, mấy giờ rồi?",
+            "id": "b01-i08"
+          },
+          {
+            "page": 48,
+            "speaker": "田芳",
+            "hanzi": "刚七点半。",
+            "pinyin": "Gāng qī diǎn bàn.",
+            "meaning": "Vừa đúng bảy giờ rưỡi.",
+            "id": "b01-i09"
+          },
+          {
+            "page": 48,
+            "speaker": "张东",
+            "hanzi": "什么？你的表是不是坏了？",
+            "pinyin": "Shénme? Nǐ de biǎo shì bú shì huài le?",
+            "meaning": "Cái gì? Đồng hồ của cậu hỏng phải không?",
+            "id": "b01-i10"
+          },
+          {
+            "page": 48,
+            "speaker": "田芳",
+            "hanzi": "哎呀，我的表停了，可能没电了，该换电池了。什么时间了？",
+            "pinyin": "Āiyā, wǒ de biǎo tíng le, kěnéng méi diàn le, gāi huàn diànchí le. Shénme shíjiān le?",
+            "meaning": "Ái chà, đồng hồ của tôi dừng rồi, chắc là hết điện rồi, phải thay pin thôi. Mấy giờ rồi?",
+            "id": "b01-i11"
+          },
+          {
+            "page": 48,
+            "speaker": "张东",
+            "hanzi": "都七点五十了。快走吧，再不快点儿就迟到了。",
+            "pinyin": "Dōu qī diǎn wǔshí le. Kuài zǒu ba, zài bú kuài diǎnr jiù chídào le.",
+            "meaning": "Đã bảy giờ năm mươi rồi. Mau đi đi, không nhanh lên nữa là muộn đấy.",
+            "id": "b01-i12"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          47,
+          48
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc - (二) 我姐姐下个月就要结婚了",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "instructions": "(山本高兴地在网上读信)",
+        "items": [
+          {
+            "page": 48,
+            "speaker": "玛丽",
+            "hanzi": "山本，有什么好事啦？这么高兴。",
+            "pinyin": "Shānběn, yǒu shénme hǎoshì la? Zhème gāoxìng.",
+            "meaning": "Sơn Bản, có chuyện vui gì thế? Vui thế cơ à.",
+            "id": "b02-i01"
+          },
+          {
+            "page": 48,
+            "speaker": "山本",
+            "hanzi": "我母亲来信了。她在信上高兴地说，我姐姐下个月就要结婚了。",
+            "pinyin": "Wǒ mǔqīn lái xìn le. Tā zài xìn shàng gāoxìng de shuō, wǒ jiějie xià gè yuè jiù yào jiéhūn le.",
+            "meaning": "Mẹ tôi viết thư đến. Trong thư mẹ vui mừng nói rằng chị gái tôi tháng sau sắp kết hôn rồi.",
+            "id": "b02-i02"
+          },
+          {
+            "page": 48,
+            "speaker": "玛丽",
+            "hanzi": "上次你说你姐姐刚找到工作，怎么这么快就要结婚了？",
+            "pinyin": "Shàng cì nǐ shuō nǐ jiějie gāng zhǎodào gōngzuò, zěnme zhème kuài jiù yào jiéhūn le?",
+            "meaning": "Lần trước cậu nói chị gái cậu vừa tìm được công việc, sao mà nhanh thế đã kết hôn rồi?",
+            "id": "b02-i03"
+          },
+          {
+            "page": 48,
+            "speaker": "山本",
+            "hanzi": "她未婚夫不愿意让她工作了。",
+            "pinyin": "Tā wèihūnfū bú yuànyì ràng tā gōngzuò le.",
+            "meaning": "Vị hôn phu của chị ấy không muốn để chị ấy đi làm nữa.",
+            "id": "b02-i04"
+          },
+          {
+            "page": 48,
+            "speaker": "玛丽",
+            "hanzi": "这么说，结婚以后她就不工作了？",
+            "pinyin": "Zhème shuō, jiéhūn yǐhòu tā jiù bú gōngzuò le?",
+            "meaning": "Nói vậy, sau khi kết hôn chị ấy sẽ không đi làm nữa à?",
+            "id": "b02-i05"
+          },
+          {
+            "page": 48,
+            "speaker": "山本",
+            "hanzi": "对。",
+            "pinyin": "Duì.",
+            "meaning": "Đúng vậy.",
+            "id": "b02-i06"
+          },
+          {
+            "page": 48,
+            "speaker": "玛丽",
+            "hanzi": "将来你也会这样吗？结了婚就不工作了吗？",
+            "pinyin": "Jiānglái nǐ yě huì zhèyàng ma? Jié le hūn jiù bú gōngzuò le ma?",
+            "meaning": "Sau này cậu cũng sẽ như thế chứ? Kết hôn rồi là không làm việc nữa sao?",
+            "id": "b02-i07"
+          },
+          {
+            "page": 48,
+            "speaker": "山本",
+            "hanzi": "不。我喜欢工作。要是不让我工作，我就不结婚。",
+            "pinyin": "Bù. Wǒ xǐhuān gōngzuò. Yào shì bú ràng wǒ gōngzuò, wǒ jiù bù jiéhūn.",
+            "meaning": "Không. Tôi thích làm việc. Nếu không cho tôi làm việc, tôi sẽ không kết hôn.",
+            "id": "b02-i08"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          48
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí New Words - Từ mới",
+        "origin": "source",
+        "instructions": "",
+        "items": [
+          {
+            "page": 49,
+            "hanzi": "爱",
+            "pinyin": "ài",
+            "hanViet": "ái",
+            "wordType": "động từ",
+            "meaning": "yêu, thích",
+            "id": "b03-i01"
+          },
+          {
+            "page": 49,
+            "hanzi": "滑冰",
+            "pinyin": "huá bīng",
+            "hanViet": "hoạt băng",
+            "wordType": "động từ",
+            "meaning": "trượt băng",
+            "id": "b03-i02"
+          },
+          {
+            "page": 49,
+            "hanzi": "滑雪",
+            "pinyin": "huá xuě",
+            "hanViet": "hoạt tuyết",
+            "wordType": "động từ",
+            "meaning": "trượt tuyết",
+            "id": "b03-i03"
+          },
+          {
+            "page": 49,
+            "hanzi": "家乡",
+            "pinyin": "jiāxiāng",
+            "hanViet": "gia hương",
+            "wordType": "danh từ",
+            "meaning": "quê hương",
+            "id": "b03-i04"
+          },
+          {
+            "page": 49,
+            "hanzi": "有名",
+            "pinyin": "yǒumíng",
+            "hanViet": "hữu danh",
+            "wordType": "tính từ",
+            "meaning": "nổi tiếng",
+            "id": "b03-i05"
+          },
+          {
+            "page": 49,
+            "hanzi": "风景",
+            "pinyin": "fēngjǐng",
+            "hanViet": "phong cảnh",
+            "wordType": "danh từ",
+            "meaning": "phong cảnh",
+            "id": "b03-i06"
+          },
+          {
+            "page": 49,
+            "hanzi": "区",
+            "pinyin": "qū",
+            "hanViet": "khu",
+            "wordType": "danh từ",
+            "meaning": "khu vực, vùng, nơi",
+            "id": "b03-i07"
+          },
+          {
+            "page": 49,
+            "hanzi": "旅游",
+            "pinyin": "lǚyóu",
+            "hanViet": "lữ du",
+            "wordType": "động từ",
+            "meaning": "du lịch",
+            "id": "b03-i08"
+          },
+          {
+            "page": 49,
+            "hanzi": "尤其",
+            "pinyin": "yóuqí",
+            "hanViet": "vưu kỳ",
+            "wordType": "phó từ",
+            "meaning": "đặc biệt là, nhất là",
+            "id": "b03-i09"
+          },
+          {
+            "page": 49,
+            "hanzi": "凉快",
+            "pinyin": "liángkuai",
+            "hanViet": "lương khoái",
+            "wordType": "tính từ",
+            "meaning": "mát mẻ",
+            "id": "b03-i10"
+          },
+          {
+            "page": 49,
+            "hanzi": "避暑",
+            "pinyin": "bì shǔ",
+            "hanViet": "tị thử",
+            "wordType": "động từ",
+            "meaning": "nghỉ mát, tránh nắng",
+            "id": "b03-i11"
+          },
+          {
+            "page": 49,
+            "hanzi": "人家",
+            "pinyin": "rénjiā",
+            "hanViet": "nhân gia",
+            "wordType": "danh từ",
+            "meaning": "gia đình",
+            "id": "b03-i12"
+          },
+          {
+            "page": 49,
+            "hanzi": "靠",
+            "pinyin": "kào",
+            "hanViet": "khảo",
+            "wordType": "động từ",
+            "meaning": "tựa vào; dựa; trông vào",
+            "id": "b03-i13"
+          },
+          {
+            "page": 49,
+            "hanzi": "经营",
+            "pinyin": "jīngyíng",
+            "hanViet": "kinh doanh",
+            "wordType": "động từ",
+            "meaning": "kinh doanh",
+            "id": "b03-i14"
+          },
+          {
+            "page": 49,
+            "hanzi": "发财",
+            "pinyin": "fā cái",
+            "hanViet": "phát tài",
+            "wordType": "động từ",
+            "meaning": "phát tài",
+            "id": "b03-i15"
+          },
+          {
+            "page": 49,
+            "hanzi": "树叶",
+            "pinyin": "shùyè",
+            "hanViet": "thụ diệp",
+            "wordType": "danh từ",
+            "meaning": "lá cây",
+            "id": "b03-i16"
+          },
+          {
+            "page": 49,
+            "hanzi": "树",
+            "pinyin": "shù",
+            "hanViet": "thụ",
+            "wordType": "danh từ",
+            "meaning": "cây",
+            "id": "b03-i17"
+          },
+          {
+            "page": 49,
+            "hanzi": "叶",
+            "pinyin": "yè",
+            "hanViet": "diệp",
+            "wordType": "danh từ",
+            "meaning": "lá",
+            "id": "b03-i18"
+          },
+          {
+            "page": 49,
+            "hanzi": "落",
+            "pinyin": "luò",
+            "hanViet": "lạc",
+            "wordType": "động từ",
+            "meaning": "rơi",
+            "id": "b03-i19"
+          },
+          {
+            "page": 49,
+            "hanzi": "红叶",
+            "pinyin": "hóngyè",
+            "hanViet": "hồng diệp",
+            "wordType": "danh từ",
+            "meaning": "lá đỏ",
+            "id": "b03-i20"
+          },
+          {
+            "page": 49,
+            "hanzi": "捡",
+            "pinyin": "jiǎn",
+            "hanViet": "kiểm",
+            "wordType": "động từ",
+            "meaning": "nhặt, lượm",
+            "id": "b03-i21"
+          },
+          {
+            "page": 50,
+            "hanzi": "着急",
+            "pinyin": "zháojí",
+            "hanViet": "trước cấp",
+            "wordType": "tính từ",
+            "meaning": "lo lắng",
+            "id": "b03-i22"
+          },
+          {
+            "page": 50,
+            "hanzi": "着呢",
+            "pinyin": "zhene",
+            "hanViet": "trước ni",
+            "wordType": "trợ từ",
+            "meaning": "rất, lắm",
+            "id": "b03-i23"
+          },
+          {
+            "page": 50,
+            "hanzi": "表",
+            "pinyin": "biǎo",
+            "hanViet": "biểu",
+            "wordType": "danh từ",
+            "meaning": "đồng hồ",
+            "id": "b03-i24"
+          },
+          {
+            "page": 50,
+            "hanzi": "坏",
+            "pinyin": "huài",
+            "hanViet": "hoại",
+            "wordType": "tính từ",
+            "meaning": "hỏng, xấu xa, tồi",
+            "id": "b03-i25"
+          },
+          {
+            "page": 50,
+            "hanzi": "哎呀",
+            "pinyin": "āiyā",
+            "hanViet": "ai a",
+            "wordType": "thán từ",
+            "meaning": "ái, ối, ái chà",
+            "id": "b03-i26"
+          },
+          {
+            "page": 50,
+            "hanzi": "停",
+            "pinyin": "tíng",
+            "hanViet": "đình",
+            "wordType": "động từ",
+            "meaning": "ngừng, dừng lại",
+            "id": "b03-i27"
+          },
+          {
+            "page": 50,
+            "hanzi": "该",
+            "pinyin": "gāi",
+            "hanViet": "cai",
+            "wordType": "động từ năng nguyện",
+            "meaning": "nên, cần phải",
+            "id": "b03-i28"
+          },
+          {
+            "page": 50,
+            "hanzi": "电池",
+            "pinyin": "diànchí",
+            "hanViet": "điện trì",
+            "wordType": "danh từ",
+            "meaning": "pin",
+            "id": "b03-i29"
+          },
+          {
+            "page": 50,
+            "hanzi": "迟到",
+            "pinyin": "chídào",
+            "hanViet": "trì đáo",
+            "wordType": "động từ",
+            "meaning": "đến muộn, trễ",
+            "id": "b03-i30"
+          },
+          {
+            "page": 50,
+            "hanzi": "好事",
+            "pinyin": "hǎoshì",
+            "hanViet": "hảo sự",
+            "wordType": "danh từ",
+            "meaning": "việc tốt",
+            "id": "b03-i31"
+          },
+          {
+            "page": 50,
+            "hanzi": "坏事",
+            "pinyin": "huàishì",
+            "hanViet": "hoại sự",
+            "wordType": "danh từ",
+            "meaning": "việc xấu",
+            "id": "b03-i32"
+          },
+          {
+            "page": 50,
+            "hanzi": "啦",
+            "pinyin": "la",
+            "hanViet": "lạp",
+            "wordType": "trợ từ",
+            "meaning": "trợ từ ngữ khí đặt ở cuối câu",
+            "id": "b03-i33"
+          },
+          {
+            "page": 50,
+            "hanzi": "母亲",
+            "pinyin": "mǔqin",
+            "hanViet": "mẫu thân",
+            "wordType": "danh từ",
+            "meaning": "mẹ",
+            "id": "b03-i34"
+          },
+          {
+            "page": 50,
+            "hanzi": "父亲",
+            "pinyin": "fùqin",
+            "hanViet": "phụ thân",
+            "wordType": "danh từ",
+            "meaning": "bố",
+            "id": "b03-i35"
+          },
+          {
+            "page": 50,
+            "hanzi": "地",
+            "pinyin": "de",
+            "hanViet": "địa",
+            "wordType": "trợ từ",
+            "meaning": "trợ từ kết cấu nối trạng ngữ và động từ",
+            "id": "b03-i36"
+          },
+          {
+            "page": 50,
+            "hanzi": "结婚",
+            "pinyin": "jié hūn",
+            "hanViet": "kết hôn",
+            "wordType": "động từ",
+            "meaning": "kết hôn",
+            "id": "b03-i37"
+          },
+          {
+            "page": 50,
+            "hanzi": "离婚",
+            "pinyin": "lí hūn",
+            "hanViet": "li hôn",
+            "wordType": "động từ",
+            "meaning": "li hôn",
+            "id": "b03-i38"
+          },
+          {
+            "page": 50,
+            "hanzi": "未婚夫",
+            "pinyin": "wèihūnfū",
+            "hanViet": "vị hôn phu",
+            "wordType": "danh từ",
+            "meaning": "chồng chưa cưới",
+            "id": "b03-i39"
+          },
+          {
+            "page": 50,
+            "hanzi": "未婚妻",
+            "pinyin": "wèihūnqī",
+            "hanViet": "vị hôn thê",
+            "wordType": "danh từ",
+            "meaning": "vợ chưa cưới",
+            "id": "b03-i40"
+          },
+          {
+            "page": 50,
+            "hanzi": "将来",
+            "pinyin": "jiānglái",
+            "hanViet": "tương lai",
+            "wordType": "danh từ",
+            "meaning": "tương lai",
+            "id": "b03-i41"
+          },
+          {
+            "page": 50,
+            "hanzi": "这样",
+            "pinyin": "zhèyàng",
+            "hanViet": "giá dạng",
+            "wordType": "đại từ",
+            "meaning": "như thế này",
+            "id": "b03-i42"
+          },
+          {
+            "page": 50,
+            "hanzi": "那样",
+            "pinyin": "nàyàng",
+            "hanViet": "ná dạng",
+            "wordType": "đại từ",
+            "meaning": "như thế kia",
+            "id": "b03-i43"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          49,
+          50
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "四 注释 Zhùshì Notes - Chú thích",
+        "origin": "source",
+        "items": [
+          {
+            "page": 51,
+            "title": "……着呢",
+            "hanzi": "……着呢",
+            "pinyin": "......zhene",
+            "explanation": "“着呢”用在形容词和某些心理动词后表示程度，相当于“很”。",
+            "examples": [
+              {
+                "hanzi": "时间还早着呢。",
+                "pinyin": "Shíjiān hái zǎozhene.",
+                "meaning": "Thời gian hãy còn sớm.",
+                "segments": [
+                  {
+                    "text": "时间",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "还",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "早着呢",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "今天外边冷着呢。",
+                "pinyin": "Jīntiān wàibian lěngzhene.",
+                "meaning": "Hôm nay bên ngoài lạnh lắm.",
+                "segments": [
+                  {
+                    "text": "今天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "外边",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "冷着呢",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A：你的肚子疼吗？\nB：疼着呢。",
+                "pinyin": "A: Nǐ de dùzi téng ma?\nB: Téngzhene.",
+                "meaning": "A: Bụng bạn đau không?\nB: Đau lắm.",
+                "segments": [
+                  {
+                    "text": "A：你的肚子疼吗？\nB：疼着呢。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i01"
+          },
+          {
+            "page": 51,
+            "title": "都……了",
+            "hanzi": "都……了",
+            "pinyin": "dōu......le",
+            "explanation": "“都……了”中间多为时间词和数量词，表示时间晚、年龄大、数量多。“都”是“已经”的意思，起强调作用。发音要轻。",
+            "examples": [
+              {
+                "hanzi": "都七点五十五了，快走吧。",
+                "pinyin": "Dōu qī diǎn wǔshíwǔ le, kuài zǒu ba.",
+                "meaning": "Đã 7 giờ 55 rồi, đi nhanh lên thôi.",
+                "segments": [
+                  {
+                    "text": "都七点五十五了",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "快",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "走",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "都二十岁了，自己的事情应该自己做了。",
+                "pinyin": "Dōu èrshí suì le, zìjǐ de shìqing yīnggāi zìjǐ zuò le.",
+                "meaning": "Đã hai mươi tuổi rồi, việc của mình nên tự làm lấy.",
+                "segments": [
+                  {
+                    "text": "都二十岁了",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "自己",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "事情",
+                    "role": "object"
+                  },
+                  {
+                    "text": "应该",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "自己",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "做",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i02"
+          },
+          {
+            "page": 51,
+            "title": "着什么急",
+            "hanzi": "着什么急",
+            "pinyin": "zháo shénme jí",
+            "explanation": "句中“什么”表示反问，表示不满，不同意对方说的某一句话。",
+            "examples": [
+              {
+                "hanzi": "说什么？别说了，上课了。",
+                "pinyin": "Shuō shénme? Bié shuō le, shàng kè le.",
+                "meaning": "Nói gì chứ? Đừng nói nữa, vào lớp rồi.",
+                "segments": [
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "什么",
+                    "role": "object"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  },
+                  {
+                    "text": "别",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "上课",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "着什么急？时间还早呢。",
+                "pinyin": "Zháo shénme jí? Shíjiān hái zǎo ne.",
+                "meaning": "Vội cái gì chứ? Thời gian còn sớm mà.",
+                "segments": [
+                  {
+                    "text": "着什么急？时间还早呢。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你笑什么？有什么可笑的？",
+                "pinyin": "Nǐ xiào shénme? Yǒu shénme kěxiào de?",
+                "meaning": "Bạn cười cái gì? Có gì mà cười chứ?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "笑",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "什么",
+                    "role": "object"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "什么",
+                    "role": "object"
+                  },
+                  {
+                    "text": "可笑",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i03"
+          },
+          {
+            "page": 51,
+            "title": "该换电池了",
+            "hanzi": "该……了",
+            "pinyin": "gāi......le",
+            "explanation": "“该……了”表示根据情理或经验推测必然的或可能的结果。",
+            "examples": [
+              {
+                "hanzi": "十二点了，该睡觉了。",
+                "pinyin": "Shí'èr diǎn le, gāi shuìjiào le.",
+                "meaning": "Mười hai giờ rồi, đến giờ đi ngủ rồi.",
+                "segments": [
+                  {
+                    "text": "十二点",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "该",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "睡觉",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "时间到了，该出发了。",
+                "pinyin": "Shíjiān dào le, gāi chūfā le.",
+                "meaning": "Đến giờ rồi, phải xuất phát thôi.",
+                "segments": [
+                  {
+                    "text": "时间",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "到",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "该",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "出发",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i04"
+          },
+          {
+            "page": 52,
+            "title": "有什么好事啦",
+            "hanzi": "啦",
+            "pinyin": "la",
+            "explanation": "“啦”是“了”和“啊”的复合形式。这里表示疑问的语气。",
+            "examples": [],
+            "id": "b04-i05"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          51,
+          52
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp",
+        "sourceHeading": "四 语法 Yǔfǎ Grammar - Ngữ pháp",
+        "origin": "source",
+        "items": [
+          {
+            "page": 52,
+            "title": "变化的表达：语气助词“了”（2）",
+            "explanation": "语气助词“了”用在句尾还表示变化。",
+            "examples": [
+              {
+                "hanzi": "树叶已经黄了。（秋天到了。）",
+                "pinyin": "Shùyè yǐjīng huáng le. (Qiūtiān dào le.)",
+                "meaning": "Lá cây đã vàng rồi. (Mùa thu đến rồi.)",
+                "segments": [
+                  {
+                    "text": "树叶已经黄",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。（秋天到",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他已经参加工作了。（以前上大学，没工作。）",
+                "pinyin": "Tā yǐjīng cānjiā gōngzuò le. (Yǐqián shàng dàxué, méi gōngzuò.)",
+                "meaning": "Anh ấy đã đi làm rồi. (Trước đây học đại học, chưa đi làm.)",
+                "segments": [
+                  {
+                    "text": "他已经参加工作",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。（以前上大学，没工作。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她又想跟我们一起去了。（原来不想跟我们一起去。）",
+                "pinyin": "Tā yòu xiǎng gēn wǒmen yìqǐ qù le. (Yuánlái bù xiǎng gēn wǒmen yìqǐ qù.)",
+                "meaning": "Cô ấy lại muốn đi cùng chúng tôi rồi. (Ban đầu không muốn đi cùng chúng tôi.)",
+                "segments": [
+                  {
+                    "text": "她又想跟我们一起去",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。（原来不想跟我们一起去。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这件衣服小了。（不能穿了。/又长高了。）",
+                "pinyin": "Zhè jiàn yīfu xiǎo le. (Bù néng chuān le. / Yòu zhǎng gāo le.)",
+                "meaning": "Bộ quần áo này chật rồi. (Không mặc được nữa. / Lại cao lên rồi.)",
+                "segments": [
+                  {
+                    "text": "这件衣服小",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。（不能穿",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。/又长高",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。）",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          },
+          {
+            "page": 53,
+            "title": "“不……了”也表示变化",
+            "explanation": "“不……了”也表示变化。\n“不…了” biểu thị sự thay đổi.",
+            "examples": [
+              {
+                "hanzi": "结婚后，她不工作了。（结婚前还工作。）",
+                "pinyin": "Jiéhūn hòu, tā bù gōngzuò le. (Jiéhūn qián hái gōngzuò.)",
+                "meaning": "Sau khi kết hôn, cô ấy không làm việc nữa. (Trước khi kết hôn vẫn đi làm.)",
+                "segments": [
+                  {
+                    "text": "结婚后，她",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "工作",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。（结婚前还工作。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我不回国了。（原来打算回国。）",
+                "pinyin": "Wǒ bù huí guó le. (Yuánlái dǎsuàn huí guó.)",
+                "meaning": "Tôi không về nước nữa. (Ban đầu dự định về nước.)",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "回国",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。（原来打算回国。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我今天不发烧了。（昨天还发烧。）",
+                "pinyin": "Wǒ jīntiān bù fāshāo le. (Zuótiān hái fāshāo.)",
+                "meaning": "Hôm nay tôi không còn sốt nữa. (Hôm qua vẫn còn sốt.)",
+                "segments": [
+                  {
+                    "text": "我今天",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "发烧",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。（昨天还发烧。）",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i02"
+          },
+          {
+            "page": 53,
+            "title": "动作即将发生 Động tác sắp phát sinh",
+            "explanation": "汉语用“要……了、就要……了、快要……了、快……了”表示动作即将发生。\n注意：句中有表示具体时间的词语作状语时不能用“快要……了”。（Chú ý: Nếu trong câu có từ ngữ biểu thị thời gian cụ thể làm trạng ngữ thì không thể dùng “快要……了”.）",
+            "examples": [
+              {
+                "hanzi": "要上课了。",
+                "pinyin": "Yào shàng kè le.",
+                "meaning": "Sắp vào lớp rồi.",
+                "segments": [
+                  {
+                    "text": "要",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "上课",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "再有两个月就要放寒假了。",
+                "pinyin": "Zài yǒu liǎng gè yuè jiù yào fàng hánjià le.",
+                "meaning": "Còn hai tháng nữa là nghỉ đông rồi.",
+                "segments": [
+                  {
+                    "text": "再有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "两个月",
+                    "role": "object"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "要",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "放寒假",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "快要下雪了。",
+                "pinyin": "Kuài yào xià xuě le.",
+                "meaning": "Trời sắp có tuyết rồi.",
+                "segments": [
+                  {
+                    "text": "快要",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "下雪",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "不能说：*下个月姐姐快要结婚了。",
+                "pinyin": "Bù néng shuō: *Xià gè yuè jiějie kuài yào jiéhūn le.",
+                "meaning": "Không thể nói: *Tháng sau chị gái sắp kết hôn rồi.",
+                "segments": [
+                  {
+                    "text": "不能说：*下个月姐姐快要结婚了。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "应该说：下个月姐姐就要结婚了。",
+                "pinyin": "Yīnggāi shuō: Xià gè yuè jiějie jiù yào jiéhūn le.",
+                "meaning": "Nên nói: Tháng sau chị gái sắp kết hôn rồi.",
+                "segments": [
+                  {
+                    "text": "应该说：下个月姐姐就要结婚了。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i03"
+          },
+          {
+            "page": 54,
+            "title": "状语与结构助词“地”",
+            "explanation": "结构助词“地”是句中状语的标志。",
+            "examples": [
+              {
+                "hanzi": "她高兴地告诉我，姐姐下个月就要结婚了。",
+                "pinyin": "Tā gāoxìng de gàosù wǒ, jiějie xià gè yuè jiù yào jiéhūn le.",
+                "meaning": "Cô ấy vui vẻ nói với tôi, chị gái tháng sau sắp kết hôn rồi.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "高兴",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "地",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "告诉",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "姐姐",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "下个月",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "要",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "结婚",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "同学们都在努力地学习。",
+                "pinyin": "Tóngxuémen dōu zài nǔlì de xuéxí.",
+                "meaning": "Các bạn học sinh đều đang chăm chỉ học tập.",
+                "segments": [
+                  {
+                    "text": "同学们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "努力",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "地",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "学习",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i04"
+          },
+          {
+            "page": 54,
+            "title": "无主语句：动词+名词 Câu không chủ ngữ: Động từ + Danh từ",
+            "explanation": "汉语有些句子没有主语。句子的功能是：1. 说明天气等自然现象。2. 表示祝愿、祝福。",
+            "examples": [
+              {
+                "hanzi": "刮风了。",
+                "pinyin": "Guā fēng le.",
+                "meaning": "Nổi gió rồi.",
+                "segments": [
+                  {
+                    "text": "刮",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "风",
+                    "role": "object"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "下雨了。",
+                "pinyin": "Xià yǔ le.",
+                "meaning": "Mưa rồi.",
+                "segments": [
+                  {
+                    "text": "下",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "雨",
+                    "role": "object"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "没下雪。",
+                "pinyin": "Méi xià xuě.",
+                "meaning": "Không có tuyết rơi.",
+                "segments": [
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "下",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "雪",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "祝你生日快乐！",
+                "pinyin": "Zhù nǐ shēngrì kuàilè!",
+                "meaning": "Chúc bạn sinh nhật vui vẻ!",
+                "segments": [
+                  {
+                    "text": "祝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "object"
+                  },
+                  {
+                    "text": "生日快乐",
+                    "role": "object"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "祝你新年快乐！",
+                "pinyin": "Zhù nǐ xīnnián kuàilè!",
+                "meaning": "Chúc bạn năm mới vui vẻ!",
+                "segments": [
+                  {
+                    "text": "祝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "object"
+                  },
+                  {
+                    "text": "新年快乐",
+                    "role": "object"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i05"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          52,
+          53,
+          54
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "tone",
+        "title": "Ngữ âm",
+        "sourceHeading": "1 语音 Phonetics Ngữ âm",
+        "origin": "source",
+        "instructions": "Phân biệt âm, thanh điệu",
+        "items": [
+          {
+            "page": 55,
+            "prompt": "huá xuě - huàxué",
+            "options": [
+              {
+                "id": "A",
+                "text": "huá xuě"
+              },
+              {
+                "id": "B",
+                "text": "huàxué"
+              }
+            ],
+            "id": "b06-i01"
+          },
+          {
+            "page": 55,
+            "prompt": "lǚyóu - lǐyóu",
+            "options": [
+              {
+                "id": "A",
+                "text": "lǚyóu"
+              },
+              {
+                "id": "B",
+                "text": "lǐyóu"
+              }
+            ],
+            "id": "b06-i02"
+          },
+          {
+            "page": 55,
+            "prompt": "jīngyíng - jīngyīng",
+            "options": [
+              {
+                "id": "A",
+                "text": "jīngyíng"
+              },
+              {
+                "id": "B",
+                "text": "jīngyīng"
+              }
+            ],
+            "id": "b06-i03"
+          },
+          {
+            "page": 55,
+            "prompt": "fā cái - fā dài",
+            "options": [
+              {
+                "id": "A",
+                "text": "fā cái"
+              },
+              {
+                "id": "B",
+                "text": "fā dài"
+              }
+            ],
+            "id": "b06-i04"
+          },
+          {
+            "page": 55,
+            "prompt": "zháojí - zhàojí",
+            "options": [
+              {
+                "id": "A",
+                "text": "zháojí"
+              },
+              {
+                "id": "B",
+                "text": "zhàojí"
+              }
+            ],
+            "id": "b06-i05"
+          },
+          {
+            "page": 55,
+            "prompt": "diànchí - diànshì",
+            "options": [
+              {
+                "id": "A",
+                "text": "diànchí"
+              },
+              {
+                "id": "B",
+                "text": "diànshì"
+              }
+            ],
+            "id": "b06-i06"
+          },
+          {
+            "page": 55,
+            "prompt": "chídào - zhīdào",
+            "options": [
+              {
+                "id": "A",
+                "text": "chídào"
+              },
+              {
+                "id": "B",
+                "text": "zhīdào"
+              }
+            ],
+            "id": "b06-i07"
+          },
+          {
+            "page": 55,
+            "prompt": "yuànyì - yuányì",
+            "options": [
+              {
+                "id": "A",
+                "text": "yuànyì"
+              },
+              {
+                "id": "B",
+                "text": "yuányì"
+              }
+            ],
+            "id": "b06-i08"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          55
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Đọc thành tiếng các cụm từ sau",
+        "sourceHeading": "(2) 朗读 Read out the following phrases. Đọc thành tiếng các cụm từ sau",
+        "origin": "source",
+        "items": [
+          {
+            "page": 55,
+            "hanzi": "天热了",
+            "pinyin": "tiān rè le",
+            "meaning": "trời nóng rồi",
+            "id": "b07-i01"
+          },
+          {
+            "page": 55,
+            "hanzi": "天冷了",
+            "pinyin": "tiān lěng le",
+            "meaning": "trời lạnh rồi",
+            "id": "b07-i02"
+          },
+          {
+            "page": 55,
+            "hanzi": "下雨了",
+            "pinyin": "xià yǔ le",
+            "meaning": "mưa rồi",
+            "id": "b07-i03"
+          },
+          {
+            "page": 55,
+            "hanzi": "下雪了",
+            "pinyin": "xià xuě le",
+            "meaning": "tuyết rơi rồi",
+            "id": "b07-i04"
+          },
+          {
+            "page": 55,
+            "hanzi": "不来了",
+            "pinyin": "bù lái le",
+            "meaning": "không đến nữa",
+            "id": "b07-i05"
+          },
+          {
+            "page": 55,
+            "hanzi": "不去了",
+            "pinyin": "bù qù le",
+            "meaning": "không đi nữa",
+            "id": "b07-i06"
+          },
+          {
+            "page": 55,
+            "hanzi": "不发烧了",
+            "pinyin": "bù fā shāo le",
+            "meaning": "không sốt nữa",
+            "id": "b07-i07"
+          },
+          {
+            "page": 55,
+            "hanzi": "头不疼了",
+            "pinyin": "tóu bù téng le",
+            "meaning": "đầu không đau nữa",
+            "id": "b07-i08"
+          },
+          {
+            "page": 55,
+            "hanzi": "冬天到了，快下雪了",
+            "pinyin": "dōngtiān dào le, kuài xià xuě le",
+            "meaning": "mùa đông đến rồi, sắp tuyết rơi rồi",
+            "id": "b07-i09"
+          },
+          {
+            "page": 55,
+            "hanzi": "春天来了，天(气)暖和了",
+            "pinyin": "chūntiān lái le, tiān(qì) nuǎnhuo le",
+            "meaning": "mùa xuân đến rồi, thời tiết ấm lên rồi",
+            "id": "b07-i10"
+          },
+          {
+            "page": 55,
+            "hanzi": "夏天了，天(气)热了",
+            "pinyin": "xiàtiān le, tiān(qì) rè le",
+            "meaning": "mùa hè rồi, thời tiết nóng lên rồi",
+            "id": "b07-i11"
+          },
+          {
+            "page": 55,
+            "hanzi": "秋天了，天(气)凉快了",
+            "pinyin": "qiūtiān le, tiān(qì) liángkuai le",
+            "meaning": "mùa thu rồi, thời tiết mát mẻ rồi",
+            "id": "b07-i12"
+          },
+          {
+            "page": 55,
+            "hanzi": "要开车了",
+            "pinyin": "yào kāichē le",
+            "meaning": "sắp khởi hành rồi",
+            "id": "b07-i13"
+          },
+          {
+            "page": 55,
+            "hanzi": "要下雨了",
+            "pinyin": "yào xià yǔ le",
+            "meaning": "sắp mưa rồi",
+            "id": "b07-i14"
+          },
+          {
+            "page": 55,
+            "hanzi": "飞机就要起飞了",
+            "pinyin": "fēijī jiù yào qǐfēi le",
+            "meaning": "máy bay sắp cất cánh rồi",
+            "id": "b07-i15"
+          },
+          {
+            "page": 55,
+            "hanzi": "圣诞节就要到了",
+            "pinyin": "shèngdànjié jiù yào dào le",
+            "meaning": "giáng sinh sắp đến rồi",
+            "id": "b07-i16"
+          },
+          {
+            "page": 55,
+            "hanzi": "新年快要到了",
+            "pinyin": "xīnnián kuài yào dào le",
+            "meaning": "năm mới sắp đến rồi",
+            "id": "b07-i17"
+          },
+          {
+            "page": 55,
+            "hanzi": "学校要放假了",
+            "pinyin": "xuéxiào yào fàngjià le",
+            "meaning": "Trường sắp được nghỉ.",
+            "id": "b07-i18"
+          },
+          {
+            "page": 55,
+            "hanzi": "该起床了",
+            "pinyin": "gāi qǐchuáng le",
+            "meaning": "đến giờ dậy rồi",
+            "id": "b07-i19"
+          },
+          {
+            "page": 55,
+            "hanzi": "该吃饭了",
+            "pinyin": "gāi chīfàn le",
+            "meaning": "đến giờ ăn cơm rồi",
+            "id": "b07-i20"
+          },
+          {
+            "page": 55,
+            "hanzi": "该出发了",
+            "pinyin": "gāi chūfā le",
+            "meaning": "đến lúc xuất phát rồi",
+            "id": "b07-i21"
+          },
+          {
+            "page": 55,
+            "hanzi": "该下课了",
+            "pinyin": "gāi xiàkè le",
+            "meaning": "đến lúc tan học rồi",
+            "id": "b07-i22"
+          },
+          {
+            "page": 55,
+            "hanzi": "该走了",
+            "pinyin": "gāi zǒu le",
+            "meaning": "phải đi thôi",
+            "id": "b07-i23"
+          },
+          {
+            "page": 55,
+            "hanzi": "该睡觉了",
+            "pinyin": "gāi shuìjiào le",
+            "meaning": "đến giờ đi ngủ rồi",
+            "id": "b07-i24"
+          },
+          {
+            "page": 55,
+            "hanzi": "高兴地告诉我",
+            "pinyin": "gāoxìng de gàosù wǒ",
+            "meaning": "vui vẻ nói với tôi",
+            "id": "b07-i25"
+          },
+          {
+            "page": 55,
+            "hanzi": "着急地对我说",
+            "pinyin": "zháojí de duì wǒ shuō",
+            "meaning": "sốt sắng nói với tôi",
+            "id": "b07-i26"
+          },
+          {
+            "page": 55,
+            "hanzi": "客气地对他讲",
+            "pinyin": "kèqì de duì tā jiǎng",
+            "meaning": "lịch sự nói với anh ấy",
+            "id": "b07-i27"
+          },
+          {
+            "page": 55,
+            "hanzi": "愉快地工作",
+            "pinyin": "yúkuài de gōngzuò",
+            "meaning": "vui vẻ làm việc",
+            "id": "b07-i28"
+          },
+          {
+            "page": 55,
+            "hanzi": "努力地学习",
+            "pinyin": "nǔlì de xuéxí",
+            "meaning": "nỗ lực học tập",
+            "id": "b07-i29"
+          },
+          {
+            "page": 55,
+            "hanzi": "快乐地生活",
+            "pinyin": "kuàilè de shēnghuó",
+            "meaning": "sống vui vẻ",
+            "id": "b07-i30"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          55
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises. Bài tập thay thế",
+        "origin": "source",
+        "items": [
+          {
+            "page": 55,
+            "prompt": "Mẫu:\nA: 今天真冷！\nB: 冬天快要到了。\nTừ thay thế: 暖和/春天；热/夏天；凉快/秋天",
+            "rows": [
+              [
+                "暖和",
+                "春天"
+              ],
+              [
+                "热",
+                "夏天"
+              ],
+              [
+                "凉快",
+                "秋天"
+              ]
+            ],
+            "id": "b08-i01",
+            "answer": [
+              "A: 今天真暖和！\nB: 春天快要到了。",
+              "A: 今天真热！\nB: 夏天快要到了。",
+              "A: 今天真凉快！\nB: 秋天快要到了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 56,
+            "prompt": "Mẫu:\nA: 快走吧，要上课了。\nB: 等一下儿，我马上就来。\nTừ thay thế: 出发；开车；迟到；考试；关门；下雨",
+            "rows": [
+              [
+                "出发",
+                "开车"
+              ],
+              [
+                "迟到",
+                "考试"
+              ],
+              [
+                "关门",
+                "下雨"
+              ]
+            ],
+            "id": "b08-i02",
+            "answer": [
+              "A: 快走吧，要出发了。\nB: 等一下儿，我马上就来。",
+              "A: 快走吧，要开车了。\nB: 等一下儿，我马上就来。",
+              "A: 快走吧，要迟到了。\nB: 等一下儿，我马上就来。",
+              "A: 快走吧，要考试了。\nB: 等一下儿，我马上就来。",
+              "A: 快走吧，要关门了。\nB: 等一下儿，我马上就来。",
+              "A: 快走吧，要下雨了。\nB: 等一下儿，我马上就来。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 56,
+            "prompt": "Mẫu:\nA: 什么时间了？\nB: 快七点了，该起床了。\nTừ thay thế: 七点三刻/上课；一点半/上飞机；八点半/下车；两点一刻/走；七点/集合；十二点/睡觉",
+            "rows": [
+              [
+                "七点三刻",
+                "上课"
+              ],
+              [
+                "一点半",
+                "上飞机"
+              ],
+              [
+                "八点半",
+                "下车"
+              ],
+              [
+                "两点一刻",
+                "走"
+              ],
+              [
+                "七点",
+                "集合"
+              ],
+              [
+                "十二点",
+                "睡觉"
+              ]
+            ],
+            "id": "b08-i03",
+            "answer": [
+              "A: 什么时间了？\nB: 快七点三刻了，该上课了。",
+              "A: 什么时间了？\nB: 快一点半了，该上飞机了。",
+              "A: 什么时间了？\nB: 快八点半了，该下车了。",
+              "A: 什么时间了？\nB: 快两点一刻了，该走了。",
+              "A: 什么时间了？\nB: 快七点了，该集合了。",
+              "A: 什么时间了？\nB: 快十二点了，该睡觉了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 57,
+            "prompt": "Mẫu:\n快点儿走吧，再不快点儿就要迟到了。\nTừ thay thế: 跑/上课；去/关门；来/开车；上车/晚",
+            "rows": [
+              [
+                "跑",
+                "上课"
+              ],
+              [
+                "去",
+                "关门"
+              ],
+              [
+                "来",
+                "开车"
+              ],
+              [
+                "上车",
+                "晚"
+              ]
+            ],
+            "id": "b08-i04",
+            "answer": [
+              "快点儿跑吧，再不快点儿就要上课了。",
+              "快点儿去吧，再不快点儿就要关门了。",
+              "快点儿来吧，再不快点儿就要开车了。",
+              "快点儿上车吧，再不快点儿就要晚了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 57,
+            "prompt": "Mẫu:\nA: 她不想工作了吗？\nB: 不想工作了。\nTừ thay thế: 上课；去；来；回国；出国；学",
+            "rows": [
+              [
+                "上课",
+                "去",
+                "来"
+              ],
+              [
+                "回国",
+                "出国",
+                "学"
+              ]
+            ],
+            "id": "b08-i05",
+            "answer": [
+              "A: 她不想上课了吗？\nB: 不想上课了。",
+              "A: 她不想去了吗？\nB: 不想去了。",
+              "A: 她不想来了吗？\nB: 不想来了。",
+              "A: 她不想回国了吗？\nB: 不想回国了。",
+              "A: 她不想出国了吗？\nB: 不想出国了。",
+              "A: 她不想学了吗？\nB: 不想学了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 57,
+            "prompt": "Mẫu:\nA: 要是不让你工作呢？\nB: 我就不结婚了。\nTừ thay thế: 下雨/不去；太贵/不买；没有票/不看；没有时间/不参加晚会；能延长/不回国；不能延长/不学",
+            "rows": [
+              [
+                "下雨",
+                "不去"
+              ],
+              [
+                "太贵",
+                "不买"
+              ],
+              [
+                "没有票",
+                "不看"
+              ],
+              [
+                "没有时间",
+                "不参加晚会"
+              ],
+              [
+                "能延长",
+                "不回国"
+              ],
+              [
+                "不能延长",
+                "不学"
+              ]
+            ],
+            "id": "b08-i06",
+            "answer": [
+              "A: 要是下雨呢？\nB: 我就不去了。",
+              "A: 要是太贵呢？\nB: 我就不买了。",
+              "A: 要是没有票呢？\nB: 我就不看了。",
+              "A: 要是没有时间呢？\nB: 我就不参加晚会了。",
+              "A: 要是能延长呢？\nB: 我就不回国了。",
+              "A: 要是不能延长呢？\nB: 我就不学了。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          55,
+          56,
+          57
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in the blanks\nChọn từ thích hợp điền vào chỗ trống",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "该"
+          },
+          {
+            "id": "2",
+            "text": "着呢"
+          },
+          {
+            "id": "4",
+            "text": "结"
+          },
+          {
+            "id": "5",
+            "text": "有名"
+          },
+          {
+            "id": "7",
+            "text": "真"
+          },
+          {
+            "id": "8",
+            "text": "要"
+          },
+          {
+            "id": "9",
+            "text": "爱"
+          },
+          {
+            "id": "10",
+            "text": "迟到"
+          },
+          {
+            "id": "11",
+            "text": "发"
+          },
+          {
+            "id": "12",
+            "text": "尤其"
+          },
+          {
+            "id": "14",
+            "text": "了"
+          }
+        ],
+        "items": [
+          {
+            "page": 58,
+            "prompt": "(1) 这里的秋天________好，不冷也不热。",
+            "answer": [
+              "真"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i01"
+          },
+          {
+            "page": 58,
+            "prompt": "(2) 我________滑冰，也________滑雪。",
+            "answer": [
+              "爱",
+              "爱"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i02"
+          },
+          {
+            "page": 58,
+            "prompt": "(3) 我们家乡是________的风景区，冬天可以滑雪，夏天可以游泳，一年四季都有很多旅游的人，________是夏天，去避暑的人特别多。",
+            "answer": [
+              "有名",
+              "尤其"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i03"
+          },
+          {
+            "page": 58,
+            "prompt": "(4) 我们那儿很多人家都靠经营旅馆________了财。",
+            "answer": [
+              "发"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i04"
+          },
+          {
+            "page": 58,
+            "prompt": "(5) 秋天________，树上的叶子都红了。",
+            "answer": [
+              "了"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i05"
+          },
+          {
+            "page": 58,
+            "prompt": "(6) 下个月我姐姐就要________婚了。",
+            "answer": [
+              "结"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i06"
+          },
+          {
+            "page": 58,
+            "prompt": "(7) 快走吧，________迟到了。",
+            "answer": [
+              "要"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i07"
+          },
+          {
+            "page": 58,
+            "prompt": "(8) 对不起，我________了。",
+            "answer": [
+              "迟到"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i08"
+          },
+          {
+            "page": 58,
+            "prompt": "(9) 别着急，天还早________。",
+            "answer": [
+              "着呢"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i09"
+          },
+          {
+            "page": 58,
+            "prompt": "(10) 你的表是不是________换电池了？",
+            "answer": [
+              "该"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i10"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          58
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống (Phần B)",
+        "sourceHeading": "B. 就 / 快",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "就"
+          },
+          {
+            "id": "2",
+            "text": "快"
+          }
+        ],
+        "items": [
+          {
+            "page": 58,
+            "prompt": "(1) 你看，________下雨了。我们快走吧。",
+            "answer": [
+              "快"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i01"
+          },
+          {
+            "page": 58,
+            "prompt": "(2) 明天她________要回来了。",
+            "answer": [
+              "就"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i02"
+          },
+          {
+            "page": 58,
+            "prompt": "(3) 马上________要出发了，你怎么还不着急呢？",
+            "answer": [
+              "就"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i03"
+          },
+          {
+            "page": 58,
+            "prompt": "(4) 她________成足球迷了，为看足球课也不上了。",
+            "answer": [
+              "快"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i04"
+          },
+          {
+            "page": 58,
+            "prompt": "(5) 今天早上我六点________起床了。",
+            "answer": [
+              "就"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i05"
+          },
+          {
+            "page": 58,
+            "prompt": "(6) 秋天________到了。你最好去买一件毛衣。",
+            "answer": [
+              "快"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i06"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          58
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Xem tranh nói chuyện",
+        "sourceHeading": "看图说话",
+        "origin": "source",
+        "instructions": "Describe the pictures. Miêu tả theo tranh vẽ.",
+        "items": [
+          {
+            "id": "b11-i05",
+            "page": 59,
+            "prompt": "Tranh ấm nước (hàng 1 trái): nước sôi lên 100°C, miêu tả sự thay đổi.",
+            "answer": [
+              "水开了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b11-i06",
+            "page": 59,
+            "prompt": "Tranh cốc nước (hàng 1 phải): nước 100°C rót ra cốc nguội xuống 40°C, miêu tả sự thay đổi.",
+            "answer": [
+              "水变凉了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 59,
+            "prompt": "Tranh bút chì (hàng 2 trái): miêu tả sự thay đổi.",
+            "id": "b11-i01",
+            "answer": [
+              "铅笔变短了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 59,
+            "prompt": "Tranh đèn (hàng 2 phải): miêu tả sự thay đổi.",
+            "id": "b11-i02",
+            "answer": [
+              "灯亮了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 59,
+            "prompt": "Tranh giá (hàng 3 trái): miêu tả sự thay đổi.",
+            "id": "b11-i03",
+            "answer": [
+              "水果涨价了，一斤从两块涨到两块五。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 59,
+            "prompt": "Tranh giá (hàng 3 phải): miêu tả sự thay đổi.",
+            "id": "b11-i04",
+            "answer": [
+              "水果便宜了，一公斤从六块降到五块六。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          59
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Hoàn thành câu",
+        "sourceHeading": "完成句子",
+        "origin": "source",
+        "instructions": "Complete the following sentences. Hoàn thành câu.",
+        "items": [
+          {
+            "page": 59,
+            "prompt": "(1) 已经十一月了，冬天________。",
+            "answer": [
+              "就要到了"
+            ],
+            "answerSource": "open-ended",
+            "id": "b12-i01"
+          },
+          {
+            "page": 59,
+            "prompt": "(2) 快春天了，",
+            "answer": [
+              "花快开了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b12-i02"
+          },
+          {
+            "page": 59,
+            "prompt": "(3) 夏天了，",
+            "answer": [
+              "天气越来越热了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b12-i03"
+          },
+          {
+            "page": 59,
+            "prompt": "(4) 快到秋天了，",
+            "answer": [
+              "天气就要凉快了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b12-i04"
+          },
+          {
+            "page": 59,
+            "prompt": "(5) 要下雨了，",
+            "answer": [
+              "我们快回家吧。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b12-i05"
+          },
+          {
+            "page": 59,
+            "prompt": "(6) 今天十二月二十八号了，",
+            "answer": [
+              "就要过年了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b12-i06"
+          },
+          {
+            "page": 59,
+            "prompt": "(7) 都十二点了，该",
+            "answer": [
+              "吃午饭了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b12-i07"
+          },
+          {
+            "page": 59,
+            "prompt": "(8) 她说十号来，今天已经八号了，",
+            "answer": [
+              "她就要来了。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b12-i08"
+          },
+          {
+            "page": 60,
+            "prompt": "(9) 要是你不想去，就",
+            "answer": [
+              "别去。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b12-i09"
+          },
+          {
+            "page": 60,
+            "prompt": "(10) 要是你身体不舒服，就",
+            "answer": [
+              "休息休息吧。"
+            ],
+            "answerSource": "open-ended",
+            "id": "b12-i10"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          59,
+          60
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Đặt câu với các cấu trúc",
+        "sourceHeading": "用“快……了”、“要……了”、“快要……了”和“就要……了”造句",
+        "origin": "source",
+        "instructions": "Make sentences with “快……了”, “要……了”, “快要……了” and “就要……了”. Dùng “快…了” “要…了” “就要…了” để đặt câu.",
+        "items": [
+          {
+            "page": 60,
+            "prompt": "(1) 12 月 25 日是圣诞节，今天已经是 12 月 20 号了。",
+            "id": "b13-i01",
+            "answer": [
+              "快到圣诞节了。"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 60,
+            "prompt": "(2) 妈妈说她星期六来中国，今天已经是星期四了。",
+            "id": "b13-i02",
+            "answer": [
+              "妈妈就要来中国了。"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 60,
+            "prompt": "(3) 王老师说第十周期中考试，现在是第九周了。",
+            "id": "b13-i03",
+            "answer": [
+              "就要期中考试了。"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 60,
+            "prompt": "(4) 张东说他今晚七点半来找我，现在已经七点二十了。",
+            "id": "b13-i04",
+            "answer": [
+              "张东就要来了。"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 60,
+            "prompt": "(5) 这本书一共 420 页，我已经看了 400 页了。",
+            "id": "b13-i05",
+            "answer": [
+              "这本书我快看完了。"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 60,
+            "prompt": "(6) 爸爸 11 月 8 号回国，今天是 11 月 5 号。",
+            "id": "b13-i06",
+            "answer": [
+              "爸爸就要回国了。"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 60,
+            "prompt": "(7) 运动会 9 月 20 号开始，今天是 9 月 10 号了。",
+            "id": "b13-i07",
+            "answer": [
+              "运动会快要开始了。"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 60,
+            "prompt": "(8) 从美国来的飞机九点到，现在已经八点半了。",
+            "id": "b13-i08",
+            "answer": [
+              "飞机就要到了。"
+            ],
+            "answerSource": "open-ended"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          60
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句",
+        "origin": "source",
+        "instructions": "Correct the sentences. Sửa câu sai.",
+        "items": [
+          {
+            "page": 60,
+            "prompt": "(1) 下个月快要姐姐结婚了。",
+            "answer": [
+              "姐姐下个月就要结婚了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b14-i01"
+          },
+          {
+            "page": 61,
+            "prompt": "(2) 我们八点快要上课了。",
+            "answer": [
+              "我们八点就要上课了。",
+              "我们快要上课了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b14-i02"
+          },
+          {
+            "page": 61,
+            "prompt": "(3) 要天气冷了，我该买冬天的衣服。",
+            "answer": [
+              "天要冷了，我该买冬天的衣服了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b14-i03"
+          },
+          {
+            "page": 61,
+            "prompt": "(4) 听说我要回国，妈妈快要高兴了。",
+            "answer": [
+              "听说我快要回国了，妈妈很高兴。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b14-i04"
+          },
+          {
+            "page": 61,
+            "prompt": "(5) 姐姐结婚了一个公司职员。",
+            "answer": [
+              "姐姐跟一个公司职员结了婚。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b14-i05"
+          },
+          {
+            "page": 61,
+            "prompt": "(6) 她是一个真好的老师，我们都很爱她。",
+            "answer": [
+              "她是一个很好的老师，我们都很喜欢她。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b14-i06"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          60,
+          61
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "写汉字",
+        "origin": "source",
+        "instructions": "Learn to write. Viết chữ Hán.",
+        "items": [
+          {
+            "page": 61,
+            "hanzi": "叶",
+            "id": "b15-i01"
+          },
+          {
+            "page": 61,
+            "hanzi": "区",
+            "id": "b15-i02"
+          },
+          {
+            "page": 61,
+            "hanzi": "落",
+            "id": "b15-i03"
+          },
+          {
+            "page": 61,
+            "hanzi": "冰",
+            "id": "b15-i04"
+          },
+          {
+            "page": 61,
+            "hanzi": "未",
+            "id": "b15-i05"
+          },
+          {
+            "page": 61,
+            "hanzi": "雪",
+            "id": "b15-i06"
+          },
+          {
+            "page": 61,
+            "hanzi": "着",
+            "id": "b15-i07"
+          },
+          {
+            "page": 62,
+            "hanzi": "急",
+            "id": "b15-i08"
+          },
+          {
+            "page": 62,
+            "hanzi": "坏",
+            "id": "b15-i09"
+          },
+          {
+            "page": 62,
+            "hanzi": "停",
+            "id": "b15-i10"
+          },
+          {
+            "page": 62,
+            "hanzi": "该",
+            "id": "b15-i11"
+          },
+          {
+            "page": 62,
+            "hanzi": "迟",
+            "id": "b15-i12"
+          },
+          {
+            "page": 62,
+            "hanzi": "尤",
+            "id": "b15-i13"
+          },
+          {
+            "page": 62,
+            "hanzi": "其",
+            "id": "b15-i14"
+          },
+          {
+            "page": 62,
+            "hanzi": "母",
+            "id": "b15-i15"
+          },
+          {
+            "page": 62,
+            "hanzi": "亲",
+            "id": "b15-i16"
+          },
+          {
+            "page": 62,
+            "hanzi": "告",
+            "id": "b15-i17"
+          },
+          {
+            "page": 62,
+            "hanzi": "诉",
+            "id": "b15-i18"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          61,
+          62
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 47,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 48,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 49,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 50,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 51,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 52,
+        "blockIds": [
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 53,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 54,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 55,
+        "blockIds": [
+          "b06",
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 56,
+        "blockIds": [
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 57,
+        "blockIds": [
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 58,
+        "blockIds": [
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 59,
+        "blockIds": [
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 60,
+        "blockIds": [
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 61,
+        "blockIds": [
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 62,
+        "blockIds": [
+          "b15"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v3/l3",
+    "sourceSha256": "da82fc91dcf8162c191ea85f1246c4c4ccf381e105fdc83d76a1a00e2da614dd",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 180785,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 14475,
+        "endMs": 19310,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 20195,
+        "endMs": 22150,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 22815,
+        "endMs": 24590,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 25465,
+        "endMs": 56735,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 58665,
+        "endMs": 79415,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 80455,
+        "endMs": 85000,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 85765,
+        "endMs": 89275,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 90275,
+        "endMs": 93010,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 93935,
+        "endMs": 95550,
+        "tokens": [
+          {
+            "text": "刚",
+            "pinyin": "Gāng",
+            "startMs": 93950,
+            "endMs": 94370
+          },
+          {
+            "text": "七",
+            "pinyin": "qī",
+            "startMs": 94370,
+            "endMs": 94770
+          },
+          {
+            "text": "点",
+            "pinyin": "diǎn",
+            "startMs": 94770,
+            "endMs": 95030
+          },
+          {
+            "text": "半",
+            "pinyin": "bàn",
+            "startMs": 95030,
+            "endMs": 95370
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 96645,
+        "endMs": 100485,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 101605,
+        "endMs": 111110,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i12",
+        "startMs": 112145,
+        "endMs": 118640,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 127215,
+        "endMs": 132085,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 133455,
+        "endMs": 141730,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 143115,
+        "endMs": 149630,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 150545,
+        "endMs": 154285,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 155445,
+        "endMs": 159410,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 160575,
+        "endMs": 160955,
+        "tokens": [
+          {
+            "text": "对",
+            "pinyin": "Duì",
+            "startMs": 160575,
+            "endMs": 160810
+          }
+        ]
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 161945,
+        "endMs": 167005,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 167745,
+        "endMs": 174820,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b11-i01": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p23-b11-i01-28.png",
+          "label": "Tranh dẫn nhập 1",
+          "width": 318,
+          "height": 170,
+          "role": "context"
+        },
+        {
+          "src": "/curriculum/hanyu/images/p23-b11-i01-29.png",
+          "label": "Tranh dẫn nhập 2",
+          "width": 339,
+          "height": 187,
+          "role": "context"
+        },
+        {
+          "src": "/curriculum/hanyu/images/p23-b11-i01-30.png",
+          "label": "Tranh 1",
+          "width": 333,
+          "height": 166,
+          "role": "question"
+        }
+      ]
+    },
+    "b11-i02": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p23-b11-i02-31.png",
+          "label": "Tranh 2",
+          "width": 360,
+          "height": 183,
+          "role": "question"
+        }
+      ]
+    },
+    "b11-i03": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p23-b11-i03-32.png",
+          "label": "Tranh 3",
+          "width": 359,
+          "height": 162,
+          "role": "question"
+        }
+      ]
+    },
+    "b11-i04": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p23-b11-i04-33.png",
+          "label": "Tranh 4",
+          "width": 364,
+          "height": 164,
+          "role": "question"
+        }
+      ]
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

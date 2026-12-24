@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v2/l18",
+  "sourceSha256": "337a52addbcebd0bfd2a61e61d57700fac597b6dac8044109e69ee3659c1a4a4",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 113395,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 17065,
+      "endMs": 19910,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 21115,
+      "endMs": 29530,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 30675,
+      "endMs": 43340,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 44645,
+      "endMs": 45240,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 46215,
+      "endMs": 47950,
+      "tokens": [
+        {
+          "text": "我",
+          "pinyin": "Wǒ",
+          "startMs": 46215,
+          "endMs": 46480
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "startMs": 46480,
+          "endMs": 46740
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "startMs": 46740,
+          "endMs": 47000
+        },
+        {
+          "text": "拿",
+          "pinyin": "ná",
+          "startMs": 47000,
+          "endMs": 47300
+        },
+        {
+          "text": "钱",
+          "pinyin": "qián",
+          "startMs": 47300,
+          "endMs": 47680
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 48835,
+      "endMs": 52820,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 61905,
+      "endMs": 65750,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 66875,
+      "endMs": 69040,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 70095,
+      "endMs": 80260,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 81675,
+      "endMs": 84995,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 86215,
+      "endMs": 87810,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 89405,
+      "endMs": 90975,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 92115,
+      "endMs": 97425,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i08",
+      "startMs": 98595,
+      "endMs": 100970,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i09",
+      "startMs": 102315,
+      "endMs": 104775,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i10",
+      "startMs": 105405,
+      "endMs": 107510,
+      "tokens": []
+    }
+  ]
+}

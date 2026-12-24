@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v5/l3",
+  "sourceSha256": "0a703424707190972ffb76abed289c9b51fd824034d5c1f80373bd86d553f63e",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 286195,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 10725,
+      "endMs": 42310,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 44125,
+      "endMs": 83270,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 85095,
+      "endMs": 104045,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 104755,
+      "endMs": 110445,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 112215,
+      "endMs": 139235,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 141205,
+      "endMs": 191545,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 192905,
+      "endMs": 227455,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 229565,
+      "endMs": 271415,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 272785,
+      "endMs": 280545,
+      "tokens": []
+    }
+  ]
+}

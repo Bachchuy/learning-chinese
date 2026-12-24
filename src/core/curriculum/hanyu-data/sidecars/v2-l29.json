@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v2/l29",
+  "sourceSha256": "7d417a8d87040d7bb7a6d9b64a7644520eeb0b3e588c30f5a893ff28bd835763",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 292055,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 13545,
+      "endMs": 15695,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 16805,
+      "endMs": 23210,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 24105,
+      "endMs": 25575,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 26385,
+      "endMs": 32495,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 37245,
+      "endMs": 43535,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 43735,
+      "endMs": 48075,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 49305,
+      "endMs": 54555,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 55485,
+      "endMs": 60850,
+      "tokens": [
+        {
+          "text": "我",
+          "pinyin": "Wǒ",
+          "startMs": 55955,
+          "endMs": 56155
+        },
+        {
+          "text": "没",
+          "pinyin": "méi",
+          "startMs": 56155,
+          "endMs": 56415
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "startMs": 56415,
+          "endMs": 56755
+        },
+        {
+          "text": "见",
+          "pinyin": "jiàn",
+          "startMs": 56755,
+          "endMs": 57095
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "startMs": 57135,
+          "endMs": 57265
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "startMs": 57265,
+          "endMs": 57395
+        },
+        {
+          "text": "词",
+          "pinyin": "cí",
+          "startMs": 57535,
+          "endMs": 57665
+        },
+        {
+          "text": "典",
+          "pinyin": "diǎn",
+          "startMs": 57665,
+          "endMs": 58065
+        },
+        {
+          "text": "你",
+          "pinyin": "Nǐ",
+          "startMs": 58935,
+          "endMs": 59115
+        },
+        {
+          "text": "找",
+          "pinyin": "zhǎo",
+          "startMs": 59115,
+          "endMs": 59375
+        },
+        {
+          "text": "词",
+          "pinyin": "cí",
+          "startMs": 59375,
+          "endMs": 59665
+        },
+        {
+          "text": "典",
+          "pinyin": "diǎn",
+          "startMs": 59665,
+          "endMs": 60085
+        },
+        {
+          "text": "干",
+          "pinyin": "gàn",
+          "startMs": 60215,
+          "endMs": 60435
+        },
+        {
+          "text": "什",
+          "pinyin": "shén",
+          "startMs": 60435,
+          "endMs": 60665
+        },
+        {
+          "text": "么",
+          "pinyin": "me",
+          "startMs": 60665,
+          "endMs": 60825
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i11",
+      "startMs": 62105,
+      "endMs": 66210,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i12",
+      "startMs": 67725,
+      "endMs": 74535,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i13",
+      "startMs": 74540,
+      "endMs": 76295,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i14",
+      "startMs": 77345,
+      "endMs": 86130,
+      "tokens": [
+        {
+          "text": "别",
+          "pinyin": "Bié",
+          "startMs": 77575,
+          "endMs": 77835
+        },
+        {
+          "text": "查",
+          "pinyin": "chá",
+          "startMs": 77835,
+          "endMs": 78185
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "startMs": 78185,
+          "endMs": 78505
+        },
+        {
+          "text": "休",
+          "pinyin": "xiū",
+          "startMs": 79295,
+          "endMs": 79615
+        },
+        {
+          "text": "息",
+          "pinyin": "xi",
+          "startMs": 79615,
+          "endMs": 79795
+        },
+        {
+          "text": "休",
+          "pinyin": "xiū",
+          "startMs": 79795,
+          "endMs": 80035
+        },
+        {
+          "text": "息",
+          "pinyin": "xi",
+          "startMs": 80035,
+          "endMs": 80215
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba",
+          "startMs": 80215,
+          "endMs": 80475
+        },
+        {
+          "text": "快",
+          "pinyin": "Kuài",
+          "startMs": 81585,
+          "endMs": 81815
+        },
+        {
+          "text": "打",
+          "pinyin": "dǎ",
+          "startMs": 81815,
+          "endMs": 81985
+        },
+        {
+          "text": "开",
+          "pinyin": "kāi",
+          "startMs": 82015,
+          "endMs": 82205
+        },
+        {
+          "text": "电",
+          "pinyin": "diàn",
+          "startMs": 82205,
+          "endMs": 82425
+        },
+        {
+          "text": "脑",
+          "pinyin": "nǎo",
+          "startMs": 82425,
+          "endMs": 82865
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "startMs": 83475,
+          "endMs": 83695
+        },
+        {
+          "text": "看",
+          "pinyin": "kan",
+          "startMs": 83695,
+          "endMs": 83915
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "startMs": 83915,
+          "endMs": 84085
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "startMs": 84085,
+          "endMs": 84355
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "startMs": 84355,
+          "endMs": 84685
+        },
+        {
+          "text": "电",
+          "pinyin": "diàn",
+          "startMs": 84805,
+          "endMs": 84985
+        },
+        {
+          "text": "影",
+          "pinyin": "yǐng",
+          "startMs": 84985,
+          "endMs": 85235
+        },
+        {
+          "text": "光",
+          "pinyin": "guāng",
+          "startMs": 85235,
+          "endMs": 85465
+        },
+        {
+          "text": "盘",
+          "pinyin": "pán",
+          "startMs": 85465,
+          "endMs": 85825
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba",
+          "startMs": 85825,
+          "endMs": 86085
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i16",
+      "startMs": 87185,
+      "endMs": 91435,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i17",
+      "startMs": 91440,
+      "endMs": 92785,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i18",
+      "startMs": 93695,
+      "endMs": 95865,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 104015,
+      "endMs": 129460,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 130375,
+      "endMs": 145250,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 146135,
+      "endMs": 162065,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 163465,
+      "endMs": 182850,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 183535,
+      "endMs": 223175,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 224155,
+      "endMs": 267925,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 268875,
+      "endMs": 286245,
+      "tokens": []
+    }
+  ]
+}

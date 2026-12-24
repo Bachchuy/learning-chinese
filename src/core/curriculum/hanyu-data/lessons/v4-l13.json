@@ -1,0 +1,2405 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v4/l13",
+    "titleHanzi": "第十三课 请把护照和机票给我",
+    "titleVi": "Bài 13 Đưa cho tôi hộ chiếu và vé máy bay",
+    "pdfStart": 41,
+    "pdfEnd": 55,
+    "goals": [
+      "Sử dụng câu chữ '把'",
+      "Biết thêm từ vựng về đi máy bay và làm thủ tục"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1: Đưa cho tôi hộ chiếu và vé máy bay",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "(一) 请把护照和机票给我",
+        "items": [
+          {
+            "page": 41,
+            "speaker": "旁白",
+            "hanzi": "（关建平和妻子夏雨一起坐飞机去国外旅行，夏雨是第一次乘飞机……）",
+            "pinyin": "(Guān Jiànpíng hé qīzi Xià Yǔ yìqǐ zuò fēijī qù guówài lǚxíng, Xià Yǔ shì dì yí cì chéng fēijī...)",
+            "meaning": "(Quan Kiến Bình và vợ là Hạ Vũ cùng đi máy bay ra nước ngoài du lịch, Hạ Vũ đi máy bay lần đầu tiên...)",
+            "id": "b01-i01"
+          },
+          {
+            "page": 41,
+            "speaker": "关建平",
+            "hanzi": "(对夏雨) 我们先去办理登机手续，把行李托运了。",
+            "pinyin": "(Duì Xià Yǔ) Wǒmen xiān qù bànlǐ dēngjī shǒuxù, bǎ xíngli tuōyùn le.",
+            "meaning": "(Nói với Hạ Vũ) Chúng ta đi làm thủ tục lên máy bay trước, gửi hành lý ký gửi đã.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 41,
+            "speaker": "服务员",
+            "hanzi": "请把护照和机票给我。哪个箱子要托运？把它放上去吧。这是登机牌，请拿好。",
+            "pinyin": "Qǐng bǎ hùzhào hé jīpiào gěi wǒ. Nǎge xiāngzi yào tuōyùn? Bǎ tā fàng shàng qù ba. Zhè shì dēngjīpái, qǐng ná hǎo.",
+            "meaning": "Xin đưa cho tôi hộ chiếu và vé máy bay. Cái vali nào cần ký gửi? Hãy đặt nó lên đi. Đây là thẻ lên máy bay, xin cầm cho tốt.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 41,
+            "speaker": "关建平",
+            "hanzi": "谢谢。",
+            "pinyin": "Xièxie.",
+            "meaning": "Cảm ơn.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 41,
+            "speaker": "旁白",
+            "hanzi": "……",
+            "pinyin": "...",
+            "meaning": "...",
+            "id": "b01-i05"
+          },
+          {
+            "page": 41,
+            "speaker": "旁白",
+            "hanzi": "(夏雨通过安全检查门时, 安全检查门发出响声……)",
+            "pinyin": "(Xià Yǔ tōngguò ānquán jiǎnchá mén shí, ānquán jiǎnchá mén fāchū xiǎngshēng...)",
+            "meaning": "(Hạ Vũ đi qua cửa kiểm tra an ninh, cửa kiểm tra an ninh phát ra tiếng kêu...)",
+            "id": "b01-i06"
+          },
+          {
+            "page": 41,
+            "speaker": "服务员",
+            "hanzi": "你口袋里装的是什么？",
+            "pinyin": "Nǐ kǒudai lǐ zhuāng de shì shénme?",
+            "meaning": "Trong túi của bạn đựng cái gì vậy?",
+            "id": "b01-i07"
+          },
+          {
+            "page": 41,
+            "speaker": "夏雨",
+            "hanzi": "没有什么呀！",
+            "pinyin": "Méiyǒu shénme ya!",
+            "meaning": "Không có gì cả!",
+            "id": "b01-i08"
+          },
+          {
+            "page": 41,
+            "speaker": "服务员",
+            "hanzi": "请把口袋里的东西都掏出来。",
+            "pinyin": "Qǐng bǎ kǒudai lǐ de dōngxi dōu tāo chūlái.",
+            "meaning": "Xin móc hết đồ trong túi ra.",
+            "id": "b01-i09"
+          },
+          {
+            "page": 42,
+            "speaker": "夏雨",
+            "hanzi": "啊，是几把钥匙和两个硬币。",
+            "pinyin": "A, shì jǐ bǎ yàoshi hé liǎng gè yìngbì.",
+            "meaning": "À, là mấy chìa khóa và hai đồng tiền xu.",
+            "id": "b01-i10"
+          },
+          {
+            "page": 42,
+            "speaker": "服务员",
+            "hanzi": "好了。请进去吧。",
+            "pinyin": "Hǎo le. Qǐng jìn qù ba.",
+            "meaning": "Được rồi. Xin mời vào.",
+            "id": "b01-i11"
+          },
+          {
+            "page": 42,
+            "speaker": "旁白",
+            "hanzi": "(在飞机上)",
+            "pinyin": "(Zài fēijī shàng)",
+            "meaning": "(Trên máy bay)",
+            "id": "b01-i12"
+          },
+          {
+            "page": 42,
+            "speaker": "关建平",
+            "hanzi": "把手提包放进行李箱里去吧。",
+            "pinyin": "Bǎ shǒutíbāo fàng jìn xíngli xiāng lǐ qù ba.",
+            "meaning": "Cho túi xách tay vào vali hành lý đi.",
+            "id": "b01-i13"
+          },
+          {
+            "page": 42,
+            "speaker": "夏雨",
+            "hanzi": "等一下儿，先把相机拿出来，我想在飞机上照两张照片。",
+            "pinyin": "Děng yíxiàr, xiān bǎ xiàngjī ná chūlái, wǒ xiǎng zài fēijī shàng zhào liǎng zhāng zhàopiàn.",
+            "meaning": "Đợi chút đã, lấy máy ảnh ra trước đã, em muốn chụp hai bức ảnh trên máy bay.",
+            "id": "b01-i14"
+          },
+          {
+            "page": 42,
+            "speaker": "旁白",
+            "hanzi": "（关建平把相机从手提包里拿出来）",
+            "pinyin": "(Guān Jiànpíng bǎ xiàngjī cóng shǒutíbāo lǐ ná chūlái)",
+            "meaning": "(Quan Kiến Bình lấy máy ảnh từ trong túi xách tay ra)",
+            "id": "b01-i15"
+          },
+          {
+            "page": 42,
+            "speaker": "关建平",
+            "hanzi": "给你。对了，相机里还没有电池呢，我先把电池装上。",
+            "pinyin": "Gěi nǐ. Duìle, xiàngjī lǐ hái méiyǒu diànchí ne, wǒ xiān bǎ diànchí zhuāng shàng.",
+            "meaning": "Cho em này. Đúng rồi, trong máy ảnh vẫn chưa có pin, anh lắp pin vào trước đã.",
+            "id": "b01-i16"
+          },
+          {
+            "page": 42,
+            "speaker": "旁白",
+            "hanzi": "……",
+            "pinyin": "...",
+            "meaning": "...",
+            "id": "b01-i17"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          41,
+          42
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2: Bạn bật đèn lên đi",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "(二) 你把灯打开",
+        "items": [
+          {
+            "page": 42,
+            "speaker": "旁白",
+            "hanzi": "(夏雨把小桌下边的画报抽出来看)",
+            "pinyin": "(Xià Yǔ bǎ xiǎo zhuō xiàbian de huàbào chōu chūlái kàn)",
+            "meaning": "(Hạ Vũ rút tờ họa báo ở dưới bàn nhỏ ra xem)",
+            "id": "b02-i01"
+          },
+          {
+            "page": 42,
+            "speaker": "夏雨",
+            "hanzi": "这里边有点儿暗。",
+            "pinyin": "Zhèlǐ biān yǒudiǎnr àn.",
+            "meaning": "Ở đây hơi tối.",
+            "id": "b02-i02"
+          },
+          {
+            "page": 42,
+            "speaker": "关建平",
+            "hanzi": "你把灯打开。",
+            "pinyin": "Nǐ bǎ dēng dǎkāi.",
+            "meaning": "Em bật đèn lên đi.",
+            "id": "b02-i03"
+          },
+          {
+            "page": 42,
+            "speaker": "夏雨",
+            "hanzi": "开关在哪儿呢？",
+            "pinyin": "Kāiguān zài nǎr ne?",
+            "meaning": "Công tắc ở đâu vậy?",
+            "id": "b02-i04"
+          },
+          {
+            "page": 42,
+            "speaker": "关建平",
+            "hanzi": "在座位的扶手上。",
+            "pinyin": "Zài zuòwèi de fúshǒu shàng.",
+            "meaning": "Ở tay vịn của chỗ ngồi.",
+            "id": "b02-i05"
+          },
+          {
+            "page": 42,
+            "speaker": "空姐",
+            "hanzi": "飞机马上就要起飞了，请把安全带系好，把手机关上",
+            "pinyin": "Fēijī mǎshàng jiù yào qǐfēi le, qǐng bǎ ānquándài jì hǎo, bǎ shǒujī guān shàng",
+            "meaning": "Máy bay sắp cất cánh rồi, xin hãy thắt dây an toàn cho tốt, tắt điện thoại đi",
+            "id": "b02-i06"
+          },
+          {
+            "page": 42,
+            "speaker": "旁白",
+            "hanzi": "……",
+            "pinyin": "...",
+            "meaning": "...",
+            "id": "b02-i07"
+          },
+          {
+            "page": 42,
+            "speaker": "夏雨",
+            "hanzi": "我还不会系安全带呢。",
+            "pinyin": "Wǒ hái bú huì jì ānquándài ne.",
+            "meaning": "Em vẫn chưa biết thắt dây an toàn.",
+            "id": "b02-i08"
+          },
+          {
+            "page": 42,
+            "speaker": "关建平",
+            "hanzi": "把这个插头往里一插就行了。",
+            "pinyin": "Bǎ zhège chātóu wǎng lǐ yì chā jiù xíng le.",
+            "meaning": "Cắm cái phích cắm này vào trong là được.",
+            "id": "b02-i09"
+          },
+          {
+            "page": 42,
+            "speaker": "夏雨",
+            "hanzi": "怎么打开呢？",
+            "pinyin": "Zěnme dǎkāi ne?",
+            "meaning": "Mở ra thế nào vậy?",
+            "id": "b02-i10"
+          },
+          {
+            "page": 42,
+            "speaker": "关建平",
+            "hanzi": "把卡子扳一下儿就打开了。",
+            "pinyin": "Bǎ qiǎzi bān yíxiàr jiù dǎkāi le.",
+            "meaning": "Bẻ cái kẹp một cái là mở ra rồi.",
+            "id": "b02-i11"
+          },
+          {
+            "page": 42,
+            "speaker": "夏雨",
+            "hanzi": "啊，打开了。你看，咖啡都凉了，快把它喝了吧。",
+            "pinyin": "A, dǎkāi le. Nǐ kàn, kāfēi dōu liáng le, kuài bǎ tā hē le ba.",
+            "meaning": "À, mở rồi. Anh xem, cà phê nguội cả rồi, mau uống nó đi.",
+            "id": "b02-i12"
+          },
+          {
+            "page": 43,
+            "speaker": "旁白",
+            "hanzi": "（关建平把小桌下边的画报抽出来，不小心把杯子碰倒了）",
+            "pinyin": "(Guān Jiànpíng bǎ xiǎo zhuō xiàbian de huàbào chōu chūlái, bù xiǎoxīn bǎ bēizi pèng dǎo le)",
+            "meaning": "(Quan Kiến Bình rút tờ họa báo ở dưới bàn nhỏ ra, không cẩn thận làm đổ cốc)",
+            "id": "b02-i13"
+          },
+          {
+            "page": 43,
+            "speaker": "夏雨",
+            "hanzi": "哎呀！",
+            "pinyin": "Aiyā!",
+            "meaning": "Ái chà!",
+            "id": "b02-i14"
+          },
+          {
+            "page": 43,
+            "speaker": "关建平",
+            "hanzi": "怎么了？",
+            "pinyin": "Zěnme le?",
+            "meaning": "Sao thế?",
+            "id": "b02-i15"
+          },
+          {
+            "page": 43,
+            "speaker": "夏雨",
+            "hanzi": "你把杯子碰倒了，咖啡全洒了。",
+            "pinyin": "Nǐ bǎ bēizi pèng dǎo le, kāfēi quán sǎ le.",
+            "meaning": "Anh làm đổ cốc rồi, cà phê đổ tung tóe hết rồi.",
+            "id": "b02-i16"
+          },
+          {
+            "page": 43,
+            "speaker": "关建平",
+            "hanzi": "快拿纸把它擦擦。",
+            "pinyin": "Kuài ná zhǐ bǎ tā cā cā.",
+            "meaning": "Mau lấy giấy lau nó đi.",
+            "id": "b02-i17"
+          },
+          {
+            "page": 43,
+            "speaker": "旁白",
+            "hanzi": "……",
+            "pinyin": "...",
+            "meaning": "...",
+            "id": "b02-i18"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          42,
+          43
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí",
+        "origin": "source",
+        "items": [
+          {
+            "page": 43,
+            "hanzi": "国外",
+            "pinyin": "guówài",
+            "hanViet": "(quốc ngoại)",
+            "wordType": "(名)",
+            "meaning": "nước ngoài",
+            "id": "b03-i01"
+          },
+          {
+            "page": 43,
+            "hanzi": "乘",
+            "pinyin": "chéng",
+            "hanViet": "(thừa)",
+            "wordType": "(动)",
+            "meaning": "đáp, cưỡi, đi (xe)",
+            "id": "b03-i02"
+          },
+          {
+            "page": 43,
+            "hanzi": "办理",
+            "pinyin": "bànlǐ",
+            "hanViet": "(biện lí)",
+            "wordType": "(动)",
+            "meaning": "xử lý, giải quyết",
+            "id": "b03-i03"
+          },
+          {
+            "page": 43,
+            "hanzi": "登机",
+            "pinyin": "dēng jī",
+            "hanViet": "(đăng cơ)",
+            "meaning": "lên máy bay",
+            "id": "b03-i04"
+          },
+          {
+            "page": 43,
+            "hanzi": "手续",
+            "pinyin": "shǒuxù",
+            "hanViet": "(thủ tục)",
+            "wordType": "(名)",
+            "meaning": "thủ tục",
+            "id": "b03-i05"
+          },
+          {
+            "page": 43,
+            "hanzi": "行李",
+            "pinyin": "xíngli",
+            "hanViet": "(hành lý)",
+            "wordType": "(名)",
+            "meaning": "hành lý",
+            "id": "b03-i06"
+          },
+          {
+            "page": 43,
+            "hanzi": "托运",
+            "pinyin": "tuōyùn",
+            "hanViet": "(thác vận)",
+            "wordType": "(动)",
+            "meaning": "gửi vận chuyển",
+            "id": "b03-i07"
+          },
+          {
+            "page": 43,
+            "hanzi": "机票",
+            "pinyin": "jīpiào",
+            "hanViet": "(cơ phiếu)",
+            "wordType": "(名)",
+            "meaning": "vé máy bay",
+            "id": "b03-i08"
+          },
+          {
+            "page": 43,
+            "hanzi": "票",
+            "pinyin": "piào",
+            "hanViet": "(phiếu)",
+            "wordType": "(名)",
+            "meaning": "phiếu, vé",
+            "id": "b03-i09"
+          },
+          {
+            "page": 43,
+            "hanzi": "登机牌",
+            "pinyin": "dēngjīpái",
+            "hanViet": "(đăng cơ bài)",
+            "wordType": "(名)",
+            "meaning": "thẻ lên máy bay",
+            "id": "b03-i10"
+          },
+          {
+            "page": 43,
+            "hanzi": "通过",
+            "pinyin": "tōngguò",
+            "hanViet": "(thông qua)",
+            "wordType": "(动)",
+            "meaning": "thông qua",
+            "id": "b03-i11"
+          },
+          {
+            "page": 43,
+            "hanzi": "安全",
+            "pinyin": "ānquán",
+            "hanViet": "(an toàn)",
+            "wordType": "(形、名)",
+            "meaning": "an toàn",
+            "id": "b03-i12"
+          },
+          {
+            "page": 43,
+            "hanzi": "发",
+            "pinyin": "fā",
+            "hanViet": "(phát)",
+            "wordType": "(动)",
+            "meaning": "phát, phát ra",
+            "id": "b03-i13"
+          },
+          {
+            "page": 43,
+            "hanzi": "响声",
+            "pinyin": "xiǎngshēng",
+            "hanViet": "(hưởng thanh)",
+            "wordType": "(名)",
+            "meaning": "tiếng, tiếng vang",
+            "id": "b03-i14"
+          },
+          {
+            "page": 44,
+            "hanzi": "装",
+            "pinyin": "zhuāng",
+            "hanViet": "(trang)",
+            "wordType": "(动)",
+            "meaning": "sắp xếp, đựng",
+            "id": "b03-i15"
+          },
+          {
+            "page": 44,
+            "hanzi": "硬币",
+            "pinyin": "yìngbì",
+            "hanViet": "(ngạch tệ)",
+            "wordType": "(名)",
+            "meaning": "tiền kim loại",
+            "id": "b03-i16"
+          },
+          {
+            "page": 44,
+            "hanzi": "掏",
+            "pinyin": "tāo",
+            "hanViet": "(đào)",
+            "wordType": "(动)",
+            "meaning": "móc",
+            "id": "b03-i17"
+          },
+          {
+            "page": 44,
+            "hanzi": "画报",
+            "pinyin": "huàbào",
+            "hanViet": "(họa báo)",
+            "wordType": "(名)",
+            "meaning": "họa báo, báo hình",
+            "id": "b03-i18"
+          },
+          {
+            "page": 44,
+            "hanzi": "暗",
+            "pinyin": "àn",
+            "hanViet": "(âm)",
+            "wordType": "(形)",
+            "meaning": "tối, u ám, âm u",
+            "id": "b03-i19"
+          },
+          {
+            "page": 44,
+            "hanzi": "开关",
+            "pinyin": "kāiguān",
+            "hanViet": "(khai quan)",
+            "wordType": "(名)",
+            "meaning": "công tắc, khóa",
+            "id": "b03-i20"
+          },
+          {
+            "page": 44,
+            "hanzi": "扶手",
+            "pinyin": "fúshǒu",
+            "hanViet": "(phù thủ)",
+            "wordType": "(名)",
+            "meaning": "tay vịn",
+            "id": "b03-i21"
+          },
+          {
+            "page": 44,
+            "hanzi": "空姐",
+            "pinyin": "kōngjiě",
+            "hanViet": "(không thư)",
+            "wordType": "(名)",
+            "meaning": "tiếp viên hàng không",
+            "id": "b03-i22"
+          },
+          {
+            "page": 44,
+            "hanzi": "起飞",
+            "pinyin": "qǐfēi",
+            "hanViet": "(khởi phi)",
+            "wordType": "(动)",
+            "meaning": "cất cánh",
+            "id": "b03-i23"
+          },
+          {
+            "page": 44,
+            "hanzi": "系",
+            "pinyin": "jì",
+            "hanViet": "(hệ)",
+            "wordType": "(动)",
+            "meaning": "buộc, thắt",
+            "id": "b03-i24"
+          },
+          {
+            "page": 44,
+            "hanzi": "安全带",
+            "pinyin": "ānquándài",
+            "hanViet": "(an toàn đái)",
+            "wordType": "(名)",
+            "meaning": "dây an toàn",
+            "id": "b03-i25"
+          },
+          {
+            "page": 44,
+            "hanzi": "带",
+            "pinyin": "dài",
+            "hanViet": "(đái)",
+            "wordType": "(名)",
+            "meaning": "dây, đai",
+            "id": "b03-i26"
+          },
+          {
+            "page": 44,
+            "hanzi": "卡子",
+            "pinyin": "qiǎzi",
+            "hanViet": "(tạp từ)",
+            "wordType": "(名)",
+            "meaning": "cái kẹp",
+            "id": "b03-i27"
+          },
+          {
+            "page": 44,
+            "hanzi": "扳",
+            "pinyin": "bān",
+            "hanViet": "(bản)",
+            "wordType": "(动)",
+            "meaning": "bẻ, gấp",
+            "id": "b03-i28"
+          },
+          {
+            "page": 44,
+            "hanzi": "插头",
+            "pinyin": "chātóu",
+            "hanViet": "(sáp đầu)",
+            "wordType": "(名)",
+            "meaning": "phích cắm, đầu cắm",
+            "id": "b03-i29"
+          },
+          {
+            "page": 44,
+            "hanzi": "凉",
+            "pinyin": "liáng",
+            "hanViet": "(lương)",
+            "wordType": "(形)",
+            "meaning": "nguội, lạnh, mát",
+            "id": "b03-i30"
+          },
+          {
+            "page": 44,
+            "hanzi": "小心",
+            "pinyin": "xiǎoxīn",
+            "hanViet": "(tiểu tâm)",
+            "wordType": "(形、动)",
+            "meaning": "cẩn thận",
+            "id": "b03-i31"
+          },
+          {
+            "page": 44,
+            "hanzi": "杯子",
+            "pinyin": "bēizi",
+            "hanViet": "(bối tử)",
+            "wordType": "(名)",
+            "meaning": "cái cốc, cái ly",
+            "id": "b03-i32"
+          },
+          {
+            "page": 44,
+            "hanzi": "洒",
+            "pinyin": "sǎ",
+            "hanViet": "(sái)",
+            "wordType": "(动)",
+            "meaning": "rơi, vãi, rắc",
+            "id": "b03-i33"
+          },
+          {
+            "id": "b03-i34",
+            "page": 44,
+            "hanzi": "关建平",
+            "pinyin": "Guān Jiànpíng",
+            "hanViet": "(Quan Kiến Bình)",
+            "meaning": "Quan Kiến Bình (tên riêng)"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          43,
+          44
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì",
+        "origin": "source",
+        "items": [
+          {
+            "page": 45,
+            "title": "没有什么呀",
+            "hanzi": "没有什么呀",
+            "pinyin": "Méiyǒu shénme ya",
+            "explanation": "Từ “什么” trong câu không biểu thị nghi vấn mà biểu thị một sự việc không chắc chắn.",
+            "id": "b04-i01"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          45
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp: Câu chữ '把' (2)",
+        "sourceHeading": "语法 Yǔfǎ",
+        "origin": "source",
+        "instructions": "使用“把”字句的要求 — Những yêu cầu dùng câu chữ “把”",
+        "items": [
+          {
+            "page": 45,
+            "title": "Điều kiện 1: Chủ ngữ nhất định là người thực hiện hành động",
+            "explanation": "Chủ ngữ nhất định là người thực hiện động tác mà động từ vị ngữ biểu thị.",
+            "examples": [
+              {
+                "hanzi": "我把照相机给姐姐了。",
+                "pinyin": "Wǒ bǎ zhàoxiàngjī gěi jiějie le.",
+                "meaning": "(“照相机” 是 “我” “给” 姐姐的。)",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "照相机",
+                    "role": "object"
+                  },
+                  {
+                    "text": "给",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "姐姐",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她把药喝了。",
+                "pinyin": "Tā bǎ yào hē le.",
+                "meaning": "(“药” 是 “她” “喝” 的。)",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "药",
+                    "role": "object"
+                  },
+                  {
+                    "text": "喝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          },
+          {
+            "page": 45,
+            "title": "Điều kiện 2: Tân ngữ của chữ '把' là đối tượng liên quan cụ thể",
+            "explanation": "Tân ngữ của chữ “把” đồng thời cũng là đối tượng liên quan của động từ vị ngữ, và phải là đặc chỉ. Loại đặc chỉ này có thể là chỉ rõ cũng có thể là ám chỉ. Cái gọi là “chỉ rõ” là tân ngữ có “这”, “那” hoặc dấu hiệu rõ như định ngữ; ám chỉ là trước tân ngữ không có những dấu hiệu đó, nhưng người nói nghĩ tới được người nghe hiểu rõ nhờ ngữ cảnh.",
+            "examples": [],
+            "id": "b05-i02"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          45
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp (tiếp theo)",
+        "sourceHeading": "3",
+        "origin": "source",
+        "instructions": "Đọc và giải thích cấu trúc ngữ pháp",
+        "items": [
+          {
+            "page": 46,
+            "title": "Thành phần khác sau động từ trong câu chữ 把",
+            "explanation": "Động từ phía sau chữ 把 nhất định phải có thành phần khác, nói rõ kết quả hoặc ảnh hưởng do động từ phát sinh. Cái gọi là “thành phần khác” là: 了, động từ lặp lại, tân ngữ hoặc bổ ngữ của động từ.",
+            "examples": [
+              {
+                "hanzi": "把要托运的行李放上来吧。",
+                "pinyin": "Bǎ yào tuōyùn de xíngli fàng shànglái ba.",
+                "meaning": "Hãy đặt hành lý ký gửi lên đây nhé.",
+                "segments": [
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "要托运的行李",
+                    "role": "object"
+                  },
+                  {
+                    "text": "放",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上来",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "请把窗户开开。",
+                "pinyin": "Qǐng bǎ chuānghu kāikāi.",
+                "meaning": "Xin hãy mở cửa sổ ra.",
+                "segments": [
+                  {
+                    "text": "请",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "窗户",
+                    "role": "object"
+                  },
+                  {
+                    "text": "开开",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你把卡子按一下儿。",
+                "pinyin": "Nǐ bǎ qiǎzi àn yí xiàr.",
+                "meaning": "Bạn ấn cái khóa (chốt) một chút.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "卡子",
+                    "role": "object"
+                  },
+                  {
+                    "text": "按",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一下儿",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我把桌子擦擦。",
+                "pinyin": "Wǒ bǎ zhuōzi cācā.",
+                "meaning": "Tôi lau bàn đây.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "桌子",
+                    "role": "object"
+                  },
+                  {
+                    "text": "擦擦",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          },
+          {
+            "page": 46,
+            "title": "Vị trí của phó từ phủ định và động từ năng nguyện trong câu chữ 把",
+            "explanation": "Phó từ phủ định “没 (有)” hoặc động từ năng nguyện cần đặt trước câu chữ “把”, không thể đặt trước động từ.",
+            "examples": [
+              {
+                "hanzi": "你没把口袋里的东西都掏出来。",
+                "pinyin": "Nǐ méi bǎ kǒudài lǐ de dōngxi dōu tāo chūlái.",
+                "meaning": "Bạn không móc hết đồ trong túi ra.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "口袋里的东西",
+                    "role": "object"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "掏",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "出来",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你要把口袋里的东西都掏出来。",
+                "pinyin": "Nǐ yào bǎ kǒudài lǐ de dōngxi dōu tāo chūlái.",
+                "meaning": "Bạn phải móc hết đồ trong túi ra.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "要",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "口袋里的东西",
+                    "role": "object"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "掏",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "出来",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i02"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          46
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "Phân biệt âm, thanh điệu và đọc thành tiếng các cụm từ. Đây là bài luyện đọc, không phải câu hỏi có đáp án văn bản.",
+        "items": [
+          {
+            "page": 46,
+            "prompt": "1. 辨音辨调 Pronunciations and tones",
+            "columns": [
+              "A",
+              "B",
+              "A",
+              "B"
+            ],
+            "rows": [
+              [
+                "jīpiào",
+                "xīpiào",
+                "tuōyùn",
+                "duōyún"
+              ],
+              [
+                "xíngli",
+                "xīnlǐ",
+                "dēng jī",
+                "dēngjì"
+              ],
+              [
+                "shǒuxù",
+                "shǒuxí",
+                "jiǎnchá",
+                "jiānchá"
+              ]
+            ],
+            "id": "b07-i01"
+          },
+          {
+            "page": 46,
+            "prompt": "2. 朗读 Read out the following phrases\n把空调开开\n把电视开开\n把窗户开开\n把手机开开\n把安全带系好\n把领带系好\n把护照放好\n把衣服穿好\n把机票给我\n把书给我\n把作业给我\n把钱给我\n把箱子放上去\n把行李放上去\n把相机拿出来\n把手机拿出来\n把电池装上\n把衣服穿上\n把相机拿上\n把伞带上\n把卡子扳一下儿\n把门关一下儿\n把杯子碰倒了\n把自行车碰倒了",
+            "answerSource": "none",
+            "id": "b07-i02"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          46,
+          47
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "matrix",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises",
+        "origin": "source",
+        "instructions": "Thay thế từ vựng vào câu mẫu",
+        "items": [
+          {
+            "page": 47,
+            "prompt": "Mẫu:\n把机票和护照给我。\nTừ thay thế: 作业本/老师；那件礼物/安娜；这件红毛衣/妹妹；这本词典/弟弟；这张照片/朋友",
+            "columns": [
+              "Cột 1",
+              "Cột 2"
+            ],
+            "rows": [
+              [
+                "作业本",
+                "老师"
+              ],
+              [
+                "那件礼物",
+                "安娜"
+              ],
+              [
+                "这件红毛衣",
+                "妹妹"
+              ],
+              [
+                "这本词典",
+                "弟弟"
+              ],
+              [
+                "这张照片",
+                "朋友"
+              ]
+            ],
+            "id": "b08-i01",
+            "answer": [
+              "把作业本给老师。",
+              "把那件礼物给安娜。",
+              "把这件红毛衣给妹妹。",
+              "把这本词典给弟弟。",
+              "把这张照片给朋友。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 47,
+            "prompt": "Mẫu:\n请把灯开开。\nTừ thay thế: 窗户/打开；箱子/打开；电视/打开；手机/关上；空调/关上",
+            "columns": [
+              "Cột 1",
+              "Cột 2"
+            ],
+            "rows": [
+              [
+                "窗户",
+                "打开"
+              ],
+              [
+                "箱子",
+                "打开"
+              ],
+              [
+                "电视",
+                "打开"
+              ],
+              [
+                "手机",
+                "关上"
+              ],
+              [
+                "空调",
+                "关上"
+              ]
+            ],
+            "id": "b08-i02",
+            "answer": [
+              "请把窗户打开。",
+              "请把箱子打开。",
+              "请把电视打开。",
+              "请把手机关上。",
+              "请把空调关上。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 47,
+            "prompt": "Mẫu:\nA: 你把电池装上了没有？\nB: 还没有呢。\nTừ thay thế: 作业/做完；晚饭/做好；行李/准备好；插头/插上；生词/记住",
+            "answerSource": "model-suggested",
+            "id": "b08-i03",
+            "answer": [
+              "A: 你把作业做完了没有？\nB: 还没有呢。",
+              "A: 你把晚饭做好了没有？\nB: 还没有呢。",
+              "A: 你把行李准备好了没有？\nB: 还没有呢。",
+              "A: 你把插头插上了没有？\nB: 还没有呢。",
+              "A: 你把生词记住了没有？\nB: 还没有呢。"
+            ]
+          },
+          {
+            "page": 48,
+            "prompt": "Mẫu:\n快把咖啡喝了吧。\nTừ thay thế: 作业/做；衣服/洗；药/吃；这本书/还；这些美元/换",
+            "columns": [
+              "Cột 1",
+              "Cột 2"
+            ],
+            "rows": [
+              [
+                "作业",
+                "做"
+              ],
+              [
+                "衣服",
+                "洗"
+              ],
+              [
+                "药",
+                "吃"
+              ],
+              [
+                "这本书",
+                "还"
+              ],
+              [
+                "这些美元",
+                "换"
+              ]
+            ],
+            "id": "b08-i04",
+            "answer": [
+              "快把作业做了吧。",
+              "快把衣服洗了吧。",
+              "快把药吃了吧。",
+              "快把这本书还了吧。",
+              "快把这些美元换了吧。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 48,
+            "prompt": "Mẫu:\n把卡子扳一下儿。\nTừ thay thế: 这张报/看；门/关；这件衣服/洗；今天的生词/预习；昨天的语法/复习",
+            "columns": [
+              "Cột 1",
+              "Cột 2"
+            ],
+            "rows": [
+              [
+                "这张报",
+                "看"
+              ],
+              [
+                "门",
+                "关"
+              ],
+              [
+                "这件衣服",
+                "洗"
+              ],
+              [
+                "今天的生词",
+                "预习"
+              ],
+              [
+                "昨天的语法",
+                "复习"
+              ]
+            ],
+            "id": "b08-i05",
+            "answer": [
+              "把这张报看一下儿。",
+              "把门关一下儿。",
+              "把这件衣服洗一下儿。",
+              "把今天的生词预习一下儿。",
+              "把昨天的语法复习一下儿。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 48,
+            "prompt": "Mẫu:\nA: 你把照相机拿出来了没有？\nB: 没有。\nTừ thay thế: 机票/放进去；插头/插进去；包裹/取回来；信/发出去；手机/拿出来",
+            "answerSource": "model-suggested",
+            "id": "b08-i06",
+            "answer": [
+              "A: 你把机票放进去了没有？\nB: 没有。我没有把机票放进去。",
+              "A: 你把插头插进去了没有？\nB: 没有。我没有把插头插进去。",
+              "A: 你把包裹取回来了没有？\nB: 没有。我没有把包裹取回来。",
+              "A: 你把信发出去了没有？\nB: 没有。我没有把信发出去。",
+              "A: 你把手机拿出来了没有？\nB: 没有。我没有把手机拿出来。"
+            ]
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          47,
+          48
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "word-bank",
+        "title": "Chọn từ điền trống",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in blanks",
+        "origin": "source",
+        "instructions": "Chọn từ trong bảng để điền vào chỗ trống",
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "登机"
+          },
+          {
+            "id": "w2",
+            "text": "放"
+          },
+          {
+            "id": "w3",
+            "text": "装"
+          },
+          {
+            "id": "w4",
+            "text": "倒"
+          },
+          {
+            "id": "w5",
+            "text": "出来"
+          },
+          {
+            "id": "w7",
+            "text": "系"
+          },
+          {
+            "id": "w8",
+            "text": "屋子"
+          },
+          {
+            "id": "w9",
+            "text": "插"
+          },
+          {
+            "id": "w10",
+            "text": "把"
+          }
+        ],
+        "items": [
+          {
+            "page": 49,
+            "prompt": "(1) 请_______机票和护照给我看一下儿。",
+            "answer": [
+              "把"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i01"
+          },
+          {
+            "page": 49,
+            "prompt": "(2) 把要托运的行李_______上去吧。",
+            "answer": [
+              "放"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i02"
+          },
+          {
+            "page": 49,
+            "prompt": "(3) 先生，请把_______牌拿出来。",
+            "answer": [
+              "登机"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i03"
+          },
+          {
+            "page": 49,
+            "prompt": "(4) 小心，别把茶杯碰_______了。",
+            "answer": [
+              "倒"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i04"
+          },
+          {
+            "page": 49,
+            "prompt": "(5) 帮我把手机从提包里拿_______。",
+            "answer": [
+              "出来"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i05"
+          },
+          {
+            "page": 49,
+            "prompt": "(6) 我给你把电池_______上。",
+            "answer": [
+              "装"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i06"
+          },
+          {
+            "page": 49,
+            "prompt": "(7) _______里有点儿热，快把空调开开吧。",
+            "answer": [
+              "屋子"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i07"
+          },
+          {
+            "page": 49,
+            "prompt": "(8) 飞机要起飞了，请大家把安全带_______上。",
+            "answer": [
+              "系"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i08"
+          },
+          {
+            "page": 49,
+            "prompt": "(9) 把这个插头_______进去就行了。",
+            "answer": [
+              "插"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i09"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          49
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền động từ hoặc bổ ngữ thích hợp",
+        "sourceHeading": "4 填上合适的动词或补语 Fill in blanks with proper verbs or complements",
+        "origin": "source",
+        "instructions": "Điền động từ hoặc bổ ngữ thích hợp vào chỗ trống",
+        "items": [
+          {
+            "page": 49,
+            "prompt": "(1) 你把这几件衣服给我洗_______。",
+            "answerSource": "open-ended",
+            "id": "b10-i01",
+            "answer": [
+              "干净"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(2) 师傅，请把这辆车_______。",
+            "answerSource": "open-ended",
+            "id": "b10-i02",
+            "answer": [
+              "修好"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(3) 希望大家把新课_______。",
+            "answerSource": "open-ended",
+            "id": "b10-i03",
+            "answer": [
+              "预习好"
+            ]
+          },
+          {
+            "page": 49,
+            "prompt": "(4) 你要想办法把他找_______。",
+            "answerSource": "open-ended",
+            "id": "b10-i04",
+            "answer": [
+              "回来"
+            ]
+          },
+          {
+            "page": 50,
+            "prompt": "(5) 我已经把那本书_______图书馆了。",
+            "answerSource": "open-ended",
+            "id": "b10-i05",
+            "answer": [
+              "还给"
+            ]
+          },
+          {
+            "page": 50,
+            "prompt": "(6) 我把手提包放_______了。",
+            "answerSource": "open-ended",
+            "id": "b10-i06",
+            "answer": [
+              "在家里"
+            ]
+          },
+          {
+            "page": 50,
+            "prompt": "(7) 你去银行把这些钱取_______。",
+            "answerSource": "open-ended",
+            "id": "b10-i07",
+            "answer": [
+              "出来"
+            ]
+          },
+          {
+            "page": 50,
+            "prompt": "(8) 请把这张桌子搬到楼_______。",
+            "answerSource": "open-ended",
+            "id": "b10-i08",
+            "answer": [
+              "上去"
+            ]
+          },
+          {
+            "page": 50,
+            "prompt": "(9) A: 你把机票订_______了吗？\nB: 还没有呢。",
+            "answerSource": "open-ended",
+            "id": "b10-i09",
+            "answer": [
+              "好"
+            ]
+          },
+          {
+            "page": 50,
+            "prompt": "(10) A: 你把作业_______老师了没有？\nB: 我昨天就_______了。",
+            "answerSource": "open-ended",
+            "id": "b10-i10",
+            "answer": [
+              "交给",
+              "交给老师"
+            ]
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          49,
+          50
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "multiple-choice",
+        "title": "Điền từ trong ngoặc vào vị trí thích hợp",
+        "sourceHeading": "5 把括号里的词加在适当的位置上",
+        "origin": "source",
+        "instructions": "Chọn vị trí A, B, C hoặc D để đặt từ trong ngoặc.",
+        "items": [
+          {
+            "page": 50,
+            "prompt": "(1) A 他 B 没把我的车 C 修好呢，我们打的 D 去吧。 (还)",
+            "answerSource": "model-suggested",
+            "id": "b11-i01",
+            "answer": [
+              "B"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "text": "Vị trí A"
+              },
+              {
+                "id": "B",
+                "text": "Vị trí B"
+              },
+              {
+                "id": "C",
+                "text": "Vị trí C"
+              },
+              {
+                "id": "D",
+                "text": "Vị trí D"
+              }
+            ]
+          },
+          {
+            "page": 50,
+            "prompt": "(2) A 我 B 把这件事 C 告诉他，你也别 D 告诉他，好吗？ (不想)",
+            "answerSource": "model-suggested",
+            "id": "b11-i02",
+            "answer": [
+              "B"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "text": "Vị trí A"
+              },
+              {
+                "id": "B",
+                "text": "Vị trí B"
+              },
+              {
+                "id": "C",
+                "text": "Vị trí C"
+              },
+              {
+                "id": "D",
+                "text": "Vị trí D"
+              }
+            ]
+          },
+          {
+            "page": 50,
+            "prompt": "(3) 生词 A 这么多，我不知道 B 才能 C 把这些生词 D 都记住。 (怎样)",
+            "answerSource": "model-suggested",
+            "id": "b11-i03",
+            "answer": [
+              "B"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "text": "Vị trí A"
+              },
+              {
+                "id": "B",
+                "text": "Vị trí B"
+              },
+              {
+                "id": "C",
+                "text": "Vị trí C"
+              },
+              {
+                "id": "D",
+                "text": "Vị trí D"
+              }
+            ]
+          },
+          {
+            "page": 50,
+            "prompt": "(4) 接到电话以后，他就开 A 车到 B 机场 C 接朋友去 D。 (了)",
+            "answerSource": "model-suggested",
+            "id": "b11-i04",
+            "answer": [
+              "D"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "text": "Vị trí A"
+              },
+              {
+                "id": "B",
+                "text": "Vị trí B"
+              },
+              {
+                "id": "C",
+                "text": "Vị trí C"
+              },
+              {
+                "id": "D",
+                "text": "Vị trí D"
+              }
+            ]
+          },
+          {
+            "page": 50,
+            "prompt": "(5) 我 A 把今天的课文 B 再 C 复习复习，有的地方我 D 还不太懂。 (想)",
+            "answerSource": "model-suggested",
+            "id": "b11-i05",
+            "answer": [
+              "A"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "text": "Vị trí A"
+              },
+              {
+                "id": "B",
+                "text": "Vị trí B"
+              },
+              {
+                "id": "C",
+                "text": "Vị trí C"
+              },
+              {
+                "id": "D",
+                "text": "Vị trí D"
+              }
+            ]
+          },
+          {
+            "page": 50,
+            "prompt": "(6) 现在 C 把书 D 打开，请 A 先 B 听我说。（不要）",
+            "answerSource": "model-suggested",
+            "id": "b11-i06",
+            "answer": [
+              "C"
+            ],
+            "options": [
+              {
+                "id": "A",
+                "text": "Vị trí A"
+              },
+              {
+                "id": "B",
+                "text": "Vị trí B"
+              },
+              {
+                "id": "C",
+                "text": "Vị trí C"
+              },
+              {
+                "id": "D",
+                "text": "Vị trí D"
+              }
+            ]
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          50
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Dùng câu chữ \"把\" hoàn thành hội thoại",
+        "sourceHeading": "6 用“把”字句完成会话",
+        "origin": "source",
+        "instructions": "Dùng câu chữ 把 để hoàn thành các đoạn hội thoại sau",
+        "items": [
+          {
+            "page": 50,
+            "prompt": "(1) A: 安全带怎么系？\nB: _______________________。",
+            "answerSource": "open-ended",
+            "id": "b12-i01",
+            "answer": [
+              "把安全带系好就行了"
+            ]
+          },
+          {
+            "page": 50,
+            "prompt": "(2) A: 照相机里的电池没电了。\nB: _______________________。",
+            "answerSource": "open-ended",
+            "id": "b12-i02",
+            "answer": [
+              "把电池换一下儿吧"
+            ]
+          },
+          {
+            "page": 50,
+            "prompt": "(3) A: 把酒杯碰倒了，酒洒了一桌子。\nB: 没关系，_______________________。",
+            "answerSource": "open-ended",
+            "id": "b12-i03",
+            "answer": [
+              "把桌子擦干净吧"
+            ]
+          },
+          {
+            "id": "b12-i04",
+            "page": 51,
+            "prompt": "(4) A: 空调开得太大了，我觉得有点儿冷。\nB: ______。",
+            "answer": [
+              "把空调关小一点儿吧"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b12-i05",
+            "page": 51,
+            "prompt": "(5) A: 外边刮大风了。\nB: 窗户还开着呢。______。",
+            "answer": [
+              "快把窗户关上吧"
+            ],
+            "answerSource": "open-ended"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          50,
+          51
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Chuyển câu khẳng định sang câu phủ định",
+        "sourceHeading": "把下列肯定句改成否定句",
+        "origin": "source",
+        "instructions": "Chuyển câu khẳng định sang câu phủ định. Ví dụ: 我把衣服洗完了。→ 我没把衣服洗完。/ 我还没把衣服洗完呢。",
+        "items": [
+          {
+            "page": 51,
+            "prompt": "(1) 我把伞放在车里了。",
+            "answerSource": "model-suggested",
+            "id": "b13-i02",
+            "answer": [
+              "我没把伞放在车里。"
+            ]
+          },
+          {
+            "page": 51,
+            "prompt": "(2) 她把电脑关上了。",
+            "answerSource": "model-suggested",
+            "id": "b13-i03",
+            "answer": [
+              "她没把电脑关上。"
+            ]
+          },
+          {
+            "page": 51,
+            "prompt": "(3) 我已经把书还给图书馆了。",
+            "answerSource": "model-suggested",
+            "id": "b13-i04",
+            "answer": [
+              "我还没把书还给图书馆。"
+            ]
+          },
+          {
+            "page": 51,
+            "prompt": "(4) 我记得你已经把手机拿出来了。",
+            "answerSource": "model-suggested",
+            "id": "b13-i05",
+            "answer": [
+              "我记得你还没把手机拿出来。"
+            ]
+          },
+          {
+            "page": 51,
+            "prompt": "(5) 我已经把那些照片寄回去了。",
+            "answerSource": "model-suggested",
+            "id": "b13-i06",
+            "answer": [
+              "我还没把那些照片寄回去。"
+            ]
+          },
+          {
+            "page": 51,
+            "prompt": "(6) 我把钥匙从车上拔下来了。",
+            "answerSource": "model-suggested",
+            "id": "b13-i07",
+            "answer": [
+              "我没把钥匙从车上拔下来。"
+            ]
+          },
+          {
+            "page": 51,
+            "prompt": "(7) 他把相机忘在家里了。",
+            "answerSource": "model-suggested",
+            "id": "b13-i08",
+            "answer": [
+              "他没把相机忘在家里。"
+            ]
+          },
+          {
+            "page": 51,
+            "prompt": "(8) 他们已经把鲁迅的这篇小说拍成电影了。",
+            "answerSource": "model-suggested",
+            "id": "b13-i09",
+            "answer": [
+              "他们还没把鲁迅的这篇小说拍成电影。"
+            ]
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          51
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 52,
+            "prompt": "(1) 请你把一本画报给我看看。",
+            "answer": [
+              "请把那本画报递给我看看。",
+              "我看看那本画报，好吗？"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 168,
+            "id": "b14-i01"
+          },
+          {
+            "page": 52,
+            "prompt": "(2) 以前我没把天安门看见过。",
+            "answer": [
+              "以前我见过天安门。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 168,
+            "id": "b14-i02"
+          },
+          {
+            "page": 52,
+            "prompt": "(3) 外边很冷，快把大衣穿穿。",
+            "answer": [
+              "外边很冷，快把大衣穿上。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 168,
+            "id": "b14-i03"
+          },
+          {
+            "page": 52,
+            "prompt": "(4) 我来中国以后，很把朋友想。",
+            "answer": [
+              "我来中国以后，很想朋友。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 168,
+            "id": "b14-i04"
+          },
+          {
+            "page": 52,
+            "prompt": "(5) 他把五瓶啤酒能喝完。",
+            "answer": [
+              "他能把五瓶啤酒喝完。",
+              "他能喝五瓶啤酒。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 168,
+            "id": "b14-i05"
+          },
+          {
+            "page": 52,
+            "prompt": "(6) 你知道，我很把我的狗喜欢。",
+            "answer": [
+              "你知道，我很喜欢狗。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 168,
+            "id": "b14-i06"
+          },
+          {
+            "page": 52,
+            "prompt": "(7) 我看见玛丽把宿舍进去了。",
+            "answer": [
+              "我看见玛丽进宿舍去了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 168,
+            "id": "b14-i07"
+          },
+          {
+            "page": 52,
+            "prompt": "(8) 我没把中国来以前不会说汉语。",
+            "answer": [
+              "我来中国以前不会说汉语。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 168,
+            "id": "b14-i08"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          52
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "open-writing",
+        "title": "Dùng câu chữ “把” nói theo tình hình",
+        "sourceHeading": "遇到下列情景用“把”字句怎么说",
+        "origin": "source",
+        "instructions": "Dùng câu chữ “把” nói theo tình huống sau",
+        "items": [
+          {
+            "page": 52,
+            "prompt": "(1) 屋里太热，你想请服务员把空调开开。",
+            "id": "b15-i01",
+            "answer": [
+              "您好，能不能请您把空调开开？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 52,
+            "prompt": "(2) 老师要你把作业本子给他，你还没有做完，怎么对老师说？",
+            "id": "b15-i02",
+            "answer": [
+              "老师，对不起，我还没把作业做完，做完以后再给您，好吗？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 52,
+            "prompt": "(3) 你去银行换钱，小姐问你换什么钱，你怎么说？",
+            "id": "b15-i03",
+            "answer": [
+              "我想把美元换成人民币。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 52,
+            "prompt": "(4) 在火车上，一位老人想把他的提包放在行李架上，但他自己不能放上去，你要帮助他，怎么说？",
+            "id": "b15-i04",
+            "answer": [
+              "您别着急，我帮您把提包放到行李架上吧。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          52
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "cloze",
+        "title": "Điền trống",
+        "sourceHeading": "综合填空",
+        "origin": "source",
+        "instructions": "Điền vào chỗ trống",
+        "items": [
+          {
+            "page": 53,
+            "hanzi": "找钱",
+            "pinyin": "zhǎo qián",
+            "meaning": "Thối tiền",
+            "id": "b16-i01"
+          },
+          {
+            "page": 53,
+            "prompt": "下班以后，天都快黑①____，我想顺便买点菜带回家，就向一个菜摊走去。卖菜的是一个小伙子。问了价钱以后，我拿起一把菜，对他说：“②____ 这些菜给我称一下儿。”“您给三块吧！”他称了以后说。“给，找吧。”我给了他一张十元的钱。“您没零钱吗？”他问。“没有了，就这一张。”他找了半天，才把一把零钱放③____我手里说：“您数一数够吗？”我接过钱没有数，往口袋里一塞，拿起菜，骑上车就走了。骑了一会儿，我忽然觉得不对，就想，他找了我多少钱啊，我从车上下④____。从口袋里把钱拿出来认真地数⑤____数，小伙子找了我97元，多找给我90块钱。还回去不回去呢？已经走这么远了……就在我这么想的时候，脸上马上觉得发热。我怎么会有这种不好的想法，我的心也变坏了吗？想到这儿，就立刻骑上车回去找那个卖菜的小伙子。天已经黑了。我远远看见那个小伙子正准备走，就跑过去⑥____他叫住：“喂，等一下。”“怎么了？”小伙子问我。“你把钱找错了。”“少找了吗？”“不，你多找了。”“不会吧？”“怎么不会呢，你把我给你的十块钱看⑦____一百块的了。”我说，“给，这是你多找的九十块钱。”我把多的钱还给他。他有点儿不太相信地把钱接过⑧____，很快，就感激地对我说：“谢谢了！大哥，谢谢你了！你真是好人。”我没有说话，骑上车就走了。这时，我心里才觉得轻松了。",
+            "id": "b16-i02",
+            "answer": [
+              "了",
+              "把",
+              "在",
+              "来",
+              "一",
+              "把",
+              "成",
+              "去"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          53,
+          54
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 54,
+            "hanzi": "价钱",
+            "pinyin": "jiàqián",
+            "meaning": "giá tiền",
+            "id": "b17-i01"
+          },
+          {
+            "page": 54,
+            "hanzi": "称",
+            "pinyin": "chēng",
+            "meaning": "cân",
+            "id": "b17-i02"
+          },
+          {
+            "page": 54,
+            "hanzi": "零钱",
+            "pinyin": "língqián",
+            "meaning": "tiền lẻ",
+            "id": "b17-i03"
+          },
+          {
+            "page": 54,
+            "hanzi": "塞",
+            "pinyin": "sāi",
+            "meaning": "nhét vào",
+            "id": "b17-i04"
+          },
+          {
+            "page": 54,
+            "hanzi": "相信",
+            "pinyin": "xiāngxìn",
+            "meaning": "tin tưởng",
+            "id": "b17-i05"
+          },
+          {
+            "page": 54,
+            "hanzi": "感激",
+            "pinyin": "gǎnjī",
+            "meaning": "cảm kích",
+            "id": "b17-i06"
+          },
+          {
+            "page": 54,
+            "hanzi": "轻松",
+            "pinyin": "qīngsōng",
+            "meaning": "thoải mái, nhẹ nhàng",
+            "id": "b17-i07"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          54
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "写汉字",
+        "origin": "source",
+        "items": [
+          {
+            "page": 54,
+            "hanzi": "卡",
+            "id": "b18-i01"
+          },
+          {
+            "page": 54,
+            "hanzi": "托",
+            "id": "b18-i02"
+          },
+          {
+            "page": 54,
+            "hanzi": "扳",
+            "id": "b18-i03"
+          },
+          {
+            "page": 54,
+            "hanzi": "掏",
+            "id": "b18-i04"
+          },
+          {
+            "page": 55,
+            "hanzi": "票",
+            "id": "b18-i05"
+          },
+          {
+            "page": 55,
+            "hanzi": "乘",
+            "id": "b18-i06"
+          },
+          {
+            "page": 55,
+            "hanzi": "登",
+            "id": "b18-i07"
+          },
+          {
+            "page": 55,
+            "hanzi": "续",
+            "id": "b18-i08"
+          },
+          {
+            "page": 55,
+            "hanzi": "顶",
+            "id": "b18-i09"
+          },
+          {
+            "page": 55,
+            "hanzi": "牌",
+            "id": "b18-i10"
+          },
+          {
+            "page": 55,
+            "hanzi": "洒",
+            "id": "b18-i11"
+          },
+          {
+            "page": 55,
+            "hanzi": "调",
+            "id": "b18-i12"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          54,
+          55
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 41,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 42,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 43,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 44,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 45,
+        "blockIds": [
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 46,
+        "blockIds": [
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 47,
+        "blockIds": [
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 48,
+        "blockIds": [
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 49,
+        "blockIds": [
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 50,
+        "blockIds": [
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 51,
+        "blockIds": [
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 52,
+        "blockIds": [
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 53,
+        "blockIds": [
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 54,
+        "blockIds": [
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 55,
+        "blockIds": [
+          "b18"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v4/l13",
+    "sourceSha256": "747ba461304b6cd1fdf617434d7fffdf30dbeed9a7266964c5e4f10438ec3606",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 168815,
+    "cues": [
+      {
+        "itemId": "b01-i02",
+        "startMs": 17965,
+        "endMs": 23395,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 25355,
+        "endMs": 40715,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 42105,
+        "endMs": 42660,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 45105,
+        "endMs": 47470,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 48775,
+        "endMs": 50000,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 51715,
+        "endMs": 55020,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 56615,
+        "endMs": 61460,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 62725,
+        "endMs": 65315,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i13",
+        "startMs": 67895,
+        "endMs": 71245,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i14",
+        "startMs": 72575,
+        "endMs": 81385,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i16",
+        "startMs": 83755,
+        "endMs": 91540,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 98875,
+        "endMs": 100990,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 102435,
+        "endMs": 103860,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 105615,
+        "endMs": 107310,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 108945,
+        "endMs": 110920,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 112325,
+        "endMs": 120270,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 123125,
+        "endMs": 125775,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 127145,
+        "endMs": 130750,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 132535,
+        "endMs": 133890,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i11",
+        "startMs": 135765,
+        "endMs": 138850,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i12",
+        "startMs": 140095,
+        "endMs": 147910,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i14",
+        "startMs": 149785,
+        "endMs": 150330,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i15",
+        "startMs": 151295,
+        "endMs": 152395,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i16",
+        "startMs": 153835,
+        "endMs": 158755,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i17",
+        "startMs": 160565,
+        "endMs": 162560,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b16-i01": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b16-i02"
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

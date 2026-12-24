@@ -49,6 +49,9 @@ repomix-output*
 *.xml
 
 
+# Local release artifacts (may contain absolute private media paths)
+/.release/
+
 # Private development workspace (retained locally, not published)
 /.ai/
 /docs/

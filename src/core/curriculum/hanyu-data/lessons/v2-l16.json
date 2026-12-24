@@ -1,0 +1,1965 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v2/l16",
+    "titleHanzi": "第十六课 你常去图书馆吗",
+    "titleVi": "BẠN CÓ THƯỜNG XUYÊN ĐẾN THƯ VIỆN KHÔNG",
+    "pdfStart": 13,
+    "pdfEnd": 25,
+    "goals": [
+      "Hỏi và trả lời về tần suất hoạt động",
+      "Cách dùng từ chỉ thời gian làm trạng ngữ",
+      "Sử dụng các trợ từ và đại từ chỉ định"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc - Bạn có thường xuyên đến thư viện không",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "instructions": "（一）你常去图书馆吗",
+        "items": [
+          {
+            "page": 13,
+            "speaker": "玛丽",
+            "hanzi": "我现在去图书馆，你跟我一起去，好吗？",
+            "pinyin": "Wǒ xiànzài qù túshūguǎn, nǐ gēn wǒ yìqǐ qù, hǎo ma?",
+            "id": "b01-i01",
+            "meaning": "Bây giờ tôi đi thư viện, bạn đi cùng với tôi nhé?"
+          },
+          {
+            "page": 13,
+            "speaker": "麦克",
+            "hanzi": "好，咱们走吧。……你常去图书馆吗？",
+            "pinyin": "Hǎo, zánmen zǒu ba. ...... Nǐ cháng qù túshūguǎn ma?",
+            "id": "b01-i02",
+            "meaning": "Được, chúng ta đi thôi. …… Bạn có thường xuyên đến thư viện không?"
+          },
+          {
+            "page": 13,
+            "speaker": "玛丽",
+            "hanzi": "常去。我常借书，也常在那儿看书。你呢？常去吗？",
+            "pinyin": "Cháng qù. Wǒ cháng jiè shū, yě cháng zài nàr kàn shū. Nǐ ne? Cháng qù ma?",
+            "id": "b01-i03",
+            "meaning": "Thường đi. Tôi thường mượn sách, cũng thường đọc sách ở đó. Còn bạn? Có thường đi không?"
+          },
+          {
+            "page": 13,
+            "speaker": "麦克",
+            "hanzi": "我也常去。有时候借书，有时候上网查资料，但不常在那儿看书。我总在宿舍看书。",
+            "pinyin": "Wǒ yě cháng qù. Yǒu shíhou jiè shū, yǒu shíhou shàng wǎng chá zīliào, dàn bù cháng zài nàr kàn shū. Wǒ zǒng zài sùshè kàn shū.",
+            "id": "b01-i04",
+            "meaning": "Tôi cũng thường đi. Có lúc mượn sách, có lúc lên mạng tra tài liệu, nhưng không thường đọc sách ở đó. Tôi luôn đọc sách ở ký túc xá."
+          },
+          {
+            "page": 14,
+            "speaker": "玛丽",
+            "hanzi": "你的宿舍安静吗？",
+            "pinyin": "Nǐ de sùshè ānjìng ma?",
+            "id": "b01-i05",
+            "meaning": "Ký túc xá của bạn có yên tĩnh không?"
+          },
+          {
+            "page": 14,
+            "speaker": "麦克",
+            "hanzi": "很安静。",
+            "pinyin": "Hěn ānjìng.",
+            "id": "b01-i06",
+            "meaning": "Rất yên tĩnh."
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          13,
+          14
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc - Buổi tối bạn thường làm gì",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "instructions": "（二）晚上你常做什么",
+        "items": [
+          {
+            "page": 14,
+            "speaker": "A",
+            "hanzi": "晚上你常做什么？",
+            "pinyin": "Wǎnshang nǐ cháng zuò shénme?",
+            "id": "b02-i01",
+            "meaning": "Buổi tối bạn thường làm gì?"
+          },
+          {
+            "page": 14,
+            "speaker": "B",
+            "hanzi": "复习课文，预习生词，或者做练习。有时候上网跟朋友聊天儿或者收发伊妹儿。",
+            "pinyin": "Fùxí kèwén, yùxí shēngcí, huòzhě zuò liànxí. Yǒu shíhou shàng wǎng gēn péngyou liáo tiānr huòzhě shōufā yīmèir.",
+            "id": "b02-i02",
+            "meaning": "Ôn tập bài khóa, chuẩn bị trước từ mới, hoặc làm bài tập. Có lúc lên mạng trò chuyện với bạn bè hoặc gửi và nhận email."
+          },
+          {
+            "page": 14,
+            "speaker": "A",
+            "hanzi": "我也是，我还常看中文电影和电视剧的DVD。你常看吗？",
+            "pinyin": "Wǒ yě shì, wǒ hái cháng kàn Zhōngwén diànyǐng hé diànshìjù de DVD. Nǐ cháng kàn ma?",
+            "id": "b02-i03",
+            "meaning": "Tôi cũng vậy, tôi còn thường xem đĩa DVD phim điện ảnh và phim truyền hình tiếng Trung. Bạn có thường xem không?"
+          },
+          {
+            "page": 14,
+            "speaker": "B",
+            "hanzi": "我很少看。",
+            "pinyin": "Wǒ hěn shǎo kàn.",
+            "id": "b02-i04",
+            "meaning": "Tôi rất ít khi xem."
+          },
+          {
+            "page": 14,
+            "speaker": "A",
+            "hanzi": "星期六和星期日你做什么？",
+            "pinyin": "Xīngqīliù hé xīngqīrì nǐ zuò shénme?",
+            "id": "b02-i05",
+            "meaning": "Thứ Bảy và Chủ Nhật bạn làm gì?"
+          },
+          {
+            "page": 14,
+            "speaker": "B",
+            "hanzi": "有时候在宿舍休息，有时候跟朋友一起去公园玩儿或者去超市买东西。",
+            "pinyin": "Yǒu shíhou zài sùshè xiūxī, yǒu shíhou gēn péngyou yìqǐ qù gōngyuán wánr huòzhě qù chāoshì mǎi dōngxi.",
+            "id": "b02-i06",
+            "meaning": "Có lúc nghỉ ngơi ở ký túc xá, có lúc cùng bạn bè đi công viên chơi hoặc đi siêu thị mua đồ."
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          14
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí - New Words - Từ mới",
+        "origin": "source",
+        "items": [
+          {
+            "page": 15,
+            "hanzi": "现在",
+            "pinyin": "xiànzài",
+            "hanViet": "hiện tại",
+            "wordType": "名",
+            "meaning": "bây giờ",
+            "id": "b03-i01"
+          },
+          {
+            "page": 15,
+            "hanzi": "跟",
+            "pinyin": "gēn",
+            "hanViet": "căn",
+            "wordType": "介、动",
+            "meaning": "cùng, với",
+            "id": "b03-i02"
+          },
+          {
+            "page": 15,
+            "hanzi": "一起",
+            "pinyin": "yìqǐ",
+            "hanViet": "nhất khởi",
+            "wordType": "副",
+            "meaning": "cùng nhau",
+            "id": "b03-i03"
+          },
+          {
+            "page": 15,
+            "hanzi": "咱们",
+            "pinyin": "zánmen",
+            "hanViet": "ta môn",
+            "wordType": "代",
+            "meaning": "chúng tôi",
+            "id": "b03-i04"
+          },
+          {
+            "page": 15,
+            "hanzi": "走",
+            "pinyin": "zǒu",
+            "hanViet": "tẩu",
+            "wordType": "动",
+            "meaning": "đi bộ, đi",
+            "id": "b03-i05"
+          },
+          {
+            "page": 15,
+            "hanzi": "常（常）",
+            "pinyin": "cháng(cháng)",
+            "hanViet": "thường",
+            "wordType": "副",
+            "meaning": "thường, thông thường",
+            "id": "b03-i06"
+          },
+          {
+            "page": 15,
+            "hanzi": "有时候",
+            "pinyin": "yǒu shíhou",
+            "hanViet": "hữu thời hậu",
+            "meaning": "có lúc, có khi, có thời gian",
+            "id": "b03-i07"
+          },
+          {
+            "page": 15,
+            "hanzi": "借",
+            "pinyin": "jiè",
+            "hanViet": "tá",
+            "wordType": "动",
+            "meaning": "vay, mượn",
+            "id": "b03-i08"
+          },
+          {
+            "page": 15,
+            "hanzi": "上网",
+            "pinyin": "shàng wǎng",
+            "hanViet": "thượng võng",
+            "wordType": "动",
+            "meaning": "lên mạng",
+            "id": "b03-i09"
+          },
+          {
+            "page": 15,
+            "hanzi": "查",
+            "pinyin": "chá",
+            "hanViet": "tra",
+            "wordType": "动",
+            "meaning": "kiểm tra, tìm kiếm",
+            "id": "b03-i10"
+          },
+          {
+            "page": 15,
+            "hanzi": "资料",
+            "pinyin": "zīliào",
+            "hanViet": "tư liệu",
+            "wordType": "名",
+            "meaning": "tư liệu, tài liệu",
+            "id": "b03-i11"
+          },
+          {
+            "page": 15,
+            "hanzi": "总（是）",
+            "pinyin": "zǒng(shì)",
+            "hanViet": "tổng",
+            "wordType": "副",
+            "meaning": "tổng, luôn luôn",
+            "id": "b03-i12"
+          },
+          {
+            "page": 15,
+            "hanzi": "安静",
+            "pinyin": "ānjìng",
+            "hanViet": "yên tĩnh",
+            "wordType": "形",
+            "meaning": "yên tĩnh, yên lặng",
+            "id": "b03-i13"
+          },
+          {
+            "page": 15,
+            "hanzi": "晚上",
+            "pinyin": "wǎnshang",
+            "hanViet": "vãn thượng",
+            "wordType": "名",
+            "meaning": "buổi tối",
+            "id": "b03-i14"
+          },
+          {
+            "page": 15,
+            "hanzi": "复习",
+            "pinyin": "fùxí",
+            "hanViet": "phúc tập",
+            "wordType": "动",
+            "meaning": "ôn tập",
+            "id": "b03-i15"
+          },
+          {
+            "page": 15,
+            "hanzi": "课文",
+            "pinyin": "kèwén",
+            "hanViet": "bài khóa",
+            "wordType": "名",
+            "meaning": "bài đọc",
+            "id": "b03-i16"
+          },
+          {
+            "page": 15,
+            "hanzi": "预习",
+            "pinyin": "yùxí",
+            "hanViet": "dự tập",
+            "wordType": "动",
+            "meaning": "chuẩn bị bài",
+            "id": "b03-i17"
+          },
+          {
+            "page": 15,
+            "hanzi": "生词",
+            "pinyin": "shēngcí",
+            "hanViet": "sinh từ",
+            "wordType": "名",
+            "meaning": "từ mới",
+            "id": "b03-i18"
+          },
+          {
+            "page": 15,
+            "hanzi": "或者",
+            "pinyin": "huòzhě",
+            "hanViet": "hoặc giả",
+            "wordType": "连",
+            "meaning": "hoặc",
+            "id": "b03-i19"
+          },
+          {
+            "page": 16,
+            "hanzi": "练习",
+            "pinyin": "liànxí",
+            "hanViet": "luyện tập",
+            "wordType": "动、名",
+            "meaning": "luyện tập",
+            "id": "b03-i20"
+          },
+          {
+            "page": 16,
+            "hanzi": "聊天儿",
+            "pinyin": "liáo tiānr",
+            "hanViet": "liêu thiên nhi",
+            "wordType": "动",
+            "meaning": "nói chuyện",
+            "id": "b03-i21"
+          },
+          {
+            "page": 16,
+            "hanzi": "收发",
+            "pinyin": "shōufā",
+            "hanViet": "thu phát",
+            "wordType": "动",
+            "meaning": "nhận và gửi",
+            "id": "b03-i22"
+          },
+          {
+            "page": 16,
+            "hanzi": "伊妹儿",
+            "pinyin": "yīmèir",
+            "hanViet": "y muội nhi",
+            "wordType": "名",
+            "meaning": "email",
+            "id": "b03-i23"
+          },
+          {
+            "page": 16,
+            "hanzi": "电影",
+            "pinyin": "diànyǐng",
+            "hanViet": "điện ảnh",
+            "wordType": "名",
+            "meaning": "phim",
+            "id": "b03-i24"
+          },
+          {
+            "page": 16,
+            "hanzi": "电视剧",
+            "pinyin": "diànshìjù",
+            "hanViet": "điện thị kịch",
+            "wordType": "名",
+            "meaning": "phim truyền hình",
+            "id": "b03-i25"
+          },
+          {
+            "page": 16,
+            "hanzi": "休息",
+            "pinyin": "xiūxi",
+            "hanViet": "hưu tức",
+            "wordType": "动",
+            "meaning": "nghỉ ngơi",
+            "id": "b03-i26"
+          },
+          {
+            "page": 16,
+            "hanzi": "宿舍",
+            "pinyin": "sùshè",
+            "hanViet": "túc xá",
+            "wordType": "名",
+            "meaning": "ký túc xá",
+            "id": "b03-i27"
+          },
+          {
+            "page": 16,
+            "hanzi": "公园",
+            "pinyin": "gōngyuán",
+            "hanViet": "công viên",
+            "wordType": "名",
+            "meaning": "công viên",
+            "id": "b03-i28"
+          },
+          {
+            "page": 16,
+            "hanzi": "超市",
+            "pinyin": "chāoshì",
+            "hanViet": "siêu thị",
+            "wordType": "名",
+            "meaning": "siêu thị",
+            "id": "b03-i29"
+          },
+          {
+            "page": 16,
+            "hanzi": "东西",
+            "pinyin": "dōngxi",
+            "hanViet": "đông tây",
+            "wordType": "名",
+            "meaning": "đồ vật",
+            "id": "b03-i30"
+          },
+          {
+            "id": "b03-i31",
+            "page": 15,
+            "hanzi": "时候",
+            "pinyin": "shíhou",
+            "hanViet": "thời hậu",
+            "wordType": "名",
+            "meaning": "thời gian, khi, lúc"
+          },
+          {
+            "id": "b03-i32",
+            "page": 15,
+            "hanzi": "网",
+            "pinyin": "wǎng",
+            "hanViet": "võng",
+            "wordType": "名",
+            "meaning": "mạng, nét"
+          },
+          {
+            "id": "b03-i33",
+            "page": 16,
+            "hanzi": "收",
+            "pinyin": "shōu",
+            "hanViet": "thu",
+            "wordType": "动",
+            "meaning": "thu, nhận"
+          },
+          {
+            "id": "b03-i34",
+            "page": 16,
+            "hanzi": "发",
+            "pinyin": "fā",
+            "hanViet": "phát",
+            "wordType": "动",
+            "meaning": "gửi đi, chuyển đi"
+          },
+          {
+            "id": "b03-i35",
+            "page": 16,
+            "hanzi": "电视",
+            "pinyin": "diànshì",
+            "hanViet": "điện thị",
+            "wordType": "名",
+            "meaning": "ti vi, vô tuyến"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          15,
+          16
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì Notes - Chú thích",
+        "origin": "source",
+        "items": [
+          {
+            "page": 16,
+            "title": "你跟我一起去，好吗？",
+            "explanation": "陈述句后边用“……，好吗？”提问，表示提出建议，征求对方意见。有商量、请求的意思。\nThêm “……，好吗？” vào cuối câu trần thuật để đề nghị, hỏi ý kiến hoặc thỉnh cầu người đối thoại.",
+            "examples": [
+              {
+                "hanzi": "晚上咱们去看电影，好吗？",
+                "pinyin": "Wǎnshang zánmen qù kàn diànyǐng, hǎo ma?",
+                "meaning": "Tối nay chúng ta đi xem phim nhé?",
+                "segments": [
+                  {
+                    "text": "晚上",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "咱们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "看电影",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "好吗",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你跟我一起去，好吗？",
+                "pinyin": "Nǐ gēn wǒ yìqǐ qù, hǎo ma?",
+                "meaning": "Bạn đi cùng với tôi nhé?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "跟",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "我",
+                    "role": "object"
+                  },
+                  {
+                    "text": "一起",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "好吗",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i01"
+          },
+          {
+            "page": 16,
+            "title": "咱们走吧",
+            "explanation": "“咱们”包括说话人和听话人。“我们”则有两个用法，一、包括说话人和听话人，二、不包括听话人。",
+            "examples": [
+              {
+                "hanzi": "晚上咱们（我们）一起去吧。",
+                "pinyin": "Wǎnshang zánmen (wǒmen) yìqǐ qù ba.",
+                "meaning": "Tối nay chúng ta cùng đi nhé.",
+                "segments": [
+                  {
+                    "text": "晚上",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "咱们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "（",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "）",
+                    "role": "other"
+                  },
+                  {
+                    "text": "一起",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你们是留学生，我们是中国学生，咱们是朋友。",
+                "pinyin": "Nǐmen shì liúxuéshēng, wǒmen shì Zhōngguó xuésheng, zánmen shì péngyou.",
+                "meaning": "Các bạn là lưu học sinh, chúng tôi là học sinh Trung Quốc, chúng ta là bạn bè.",
+                "segments": [
+                  {
+                    "text": "你们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "留学生",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "中国学生",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "咱们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "朋友",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i02"
+          },
+          {
+            "page": 17,
+            "title": "吧",
+            "explanation": "语气助词“吧”用在句尾表示商量、提议、请求、同意等。",
+            "examples": [
+              {
+                "hanzi": "（1）A：咱们一起去吧。（请求、提议） B：好吧。（同意）",
+                "pinyin": "A: Zánmen yìqǐ qù ba. B: Hǎo ba.",
+                "meaning": "A: Chúng mình cùng đi nhé. B: Được thôi.",
+                "segments": [
+                  {
+                    "text": "咱们一起去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  }
+                ]
+              },
+              {
+                "hanzi": "（2）A：咱们走吧。（请求、提议） B：走吧。（同意）",
+                "pinyin": "A: Zánmen zǒu ba. B: Zǒu ba.",
+                "meaning": "A: Chúng mình đi thôi. B: Đi thôi.",
+                "segments": [
+                  {
+                    "text": "咱们走",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i03"
+          },
+          {
+            "page": 17,
+            "title": "我很少看",
+            "explanation": "句中的“很少”是“不常”的意思。“很少”可以在句中作状语。但“很多”不能作状语。“很少” trong câu có nghĩa là “không thường xuyên”. “很少” có thể làm trạng ngữ trong câu, nhưng “很多” không thể làm trạng ngữ.",
+            "examples": [
+              {
+                "hanzi": "很少吃馒头，很少看电影，很少看电视",
+                "pinyin": "hěn shǎo chī mántou, hěn shǎo kàn diànyǐng, hěn shǎo kàn diànshì",
+                "meaning": "ít khi ăn bánh bao, ít khi xem phim, ít khi xem ti-vi",
+                "segments": [
+                  {
+                    "text": "很少",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "吃",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "馒头",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "很少",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "电影",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "很少",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "电视",
+                    "role": "object"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i04",
+            "constraints": [
+              "Không thể nói: *很多吃米饭，*很多看电视。"
+            ]
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          16,
+          17
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp - Từ ngữ chỉ thời gian làm trạng ngữ",
+        "sourceHeading": "语法 Yǔfǎ Grammar - Ngữ pháp",
+        "origin": "source",
+        "items": [
+          {
+            "page": 17,
+            "title": "时间词语作状语",
+            "explanation": "汉语的时间词语常在动词前或主语前表示动作行为的时间。",
+            "examples": [],
+            "id": "b05-i01"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          17
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Vị trí của từ chỉ thời gian",
+        "sourceHeading": "",
+        "origin": "source",
+        "items": [
+          {
+            "page": 18,
+            "title": "Từ chỉ thời gian",
+            "explanation": "Từ ngữ chỉ thời gian trong tiếng Hán thường đứng trước động từ hoặc đứng trước chủ ngữ biểu thị thời gian của hành vi động tác.",
+            "examples": [
+              {
+                "hanzi": "A: 你晚上做什么？\nB: 我晚上做练习。",
+                "pinyin": "A: Nǐ wǎnshang zuò shénme?\nB: Wǒ wǎnshang zuò liànxí.",
+                "meaning": "A: Tối bạn làm gì?\nB: Tối tôi làm bài tập.",
+                "segments": [
+                  {
+                    "text": "A: 你晚上做什么？\nB: 我晚上做练习。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 下午你常去哪儿？\nB: 我常去图书馆。",
+                "pinyin": "A: Xiàwǔ nǐ cháng qù nǎr?\nB: Wǒ cháng qù túshūguǎn.",
+                "meaning": "A: Buổi chiều bạn thường đi đâu?\nB: Buổi chiều tôi thường đi thư viện.",
+                "segments": [
+                  {
+                    "text": "A: 下午你常去哪儿？\nB: 我常去图书馆。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          18
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "“还是” và “或者”",
+        "sourceHeading": "“还是” 和 “或者”",
+        "origin": "source",
+        "items": [
+          {
+            "page": 18,
+            "title": "Phân biệt “还是” và “或者”",
+            "explanation": "Both “或者” and “还是” mean “or”. Their difference in usage is: “还是” 用于选择问句 (dùng trong câu hỏi lựa chọn). “或者” 用于陈述句 (dùng trong câu trần thuật).",
+            "examples": [
+              {
+                "hanzi": "A: 你喝茶还是喝咖啡？\nB: 我喝咖啡。",
+                "pinyin": "A: Nǐ hē chá háishi hē kāfēi?\nB: Wǒ hē kāfēi.",
+                "meaning": "A: Bạn uống trà hay uống cà phê?\nB: Tôi uống cà phê.",
+                "segments": [
+                  {
+                    "text": "A: 你喝茶还是喝咖啡？\nB: 我喝咖啡。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 你上午去还是下午去？\nB: 下午去。",
+                "pinyin": "A: Nǐ shàngwǔ qù háishi xiàwǔ qù?\nB: Xiàwǔ qù.",
+                "meaning": "A: Bạn đi buổi sáng hay buổi chiều?\nB: Buổi chiều đi.",
+                "segments": [
+                  {
+                    "text": "A: 你上午去还是下午去？\nB: 下午去。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 星期天，你做什么？\nB: 我常常在宿舍看书或者跟朋友聊天儿。",
+                "pinyin": "A: Xīngqītiān, nǐ zuò shénme?\nB: Wǒ chángcháng zài sùshè kàn shū huòzhě gēn péngyou liáo tiānr.",
+                "meaning": "A: Chủ nhật, bạn làm gì?\nB: Tôi thường ở kí túc xá đọc sách hoặc nói chuyện với bạn bè.",
+                "segments": [
+                  {
+                    "text": "A: 星期天，你做什么？\nB: 我常常在宿舍看书或者跟朋友聊天儿。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "晚上我常常听音乐或者看电视。",
+                "pinyin": "Wǎnshang wǒ chángcháng tīng yīnyuè huòzhě kàn diànshì.",
+                "meaning": "Buổi tối tôi thường nghe nhạc hoặc xem ti vi.",
+                "segments": [
+                  {
+                    "text": "晚上我常常听音乐或者看电视。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          18
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "tone",
+        "title": "Ngữ âm - Trọng âm câu",
+        "sourceHeading": "五 语音 Yǔyīn Phonetics - Ngữ âm",
+        "origin": "source",
+        "items": [
+          {
+            "page": 19,
+            "title": "句子重音 Sentence stress Trọng âm câu",
+            "explanation": "1. 句子的状语一般重读 (Trạng ngữ trong câu thường đọc nhấn mạnh): 她'常常去图书馆。 / 我'很少看电视。 / 下午我'常常去图书馆。\n2. 不强调否定时，“不”不重读 (Khi không nhấn mạnh phủ định, “不” không đọc nhấn mạnh): 她不常看电影。\n3. 用“……，好吗？”提问时，“好”重读，读升调 (Khi đặt câu hỏi dùng “……，好吗？”, “好” đọc nhấn mạnh, lên giọng): 你跟我一起去，'好吗？↗",
+            "id": "b08-i01",
+            "examples": [
+              {
+                "hanzi": "她'常常去图书馆。",
+                "pinyin": "Tā 'chángcháng qù túshūguǎn.",
+                "meaning": "Cô ấy thường xuyên đi thư viện.",
+                "segments": [
+                  {
+                    "text": "常常",
+                    "role": "adverb"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我'很少看电视。",
+                "pinyin": "Wǒ 'hěn shǎo kàn diànshì.",
+                "meaning": "Tôi rất ít khi xem ti vi.",
+                "segments": [
+                  {
+                    "text": "很少",
+                    "role": "adverb"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她不常看电影。",
+                "pinyin": "Tā bù cháng kàn diànyǐng.",
+                "meaning": "Cô ấy không thường đi xem phim.",
+                "segments": [
+                  {
+                    "text": "不常",
+                    "role": "adverb"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你跟我一起去，'好吗？↗",
+                "pinyin": "Nǐ gēn wǒ yìqǐ qù, 'hǎo ma? ↗",
+                "meaning": "Bạn đi cùng tôi, được không?",
+                "segments": [
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          19,
+          20
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Bài tập - Ngữ âm",
+        "sourceHeading": "六 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "items": [
+          {
+            "page": 20,
+            "prompt": "1. 语音 Phonetics Ngữ âm\n(1) 辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu",
+            "columns": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "rows": [
+              [
+                "wǎnshang",
+                "wǎng shàng",
+                "xiūxi",
+                "xiūlǐ"
+              ],
+              [
+                "liànxí",
+                "liánxì",
+                "zīliào",
+                "zhìliào"
+              ],
+              [
+                "shēngcí",
+                "shēngzì",
+                "yùxí",
+                "fùxí"
+              ]
+            ],
+            "id": "b09-i01"
+          },
+          {
+            "page": 20,
+            "prompt": "(2) 多音节连读 Multisyllable liaison Đọc liền nhiều âm tiết",
+            "columns": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "rows": [
+              [
+                "túshūguǎn",
+                "bówùguǎn",
+                "dàshǐguǎn",
+                "zhǎnlǎnguǎn"
+              ],
+              [
+                "měishùguǎn",
+                "tǐyùguǎn",
+                "wénhuàguǎn",
+                "tiānwénguǎn"
+              ]
+            ],
+            "id": "b09-i02"
+          },
+          {
+            "page": 20,
+            "prompt": "Đọc thành tiếng:\n好吧／去吧／走吧／喝吧\n跟爸爸一起去／跟同学一起学／跟朋友一起看／一起去吧\n复习课文／复习语法／预习生词／预习语法\n常看电影／常看电视／常复习课文／常预习生词\n不常吃馒头／不常喝啤酒／不常看电影／不常去公园\n很少看书／很少喝酒／很少去图书馆／很少吃面条",
+            "options": [
+              {
+                "id": "1",
+                "text": "好吧 / 去吧 / 走吧 / 喝吧"
+              },
+              {
+                "id": "2",
+                "text": "跟爸爸一起去 / 跟同学一起学 / 跟朋友一起看 / 一起去吧"
+              },
+              {
+                "id": "3",
+                "text": "复习课文 / 复习语法 / 预习生词 / 预习语法"
+              },
+              {
+                "id": "4",
+                "text": "常看电影 / 常看电视 / 常复习课文 / 常预习生词"
+              },
+              {
+                "id": "5",
+                "text": "不常吃馒头 / 不常喝啤酒 / 不常看电影 / 不常去公园"
+              },
+              {
+                "id": "6",
+                "text": "很少看书 / 很少喝酒 / 很少去图书馆 / 很少吃面条"
+              }
+            ],
+            "answer": [],
+            "id": "b09-i03"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          20
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises Bài tập thay thế",
+        "origin": "source",
+        "items": [
+          {
+            "page": 20,
+            "prompt": "Mẫu:\nA: 你跟我一起去，好吗？\nB: 好吧。\nTừ/cụm từ thay thế (lần lượt): 玛丽；我朋友；她；他们；我们；老师",
+            "answer": [
+              "A: 你跟玛丽一起去，好吗？\nB: 好吧。",
+              "A: 你跟我朋友一起去，好吗？\nB: 好吧。",
+              "A: 你跟她一起去，好吗？\nB: 好吧。",
+              "A: 你跟他们一起去，好吗？\nB: 好吧。",
+              "A: 你跟我们一起去，好吗？\nB: 好吧。",
+              "A: 你跟老师一起去，好吗？\nB: 好吧。"
+            ],
+            "id": "b10-i01",
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 21,
+            "prompt": "Mẫu:\nA: 我常去图书馆，你呢？\nB: 我也常去。\nTừ/cụm từ thay thế (lần lượt): 去/公园；看/电视；写/汉字；预习/生词；复习/课文",
+            "answer": [
+              "A: 我常去公园，你呢？\nB: 我也常去。",
+              "A: 我常看电视，你呢？\nB: 我也常看。",
+              "A: 我常写汉字，你呢？\nB: 我也常写。",
+              "A: 我常预习生词，你呢？\nB: 我也常预习。",
+              "A: 我常复习课文，你呢？\nB: 我也常复习。"
+            ],
+            "id": "b10-i02",
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 21,
+            "prompt": "Mẫu:\nA: 你晚上常做什么？\nB: 我常做练习。\nTừ/cụm từ thay thế (lần lượt): 去图书馆；看电视；复习语法；预习课文；写汉字",
+            "answer": [
+              "A: 你晚上常做什么？\nB: 我常去图书馆。",
+              "A: 你晚上常做什么？\nB: 我常看电视。",
+              "A: 你晚上常做什么？\nB: 我常复习语法。",
+              "A: 你晚上常做什么？\nB: 我常预习课文。",
+              "A: 你晚上常做什么？\nB: 我常写汉字。"
+            ],
+            "id": "b10-i03",
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 21,
+            "prompt": "Mẫu:\nA: 你常不常去图书馆？\nB: 我常去图书馆。\nTừ/cụm từ thay thế (lần lượt): 看电影；复习课文；预习生词；借书；看光盘；去超市",
+            "answer": [
+              "A: 你常不常看电影？\nB: 我常看电影。",
+              "A: 你常不常复习课文？\nB: 我常复习课文。",
+              "A: 你常不常预习生词？\nB: 我常预习生词。",
+              "A: 你常不常借书？\nB: 我常借书。",
+              "A: 你常不常看光盘？\nB: 我常看光盘。",
+              "A: 你常不常去超市？\nB: 我常去超市。"
+            ],
+            "id": "b10-i04",
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          20,
+          21
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền vào chỗ trống",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in the blanks\nChọn từ điền vào chỗ trống.",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "总"
+          },
+          {
+            "id": "2",
+            "text": "有时候"
+          },
+          {
+            "id": "3",
+            "text": "常"
+          },
+          {
+            "id": "4",
+            "text": "跟"
+          },
+          {
+            "id": "5",
+            "text": "聊天"
+          },
+          {
+            "id": "6",
+            "text": "还是"
+          },
+          {
+            "id": "7",
+            "text": "或者"
+          }
+        ],
+        "items": [
+          {
+            "page": 21,
+            "prompt": "(1) 晚上我不________看电视。",
+            "answer": [
+              "常"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i01"
+          },
+          {
+            "page": 21,
+            "prompt": "(2) 明天你________我一起去，怎么样？",
+            "answer": [
+              "跟"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i02"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          21
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền vào chỗ trống",
+        "sourceHeading": "练习",
+        "origin": "source",
+        "instructions": "Chọn từ trong ngân hàng của phần trước (câu 3–7).",
+        "items": [
+          {
+            "page": 22,
+            "prompt": "晚上我做练习____看电视。",
+            "answerSource": "model-suggested",
+            "id": "b12-i01",
+            "answer": [
+              "或者"
+            ]
+          },
+          {
+            "page": 22,
+            "prompt": "今天晚上你复习课文____预习生词？",
+            "answerSource": "model-suggested",
+            "id": "b12-i02",
+            "answer": [
+              "还是"
+            ]
+          },
+          {
+            "page": 22,
+            "prompt": "我____在宿舍做练习。",
+            "answerSource": "model-suggested",
+            "id": "b12-i03",
+            "answer": [
+              "总"
+            ]
+          },
+          {
+            "page": 22,
+            "prompt": "星期天，____我在宿舍休息，____跟朋友一起去公园玩儿。",
+            "answerSource": "model-suggested",
+            "id": "b12-i04",
+            "answer": [
+              "有时候",
+              "有时候"
+            ]
+          },
+          {
+            "page": 22,
+            "prompt": "我总上网跟朋友______。",
+            "answerSource": "model-suggested",
+            "id": "b12-i05",
+            "answer": [
+              "聊天"
+            ]
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          22
+        ],
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "总"
+          },
+          {
+            "id": "2",
+            "text": "有时候"
+          },
+          {
+            "id": "3",
+            "text": "常"
+          },
+          {
+            "id": "4",
+            "text": "跟"
+          },
+          {
+            "id": "5",
+            "text": "聊天"
+          },
+          {
+            "id": "6",
+            "text": "还是"
+          },
+          {
+            "id": "7",
+            "text": "或者"
+          }
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Thêm tân ngữ thích hợp cho những động từ dưới đây",
+        "sourceHeading": "4 给下列动词填上合适的宾语 Give objects to the following verbs",
+        "origin": "source",
+        "instructions": "Điền bốn tân ngữ thích hợp cho mỗi động từ. Đáp án là ví dụ tham khảo.",
+        "items": [
+          {
+            "page": 22,
+            "prompt": "学习：______，______，______，______",
+            "answerSource": "model-suggested",
+            "id": "b13-i01",
+            "answer": [
+              "汉语",
+              "英语",
+              "语法",
+              "数学"
+            ]
+          },
+          {
+            "page": 22,
+            "prompt": "住：______，______，______，______",
+            "answerSource": "model-suggested",
+            "id": "b13-i02",
+            "answer": [
+              "宿舍",
+              "宾馆",
+              "北京",
+              "三楼"
+            ]
+          },
+          {
+            "page": 22,
+            "prompt": "吃：______，______，______，______",
+            "answerSource": "model-suggested",
+            "id": "b13-i03",
+            "answer": [
+              "米饭",
+              "面条",
+              "饺子",
+              "馒头"
+            ]
+          },
+          {
+            "page": 22,
+            "prompt": "喝：______，______，______，______",
+            "answerSource": "model-suggested",
+            "id": "b13-i04",
+            "answer": [
+              "茶",
+              "咖啡",
+              "牛奶",
+              "水"
+            ]
+          },
+          {
+            "page": 22,
+            "prompt": "买：______，______，______，______",
+            "answerSource": "model-suggested",
+            "id": "b13-i05",
+            "answer": [
+              "书",
+              "词典",
+              "衣服",
+              "水果"
+            ]
+          },
+          {
+            "page": 22,
+            "prompt": "找：______，______，______，______",
+            "answerSource": "model-suggested",
+            "id": "b13-i06",
+            "answer": [
+              "老师",
+              "朋友",
+              "工作",
+              "资料"
+            ]
+          },
+          {
+            "page": 22,
+            "prompt": "上：______，______，______，______",
+            "answerSource": "model-suggested",
+            "id": "b13-i07",
+            "answer": [
+              "课",
+              "网",
+              "班",
+              "大学"
+            ]
+          },
+          {
+            "page": 22,
+            "prompt": "有：______，______，______，______",
+            "answerSource": "model-suggested",
+            "id": "b13-i08",
+            "answer": [
+              "书",
+              "手机",
+              "朋友",
+              "时间"
+            ]
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          22
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Xếp từ thành câu",
+        "sourceHeading": "5 组句 Construct sentences",
+        "origin": "source",
+        "instructions": "Xếp từ thành câu",
+        "items": [
+          {
+            "page": 22,
+            "prompt": "跟 你 图书馆 一起 去 吧 我",
+            "answerSource": "model-suggested",
+            "id": "b14-i01",
+            "answer": [
+              "你跟我一起去图书馆吧。"
+            ]
+          },
+          {
+            "page": 22,
+            "prompt": "我 电影 看 很少 电视 也 看 不 常",
+            "answerSource": "model-suggested",
+            "id": "b14-i02",
+            "answer": [
+              "我很少看电影，也不常看电视。"
+            ]
+          },
+          {
+            "page": 22,
+            "prompt": "我 上网 或者 资料 查 跟 聊天儿 朋友 常",
+            "answerSource": "model-suggested",
+            "id": "b14-i03",
+            "answer": [
+              "我常上网查资料或者跟朋友聊天儿。"
+            ]
+          },
+          {
+            "page": 22,
+            "prompt": "下午 玛丽 我 一起 去 跟 银行",
+            "answerSource": "model-suggested",
+            "id": "b14-i04",
+            "answer": [
+              "下午我跟玛丽一起去银行。"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "我 不 太 宿舍楼 住 的 安静 那个",
+            "answerSource": "model-suggested",
+            "id": "b14-i05",
+            "answer": [
+              "我住的那个宿舍楼不太安静。"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "她 常 在 不 图书馆 看 中文 杂志",
+            "answerSource": "model-suggested",
+            "id": "b14-i06",
+            "answer": [
+              "她不常在图书馆看中文杂志。"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "我 生词 晚上 预习 课文 复习",
+            "answerSource": "model-suggested",
+            "id": "b14-i07",
+            "answer": [
+              "我晚上预习生词，复习课文。"
+            ]
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          22,
+          23
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Trả lời câu hỏi",
+        "sourceHeading": "6 回答问题 Answer the following questions",
+        "origin": "source",
+        "instructions": "Trả lời câu hỏi",
+        "items": [
+          {
+            "page": 23,
+            "prompt": "你常看中国电影吗？",
+            "answerSource": "model-suggested",
+            "id": "b15-i01",
+            "answer": [
+              "我常看中国电影。"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "你常去图书馆吗？",
+            "answerSource": "model-suggested",
+            "id": "b15-i02",
+            "answer": [
+              "我常去图书馆。"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "晚上你常做什么？",
+            "answerSource": "model-suggested",
+            "id": "b15-i03",
+            "answer": [
+              "晚上我常复习课文、做练习。"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "你常跟同学一起聊天儿吗？",
+            "answerSource": "model-suggested",
+            "id": "b15-i04",
+            "answer": [
+              "我常跟同学一起聊天儿。"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "你常预习生词吗？",
+            "answerSource": "model-suggested",
+            "id": "b15-i05",
+            "answer": [
+              "我常预习生词。"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "你常上网吗？你上网做什么？",
+            "answerSource": "model-suggested",
+            "id": "b15-i06",
+            "answer": [
+              "我常上网查资料。"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "上课的时候，老师常问你问题 (wèntí: question) 吗？",
+            "answerSource": "model-suggested",
+            "id": "b15-i07",
+            "answer": [
+              "上课的时候，老师常问我问题。"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "你常问老师问题吗？",
+            "answerSource": "model-suggested",
+            "id": "b15-i08",
+            "answer": [
+              "我也常问老师问题。"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "你常喝啤酒吗？",
+            "answerSource": "model-suggested",
+            "id": "b15-i09",
+            "answer": [
+              "我不常喝啤酒。"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "星期六或者星期日你常做什么？",
+            "answerSource": "model-suggested",
+            "id": "b15-i10",
+            "answer": [
+              "星期六或者星期日我常去公园。"
+            ]
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          23,
+          24
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "7 改错句 Correct the sentences",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 24,
+            "prompt": "我们班有十八个留学生们。",
+            "answerSource": "model-suggested",
+            "id": "b16-i01",
+            "answer": [
+              "我们班有十八个留学生。"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "我有一汉语词典。",
+            "answerSource": "model-suggested",
+            "id": "b16-i02",
+            "answer": [
+              "我有一本汉语词典。"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "我们的学校是很大。",
+            "answerSource": "model-suggested",
+            "id": "b16-i03",
+            "answer": [
+              "我们的学校很大。"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "我明天下午有上课。",
+            "answerSource": "model-suggested",
+            "id": "b16-i04",
+            "answer": [
+              "我明天下午有课。"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "我是这个大学的学生，也我弟弟是。",
+            "answerSource": "model-suggested",
+            "id": "b16-i05",
+            "answer": [
+              "我是这个大学的学生，我弟弟也是。"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "都我爸爸妈妈是大夫。",
+            "answerSource": "model-suggested",
+            "id": "b16-i06",
+            "answer": [
+              "我爸爸妈妈都是大夫。"
+            ]
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          24
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Diễn đạt thành đoạn văn",
+        "sourceHeading": "8 成段表达 Express yourself",
+        "origin": "source",
+        "instructions": "Diễn đạt thành đoạn văn",
+        "items": [
+          {
+            "page": 24,
+            "hanzi": "我的宿舍不太安静。所以 (suǒyǐ: so) 下午我常去图书馆学习。我在那儿看书，看中文杂志，有时候还在那儿看中国电影和电视剧的 DVD。现在我很少看英文的东西。有时候上网跟朋友聊天，收发伊妹儿。",
+            "pinyin": "Wǒ de sùshè bú tài ānjìng. Suǒyǐ xiàwǔ wǒ cháng qù túshūguǎn xuéxí. Wǒ zài nàr kàn shū, kàn zhōngwén zázhì, yǒushíhou hái zài nàr kàn zhōngguó diànyǐng hé diànshìjù de DVD. Xiànzài wǒ hěn shǎo kàn yīngwén de dōngxi. Yǒushíhou shàngwǎng gēn péngyou liáotiān, shōufā yīmèir.",
+            "id": "b17-i01",
+            "meaning": "Ký túc xá của tôi không yên tĩnh lắm. Vì vậy buổi chiều tôi thường đến thư viện học tập. Ở đó tôi đọc sách, đọc tạp chí tiếng Trung, có lúc còn xem DVD phim điện ảnh và phim truyền hình Trung Quốc ở đó. Bây giờ tôi rất ít xem tài liệu tiếng Anh. Có lúc lên mạng trò chuyện với bạn bè, gửi và nhận email."
+          },
+          {
+            "page": 25,
+            "hanzi": "晚上，我常复习课文，预习生词，或者做练习，写汉字。星期六和星期日，我在宿舍休息，有时候跟朋友去公园玩儿，或者去超市买东西。",
+            "pinyin": "Wǎnshang, wǒ cháng fùxí kèwén, yùxí shēngcí, huòzhě zuò liànxí, xiě hànzì. Xīngqīliù hé xīngqīrì, wǒ zài sùshè xiūxī, yǒushíhou gēn péngyou qù gōngyuán wánr, huòzhě qù chāoshì mǎi dōngxi.",
+            "id": "b17-i02",
+            "meaning": "Buổi tối, tôi thường ôn tập bài khóa, chuẩn bị trước từ mới, hoặc làm bài tập, viết chữ Hán. Thứ Bảy và Chủ Nhật, tôi nghỉ ngơi ở ký túc xá, có lúc đi công viên chơi với bạn bè, hoặc đi siêu thị mua đồ."
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          24,
+          25
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "9 写汉字 Learn to write",
+        "origin": "source",
+        "instructions": "Viết chữ Hán",
+        "items": [
+          {
+            "page": 25,
+            "hanzi": "安",
+            "id": "b18-i01"
+          },
+          {
+            "page": 25,
+            "hanzi": "常",
+            "id": "b18-i02"
+          },
+          {
+            "page": 25,
+            "hanzi": "跟",
+            "id": "b18-i03"
+          },
+          {
+            "page": 25,
+            "hanzi": "走",
+            "id": "b18-i04"
+          },
+          {
+            "page": 25,
+            "hanzi": "超",
+            "id": "b18-i05"
+          },
+          {
+            "page": 25,
+            "hanzi": "市",
+            "id": "b18-i06"
+          },
+          {
+            "page": 25,
+            "hanzi": "练",
+            "id": "b18-i07"
+          },
+          {
+            "page": 25,
+            "hanzi": "做",
+            "id": "b18-i08"
+          },
+          {
+            "page": 25,
+            "hanzi": "借",
+            "id": "b18-i09"
+          },
+          {
+            "page": 25,
+            "hanzi": "时",
+            "id": "b18-i10"
+          },
+          {
+            "page": 25,
+            "hanzi": "候",
+            "id": "b18-i11"
+          },
+          {
+            "page": 25,
+            "hanzi": "看",
+            "id": "b18-i12"
+          },
+          {
+            "page": 25,
+            "hanzi": "视",
+            "id": "b18-i13"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          25
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 13,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 14,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 15,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 16,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 17,
+        "blockIds": [
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 18,
+        "blockIds": [
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 19,
+        "blockIds": [
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 20,
+        "blockIds": [
+          "b08",
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 21,
+        "blockIds": [
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 22,
+        "blockIds": [
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 23,
+        "blockIds": [
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 24,
+        "blockIds": [
+          "b15",
+          "b16",
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 25,
+        "blockIds": [
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v2/l16",
+    "sourceSha256": "8dd3f59ad73fd68eb3ff22a846e9f80c39ac13647d1108582348c12a73674640",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 147135,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 48995,
+        "endMs": 55300,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 56085,
+        "endMs": 61765,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 62715,
+        "endMs": 71240,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 72175,
+        "endMs": 86210,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 87225,
+        "endMs": 89490,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 90415,
+        "endMs": 91270,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 94275,
+        "endMs": 96655,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 101100,
+        "endMs": 113450,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 114565,
+        "endMs": 123950,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 124585,
+        "endMs": 125890,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 126915,
+        "endMs": 131565,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 132039,
+        "endMs": 142505,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b09-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b09-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b09-i03": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

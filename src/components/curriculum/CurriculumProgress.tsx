@@ -1,9 +1,7 @@
 "use client";
 import {createContext,useContext,useEffect,useState,useSyncExternalStore,type ReactNode,type SetStateAction} from "react";
-import {usePathname} from "next/navigation";
 import {createClient} from "@/lib/supabase/client";
 import {changeField,parseRecord,storageKey,type LocalLessonRecord} from "@/core/curriculum/progress-local";
-import {isV79Path} from "@/core/curriculum/v79-path";
 const Scope=createContext<string|null>(null);
 const EVENT="nunepaho-curriculum-progress";
 const ERROR="nunepaho-curriculum-save-error";
@@ -11,21 +9,18 @@ function subscribe(fn:()=>void){window.addEventListener(EVENT,fn);window.addEven
 function serverSnapshot(){return null;}
 function report(){window.dispatchEvent(new Event(ERROR));}
 export function CurriculumProgressProvider({children}:{children:ReactNode}){
- const pathname=usePathname(),v79Path=isV79Path(pathname);
- const [scope,setScope]=useState<string|null>(v79Path?"v79-local":null),[error,setError]=useState(false),[authError,setAuthError]=useState(false);
+ const [scope,setScope]=useState<string|null>(null),[error,setError]=useState(false),[authError,setAuthError]=useState(false);
  useEffect(()=>{
-  if(v79Path)return;
   const client=createClient();let live=true;
   const {data:{subscription}}=client.auth.onAuthStateChange((_event,session)=>{if(live){setScope(session?.user.id?"account:"+session.user.id:"guest");setAuthError(false);}});
   client.auth.getSession().then(({data,error})=>{if(!live)return;if(error){setAuthError(true);return;}setScope(data.session?.user.id?"account:"+data.session.user.id:"guest");}).catch(()=>{if(live)setAuthError(true);});
   const listener=()=>setError(true);window.addEventListener(ERROR,listener);
   return()=>{live=false;subscription.unsubscribe();window.removeEventListener(ERROR,listener);};
- },[v79Path]);
- const activeScope=v79Path?"v79-local":scope;
+ },[]);
+ const activeScope=scope;
  if(!activeScope)return <div className="rounded-2xl border border-slate-200 bg-white p-5 text-sm text-slate-600" role="status">{authError?"Chưa xác định được phiên học. Hãy tải lại khi có kết nối; không ghi đè tiến độ cũ.":"Đang mở không gian học…"}</div>;
  return <Scope.Provider value={activeScope}><div key={activeScope}>{error&&<div role="alert" className="mb-4 rounded-xl border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900">Không lưu được tiến độ trên thiết bị. Hãy giải phóng dung lượng hoặc kiểm tra quyền lưu trữ trước khi tiếp tục. Dữ liệu cũ không bị xóa.</div>}{children}</div></Scope.Provider>;
 }
-export function V79ProgressProvider({children}:{children:ReactNode}){return <Scope.Provider value="v79-public">{children}</Scope.Provider>;}
 export function PrivatePreviewProgressProvider({children}:{children:ReactNode}){return <Scope.Provider value="private-preview">{children}</Scope.Provider>;}
 export function useLessonVisit(lesson:string){
  const scope=useContext(Scope);

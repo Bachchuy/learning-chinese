@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v4/l14",
+  "sourceSha256": "5807932fc8a71b952cb440ab0e9294841754aeaf767cd51dfdf9a0a2aa862e33",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 259325,
+  "cues": [
+    {
+      "itemId": "b01-i02",
+      "startMs": 22395,
+      "endMs": 33060,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 33655,
+      "endMs": 34515,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 35325,
+      "endMs": 37985,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 38875,
+      "endMs": 39830,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 40804,
+      "endMs": 42264,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 43305,
+      "endMs": 45045,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 46375,
+      "endMs": 60420,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 61665,
+      "endMs": 63745,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 64965,
+      "endMs": 78905,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i11",
+      "startMs": 80475,
+      "endMs": 87535,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i12",
+      "startMs": 88345,
+      "endMs": 89330,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 97875,
+      "endMs": 98965,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 99885,
+      "endMs": 100610,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 101665,
+      "endMs": 108060,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 109095,
+      "endMs": 110580,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 112075,
+      "endMs": 119685,
+      "tokens": [
+        {
+          "text": "钱",
+          "pinyin": "Qián",
+          "startMs": 112095,
+          "endMs": 112535
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "startMs": 112535,
+          "endMs": 112735
+        },
+        {
+          "text": "多",
+          "pinyin": "duō",
+          "startMs": 112735,
+          "endMs": 113115
+        },
+        {
+          "text": "才",
+          "pinyin": "cái",
+          "startMs": 114145,
+          "endMs": 114345
+        },
+        {
+          "text": "几",
+          "pinyin": "jǐ",
+          "startMs": 114505,
+          "endMs": 114735
+        },
+        {
+          "text": "十",
+          "pinyin": "shí",
+          "startMs": 114735,
+          "endMs": 114945
+        },
+        {
+          "text": "块",
+          "pinyin": "kuài",
+          "startMs": 114945,
+          "endMs": 115165
+        },
+        {
+          "text": "钱",
+          "pinyin": "qián",
+          "startMs": 115165,
+          "endMs": 115605
+        },
+        {
+          "text": "但",
+          "pinyin": "Dàn",
+          "startMs": 116375,
+          "endMs": 116635
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "startMs": 116635,
+          "endMs": 116795
+        },
+        {
+          "text": "最",
+          "pinyin": "zuì",
+          "startMs": 116795,
+          "endMs": 117005
+        },
+        {
+          "text": "近",
+          "pinyin": "jìn",
+          "startMs": 117005,
+          "endMs": 117305
+        },
+        {
+          "text": "遇",
+          "pinyin": "yù",
+          "startMs": 117335,
+          "endMs": 117495
+        },
+        {
+          "text": "到",
+          "pinyin": "dào",
+          "startMs": 117495,
+          "endMs": 117675
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "startMs": 117675,
+          "endMs": 118005
+        },
+        {
+          "text": "几",
+          "pinyin": "jǐ",
+          "startMs": 118005,
+          "endMs": 118265
+        },
+        {
+          "text": "件",
+          "pinyin": "jiàn",
+          "startMs": 118265,
+          "endMs": 118685
+        },
+        {
+          "text": "倒",
+          "pinyin": "dǎo",
+          "startMs": 118685,
+          "endMs": 118885
+        },
+        {
+          "text": "霉",
+          "pinyin": "méi",
+          "startMs": 118885,
+          "endMs": 119095
+        },
+        {
+          "text": "事",
+          "pinyin": "shì",
+          "startMs": 119095,
+          "endMs": 119325
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "startMs": 119325,
+          "endMs": 119585
+        }
+      ]
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 120385,
+      "endMs": 122730,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i08",
+      "startMs": 133375,
+      "endMs": 136120,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i09",
+      "startMs": 137085,
+      "endMs": 179885,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i10",
+      "startMs": 181635,
+      "endMs": 185010,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i11",
+      "startMs": 186275,
+      "endMs": 192335,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i12",
+      "startMs": 192425,
+      "endMs": 225285,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i13",
+      "startMs": 226355,
+      "endMs": 231040,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i14",
+      "startMs": 232345,
+      "endMs": 241735,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i15",
+      "startMs": 242715,
+      "endMs": 245770,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i16",
+      "startMs": 246965,
+      "endMs": 253490,
+      "tokens": []
+    }
+  ]
+}

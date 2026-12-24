@@ -1,0 +1,856 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v1/l2",
+    "titleHanzi": "第二课 汉语不太难",
+    "titleVi": "Bài 2: Tiếng Hán không khó lắm",
+    "pdfStart": 31,
+    "pdfEnd": 36,
+    "goals": [
+      "Hỏi có/không với 吗 và dùng 很, 不太",
+      "Phát âm 5 vận mẫu mũi an, en, ang, eng, ong",
+      "Nắm vững thanh nhẹ và nửa thanh ba"
+    ],
+    "blocks": [
+      {
+        "id": "b01",
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc",
+        "sourceHeading": "一 课文 Kèwén Text - Bài đọc",
+        "pages": [
+          31
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b01-i01",
+            "page": 31,
+            "speaker": "A",
+            "hanzi": "你忙吗？",
+            "pinyin": "Nǐ máng ma?"
+          },
+          {
+            "id": "b01-i02",
+            "page": 31,
+            "speaker": "B",
+            "hanzi": "很忙。",
+            "pinyin": "Hěn máng."
+          },
+          {
+            "id": "b01-i03",
+            "page": 31,
+            "speaker": "A",
+            "hanzi": "汉语难吗？",
+            "pinyin": "Hànyǔ nán ma?"
+          },
+          {
+            "id": "b01-i04",
+            "page": 31,
+            "speaker": "B",
+            "hanzi": "不太难。",
+            "pinyin": "Bú tài nán."
+          }
+        ]
+      },
+      {
+        "id": "b02",
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "二 生词 Shēngcí New Words - Từ mới",
+        "pages": [
+          31,
+          32
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b02-i01",
+            "page": 31,
+            "hanzi": "忙",
+            "pinyin": "máng",
+            "hanViet": "mang",
+            "wordType": "形",
+            "meaning": "bận"
+          },
+          {
+            "id": "b02-i02",
+            "page": 31,
+            "hanzi": "吗",
+            "pinyin": "ma",
+            "hanViet": "ma",
+            "wordType": "助",
+            "meaning": "trợ từ nghi vấn"
+          },
+          {
+            "id": "b02-i03",
+            "page": 31,
+            "hanzi": "很",
+            "pinyin": "hěn",
+            "hanViet": "ngận, hấn",
+            "wordType": "副",
+            "meaning": "rất"
+          },
+          {
+            "id": "b02-i04",
+            "page": 31,
+            "hanzi": "汉语",
+            "pinyin": "Hànyǔ",
+            "hanViet": "Hán ngữ",
+            "wordType": "名",
+            "meaning": "tiếng Hán, tiếng Hoa"
+          },
+          {
+            "id": "b02-i05",
+            "page": 31,
+            "hanzi": "难",
+            "pinyin": "nán",
+            "hanViet": "nan",
+            "wordType": "形",
+            "meaning": "khó"
+          },
+          {
+            "id": "b02-i06",
+            "page": 32,
+            "hanzi": "太",
+            "pinyin": "tài",
+            "hanViet": "thái",
+            "wordType": "副",
+            "meaning": "hơi, quá, lắm"
+          },
+          {
+            "id": "b02-i07",
+            "page": 32,
+            "hanzi": "爸爸",
+            "pinyin": "bàba",
+            "hanViet": "bả bả",
+            "wordType": "名",
+            "meaning": "bố, ba"
+          },
+          {
+            "id": "b02-i08",
+            "page": 32,
+            "hanzi": "妈妈",
+            "pinyin": "māma",
+            "hanViet": "ma ma",
+            "wordType": "名",
+            "meaning": "mẹ, má"
+          },
+          {
+            "id": "b02-i09",
+            "page": 32,
+            "hanzi": "他",
+            "pinyin": "tā",
+            "hanViet": "tha",
+            "wordType": "代",
+            "meaning": "anh ta, ông ấy"
+          },
+          {
+            "id": "b02-i10",
+            "page": 32,
+            "hanzi": "她",
+            "pinyin": "tā",
+            "hanViet": "tha",
+            "wordType": "代",
+            "meaning": "cô ta, bà ấy"
+          },
+          {
+            "id": "b02-i11",
+            "page": 32,
+            "hanzi": "男",
+            "pinyin": "nán",
+            "hanViet": "nam",
+            "wordType": "形",
+            "meaning": "nam giới, con trai"
+          },
+          {
+            "id": "b02-i12",
+            "page": 32,
+            "hanzi": "哥哥",
+            "pinyin": "gēge",
+            "hanViet": "ca ca",
+            "wordType": "名",
+            "meaning": "anh trai"
+          },
+          {
+            "id": "b02-i13",
+            "page": 32,
+            "hanzi": "弟弟",
+            "pinyin": "dìdi",
+            "hanViet": "đệ đệ",
+            "wordType": "名",
+            "meaning": "em trai"
+          },
+          {
+            "id": "b02-i14",
+            "page": 32,
+            "hanzi": "妹妹",
+            "pinyin": "mèimei",
+            "hanViet": "muội muội",
+            "wordType": "名",
+            "meaning": "em gái"
+          }
+        ]
+      },
+      {
+        "id": "b03",
+        "kind": "phonetics",
+        "format": "matrix",
+        "title": "Ngữ âm",
+        "sourceHeading": "三 语音 Yǔyīn Phonetics - Ngữ âm",
+        "pages": [
+          32
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b03-i01",
+            "page": 32,
+            "pinyin": "an, en, ang, eng, ong",
+            "rows": [
+              [
+                "an",
+                "en",
+                "ang",
+                "eng",
+                "ong"
+              ]
+            ]
+          },
+          {
+            "id": "b03-i02",
+            "page": 32,
+            "rows": [
+              [
+                "",
+                "an",
+                "en",
+                "ang",
+                "eng",
+                "ong"
+              ],
+              [
+                "b",
+                "ban",
+                "ben",
+                "bang",
+                "beng",
+                ""
+              ],
+              [
+                "p",
+                "pan",
+                "pen",
+                "pang",
+                "peng",
+                ""
+              ],
+              [
+                "m",
+                "man",
+                "men",
+                "mang",
+                "meng",
+                ""
+              ],
+              [
+                "f",
+                "fan",
+                "fen",
+                "fang",
+                "feng",
+                ""
+              ],
+              [
+                "d",
+                "dan",
+                "den",
+                "dang",
+                "deng",
+                "dong"
+              ],
+              [
+                "t",
+                "tan",
+                "",
+                "tang",
+                "teng",
+                "tong"
+              ],
+              [
+                "n",
+                "nan",
+                "nen",
+                "nang",
+                "neng",
+                "nong"
+              ],
+              [
+                "l",
+                "lan",
+                "",
+                "lang",
+                "leng",
+                "long"
+              ],
+              [
+                "g",
+                "gan",
+                "gen",
+                "gang",
+                "geng",
+                "gong"
+              ],
+              [
+                "k",
+                "kan",
+                "ken",
+                "kang",
+                "keng",
+                "kong"
+              ],
+              [
+                "h",
+                "han",
+                "hen",
+                "hang",
+                "heng",
+                "hong"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b04",
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "四 注释 Zhùshì Notes - Chú thích",
+        "pages": [
+          33
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b04-i01",
+            "page": 33,
+            "explanation": "a trong âm an đọc là [a], và a trong âm ang đọc là [ɑ]. e trong âm eng đọc là [ə]. o trong âm ong đọc là [u]."
+          },
+          {
+            "id": "b04-i02",
+            "page": 33,
+            "pinyin": "māma, bái de, nǐmen, bàba",
+            "explanation": "Trong tiếng Hán, có một số âm tiết không mang thanh điệu (cho dù chữ Hán mà nó biểu thị là thanh mấy), đọc rất nhẹ và ngắn. Nó được gọi là thanh nhẹ. Độ cao của thanh nhẹ thay đổi tùy thuộc vào thanh điệu âm tiết đứng trước. Ví dụ: māma bái de nǐmen bàba. Chú ý: Trong khi viết phiên âm, âm tiết mang thanh nhẹ không đánh dấu thanh điệu."
+          },
+          {
+            "id": "b04-i03",
+            "page": 33
+          }
+        ]
+      },
+      {
+        "id": "b05",
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "四 注释 Zhùshì Notes - Chú thích",
+        "pages": [
+          34
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b05-i01",
+            "page": 34,
+            "pinyin": "yǔyī, hěn máng, wǔfàn, hǎo ma",
+            "explanation": "Sau âm tiết mang thanh 3 là âm tiết mang thanh 1, thanh 2, thanh 4 hoặc thanh nhẹ, thì âm tiết đó đọc thành nửa thanh 3, tức là chỉ đọc phần trước của thanh 3 (phần đọc xuống giọng), không đọc nửa phía sau (phần đọc lên giọng) và đọc tiếp ngay sang âm tiết đứng sau. Ví dụ: yǔyī hěn máng wǔfàn hǎo ma"
+          }
+        ]
+      },
+      {
+        "id": "b06",
+        "kind": "exercises",
+        "format": "other",
+        "title": "Luyện tập",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "pages": [
+          34
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b06-i01",
+            "page": 34,
+            "rows": [
+              [
+                "tā",
+                "tá",
+                "tǎ",
+                "tà",
+                "tā",
+                "他"
+              ],
+              [
+                "māng",
+                "máng",
+                "mǎng",
+                "màng",
+                "máng",
+                "忙"
+              ],
+              [
+                "hēn",
+                "hén",
+                "hěn",
+                "hèn",
+                "hěn",
+                "很"
+              ],
+              [
+                "nān",
+                "nán",
+                "nǎn",
+                "nàn",
+                "nán",
+                "难"
+              ],
+              [
+                "hān",
+                "hán",
+                "hǎn",
+                "hàn",
+                "Hànyǔ",
+                "汉语"
+              ],
+              [
+                "bā",
+                "bá",
+                "bǎ",
+                "bà",
+                "bà ba",
+                "爸爸"
+              ],
+              [
+                "mā",
+                "má",
+                "mǎ",
+                "mà",
+                "māma",
+                "妈妈"
+              ],
+              [
+                "gē",
+                "gé",
+                "gě",
+                "gè",
+                "gēge",
+                "哥哥"
+              ],
+              [
+                "mēi",
+                "méi",
+                "měi",
+                "mèi",
+                "mèimei",
+                "妹妹"
+              ],
+              [
+                "dī",
+                "dí",
+                "dǐ",
+                "dì",
+                "dìdi",
+                "弟弟"
+              ]
+            ]
+          },
+          {
+            "id": "b06-i02",
+            "page": 34,
+            "rows": [
+              [
+                "māma",
+                "gēge",
+                "tā de",
+                "tāmen"
+              ],
+              [
+                "hóng de",
+                "máng ma",
+                "lái ma",
+                "bái de"
+              ],
+              [
+                "nǎinai",
+                "hǎo ma",
+                "bǎo le",
+                "pǎo le"
+              ],
+              [
+                "dìdi",
+                "mèimei",
+                "lèi ma",
+                "lèi le"
+              ]
+            ]
+          },
+          {
+            "id": "b06-i03",
+            "page": 34,
+            "rows": [
+              [
+                "hěn gāo",
+                "hěn nán",
+                "hěn dà",
+                "hǎo ba"
+              ],
+              [
+                "nǐ hē",
+                "nǐ lái",
+                "mǐfàn",
+                "hǎo le"
+              ],
+              [
+                "běn bān",
+                "běnlái",
+                "hěn bàng",
+                "hěn pàng"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b07",
+        "kind": "exercises",
+        "format": "other",
+        "title": "Luyện tập",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "pages": [
+          35
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b07-i01",
+            "page": 35,
+            "rows": [
+              [
+                "bàngōng",
+                "bàn kōng",
+                "dòng hóng",
+                "tōnghóng"
+              ],
+              [
+                "hěn nán",
+                "hěn lán",
+                "hán lěng",
+                "kěnéng"
+              ],
+              [
+                "hěn máng",
+                "hěn màn",
+                "nánfāng",
+                "nán fáng"
+              ]
+            ]
+          },
+          {
+            "id": "b07-i02",
+            "page": 35
+          },
+          {
+            "id": "b07-i03",
+            "page": 35,
+            "rows": [
+              [
+                "爸爸",
+                "妈妈",
+                "好吗",
+                "忙吗",
+                "大吗"
+              ],
+              [
+                "难吗",
+                "很好",
+                "很忙",
+                "很大",
+                "很难"
+              ]
+            ]
+          },
+          {
+            "id": "b07-i04",
+            "page": 35,
+            "speaker": "A",
+            "hanzi": "你好吗？",
+            "prompt": "你好吗？"
+          },
+          {
+            "id": "b07-i05",
+            "page": 35,
+            "speaker": "B",
+            "hanzi": "很好！",
+            "prompt": "很好！"
+          },
+          {
+            "id": "b07-i06",
+            "page": 35,
+            "speaker": "A",
+            "hanzi": "你忙吗？",
+            "prompt": "你忙吗？"
+          },
+          {
+            "id": "b07-i07",
+            "page": 35,
+            "speaker": "B",
+            "hanzi": "很忙。",
+            "prompt": "很忙。"
+          },
+          {
+            "id": "b07-i08",
+            "page": 35,
+            "speaker": "A",
+            "hanzi": "汉语难吗？",
+            "prompt": "汉语难吗？"
+          },
+          {
+            "id": "b07-i09",
+            "page": 35,
+            "speaker": "B",
+            "hanzi": "汉语不难。",
+            "prompt": "汉语不难。"
+          },
+          {
+            "id": "b07-i10",
+            "page": 35
+          },
+          {
+            "id": "b07-i11",
+            "page": 35,
+            "pinyin": "Nǐ máng ma?",
+            "prompt": "Nǐ máng ma?"
+          },
+          {
+            "id": "b07-i12",
+            "page": 35,
+            "pinyin": "Hànyǔ nán ma?",
+            "prompt": "Hànyǔ nán ma?"
+          },
+          {
+            "id": "b07-i13",
+            "page": 35,
+            "pinyin": "Nǐ bàba hǎo ma?",
+            "prompt": "Nǐ bàba hǎo ma?"
+          },
+          {
+            "id": "b07-i14",
+            "page": 35,
+            "pinyin": "Tā máng ma?",
+            "prompt": "Tā máng ma?"
+          },
+          {
+            "id": "b07-i15",
+            "page": 35
+          },
+          {
+            "id": "b07-i16",
+            "page": 35,
+            "speaker": "A / B",
+            "pinyin": "A: ___ !\nB: Nǐ hǎo!",
+            "prompt": "A: ___ !\nB: Nǐ hǎo!"
+          }
+        ]
+      },
+      {
+        "id": "b08",
+        "kind": "exercises",
+        "format": "other",
+        "title": "Luyện tập",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "pages": [
+          36
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b08-i01",
+            "page": 36
+          },
+          {
+            "id": "b08-i02",
+            "page": 36,
+            "speaker": "A / B",
+            "pinyin": "A: ___ ?\nB: Hěn máng.",
+            "prompt": "A: ___ ?\nB: Hěn máng."
+          },
+          {
+            "id": "b08-i03",
+            "page": 36,
+            "speaker": "A / B",
+            "pinyin": "A: ___ ?\nB: Hànyǔ bù nán.",
+            "prompt": "A: ___ ?\nB: Hànyǔ bù nán."
+          }
+        ]
+      },
+      {
+        "id": "b09",
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "8 写汉字 Learn to write Tập viết chữ Hán",
+        "pages": [
+          36
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b09-i01",
+            "page": 36,
+            "hanzi": "太"
+          },
+          {
+            "id": "b09-i02",
+            "page": 36,
+            "hanzi": "汉"
+          },
+          {
+            "id": "b09-i03",
+            "page": 36,
+            "hanzi": "语"
+          },
+          {
+            "id": "b09-i04",
+            "page": 36,
+            "hanzi": "吗"
+          },
+          {
+            "id": "b09-i05",
+            "page": 36,
+            "hanzi": "妈"
+          },
+          {
+            "id": "b09-i06",
+            "page": 36,
+            "hanzi": "爸"
+          },
+          {
+            "id": "b09-i07",
+            "page": 36,
+            "hanzi": "很"
+          },
+          {
+            "id": "b09-i08",
+            "page": 36,
+            "hanzi": "忙"
+          },
+          {
+            "id": "b09-i09",
+            "page": 36,
+            "hanzi": "他"
+          },
+          {
+            "id": "b09-i10",
+            "page": 36,
+            "hanzi": "她"
+          },
+          {
+            "id": "b09-i11",
+            "page": 36,
+            "hanzi": "难"
+          }
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 31,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 32,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 33,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 34,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 35,
+        "blockIds": [
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 36,
+        "blockIds": [
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v1/l2",
+    "sourceSha256": "beae3df51f3a4af04805485c7a78e90713acee50fd9dbe3fc4fca42d8a20e820",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 26409,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 10977,
+        "endMs": 12162,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 13972,
+        "endMs": 14857,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 16690,
+        "endMs": 18335,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 19465,
+        "endMs": 20500,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {},
+  "notes": {},
+  "approvals": {}
+}

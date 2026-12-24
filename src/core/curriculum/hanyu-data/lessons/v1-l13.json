@@ -1,0 +1,2061 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v1/l13",
+    "titleHanzi": "第十三课 这是不是中药",
+    "titleVi": "Bài 13: Đây có phải là thuốc đông y không",
+    "pdfStart": 128,
+    "pdfEnd": 141,
+    "goals": [
+      "Hỏi và miêu tả đặc điểm của đồ vật",
+      "Sử dụng câu vị ngữ hình dung từ",
+      "Sử dụng câu nghi vấn chính phản"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Tại sân bay",
+        "items": [
+          {
+            "page": 128,
+            "speaker": "A",
+            "hanzi": "你没有箱子吗？",
+            "pinyin": "Nǐ méiyǒu xiāngzi ma?",
+            "meaning": "Bạn không có vali à?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 128,
+            "speaker": "B",
+            "hanzi": "有啊。我的在这里呢。",
+            "pinyin": "Yǒu a. Wǒ de zài zhèr ne.",
+            "meaning": "Có chứ. Của tôi ở đây này.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 128,
+            "speaker": "A",
+            "hanzi": "我的很重，你的重不重？",
+            "pinyin": "Wǒ de hěn zhòng, nǐ de zhòng bu zhòng?",
+            "meaning": "Của tôi rất nặng, của bạn nặng hay không nặng?",
+            "id": "b01-i03"
+          },
+          {
+            "page": 128,
+            "speaker": "B",
+            "hanzi": "这个黑的很重，那个红的比较轻。",
+            "pinyin": "Zhè ge hēi de hěn zhòng, nà ge hóng de bǐjiào qīng.",
+            "meaning": "Cái màu đen này rất nặng, cái màu đỏ kia tương đối nhẹ.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 128,
+            "speaker": "A",
+            "title": "第十三课 这是不是中药",
+            "hanzi": "你的箱子很新，我的很旧。",
+            "pinyin": "Nǐ de xiāngzi hěn xīn, wǒ de hěn jiù.",
+            "meaning": "Vali của bạn rất mới, của tôi rất cũ.",
+            "id": "b01-i05"
+          },
+          {
+            "page": 128,
+            "speaker": "B",
+            "hanzi": "那个新的是朋友的。这个旧的是我的。",
+            "pinyin": "Nà ge xīn de shì péngyou de. Zhè ge jiù de shì wǒ de.",
+            "meaning": "Cái mới kia là của bạn. Cái cũ này là của tôi.",
+            "id": "b01-i06"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          128
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Tại hải quan",
+        "items": [
+          {
+            "page": 129,
+            "speaker": "A",
+            "hanzi": "先生，这些黑的是什么东西？",
+            "pinyin": "Xiānsheng, zhèxiē hēi de shì shénme dōngxi?",
+            "meaning": "Thưa ông, những thứ màu đen này là gì thế?",
+            "id": "b02-i01"
+          },
+          {
+            "page": 129,
+            "speaker": "B",
+            "hanzi": "这是一些药。",
+            "pinyin": "Zhè shì yìxiē yào.",
+            "meaning": "Đây là một số thuốc.",
+            "id": "b02-i02"
+          },
+          {
+            "page": 129,
+            "speaker": "A",
+            "hanzi": "什么药？",
+            "pinyin": "Shénme yào?",
+            "meaning": "Thuốc gì?",
+            "id": "b02-i03"
+          },
+          {
+            "page": 129,
+            "speaker": "B",
+            "hanzi": "中药。",
+            "pinyin": "Zhōngyào.",
+            "meaning": "Thuốc Bắc.",
+            "id": "b02-i04"
+          },
+          {
+            "page": 129,
+            "speaker": "A",
+            "hanzi": "这是不是药？",
+            "pinyin": "Zhè shì bu shì yào?",
+            "meaning": "Đây có phải là thuốc không?",
+            "id": "b02-i05"
+          },
+          {
+            "page": 129,
+            "speaker": "B",
+            "hanzi": "这不是药，这是茶叶。",
+            "pinyin": "Zhè bú shì yào, zhè shì cháyè.",
+            "meaning": "Đây không phải là thuốc, đây là trà.",
+            "id": "b02-i06"
+          },
+          {
+            "page": 129,
+            "speaker": "A",
+            "hanzi": "那个箱子里是什么？",
+            "pinyin": "Nà ge xiāngzi li shì shénme?",
+            "meaning": "Trong cái vali kia là gì?",
+            "id": "b02-i07"
+          },
+          {
+            "page": 129,
+            "speaker": "B",
+            "hanzi": "都是日用品。有两件衣服、一把雨伞和一瓶香水，还有一本书、一本词典、两张光盘和三支笔。",
+            "pinyin": "Dōu shì rìyòngpǐn. Yǒu liǎng jiàn yīfu, yì bǎ yǔsǎn hé yì píng xiāngshuǐ, hái yǒu yì běn shū, yì běn cídiǎn, liǎng zhāng guāngpán hé sān zhī bǐ.",
+            "meaning": "Đều là đồ dùng hàng ngày. Có hai bộ quần áo, một chiếc ô và một lọ nước hoa, còn có một cuốn sách, một cuốn từ điển, hai chiếc đĩa CD và ba chiếc bút.",
+            "id": "b02-i08"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          129
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 130,
+            "hanzi": "没有",
+            "pinyin": "méiyǒu",
+            "hanViet": "một hữu",
+            "wordType": "động từ, phó từ",
+            "meaning": "không có, chưa có, did not",
+            "id": "b03-i01"
+          },
+          {
+            "page": 130,
+            "hanzi": "箱子",
+            "pinyin": "xiāngzi",
+            "hanViet": "tương tử",
+            "wordType": "danh từ",
+            "meaning": "cái hòm, vali, rương",
+            "id": "b03-i02"
+          },
+          {
+            "page": 130,
+            "hanzi": "有",
+            "pinyin": "yǒu",
+            "hanViet": "hữu",
+            "wordType": "động từ",
+            "meaning": "có",
+            "id": "b03-i03"
+          },
+          {
+            "page": 130,
+            "hanzi": "这儿",
+            "pinyin": "zhèr",
+            "hanViet": "giá nhi",
+            "wordType": "đại từ",
+            "meaning": "đây, ở đây",
+            "id": "b03-i04"
+          },
+          {
+            "page": 130,
+            "hanzi": "重",
+            "pinyin": "zhòng",
+            "hanViet": "trọng",
+            "wordType": "hình dung từ",
+            "meaning": "nặng",
+            "id": "b03-i05"
+          },
+          {
+            "page": 130,
+            "hanzi": "黑",
+            "pinyin": "hēi",
+            "hanViet": "hắc",
+            "wordType": "hình dung từ",
+            "meaning": "đen",
+            "id": "b03-i06"
+          },
+          {
+            "page": 130,
+            "hanzi": "红",
+            "pinyin": "hóng",
+            "hanViet": "hồng",
+            "wordType": "hình dung từ",
+            "meaning": "đỏ",
+            "id": "b03-i07"
+          },
+          {
+            "page": 130,
+            "hanzi": "轻",
+            "pinyin": "qīng",
+            "hanViet": "khinh",
+            "wordType": "hình dung từ",
+            "meaning": "nhẹ",
+            "id": "b03-i08"
+          },
+          {
+            "page": 130,
+            "hanzi": "旧",
+            "pinyin": "jiù",
+            "hanViet": "cựu",
+            "wordType": "hình dung từ",
+            "meaning": "cũ",
+            "id": "b03-i09"
+          },
+          {
+            "page": 130,
+            "hanzi": "药",
+            "pinyin": "yào",
+            "hanViet": "dược",
+            "wordType": "danh từ",
+            "meaning": "thuốc",
+            "id": "b03-i10"
+          },
+          {
+            "page": 130,
+            "hanzi": "中药",
+            "pinyin": "Zhōngyào",
+            "hanViet": "trung dược",
+            "wordType": "danh từ",
+            "meaning": "thuốc bắc, thuốc đông y",
+            "id": "b03-i11"
+          },
+          {
+            "page": 130,
+            "hanzi": "西药",
+            "pinyin": "xīyào",
+            "hanViet": "tây dược",
+            "wordType": "danh từ",
+            "meaning": "thuốc tây",
+            "id": "b03-i12"
+          },
+          {
+            "page": 130,
+            "hanzi": "茶叶",
+            "pinyin": "cháyè",
+            "hanViet": "trà diệp",
+            "wordType": "danh từ",
+            "meaning": "lá chè",
+            "id": "b03-i13"
+          },
+          {
+            "page": 130,
+            "hanzi": "里",
+            "pinyin": "lǐ",
+            "hanViet": "lí",
+            "wordType": "danh từ",
+            "meaning": "trong, bên trong",
+            "id": "b03-i14"
+          },
+          {
+            "page": 130,
+            "hanzi": "日用品",
+            "pinyin": "rìyòngpǐn",
+            "hanViet": "nhật dụng phẩm",
+            "wordType": "danh từ",
+            "meaning": "đồ dùng hàng ngày",
+            "id": "b03-i15"
+          },
+          {
+            "page": 130,
+            "hanzi": "件",
+            "pinyin": "jiàn",
+            "hanViet": "kiện",
+            "wordType": "lượng từ",
+            "meaning": "cái, chiếc (lượng từ cho áo quần)",
+            "id": "b03-i16"
+          },
+          {
+            "page": 130,
+            "hanzi": "衣服",
+            "pinyin": "yīfu",
+            "hanViet": "y phục",
+            "wordType": "danh từ",
+            "meaning": "quần áo",
+            "id": "b03-i17"
+          },
+          {
+            "page": 130,
+            "hanzi": "把",
+            "pinyin": "bǎ",
+            "hanViet": "bả",
+            "wordType": "lượng từ",
+            "meaning": "chiếc, cái (lượng từ cho đồ vật có tay cầm)",
+            "id": "b03-i18"
+          },
+          {
+            "page": 130,
+            "hanzi": "雨伞",
+            "pinyin": "yǔsǎn",
+            "hanViet": "vũ tán",
+            "wordType": "danh từ",
+            "meaning": "cái ô, dù",
+            "id": "b03-i19"
+          },
+          {
+            "page": 130,
+            "hanzi": "雨",
+            "pinyin": "yǔ",
+            "hanViet": "vũ",
+            "wordType": "danh từ",
+            "meaning": "mưa",
+            "id": "b03-i20"
+          },
+          {
+            "page": 130,
+            "hanzi": "瓶",
+            "pinyin": "píng",
+            "hanViet": "bình",
+            "wordType": "danh, lượng từ",
+            "meaning": "chai, lọ",
+            "id": "b03-i21"
+          },
+          {
+            "page": 130,
+            "hanzi": "香水",
+            "pinyin": "xiāngshuǐ",
+            "hanViet": "hương thủy",
+            "wordType": "danh từ",
+            "meaning": "nước hoa",
+            "id": "b03-i22"
+          },
+          {
+            "page": 130,
+            "hanzi": "水",
+            "pinyin": "shuǐ",
+            "hanViet": "thủy",
+            "wordType": "danh từ",
+            "meaning": "nước",
+            "id": "b03-i23"
+          },
+          {
+            "page": 130,
+            "hanzi": "本",
+            "pinyin": "běn",
+            "hanViet": "bản",
+            "wordType": "lượng từ",
+            "meaning": "quyển, cuốn (lượng từ cho sách)",
+            "id": "b03-i24"
+          },
+          {
+            "page": 131,
+            "hanzi": "词典",
+            "pinyin": "cídiǎn",
+            "hanViet": "từ điển",
+            "wordType": "danh từ",
+            "meaning": "từ điển",
+            "id": "b03-i25"
+          },
+          {
+            "page": 131,
+            "hanzi": "张",
+            "pinyin": "zhāng",
+            "hanViet": "trương",
+            "wordType": "lượng từ",
+            "meaning": "miếng, tờ (giấy, ảnh, đĩa...)",
+            "id": "b03-i26"
+          },
+          {
+            "page": 131,
+            "hanzi": "光盘",
+            "pinyin": "guāngpán",
+            "hanViet": "quang bồn",
+            "wordType": "danh từ",
+            "meaning": "CD, VCD, DVD",
+            "id": "b03-i27"
+          },
+          {
+            "page": 131,
+            "hanzi": "支",
+            "pinyin": "zhī",
+            "hanViet": "chi",
+            "wordType": "lượng từ",
+            "meaning": "cái (lượng từ cho bút, gậy...)",
+            "id": "b03-i28"
+          },
+          {
+            "page": 131,
+            "hanzi": "笔",
+            "pinyin": "bǐ",
+            "hanViet": "bút",
+            "wordType": "danh từ",
+            "meaning": "bút",
+            "id": "b03-i29"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          130,
+          131
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 131,
+            "title": "这是一些药",
+            "explanation": "Lượng từ “些” biểu thị số lượng bất định (không xác định), thường dùng sau các từ “一”, “哪”, “这”, “那”... Ví dụ: 一些人 (một số người), 一些书 (một số sách), 哪些书 (những sách nào), 这些东西 (những đồ vật này). Chú ý: Lượng từ “些” chỉ dùng với số từ “一”. Không thể kết hợp với số từ khác với other numerals.",
+            "id": "b04-i01"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          131
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp",
+        "sourceHeading": "语法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 131,
+            "title": "怎么描写和评价：形容词谓语句",
+            "explanation": "Câu vị ngữ hình dung từ để miêu tả và đánh giá sự vật. Thể phủ định: 不 + hình dung từ (我不忙, 汉语不太难, 那个箱子不重). Trong câu vị ngữ hình dung từ, không thêm 是 vào giữa chủ ngữ và vị ngữ (Không nói: *我是很忙 / *我们老师是很好). Trước hình dung từ thường có phó từ, nếu không có phó từ thì câu không mang ý nghĩa miêu tả nữa mà có ý nghĩa so sánh.",
+            "examples": [
+              {
+                "hanzi": "这个箱子很重。",
+                "pinyin": "Zhè ge xiāngzi hěn zhòng.",
+                "meaning": "Cái vali này rất nặng.",
+                "segments": [
+                  {
+                    "text": "这个箱子",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "重",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "汉字很难。",
+                "pinyin": "Hànzì hěn nán.",
+                "meaning": "Chữ Hán rất khó.",
+                "segments": [
+                  {
+                    "text": "汉字",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "难",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "汉语不太难。",
+                "pinyin": "Hànyǔ bú tài nán.",
+                "meaning": "Tiếng Hán không khó lắm.",
+                "segments": [
+                  {
+                    "text": "汉语",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不太",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "难",
+                    "role": "adjective"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这个汉字难，（那个汉字不难。）",
+                "pinyin": "Zhège Hànzì nán, (nàge Hànzì bù nán.)",
+                "meaning": "Chữ Hán này khó, (chữ Hán kia không khó.)",
+                "segments": [
+                  {
+                    "text": "这个汉字",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "难",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，（那个汉字不难。）",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01",
+            "constraints": [
+              "Không nói: *我是很忙。 / *我们老师是很好。"
+            ]
+          },
+          {
+            "page": 132,
+            "title": "怎么问 (3)：正反问句",
+            "explanation": "Kết hợp hình thức khẳng định và hình thức phủ định trong thành phần chủ yếu của vị ngữ với nhau sẽ tạo thành câu nghi vấn chính phản.",
+            "examples": [
+              {
+                "hanzi": "A：他是不是老师？/ 他是老师不是？ B：是。/ 不是。",
+                "pinyin": "A: Tā shì bu shì lǎoshī? / Tā shì lǎoshī bú shì? B: Shì. / Bú shì.",
+                "meaning": "A: Anh ấy có phải giáo viên không? B: Phải. / Không phải.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是不是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "老师",
+                    "role": "object"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A：你去不去？/ 你去不去银行？/ 你去银行不去？ B：去。/ 不去。",
+                "pinyin": "A: Nǐ qù bu qù? / Nǐ qù bu qù yínháng? / Nǐ qù yínháng bú qù? B: Qù. / Bú qù.",
+                "meaning": "A: Bạn có đi (ngân hàng) không? B: Đi. / Không đi.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "去不去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "银行",
+                    "role": "object"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A：你忙不忙？ B：很忙。/ 不忙。",
+                "pinyin": "A: Nǐ máng bu máng? B: Hěn máng. / Bù máng.",
+                "meaning": "A: Bạn có bận không? B: Rất bận. / Không bận.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "忙不忙",
+                    "role": "adjective"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i02"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          131,
+          132
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Kết cấu chữ “的”",
+        "sourceHeading": "(三) “的”字词组 “的”-phrase",
+        "origin": "source",
+        "instructions": "“的”字词组是由“的”字附在名词、代词、形容词、动词等实词或词组后边的，其作用相当于名词，可以充当名词充当的句子成分。",
+        "items": [
+          {
+            "page": 133,
+            "title": "Kết cấu chữ “的”",
+            "explanation": "Kết cấu chữ “的” là kết cấu thêm “的” vào cụm từ hoặc các thực từ như danh từ, đại từ, hình dung từ, động từ tạo thành, có vai trò tương đương như danh từ, có thể đảm nhiệm thành phần câu mà danh từ đảm nhiệm.",
+            "examples": [
+              {
+                "hanzi": "A: 这些箱子是谁的？",
+                "pinyin": "A: Zhèxiē xiāngzi shì shuí de?",
+                "meaning": "A: Những chiếc vali này là của ai?",
+                "segments": [
+                  {
+                    "text": "A: 这些箱子",
+                    "role": "other"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "谁",
+                    "role": "other"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "B: 新的是朋友的，旧的是我的。",
+                "pinyin": "B: Xīn de shì péngyou de, jiù de shì wǒ de.",
+                "meaning": "B: Cái mới là của bạn, cái cũ là của tôi.",
+                "segments": [
+                  {
+                    "text": "B: 新",
+                    "role": "other"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "朋友",
+                    "role": "other"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，旧",
+                    "role": "other"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 这是谁的书？",
+                "pinyin": "A: Zhè shì shuí de shū?",
+                "meaning": "A: Đây là sách của ai?",
+                "segments": [
+                  {
+                    "text": "A: 这",
+                    "role": "other"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "谁",
+                    "role": "other"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "书？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "B: 我爸爸的。",
+                "pinyin": "B: Wǒ bàba de.",
+                "meaning": "B: Của bố tôi.",
+                "segments": [
+                  {
+                    "text": "B: 我爸爸",
+                    "role": "other"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          133
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "tone",
+        "title": "Ngữ âm",
+        "sourceHeading": "五 语音 Yǔyīn Phonetics - Ngữ âm",
+        "origin": "source",
+        "items": [
+          {
+            "page": 133,
+            "title": "词重音 (3) Word stress (3) Trọng âm từ",
+            "explanation": "多音节词的词重音多数在最后一个音节上。\nTrọng âm của từ đa âm tiết phần lớn rơi vào âm tiết cuối cùng.",
+            "id": "b07-i01",
+            "prompt": "汉语学院 · 英语词典 · 中国地图"
+          },
+          {
+            "page": 133,
+            "title": "语调 (3) Intonations (3) Ngũ điệu",
+            "explanation": "正反问句，句调较高，肯定式重读，否定式轻读，句尾读降调。\nTrong câu nghi vấn chính phản, ngữ điệu tương đối cao, đọc nhấn mạnh hình thức khẳng định, đọc nhẹ ở hình thức phủ định, đọc xuống giọng ở cuối câu.",
+            "id": "b07-i02",
+            "prompt": "这'是不是中药？↓\n你'去不去邮局？↓\n你'吃不吃饺子？↓"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          133
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Phân biệt âm, thanh điệu",
+        "sourceHeading": "(1) 辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu",
+        "origin": "source",
+        "items": [
+          {
+            "page": 134,
+            "hanzi": "zhōngyào zhòngyào xiāngzi xiàngzhì",
+            "pinyin": "zhōngyào zhòngyào xiāngzi xiàngzhì",
+            "id": "b08-i01"
+          },
+          {
+            "page": 134,
+            "hanzi": "cídiǎn zìdiǎn nǎr nàr",
+            "pinyin": "cídiǎn zìdiǎn nǎr nàr",
+            "id": "b08-i02"
+          },
+          {
+            "page": 134,
+            "hanzi": "yīfu yùfù yǔsǎn yì shǎn",
+            "pinyin": "yīfu yùfù yǔsǎn yì shǎn",
+            "id": "b08-i03"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          134
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Đọc liền nhiều âm tiết",
+        "sourceHeading": "(2) 多音节连读 Multisyllabic liaison Đọc liền nhiều âm tiết",
+        "origin": "source",
+        "items": [
+          {
+            "page": 134,
+            "hanzi": "rìyòngpǐn bìxūpǐn gōngyìpǐn",
+            "pinyin": "rìyòngpǐn bìxūpǐn gōngyìpǐn",
+            "id": "b09-i01"
+          },
+          {
+            "page": 134,
+            "hanzi": "yìnshuāpǐn zhǎnlǎnpǐn huàzhuāngpǐn",
+            "pinyin": "yìnshuāpǐn zhǎnlǎnpǐn huàzhuāngpǐn",
+            "id": "b09-i02"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          134
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Đọc liền nhiều âm tiết",
+        "sourceHeading": "(3) 朗读 Read out the following phrases Đọc liền nhiều âm tiết",
+        "origin": "source",
+        "items": [
+          {
+            "page": 134,
+            "hanzi": "一件衣服 一张光盘 一把雨伞 一个本子",
+            "pinyin": "yī jiàn yīfu yī zhāng guāngpán yī bǎ yǔsǎn yī gè běnzi",
+            "id": "b10-i01"
+          },
+          {
+            "page": 134,
+            "hanzi": "一瓶香水 一支笔 一本书 一本词典",
+            "pinyin": "yī píng xiāngshuǐ yī zhī bǐ yī běn shū yī běn cídiǎn",
+            "id": "b10-i02"
+          },
+          {
+            "id": "b10-i03",
+            "page": 134,
+            "hanzi": "谁的包 谁的报纸 谁的书 谁的药"
+          },
+          {
+            "id": "b10-i04",
+            "page": 134,
+            "hanzi": "谁的笔 谁的光盘 谁的地图 什么词典"
+          },
+          {
+            "id": "b10-i05",
+            "page": 134,
+            "hanzi": "我的 他的 老师的 留学生的"
+          },
+          {
+            "id": "b10-i06",
+            "page": 134,
+            "hanzi": "新的 旧的 黑的 红的"
+          },
+          {
+            "id": "b10-i07",
+            "page": 134,
+            "hanzi": "有没有 是不是 吃不吃 喝不喝"
+          },
+          {
+            "id": "b10-i08",
+            "page": 134,
+            "hanzi": "听不听 说不说 读不读 写不写"
+          },
+          {
+            "id": "b10-i09",
+            "page": 134,
+            "hanzi": "买不买词典 要不要米饭 在不在家 换不换人民币"
+          },
+          {
+            "id": "b10-i10",
+            "page": 134,
+            "hanzi": "词典好不好 箱子重不重 汉字难不难 学习忙不忙"
+          },
+          {
+            "id": "b10-i11",
+            "page": 134,
+            "hanzi": "学习不学习 欢迎不欢迎 知道不知道 工作不工作"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          134
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ ngữ bổ sung",
+        "sourceHeading": "补充生词 Supplementary words Từ ngữ bổ sung",
+        "origin": "source",
+        "items": [
+          {
+            "page": 134,
+            "hanzi": "包",
+            "pinyin": "bāo",
+            "wordType": "Danh từ",
+            "meaning": "túi, cái bao",
+            "id": "b11-i01",
+            "hanViet": "bao"
+          },
+          {
+            "page": 134,
+            "hanzi": "圆珠笔",
+            "pinyin": "yuánzhūbǐ",
+            "wordType": "Danh từ",
+            "meaning": "bút bi",
+            "id": "b11-i02",
+            "hanViet": "viên châu bút"
+          },
+          {
+            "page": 134,
+            "hanzi": "铅笔",
+            "pinyin": "qiānbǐ",
+            "wordType": "Danh từ",
+            "meaning": "bút chì",
+            "id": "b11-i03",
+            "hanViet": "duyên bút"
+          },
+          {
+            "page": 135,
+            "hanzi": "报纸",
+            "pinyin": "bàozhǐ",
+            "wordType": "Danh từ",
+            "meaning": "báo",
+            "id": "b11-i04",
+            "hanViet": "báo chỉ"
+          },
+          {
+            "page": 135,
+            "hanzi": "地图",
+            "pinyin": "dìtú",
+            "wordType": "Danh từ",
+            "meaning": "bản đồ",
+            "id": "b11-i05",
+            "hanViet": "địa đồ"
+          },
+          {
+            "page": 135,
+            "hanzi": "椅子",
+            "pinyin": "yǐzi",
+            "wordType": "Danh từ",
+            "meaning": "ghế, cái ghế",
+            "id": "b11-i06",
+            "hanViet": "y tử"
+          },
+          {
+            "page": 135,
+            "hanzi": "冰淇淋",
+            "pinyin": "bīngqílín",
+            "wordType": "Danh từ",
+            "meaning": "kem",
+            "id": "b11-i07",
+            "hanViet": "băng kỳ lâm"
+          },
+          {
+            "page": 135,
+            "hanzi": "厕所/洗手间",
+            "pinyin": "cèsuǒ/xǐshǒujiān",
+            "wordType": "Danh từ",
+            "meaning": "nhà vệ sinh",
+            "id": "b11-i08",
+            "hanViet": "xí sở / tẩy thủ gian"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          134,
+          135
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises Bài tập thay thế",
+        "origin": "source",
+        "items": [
+          {
+            "page": 135,
+            "prompt": "Mẫu:\nA: 这是什么？\nB: 这是药。\nA: 这是什么药？\nB: 中药。（这是中药。）\nTừ/cụm từ thay thế (lần lượt): 茶叶/中国茶叶；词典/汉英词典；光盘/英语光盘；杂志/中文杂志；地图/中国地图",
+            "answerSource": "model-suggested",
+            "id": "b12-i01",
+            "answer": [
+              "A: 这是什么？\nB: 这是茶叶。\nA: 这是什么茶叶？\nB: 这是中国茶叶。",
+              "A: 这是什么？\nB: 这是词典。\nA: 这是什么词典？\nB: 这是汉英词典。",
+              "A: 这是什么？\nB: 这是光盘。\nA: 这是什么光盘？\nB: 这是英语光盘。",
+              "A: 这是什么？\nB: 这是杂志。\nA: 这是什么杂志？\nB: 这是中文杂志。",
+              "A: 这是什么？\nB: 这是地图。\nA: 这是什么地图？\nB: 这是中国地图。"
+            ]
+          },
+          {
+            "page": 135,
+            "prompt": "Mẫu:\nA: 你有没有箱子？\nB: 有。\nA: 你的箱子重不重？\nB: 很重。\nTừ/cụm từ thay thế (lần lượt): 中文书/新；词典/好；中文光盘/多；雨伞/新",
+            "answerSource": "model-suggested",
+            "id": "b12-i02",
+            "answer": [
+              "A: 你有没有中文书？\nB: 有。\nA: 你的中文书新不新？\nB: 很新。",
+              "A: 你有没有词典？\nB: 有。\nA: 你的词典好不好？\nB: 很好。",
+              "A: 你有没有中文光盘？\nB: 有。\nA: 你的中文光盘多不多？\nB: 很多。",
+              "A: 你有没有雨伞？\nB: 有。\nA: 你的雨伞新不新？\nB: 很新。"
+            ]
+          },
+          {
+            "page": 136,
+            "prompt": "Mẫu:\nA: 这个箱子是谁的？\nB: 是我的。\nA: 那个是不是你的？\nB: 不是。\nTừ/cụm từ thay thế (lần lượt): 本/书；把/椅子；件/衣服；瓶/香水；支/笔；把/雨伞",
+            "answerSource": "model-suggested",
+            "id": "b12-i03",
+            "answer": [
+              "A: 这本书是谁的？\nB: 是我的。\nA: 那本是不是你的？\nB: 不是。",
+              "A: 这把椅子是谁的？\nB: 是我的。\nA: 那把是不是你的？\nB: 不是。",
+              "A: 这件衣服是谁的？\nB: 是我的。\nA: 那件是不是你的？\nB: 不是。",
+              "A: 这瓶香水是谁的？\nB: 是我的。\nA: 那瓶是不是你的？\nB: 不是。",
+              "A: 这支笔是谁的？\nB: 是我的。\nA: 那支是不是你的？\nB: 不是。",
+              "A: 这把雨伞是谁的？\nB: 是我的。\nA: 那把是不是你的？\nB: 不是。"
+            ]
+          },
+          {
+            "page": 136,
+            "prompt": "Mẫu:\nA: 这些是不是药？\nB: 不是。（这些不是药。）\nTừ/cụm từ thay thế (lần lượt): 茶叶；酒；词典；光盘；地图；报纸",
+            "answerSource": "model-suggested",
+            "id": "b12-i04",
+            "answer": [
+              "A: 这些是不是茶叶？\nB: 不是。这些不是茶叶。",
+              "A: 这些是不是酒？\nB: 不是。这些不是酒。",
+              "A: 这些是不是词典？\nB: 不是。这些不是词典。",
+              "A: 这些是不是光盘？\nB: 不是。这些不是光盘。",
+              "A: 这些是不是地图？\nB: 不是。这些不是地图。",
+              "A: 这些是不是报纸？\nB: 不是。这些不是报纸。"
+            ]
+          },
+          {
+            "page": 136,
+            "prompt": "Mẫu:\nA: 你去不去银行？\nB: 去。\nTừ/cụm từ thay thế (lần lượt): 去/食堂；吃/包子；喝/啤酒；买/汉语词典；要/杂志；学/英语",
+            "answerSource": "model-suggested",
+            "id": "b12-i05",
+            "answer": [
+              "A: 你去不去食堂？\nB: 去。",
+              "A: 你吃不吃包子？\nB: 吃。",
+              "A: 你喝不喝啤酒？\nB: 喝。",
+              "A: 你买不买汉语词典？\nB: 买。",
+              "A: 你要不要杂志？\nB: 要。",
+              "A: 你学不学英语？\nB: 学。"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "Mẫu:\nA: 你买苹果不买？\nB: 不买，我买橘子。\nTừ/cụm từ thay thế (lần lượt): 书/词典；报/地图；圆珠笔/铅笔；杂志/报纸；酒/茶叶",
+            "answerSource": "model-suggested",
+            "id": "b12-i06",
+            "answer": [
+              "A: 你买书不买？\nB: 不买，我买词典。",
+              "A: 你买报不买？\nB: 不买，我买地图。",
+              "A: 你买圆珠笔不买？\nB: 不买，我买铅笔。",
+              "A: 你买杂志不买？\nB: 不买，我买报纸。",
+              "A: 你买酒不买？\nB: 不买，我买茶叶。"
+            ]
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          135,
+          136,
+          137
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn lượng từ thích hợp điền vào ô trống",
+        "sourceHeading": "3 选择量词填空 Choose the right classifiers to fill in the blanks",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "瓶"
+          },
+          {
+            "id": "2",
+            "text": "把"
+          },
+          {
+            "id": "3",
+            "text": "本"
+          },
+          {
+            "id": "4",
+            "text": "支"
+          },
+          {
+            "id": "5",
+            "text": "盒"
+          },
+          {
+            "id": "6",
+            "text": "个"
+          },
+          {
+            "id": "7",
+            "text": "位"
+          },
+          {
+            "id": "8",
+            "text": "张"
+          },
+          {
+            "id": "9",
+            "text": "件"
+          }
+        ],
+        "items": [
+          {
+            "page": 137,
+            "prompt": "(1) 一____雨伞",
+            "answerSource": "model-suggested",
+            "id": "b13-i01",
+            "answer": [
+              "把"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(2) 两____香水",
+            "answerSource": "model-suggested",
+            "id": "b13-i02",
+            "answer": [
+              "瓶"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(3) 三____老师",
+            "answerSource": "model-suggested",
+            "id": "b13-i03",
+            "answer": [
+              "位"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(4) 四____箱子",
+            "answerSource": "model-suggested",
+            "id": "b13-i04",
+            "answer": [
+              "个"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(5) 五____书",
+            "answerSource": "model-suggested",
+            "id": "b13-i05",
+            "answer": [
+              "本"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(6) 六____光盘",
+            "answerSource": "model-suggested",
+            "id": "b13-i06",
+            "answer": [
+              "张"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(7) 七____词典",
+            "answerSource": "model-suggested",
+            "id": "b13-i07",
+            "answer": [
+              "本"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(8) 八____笔",
+            "answerSource": "model-suggested",
+            "id": "b13-i08",
+            "answer": [
+              "支"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(9) 十____衣服",
+            "answerSource": "model-suggested",
+            "id": "b13-i09",
+            "answer": [
+              "件"
+            ]
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          137
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Điền từ trong ngoặc vào vị trí thích hợp",
+        "sourceHeading": "4 把括号里的词填入适当位置 Put the words in the brackets in the proper places",
+        "origin": "source",
+        "items": [
+          {
+            "page": 137,
+            "prompt": "(1) A这些B是书，那些C都D是书。（也）",
+            "answerSource": "model-suggested",
+            "id": "b14-i01",
+            "answer": [
+              "这些是书，那些也都是书。"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(2) A我们B是C留学生。（都）",
+            "answerSource": "model-suggested",
+            "id": "b14-i02",
+            "answer": [
+              "我们都是留学生。"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(3) 我A住十楼，B她C住D十楼。（也）",
+            "answerSource": "model-suggested",
+            "id": "b14-i03",
+            "answer": [
+              "我住十楼，她也住十楼。"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(4) 她爸爸A是中国人，B他妈妈C是D中国人。（也）",
+            "answerSource": "model-suggested",
+            "id": "b14-i04",
+            "answer": [
+              "我爸爸是中国人，他妈妈也是中国人。"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(5) 她A学习汉语，我也B学习汉语，C我们D学习汉语。（都）",
+            "answerSource": "model-suggested",
+            "id": "b14-i05",
+            "answer": [
+              "她学习汉语，我也学习汉语，我们都学习汉语。"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(6) 我A买书，B买C两张D光盘。（还）",
+            "answerSource": "model-suggested",
+            "id": "b14-i06",
+            "answer": [
+              "我买书，还买两张光盘。"
+            ]
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          137
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Trả lời câu hỏi",
+        "sourceHeading": "5 回答问题 Answer the questions",
+        "origin": "source",
+        "items": [
+          {
+            "page": 137,
+            "prompt": "例：A: 你去不去银行？\nB: 我不去银行。",
+            "answerSource": "none",
+            "id": "b15-i01"
+          },
+          {
+            "id": "b15-i02",
+            "page": 138,
+            "prompt": "（1）你去不去洗手间？",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b15-i03",
+            "page": 138,
+            "prompt": "（2）你回不回宿舍？",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b15-i04",
+            "page": 138,
+            "prompt": "（3）你有没有大箱子？",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b15-i05",
+            "page": 138,
+            "prompt": "（4）你的箱子重不重？",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b15-i06",
+            "page": 138,
+            "prompt": "（5）你要不要杂志？",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b15-i07",
+            "page": 138,
+            "prompt": "（6）你的车新不新？",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b15-i08",
+            "page": 138,
+            "prompt": "（7）你吃不吃面包？",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b15-i09",
+            "page": 138,
+            "prompt": "（8）你喝不喝啤酒？",
+            "answerSource": "open-ended"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          137,
+          138
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "完成会话 Complete the dialogues",
+        "origin": "source",
+        "instructions": "Hoàn thành hội thoại",
+        "items": [
+          {
+            "page": 138,
+            "prompt": "(1) A: ________________________? B: 这是我的本子。",
+            "answerSource": "model-suggested",
+            "id": "b16-i01",
+            "answer": [
+              "这是谁的本子"
+            ]
+          },
+          {
+            "page": 138,
+            "prompt": "(2) A: ________________________? B: 我不去洗手间。",
+            "answerSource": "model-suggested",
+            "id": "b16-i02",
+            "answer": [
+              "你去不去洗手间"
+            ]
+          },
+          {
+            "page": 138,
+            "prompt": "(3) A: ________________________? B: 我要茶。",
+            "answerSource": "model-suggested",
+            "id": "b16-i03",
+            "answer": [
+              "你要什么"
+            ]
+          },
+          {
+            "page": 138,
+            "prompt": "(4) A: ________________________? B: 我买冰淇淋。",
+            "answerSource": "model-suggested",
+            "id": "b16-i04",
+            "answer": [
+              "你买什么"
+            ]
+          },
+          {
+            "page": 139,
+            "prompt": "(5) A: ________________________? B: 她不喝鸡蛋汤。",
+            "answerSource": "model-suggested",
+            "id": "b16-i05",
+            "answer": [
+              "她喝不喝鸡蛋汤"
+            ]
+          },
+          {
+            "page": 139,
+            "prompt": "(6) A: ________________________? B: 我不买光盘。",
+            "answerSource": "model-suggested",
+            "id": "b16-i06",
+            "answer": [
+              "你买不买光盘"
+            ]
+          },
+          {
+            "page": 139,
+            "prompt": "(7) A: ________________________? B: 我有手机。",
+            "answerSource": "model-suggested",
+            "id": "b16-i07",
+            "answer": [
+              "你有没有手机"
+            ]
+          },
+          {
+            "page": 139,
+            "prompt": "(8) A: ________________________? B: 我的手机不新。",
+            "answerSource": "model-suggested",
+            "id": "b16-i08",
+            "answer": [
+              "你的手机新不新"
+            ]
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          138,
+          139
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Dùng đại từ nghi vấn đặt câu hỏi cho từ gạch chân",
+        "sourceHeading": "根据划线部分用疑问代词提问",
+        "origin": "source",
+        "instructions": "Use interrogative pronouns to ask questions about the underlined parts",
+        "items": [
+          {
+            "page": 139,
+            "prompt": "(1) 【玛丽】是我的朋友。",
+            "answerSource": "model-suggested",
+            "id": "b17-i01",
+            "answer": [
+              "谁是你的朋友？"
+            ]
+          },
+          {
+            "page": 139,
+            "prompt": "(2) 张东是【白老师】的学生。",
+            "answerSource": "model-suggested",
+            "id": "b17-i02",
+            "answer": [
+              "张东是谁的学生？"
+            ]
+          },
+          {
+            "page": 139,
+            "prompt": "(3) 【那个】箱子很重。",
+            "answerSource": "model-suggested",
+            "id": "b17-i03",
+            "answer": [
+              "哪个箱子很重？"
+            ]
+          },
+          {
+            "page": 139,
+            "prompt": "(4) 他是【我们大学的校长】。",
+            "answerSource": "model-suggested",
+            "id": "b17-i04",
+            "answer": [
+              "他是谁？"
+            ]
+          },
+          {
+            "page": 139,
+            "prompt": "(5) 那是【中】药。",
+            "answerSource": "model-suggested",
+            "id": "b17-i05",
+            "answer": [
+              "那是什么药？"
+            ]
+          },
+          {
+            "page": 139,
+            "prompt": "(6) 这是【英汉】词典。",
+            "answerSource": "model-suggested",
+            "id": "b17-i06",
+            "answer": [
+              "这是什么词典？"
+            ]
+          },
+          {
+            "page": 139,
+            "prompt": "(7) 这是【汉语】书。",
+            "answerSource": "model-suggested",
+            "id": "b17-i07",
+            "answer": [
+              "这是什么书？"
+            ]
+          },
+          {
+            "page": 139,
+            "prompt": "(8) 【这些】都是英文书。",
+            "answerSource": "model-suggested",
+            "id": "b17-i08",
+            "answer": [
+              "哪些都是英文书？"
+            ]
+          },
+          {
+            "page": 140,
+            "prompt": "(9) 我喝【茶】。 Đặt câu hỏi cho phần gạch chân.",
+            "answerSource": "model-suggested",
+            "id": "b17-i09",
+            "answer": [
+              "你喝什么？"
+            ]
+          },
+          {
+            "page": 140,
+            "prompt": "(10) 她住【二十六楼】。 Đặt câu hỏi cho phần gạch chân.",
+            "answerSource": "model-suggested",
+            "id": "b17-i10",
+            "answer": [
+              "她住几楼？"
+            ]
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          139,
+          140
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue",
+        "title": "Nhìn tranh và nói (miêu tả)",
+        "sourceHeading": "看图说话 Describe the pictures",
+        "origin": "source",
+        "instructions": "Nhìn tranh và nói (miêu tả)",
+        "items": [
+          {
+            "page": 140,
+            "speaker": "A",
+            "hanzi": "这是什么？",
+            "pinyin": "Zhè shì shénme?",
+            "meaning": "Cái này là cái gì?",
+            "id": "b18-i01",
+            "prompt": "Nhìn tranh trang PDF 140; luyện hỏi đáp về các thiết bị và bộ phận theo mẫu 这是什么？／这是……。",
+            "answer": [
+              "A: 这是什么？ B: 这是电脑。",
+              "A: 这是什么？ B: 这是键盘。",
+              "A: 这是什么？ B: 这是打印机。",
+              "A: 这是什么？ B: 这是光盘。",
+              "A: 这是什么？ B: 这是插座。",
+              "A: 这是什么？ B: 这是插头。",
+              "A: 这是什么？ B: 这是开关。",
+              "A: 这是什么？ B: 这是鼠标。",
+              "A: 这是什么？ B: 这是显示器。",
+              "A: 这是什么？ B: 这是主机。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 140,
+            "speaker": "B",
+            "hanzi": "这是电脑。",
+            "pinyin": "Zhè shì diànnǎo.",
+            "meaning": "Cái này là máy tính.",
+            "id": "b18-i02"
+          },
+          {
+            "page": 140,
+            "speaker": "A",
+            "hanzi": "那些是什么？",
+            "pinyin": "Nàxiē shì shénme?",
+            "meaning": "Những cái kia là cái gì?",
+            "id": "b18-i03"
+          },
+          {
+            "page": 140,
+            "speaker": "B",
+            "hanzi": "那些是光盘。",
+            "pinyin": "Nàxiē shì guāngpán.",
+            "meaning": "Những cái kia là đĩa CD.",
+            "id": "b18-i04"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          140
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ vựng: thiết bị máy tính",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 140,
+            "hanzi": "电脑",
+            "pinyin": "diànnǎo",
+            "hanViet": "điện não",
+            "wordType": "Danh từ",
+            "meaning": "máy tính",
+            "id": "b19-i01"
+          },
+          {
+            "page": 140,
+            "hanzi": "主机",
+            "pinyin": "zhǔjī",
+            "hanViet": "chủ cơ",
+            "wordType": "Danh từ",
+            "meaning": "bộ vi xử lý",
+            "id": "b19-i02"
+          },
+          {
+            "page": 140,
+            "hanzi": "显示器",
+            "pinyin": "xiǎnshìqì",
+            "hanViet": "hiển thị khí",
+            "wordType": "Danh từ",
+            "meaning": "màn hình",
+            "id": "b19-i03"
+          },
+          {
+            "page": 140,
+            "hanzi": "键盘",
+            "pinyin": "jiànpán",
+            "hanViet": "kiện bàn",
+            "wordType": "Danh từ",
+            "meaning": "bàn phím",
+            "id": "b19-i04"
+          },
+          {
+            "page": 140,
+            "hanzi": "开关",
+            "pinyin": "kāiguān",
+            "hanViet": "khai quan",
+            "wordType": "Danh từ",
+            "meaning": "công tắc",
+            "id": "b19-i05"
+          },
+          {
+            "page": 140,
+            "hanzi": "鼠标",
+            "pinyin": "shǔbiāo",
+            "hanViet": "thử tiêu",
+            "wordType": "Danh từ",
+            "meaning": "chuột",
+            "id": "b19-i06"
+          },
+          {
+            "page": 140,
+            "hanzi": "光盘",
+            "pinyin": "guāngpán",
+            "hanViet": "quang bàn",
+            "wordType": "Danh từ",
+            "meaning": "đĩa",
+            "id": "b19-i07"
+          },
+          {
+            "page": 140,
+            "hanzi": "插头",
+            "pinyin": "chātóu",
+            "hanViet": "sáp đầu",
+            "wordType": "Danh từ",
+            "meaning": "phích cắm",
+            "id": "b19-i08"
+          },
+          {
+            "page": 140,
+            "hanzi": "插座",
+            "pinyin": "chāzuò",
+            "hanViet": "sáp tọa",
+            "wordType": "Danh từ",
+            "meaning": "ổ cắm",
+            "id": "b19-i09"
+          },
+          {
+            "page": 140,
+            "hanzi": "打印机",
+            "pinyin": "dǎyìnjī",
+            "hanViet": "đả ấn cơ",
+            "wordType": "Danh từ",
+            "meaning": "máy in",
+            "id": "b19-i10"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          140
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "写汉字 Learn to write",
+        "origin": "source",
+        "instructions": "Tập viết chữ Hán",
+        "items": [
+          {
+            "page": 141,
+            "hanzi": "有",
+            "id": "b20-i01"
+          },
+          {
+            "page": 141,
+            "hanzi": "词",
+            "id": "b20-i02"
+          },
+          {
+            "page": 141,
+            "hanzi": "雨",
+            "id": "b20-i03"
+          },
+          {
+            "page": 141,
+            "hanzi": "伞",
+            "id": "b20-i04"
+          },
+          {
+            "page": 141,
+            "hanzi": "衣",
+            "id": "b20-i05"
+          },
+          {
+            "page": 141,
+            "hanzi": "服",
+            "id": "b20-i06"
+          },
+          {
+            "page": 141,
+            "hanzi": "东",
+            "id": "b20-i07"
+          },
+          {
+            "page": 141,
+            "hanzi": "西",
+            "id": "b20-i08"
+          },
+          {
+            "page": 141,
+            "hanzi": "新",
+            "id": "b20-i09"
+          },
+          {
+            "page": 141,
+            "hanzi": "旧",
+            "id": "b20-i10"
+          },
+          {
+            "page": 141,
+            "hanzi": "团",
+            "id": "b20-i11"
+          },
+          {
+            "page": 141,
+            "hanzi": "件",
+            "id": "b20-i12"
+          },
+          {
+            "page": 141,
+            "hanzi": "水",
+            "id": "b20-i13"
+          },
+          {
+            "page": 141,
+            "hanzi": "红",
+            "id": "b20-i14"
+          },
+          {
+            "page": 141,
+            "hanzi": "笔",
+            "id": "b20-i15"
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          141
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 128,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 129,
+        "blockIds": [
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 130,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 131,
+        "blockIds": [
+          "b03",
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 132,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 133,
+        "blockIds": [
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 134,
+        "blockIds": [
+          "b08",
+          "b09",
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 135,
+        "blockIds": [
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 136,
+        "blockIds": [
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 137,
+        "blockIds": [
+          "b12",
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 138,
+        "blockIds": [
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 139,
+        "blockIds": [
+          "b16",
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 140,
+        "blockIds": [
+          "b17",
+          "b18",
+          "b19"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 141,
+        "blockIds": [
+          "b20"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v1/l13",
+    "sourceSha256": "e488b32335f8c09bebd2b2d7de845905930b65fd997cd9a030651979ff819b8f",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 110485,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 16895,
+        "endMs": 18725,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 20075,
+        "endMs": 24165,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 25555,
+        "endMs": 29295,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 30675,
+        "endMs": 36025,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 37605,
+        "endMs": 41820,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 43155,
+        "endMs": 48750,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 56915,
+        "endMs": 62100,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 63455,
+        "endMs": 65050,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 65985,
+        "endMs": 66790,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 68085,
+        "endMs": 68730,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 70105,
+        "endMs": 71815,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 73495,
+        "endMs": 76650,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 78215,
+        "endMs": 80785,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 82545,
+        "endMs": 98590,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b15-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b18-i02": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b18-i01"
+    },
+    "b18-i03": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b18-i01"
+    },
+    "b18-i04": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b18-i01"
+    },
+    "b18-i01": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p02-b18-i01-01.png",
+          "label": "Thiết bị máy tính",
+          "width": 730,
+          "height": 377,
+          "role": "question"
+        }
+      ]
+    }
+  },
+  "notes": {
+    "b13": "Sách không yêu cầu mỗi lượng từ chỉ dùng một lần. 本 dùng được với cả 书 và 词典."
+  },
+  "approvals": {}
+}

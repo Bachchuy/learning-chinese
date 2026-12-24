@@ -1,0 +1,2089 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v3/l10",
+    "titleHanzi": "会议厅的门开着呢",
+    "titleVi": "Cửa phòng họp vẫn đang mở",
+    "pdfStart": 158,
+    "pdfEnd": 169,
+    "goals": [
+      "Học cách miêu tả trạng thái đang duy trì của sự vật",
+      "Học các từ vựng và cấu trúc liên quan đến miêu tả người và sự việc"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1: Cửa phòng họp vẫn đang mở",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "items": [
+          {
+            "page": 158,
+            "speaker": "玛丽",
+            "hanzi": "请问，刚才 进 去 一 位 小姐，你 看见 没有？",
+            "pinyin": "Qǐngwèn, gāngcái jìn qù yí wèi xiǎojiě, nǐ kànjiàn méiyǒu?",
+            "id": "b01-i01",
+            "meaning": "Xin hỏi, vừa nãy có một cô gái đi vào, bác có nhìn thấy không ạ?"
+          },
+          {
+            "page": 158,
+            "speaker": "服务员",
+            "hanzi": "什么 小姐？ 长得 什么样？",
+            "pinyin": "Shénme xiǎojiě? Zhǎng de shénme yàng?",
+            "id": "b01-i02",
+            "meaning": "Cô gái nào ạ? Trông như thế nào?"
+          },
+          {
+            "page": 158,
+            "speaker": "玛丽",
+            "hanzi": "她 个子 高高 的， 大概 有 一米 七 左右， 黄 头发， 眼睛 大大 的， 戴着 一 副 眼镜。 上身 穿着 一 件 红色 的 西服， 下边 穿着 一 条 黑色 的 裙子。",
+            "pinyin": "Tā gèzi gāogāo de, dàgài yǒu yì mǐ qī zuǒyòu, huáng tóufa, yǎnjing dàdà de, dàizhe yí fù yǎnjìng. Shàngshēn chuānzhe yí jiàn hóngsè de xīfú, xiàbiān chuānzhe yì tiáo hēisè de qúnzi.",
+            "id": "b01-i03",
+            "meaning": "Cô ấy dáng người cao ráo, cao khoảng 1m7, tóc vàng, mắt to, đeo một cặp kính. Thân trên mặc một chiếc áo âu phục màu đỏ, bên dưới mặc một chiếc váy màu đen."
+          },
+          {
+            "page": 158,
+            "speaker": "服务员",
+            "hanzi": "是 干什么 的？",
+            "pinyin": "Shì gànshénme de?",
+            "id": "b01-i04",
+            "meaning": "Cô ấy làm nghề gì?"
+          },
+          {
+            "page": 158,
+            "speaker": "玛丽",
+            "hanzi": "是 电视台 的 主持人。",
+            "pinyin": "Shì diànshìtái de zhǔchírén.",
+            "id": "b01-i05",
+            "meaning": "Là người dẫn chương trình của đài truyền hình."
+          },
+          {
+            "page": 158,
+            "speaker": "服务员",
+            "hanzi": "后边 是不是 还 跟着 两个 小伙子， 扛着 摄像机？",
+            "pinyin": "Hòubian shìbushì hái gēnzhe liǎng gè xiǎohuǒzi, kángzhe shèxiàngjī?",
+            "id": "b01-i06",
+            "meaning": "Có phải phía sau còn có hai chàng trai trẻ đi theo, vác máy quay phim không?"
+          },
+          {
+            "page": 158,
+            "speaker": "玛丽",
+            "hanzi": "对。",
+            "pinyin": "Duì.",
+            "id": "b01-i07",
+            "meaning": "Đúng rồi."
+          },
+          {
+            "page": 158,
+            "speaker": "服务员",
+            "hanzi": "会议厅 的 门 开着 呢， 你们 进去 找 吧。",
+            "pinyin": "Huìyìtīng de mén kāizhe ne, nǐmen jìnqù zhǎo ba.",
+            "id": "b01-i08",
+            "meaning": "Cửa phòng họp đang mở đấy, các bạn vào tìm đi."
+          },
+          {
+            "page": 159,
+            "speaker": "玛丽",
+            "hanzi": "里边 正 开着 会 呢 吗？",
+            "pinyin": "Lǐbiān zhèng kāizhe huì ne ma?",
+            "id": "b01-i09",
+            "meaning": "Bên trong đang họp phải không ạ?"
+          },
+          {
+            "page": 159,
+            "speaker": "服务员",
+            "hanzi": "没有。 你们 看， 是不是 手里 拿着 麦克风， 对着 摄像机 讲话 的 那位？",
+            "pinyin": "Méiyǒu. Nǐmen kàn, shìbushì shǒulǐ názhe màikèfēng, duìzhe shèxiàngjī jiǎnghuà de nà wèi?",
+            "id": "b01-i10",
+            "meaning": "Không có. Các bạn xem, có phải người tay đang cầm micro, quay về phía máy quay nói chuyện kia không?"
+          },
+          {
+            "page": 159,
+            "speaker": "玛丽",
+            "hanzi": "对， 就是 她。 他们 正 等着 我们 呢。",
+            "pinyin": "Duì, jiù shì tā. Tāmen zhèng děngzhe wǒmen ne.",
+            "id": "b01-i11",
+            "meaning": "Đúng rồi, chính là cô ấy. Họ đang đợi chúng tôi đấy."
+          },
+          {
+            "page": 159,
+            "speaker": "服务员",
+            "hanzi": "你们 进去 吧。",
+            "pinyin": "Nǐmen jìnqù ba.",
+            "id": "b01-i12",
+            "meaning": "Các bạn vào đi."
+          },
+          {
+            "page": 159,
+            "speaker": "玛丽",
+            "hanzi": "谢谢 啦！",
+            "pinyin": "Xièxie la!",
+            "id": "b01-i13",
+            "meaning": "Cảm ơn bác nhé!"
+          },
+          {
+            "page": 159,
+            "speaker": "服务员",
+            "hanzi": "不客气。",
+            "pinyin": "Bú kèqi.",
+            "id": "b01-i14",
+            "meaning": "Không có gì."
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          158,
+          159
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2: Trên tường dán chữ hỉ màu đỏ",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "items": [
+          {
+            "page": 159,
+            "speaker": "玛丽",
+            "hanzi": "你 昨天 去 哪儿 了？",
+            "pinyin": "Nǐ zuótiān qù nǎr le?",
+            "id": "b02-i01",
+            "meaning": "Hôm qua bạn đã đi đâu thế?"
+          },
+          {
+            "page": 159,
+            "speaker": "麦克",
+            "hanzi": "张东 带 我 去 参加 了 一个 中国人 的 婚礼。",
+            "pinyin": "Zhāng Dōng dài wǒ qù cānjiā le yí gè Zhōngguórén de hūnlǐ.",
+            "id": "b02-i02",
+            "meaning": "Trương Đông dẫn tôi đi tham dự đám cưới của một người Trung Quốc."
+          },
+          {
+            "page": 159,
+            "speaker": "玛丽",
+            "hanzi": "怎么样？ 听说 中国人 的 婚礼 很 热闹。",
+            "pinyin": "Zěnmeyàng? Tīngshuō Zhōngguórén de hūnlǐ hěn rènào.",
+            "id": "b02-i03",
+            "meaning": "Thế nào? Nghe nói đám cưới của người Trung Quốc rất náo nhiệt."
+          },
+          {
+            "page": 159,
+            "speaker": "麦克",
+            "hanzi": "是！ 我 是 第一次 看到 这样 的 婚礼。 屋子 里 挂着 大红 灯笼， 墙上 贴着 一个 很大 的 红 双喜字。 桌子 上 摆着 很多 酒 和 菜。 新娘 长得 很 漂亮， 穿着 一件 红 棉袄， 头上 还 戴着 红花。 新郎 是 一个 帅 小伙儿， 穿着 一身 深蓝色 的 西服， 打着 红 领带。 他们 笑着 对 我们 说 “欢迎、欢迎”。 新娘 热情地 请 客人 吃 糖， 新郎 忙着 给 客人 倒 喜酒。 孩子们 不停地 说着 笑着， 热热闹闹的， 气氛 非常 好。",
+            "pinyin": "Shì! Wǒ shì dì yí cì kàndào zhèyàng de hūnlǐ. Wūzi lǐ guàzhe dà hóng dēnglong, qiáng shàng tiēzhe yí gè hěn dà de hóng shuāngxǐzì. Zhuōzi shàng bǎizhe hěn duō jiǔ hé cài. Xīnniáng zhǎng de hěn piàoliang, chuānzhe yí jiàn hóng mián'ǎo, tóu shàng hái dàizhe hónghuā. Xīnláng shì yí gè shuài xiǎohuǒr, chuānzhe yì shēn shēn lánsè de xīfú, dǎzhe hóng lǐngdài. Tāmen xiàozhe duì wǒmen shuō “huānyíng, huānyíng”. Xīnniáng rèqíng de qǐng kèrén chī táng, xīnláng mángzhe gěi kèrén dào xǐjiǔ. Háizimen bùtíng de shuōzhe xiàozhe, rèrènàonào de, qìfēn fēicháng hǎo.",
+            "id": "b02-i04",
+            "meaning": "Đúng vậy! Đây là lần đầu tiên tôi thấy một đám cưới như thế. Trong nhà treo đèn lồng đỏ lớn, trên tường dán một chữ Song Hỷ màu đỏ rất to. Trên bàn bày rất nhiều rượu và thức ăn. Cô dâu rất xinh đẹp, mặc một chiếc áo bông đỏ, trên đầu còn cài hoa đỏ. Chú rể là một chàng trai khôi ngô, mặc bộ âu phục màu xanh lam đậm, thắt cà vạt đỏ. Họ vừa cười vừa nói với chúng tôi “hoan nghênh, hoan nghênh”. Cô dâu nhiệt tình mời khách ăn kẹo, chú rể bận rộn rót rượu mừng cho khách. Lũ trẻ không ngừng nói cười, vô cùng náo nhiệt, không khí rất vui vẻ."
+          },
+          {
+            "page": 160,
+            "speaker": "玛丽",
+            "hanzi": "“喜酒” 是 什么 酒？",
+            "pinyin": "“Xǐjiǔ” shì shénme jiǔ?",
+            "id": "b02-i05",
+            "meaning": "“Rượu hỷ” là rượu gì thế?"
+          },
+          {
+            "page": 160,
+            "speaker": "麦克",
+            "hanzi": "结婚 时 喝 的 酒 中国人 叫 喜酒， 吃 的 糖 叫 喜糖。 所以， 中国人 要 问：“什么时候 吃 你 的 喜糖 啊”， 就是 问 你 什么时候 结婚。",
+            "pinyin": "Jiéhūn shí hē de jiǔ Zhōngguórén jiào xǐjiǔ, chī de táng jiào xǐtáng. Suǒyǐ, Zhōngguórén yào wèn: “Shénme shíhou chī nǐ de xǐtáng a”, jiù shì wèn nǐ shénme shíhou jiéhūn.",
+            "id": "b02-i06",
+            "meaning": "Rượu uống khi kết hôn người Trung Quốc gọi là rượu hỷ, kẹo ăn gọi là kẹo hỷ. Vì vậy, người Trung Quốc hay hỏi: “Khi nào được ăn kẹo hỷ của bạn đây?”, chính là hỏi bạn khi nào kết hôn đấy."
+          },
+          {
+            "page": 160,
+            "speaker": "玛丽",
+            "hanzi": "是 吗？",
+            "pinyin": "Shì ma?",
+            "id": "b02-i07",
+            "meaning": "Thế à?"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          159,
+          160
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ vựng bài 10",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 160,
+            "hanzi": "会议厅",
+            "pinyin": "huìyìtīng",
+            "hanViet": "hội nghị sảnh",
+            "wordType": "Danh từ",
+            "meaning": "phòng hội nghị, hội trường",
+            "id": "b03-i01"
+          },
+          {
+            "page": 160,
+            "hanzi": "厅",
+            "pinyin": "tīng",
+            "hanViet": "sảnh",
+            "wordType": "Danh từ",
+            "meaning": "đại sảnh, phòng lớn",
+            "id": "b03-i02"
+          },
+          {
+            "page": 160,
+            "hanzi": "中心",
+            "pinyin": "zhōngxīn",
+            "hanViet": "trung tâm",
+            "wordType": "Danh từ",
+            "meaning": "trung tâm",
+            "id": "b03-i03"
+          },
+          {
+            "page": 160,
+            "hanzi": "服务员",
+            "pinyin": "fúwùyuán",
+            "hanViet": "phục vụ viên",
+            "wordType": "Danh từ",
+            "meaning": "nhân viên phục vụ, phục vụ bàn",
+            "id": "b03-i04"
+          },
+          {
+            "page": 160,
+            "hanzi": "长",
+            "pinyin": "zhǎng",
+            "hanViet": "trưởng",
+            "wordType": "Động từ",
+            "meaning": "phát triển, lớn lên, trổ ra",
+            "id": "b03-i05"
+          },
+          {
+            "page": 160,
+            "hanzi": "个子",
+            "pinyin": "gèzi",
+            "hanViet": "cá tử",
+            "wordType": "Danh từ",
+            "meaning": "thân hình, vóc dáng, chiều cao",
+            "id": "b03-i06"
+          },
+          {
+            "page": 160,
+            "hanzi": "左右",
+            "pinyin": "zuǒyòu",
+            "hanViet": "tả hữu",
+            "wordType": "Trợ từ",
+            "meaning": "khoảng, độ chừng",
+            "id": "b03-i07"
+          },
+          {
+            "page": 160,
+            "hanzi": "戴",
+            "pinyin": "dài",
+            "hanViet": "đới",
+            "wordType": "Động từ",
+            "meaning": "đeo, đội, mang",
+            "id": "b03-i08"
+          },
+          {
+            "page": 160,
+            "hanzi": "着",
+            "pinyin": "zhe",
+            "hanViet": "trước",
+            "wordType": "Trợ từ",
+            "meaning": "trợ từ chỉ trạng thái tiếp diễn",
+            "id": "b03-i09"
+          },
+          {
+            "page": 160,
+            "hanzi": "副",
+            "pinyin": "fù",
+            "hanViet": "phó",
+            "wordType": "Lượng từ",
+            "meaning": "phó, cặp, đôi",
+            "id": "b03-i10"
+          },
+          {
+            "page": 161,
+            "hanzi": "穿",
+            "pinyin": "chuān",
+            "hanViet": "xuyên",
+            "wordType": "Động từ",
+            "meaning": "mặc, đi (giày dép)",
+            "id": "b03-i11"
+          },
+          {
+            "page": 161,
+            "hanzi": "西服",
+            "pinyin": "xīfú",
+            "hanViet": "tây phục",
+            "wordType": "Danh từ",
+            "meaning": "âu phục, com lê",
+            "id": "b03-i12"
+          },
+          {
+            "page": 161,
+            "hanzi": "裙子",
+            "pinyin": "qúnzi",
+            "hanViet": "quần tử",
+            "wordType": "Danh từ",
+            "meaning": "váy",
+            "id": "b03-i13"
+          },
+          {
+            "page": 161,
+            "hanzi": "干",
+            "pinyin": "gàn",
+            "hanViet": "can",
+            "wordType": "Động từ",
+            "meaning": "làm",
+            "id": "b03-i14"
+          },
+          {
+            "page": 161,
+            "hanzi": "主持人",
+            "pinyin": "zhǔchírén",
+            "hanViet": "chủ trì nhân",
+            "wordType": "Danh từ",
+            "meaning": "người dẫn chương trình, MC",
+            "id": "b03-i15"
+          },
+          {
+            "id": "b03-i34",
+            "page": 161,
+            "hanzi": "主持",
+            "pinyin": "zhǔchí",
+            "hanViet": "chủ trì",
+            "wordType": "Động từ",
+            "meaning": "dẫn chương trình, chủ trì"
+          },
+          {
+            "page": 161,
+            "hanzi": "小伙子",
+            "pinyin": "xiǎohuǒzi",
+            "hanViet": "tiểu hỏa tử",
+            "wordType": "Danh từ",
+            "meaning": "chàng trai, thanh niên",
+            "id": "b03-i16"
+          },
+          {
+            "page": 161,
+            "hanzi": "扛",
+            "pinyin": "káng",
+            "hanViet": "giang",
+            "wordType": "Động từ",
+            "meaning": "vác (trên vai)",
+            "id": "b03-i17"
+          },
+          {
+            "page": 161,
+            "hanzi": "摄像机",
+            "pinyin": "shèxiàngjī",
+            "hanViet": "nhiếp tượng cơ",
+            "wordType": "Danh từ",
+            "meaning": "máy quay phim",
+            "id": "b03-i18"
+          },
+          {
+            "page": 161,
+            "hanzi": "麦克风",
+            "pinyin": "màikèfēng",
+            "hanViet": "mạch khắc phong",
+            "wordType": "Danh từ",
+            "meaning": "micro",
+            "id": "b03-i19"
+          },
+          {
+            "page": 161,
+            "hanzi": "讲话",
+            "pinyin": "jiǎnghuà",
+            "hanViet": "giảng thoại",
+            "wordType": "Động từ",
+            "meaning": "nói chuyện, phát biểu",
+            "id": "b03-i20"
+          },
+          {
+            "page": 161,
+            "hanzi": "墙",
+            "pinyin": "qiáng",
+            "hanViet": "tường",
+            "wordType": "Danh từ",
+            "meaning": "tường",
+            "id": "b03-i21"
+          },
+          {
+            "page": 161,
+            "hanzi": "喜",
+            "pinyin": "xǐ",
+            "hanViet": "hỉ",
+            "wordType": "Tính từ",
+            "meaning": "vui, mừng",
+            "id": "b03-i22"
+          },
+          {
+            "page": 161,
+            "hanzi": "婚礼",
+            "pinyin": "hūnlǐ",
+            "hanViet": "hôn lễ",
+            "wordType": "Danh từ",
+            "meaning": "hôn lễ, đám cưới",
+            "id": "b03-i23"
+          },
+          {
+            "page": 161,
+            "hanzi": "热闹",
+            "pinyin": "rènao",
+            "hanViet": "náo nhiệt",
+            "wordType": "Tính từ",
+            "meaning": "náo nhiệt, vui vẻ",
+            "id": "b03-i24"
+          },
+          {
+            "page": 161,
+            "hanzi": "挂",
+            "pinyin": "guà",
+            "hanViet": "quải",
+            "wordType": "Động từ",
+            "meaning": "treo",
+            "id": "b03-i25"
+          },
+          {
+            "page": 161,
+            "hanzi": "灯笼",
+            "pinyin": "dēnglong",
+            "hanViet": "đăng lung",
+            "wordType": "Danh từ",
+            "meaning": "đèn lồng",
+            "id": "b03-i26"
+          },
+          {
+            "page": 161,
+            "hanzi": "摆",
+            "pinyin": "bǎi",
+            "hanViet": "bài",
+            "wordType": "Động từ",
+            "meaning": "bày, đặt, sắp xếp",
+            "id": "b03-i27"
+          },
+          {
+            "page": 161,
+            "hanzi": "新娘",
+            "pinyin": "xīnniáng",
+            "hanViet": "tân nương",
+            "wordType": "Danh từ",
+            "meaning": "cô dâu",
+            "id": "b03-i28"
+          },
+          {
+            "page": 161,
+            "hanzi": "棉袄",
+            "pinyin": "mián'ǎo",
+            "hanViet": "miên áo",
+            "wordType": "Danh từ",
+            "meaning": "áo bông",
+            "id": "b03-i29"
+          },
+          {
+            "page": 161,
+            "hanzi": "新郎",
+            "pinyin": "xīnláng",
+            "hanViet": "tân lang",
+            "wordType": "Danh từ",
+            "meaning": "chú rể",
+            "id": "b03-i30"
+          },
+          {
+            "page": 161,
+            "hanzi": "帅",
+            "pinyin": "shuài",
+            "hanViet": "soái",
+            "wordType": "Tính từ",
+            "meaning": "đẹp trai, phong độ",
+            "id": "b03-i31"
+          },
+          {
+            "page": 161,
+            "hanzi": "领带",
+            "pinyin": "lǐngdài",
+            "hanViet": "lãnh đới",
+            "wordType": "Danh từ",
+            "meaning": "cà vạt",
+            "id": "b03-i32"
+          },
+          {
+            "page": 161,
+            "hanzi": "热情",
+            "pinyin": "rèqíng",
+            "hanViet": "nhiệt tình",
+            "wordType": "Tính từ",
+            "meaning": "nhiệt tình, niềm nở",
+            "id": "b03-i33"
+          },
+          {
+            "id": "b03-i35",
+            "page": 162,
+            "hanzi": "客人",
+            "pinyin": "kèrén",
+            "hanViet": "khách nhân",
+            "wordType": "Danh từ",
+            "meaning": "khách, khách khứa"
+          },
+          {
+            "id": "b03-i36",
+            "page": 162,
+            "hanzi": "倒",
+            "pinyin": "dào",
+            "hanViet": "đảo",
+            "wordType": "Động từ",
+            "meaning": "rót"
+          },
+          {
+            "id": "b03-i37",
+            "page": 162,
+            "hanzi": "不停",
+            "pinyin": "bùtíng",
+            "hanViet": "bất đình",
+            "wordType": "Phó từ",
+            "meaning": "không dừng, không ngừng"
+          },
+          {
+            "id": "b03-i38",
+            "page": 162,
+            "hanzi": "气氛",
+            "pinyin": "qìfēn",
+            "hanViet": "khí phần",
+            "wordType": "Danh từ",
+            "meaning": "không khí"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          160,
+          161,
+          162
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Sự tiếp diễn của động tác hoặc trạng thái: Động từ + 着",
+        "sourceHeading": "三 语法 Yǔfǎ Grammar - Ngữ pháp",
+        "origin": "source",
+        "instructions": "动词后边加动态助词“着”，主要用于表示动作或状态的持续。实际中主要用于描写。例如：When a verb is followed by the particle “着”, it indicates that the act or the state is still continuing. In communication it is used to make a description, e. g. Phía sau động từ thêm trợ từ động thái “着” biểu thị sự tiếp diễn của động tác hoặc trạng thái. Trong giao tiếp dùng để miêu tả. Ví dụ:",
+        "items": [
+          {
+            "page": 162,
+            "title": "动作/状态的持续",
+            "examples": [
+              {
+                "hanzi": "同学们走着，说着，笑着，可热闹啦。",
+                "pinyin": "Tóngxuémen zǒuzhe, shuōzhe, xiàozhe, kě rènao la.",
+                "meaning": "Các bạn học sinh vừa đi, vừa nói, vừa cười, thật náo nhiệt thay.",
+                "segments": [
+                  {
+                    "text": "同学们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "走",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "笑",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "可",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "热闹",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "啦",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他正在往墙上贴着红双喜字。",
+                "pinyin": "Tā zhèngzài wǎng qiáng shàng tiēzhe hóng shuāngxǐ zì.",
+                "meaning": "Anh ấy đang dán chữ song hỷ màu đỏ lên tường.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "正在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "往",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "墙上",
+                    "role": "object"
+                  },
+                  {
+                    "text": "贴",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "红双喜字",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "墙上贴着红双喜字。",
+                "pinyin": "Qiáng shàng tiēzhe hóng shuāngxǐ zì.",
+                "meaning": "Trên tường dán chữ song hỷ màu đỏ.",
+                "segments": [
+                  {
+                    "text": "墙上",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "贴",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "红双喜字",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她正在里面穿着衣服呢，请等一会儿。",
+                "pinyin": "Tā zhèngzài lǐmiàn chuānzhe yīfu ne, qǐng děng yìhuìr.",
+                "meaning": "Cô ấy đang mặc quần áo ở bên trong đấy, xin chờ một lát.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "正在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "里面",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "穿",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "衣服",
+                    "role": "object"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "请",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "等",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一会儿",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她穿着一件红西服。",
+                "pinyin": "Tā chuānzhe yí jiàn hóng xīfú.",
+                "meaning": "Cô ấy mặc một bộ âu phục màu đỏ.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "穿",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一件",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "红西服",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i01"
+          },
+          {
+            "page": 162,
+            "title": "否定式是“没（有）……着”",
+            "explanation": "否定式是“没（有）……着”。但交际中很少用。",
+            "examples": [
+              {
+                "hanzi": "老师没在前面坐着，他站着呢。",
+                "pinyin": "Lǎoshī méi zài qiánmiàn zuòzhe, tā zhànzhe ne.",
+                "meaning": "Thầy giáo không ngồi ở phía trước, thầy đang đứng đấy.",
+                "segments": [
+                  {
+                    "text": "老师",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "没在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "前面",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "坐",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "站",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "教室的门没开着。",
+                "pinyin": "Jiàoshì de mén méi kāizhe.",
+                "meaning": "Cửa phòng học không mở.",
+                "segments": [
+                  {
+                    "text": "教室的门没开着。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "书上没写着名字，不知道是谁的书。",
+                "pinyin": "Shū shàng méi xiězhe míngzi, bù zhīdào shì shéi de shū.",
+                "meaning": "Trên sách không viết tên, không biết là sách của ai.",
+                "segments": [
+                  {
+                    "text": "书上没写着名字，不知道是谁的书。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i02"
+          },
+          {
+            "page": 163,
+            "title": "正反疑问句：动词 + 着 + 没有？",
+            "explanation": "Câu nghi vấn chính phản là: Động từ + 着 + 没有？",
+            "examples": [
+              {
+                "hanzi": "里边开着会没有？",
+                "pinyin": "Lǐbiān kāizhe huì méiyǒu?",
+                "meaning": "Bên trong có đang họp không?",
+                "segments": [
+                  {
+                    "text": "里边",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "开",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "会",
+                    "role": "object"
+                  },
+                  {
+                    "text": "没有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "墙上挂着地图没有？",
+                "pinyin": "Qiáng shàng guàzhe dìtú méiyǒu?",
+                "meaning": "Trên tường có treo bản đồ không?",
+                "segments": [
+                  {
+                    "text": "墙上",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "挂",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "地图",
+                    "role": "object"
+                  },
+                  {
+                    "text": "没有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i03"
+          },
+          {
+            "page": 163,
+            "title": "“动词 + 着”用于连动句的第二个动词前",
+            "explanation": "“动词 + 着”用于连动句的第二个动词前，用来说明第二个动作进行时的状态或方式。例如：“Verb + 着” may also be used before the second verb in a sentence with serial verbs. Its function is to describe the state or manner of the second act, e. g. “Động từ + 着” dùng trước động từ thứ hai của câu liên động, dùng để nói rõ trạng thái hoặc phương thức tiến hành của động từ thứ hai. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "她正在前边站着讲话呢。",
+                "pinyin": "Tā zhèngzài qiánbiān zhànzhe jiǎnghuà ne.",
+                "meaning": "Cô ấy đang đứng ở phía trước nói chuyện.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "正在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "前边",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "站",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "讲话",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她笑着对我说：“欢迎！欢迎！”",
+                "pinyin": "Tā xiàozhe duì wǒ shuō: “Huānyíng! Huānyíng!”",
+                "meaning": "Cô ấy cười nói với tôi: “Hoan nghênh! Hoan nghênh!”",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "笑",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "对",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "我",
+                    "role": "object"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "：",
+                    "role": "other"
+                  },
+                  {
+                    "text": "“",
+                    "role": "other"
+                  },
+                  {
+                    "text": "欢迎",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  },
+                  {
+                    "text": "欢迎",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  },
+                  {
+                    "text": "”",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "那里离这儿不远，我们走着去吧。",
+                "pinyin": "Nàlǐ lí zhèr bù yuǎn, wǒmen zǒuzhe qù ba.",
+                "meaning": "Chỗ ở đó cách đây không xa, chúng ta đi bộ đến đó đi.",
+                "segments": [
+                  {
+                    "text": "那里",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "离",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "这儿",
+                    "role": "object"
+                  },
+                  {
+                    "text": "不远",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "走",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i04"
+          },
+          {
+            "page": 163,
+            "title": "“动词 + 着”常和“正在”、“正”、“在”、“呢”等词连用",
+            "explanation": "“动词 + 着”常和“正在”、“正”、“在”、“呢”等词连用。“Động từ + 着” thường dùng liền với các từ: “正在”, “正”, “在”, “呢”. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "里边正上着课呢。",
+                "pinyin": "Lǐbiān zhèng shàngzhe kè ne.",
+                "meaning": "Bên trong đang lên lớp đấy.",
+                "segments": [
+                  {
+                    "text": "里边",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "正",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "上",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "课",
+                    "role": "object"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她来时，我正在躺着看书呢。",
+                "pinyin": "Tā lái shí, wǒ zhèngzài tǎngzhe kànshū ne.",
+                "meaning": "Khi cô ấy đến, tôi đang nằm đọc sách.",
+                "segments": [
+                  {
+                    "text": "她来时",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "正在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "躺",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "看书",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i05"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          162,
+          163
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm",
+        "sourceHeading": "四 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "Phân biệt âm, thanh điệu",
+        "items": [
+          {
+            "page": 163,
+            "prompt": "huìyì huíyì zhōngxīn zhòngxīn\nhūnlǐ shùnlì rènao rě nǎo\nbùtíng bù tīng qìfēn qìfèn",
+            "id": "b05-i01"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          163
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "word-bank",
+        "title": "Đọc thành tiếng các cụm từ sau",
+        "sourceHeading": "四 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "Đọc thành tiếng các cụm từ sau",
+        "items": [
+          {
+            "page": 164,
+            "hanzi": "倒酒 倒水 倒茶 倒咖啡\n听着看着说着坐着走着笑着站着玩着等着\n拿着放着摆着挂着穿着戴着贴着躺着提着\n挂着灯笼 挂着地图 挂着衣服 挂着画\n穿着西服 穿着裙子 戴着手表 戴着眼镜\n带着照相机 带着护照 带着孩子 带着学生\n做着作业 打着手机 上着课 吃着饭\n坐着听课 站着上课 躺着看书 笑着回答",
+            "id": "b06-i01",
+            "pinyin": "dào jiǔ · dào shuǐ · dào chá · dào kāfēi\ntīngzhe · kànzhe · shuōzhe · zuòzhe · zǒuzhe · xiàozhe · zhànzhe · wánzhe · děngzhe\nnázhe · fàngzhe · bǎizhe · guàzhe · chuānzhe · dàizhe · tiēzhe · tǎngzhe · tízhe\nguàzhe dēnglong · guàzhe dìtú · guàzhe yīfu · guàzhe huà\nchuānzhe xīfú · chuānzhe qúnzi · dàizhe shǒubiǎo · dàizhe yǎnjìng\ndàizhe zhàoxiàngjī · dàizhe hùzhào · dàizhe háizi · dàizhe xuésheng\nzuòzhe zuòyè · dǎzhe shǒujī · shàngzhe kè · chīzhe fàn\nzuòzhe tīngkè · zhànzhe shàngkè · tǎngzhe kànshū · xiàozhe huídá",
+            "meaning": "rót rượu · rót nước · rót trà · rót cà phê\nđang nghe · đang xem · đang nói · đang ngồi · đang đi · đang cười · đang đứng · đang chơi · đang đợi\nđang cầm · đang đặt · đang bày · đang treo · đang mặc · đang đeo · đang dán · đang nằm · đang xách\ntreo đèn lồng · treo bản đồ · treo quần áo · treo tranh\nmặc âu phục · mặc váy · đeo đồng hồ · đeo kính\nmang theo máy ảnh · mang theo hộ chiếu · dẫn theo trẻ em · dẫn theo học sinh\nđang làm bài tập · đang gọi điện thoại · đang học · đang ăn cơm\nngồi nghe giảng · đứng giảng bài · nằm đọc sách · cười trả lời"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          164
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "四 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "Substitution exercises",
+        "items": [
+          {
+            "page": 164,
+            "prompt": "Mẫu:\nA: 会议中心的门开（关）着呢吗？\nB: 开着呢。（关着呢。）\nTừ thay thế: 学校大门；教室的门；屋子里灯；你的手机；里边的电视；你的电脑",
+            "id": "b07-i01",
+            "answer": [
+              "A: 学校大门开着呢吗？\nB: 开着呢。",
+              "A: 教室的门开着呢吗？\nB: 开着呢。",
+              "A: 屋子里灯开着呢吗？\nB: 开着呢。",
+              "A: 你的手机开着呢吗？\nB: 开着呢。",
+              "A: 里边的电视开着呢吗？\nB: 开着呢。",
+              "A: 你的电脑开着呢吗？\nB: 开着呢。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 164,
+            "prompt": "Mẫu:\nA: 她在干什么呢？\nB: 她正对着麦克风讲话呢。\nTừ thay thế: 站着/讲课；等着/买票；坐着/喝咖啡；笑着/跟朋友谈话；躺着/看书；戴着耳机/听音乐",
+            "id": "b07-i02",
+            "answer": [
+              "A: 她在干什么呢？\nB: 她正站着讲课呢。",
+              "A: 她在干什么呢？\nB: 她正等着买票呢。",
+              "A: 她在干什么呢？\nB: 她正坐着喝咖啡呢。",
+              "A: 她在干什么呢？\nB: 她正笑着跟朋友谈话呢。",
+              "A: 她在干什么呢？\nB: 她正躺着看书呢。",
+              "A: 她在干什么呢？\nB: 她正戴着耳机听音乐呢。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 165,
+            "prompt": "Mẫu:\nA: 她穿着什么？\nB: 她穿着一件红色的西服。\nTừ thay thế: 穿着/一条黑裙子；穿着/一件白衬衫；提着/一盒点心；戴着/一副眼镜；扛着/一个摄像机；拿着/一个照相机",
+            "id": "b07-i03",
+            "answer": [
+              "A: 她穿着什么？\nB: 她穿着一条黑裙子。",
+              "A: 她穿着什么？\nB: 她穿着一件白衬衫。",
+              "A: 她提着什么？\nB: 她提着一盒点心。",
+              "A: 她戴着什么？\nB: 她戴着一副眼镜。",
+              "A: 她扛着什么？\nB: 她扛着一个摄像机。",
+              "A: 她拿着什么？\nB: 她拿着一个照相机。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 165,
+            "prompt": "Mẫu:\nA: 屋子里挂着什么？\nB: 屋子里挂着大红灯笼。\nTừ thay thế: 墙上/贴着/一个红双喜字；教室里/贴着/中国地图；门口/摆着/很多花儿；桌子上/放着/一盒点心；马路边/停着/自行车；汽车里/坐着/四个人",
+            "id": "b07-i04",
+            "answer": [
+              "A: 墙上贴着什么？\nB: 墙上贴着一个红双喜字。",
+              "A: 教室里贴着什么？\nB: 教室里贴着中国地图。",
+              "A: 门口摆着什么？\nB: 门口摆着很多花儿。",
+              "A: 桌子上放着什么？\nB: 桌子上放着一盒点心。",
+              "A: 马路边停着什么？\nB: 马路边停着自行车。",
+              "A: 汽车里坐着什么？\nB: 汽车里坐着四个人。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 165,
+            "prompt": "Mẫu:\n她在认真地看书。\nTừ thay thế: 认真/听课；高兴/聊天儿；热情/给客人介绍；努力/学习汉语；愉快/唱歌；不停/照相",
+            "id": "b07-i05",
+            "answer": [
+              "她在认真地听课。",
+              "她在高兴地聊天儿。",
+              "她在热情地给客人介绍。",
+              "她在努力地学习汉语。",
+              "她在愉快地唱歌。",
+              "她在不停地照相。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          164,
+          165
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "3. 选词填空",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in the blanks",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "气氛"
+          },
+          {
+            "id": "2",
+            "text": "戴"
+          },
+          {
+            "id": "3",
+            "text": "中心"
+          },
+          {
+            "id": "4",
+            "text": "开"
+          },
+          {
+            "id": "5",
+            "text": "挂"
+          },
+          {
+            "id": "6",
+            "text": "摆"
+          },
+          {
+            "id": "7",
+            "text": "笑"
+          },
+          {
+            "id": "8",
+            "text": "西服"
+          }
+        ],
+        "items": [
+          {
+            "page": 166,
+            "prompt": "(1) 她 ________ 着一副隐形眼镜。",
+            "answer": [
+              "戴"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i01"
+          },
+          {
+            "page": 166,
+            "prompt": "(2) 天安门在北京市 ________ 。",
+            "answer": [
+              "中心"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i02"
+          },
+          {
+            "page": 166,
+            "prompt": "(3) 里边正 ________ 着教学研讨会呢。",
+            "answer": [
+              "开"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i03"
+          },
+          {
+            "page": 166,
+            "prompt": "(4) 穿蓝 ________ 的那位就是我的老师。",
+            "answer": [
+              "西服"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i04"
+          },
+          {
+            "page": 166,
+            "prompt": "(5) 会上，教授们在认真地讨论，会议的 ________ 很好。",
+            "answer": [
+              "气氛"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i05"
+          },
+          {
+            "page": 166,
+            "prompt": "(6) 房间的墙上 ________ 着一张油画。",
+            "answer": [
+              "挂"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i06"
+          },
+          {
+            "page": 166,
+            "prompt": "(7) 我的桌子上 ________ 着全家的照片。",
+            "answer": [
+              "摆"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i07"
+          },
+          {
+            "page": 166,
+            "prompt": "(8) 她对人很热情，总是 ________ 着跟人说话。",
+            "answer": [
+              "笑"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i08"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          166
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "4. 用“动词+着”填空",
+        "sourceHeading": "4 用“动词+着”填空 Fill in the blanks with \"Verb + 着\"",
+        "origin": "source",
+        "instructions": "Dùng “động từ+着” điền vào chỗ trống",
+        "items": [
+          {
+            "page": 166,
+            "prompt": "(1) 我看见她在一张桌子前 ________ ，跟对面的一个人高兴地 ________ 茶，________ 话。",
+            "answer": [
+              "坐着",
+              "喝着",
+              "说着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i01"
+          },
+          {
+            "page": 166,
+            "prompt": "(2) 王老师正在教室前边 ________ 上课呢。",
+            "answer": [
+              "站着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i02"
+          },
+          {
+            "page": 166,
+            "prompt": "(3) A: 你忙什么呢？\nB: 我正 ________ 饭呢。",
+            "answer": [
+              "做着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i03"
+          },
+          {
+            "page": 166,
+            "prompt": "(4) 慢点儿，别着急，我们 ________ 你。",
+            "answer": [
+              "等着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i04"
+          },
+          {
+            "page": 166,
+            "prompt": "(5) A: 玛丽怎么没来？\nB: 我刚给她打过电话，她已经出门了，现在可能正在路上 ________ 呢。",
+            "answer": [
+              "走着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i05"
+          },
+          {
+            "page": 166,
+            "prompt": "(6) 这家门前 ________ 一个红双喜字。",
+            "answer": [
+              "贴着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i06"
+          },
+          {
+            "page": 166,
+            "prompt": "(7) 他的T恤衫上 ________ 几个汉字：“不到长城非好汉”。",
+            "answer": [
+              "印着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i07"
+          },
+          {
+            "page": 166,
+            "prompt": "(8) 我 ________ 一纸箱子书和光盘一步一步地往楼上爬。",
+            "answer": [
+              "提着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b09-i08"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          166
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "5. 用“了”、“着”、“过”填空",
+        "sourceHeading": "5 用“了”、“着”、“过”填空 Fill in the blanks with \"了\", \"着\" or \"过\"",
+        "origin": "source",
+        "instructions": "Dùng “了”, “着”, “过” điền vào chỗ trống",
+        "items": [
+          {
+            "page": 167,
+            "prompt": "(1) 昨天的晚会上，玛丽唱 ________ 一个歌。",
+            "answer": [
+              "了"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i01"
+          },
+          {
+            "page": 167,
+            "prompt": "(2) 她去年来 ________ 一次中国，今年又来 ________ 。",
+            "answer": [
+              "过",
+              "了"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i02"
+          },
+          {
+            "page": 167,
+            "prompt": "(3) 很多父母带 ________ 孩子来参观这个展览。",
+            "answer": [
+              "着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i03"
+          },
+          {
+            "page": 167,
+            "prompt": "(4) 我只去 ________ 一次北京，还没去 ________ 上海。",
+            "answer": [
+              "过",
+              "过"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i04"
+          },
+          {
+            "page": 167,
+            "prompt": "(5) 我给你买来 ________ 一件生日礼物，不知道你喜欢不喜欢。",
+            "answer": [
+              "了"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i05"
+          },
+          {
+            "page": 167,
+            "prompt": "(6) 这个地方我们以前没来 ________ 。",
+            "answer": [
+              "过"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i06"
+          },
+          {
+            "page": 167,
+            "prompt": "(7) 我们下 ________ 课就去买票吧。",
+            "answer": [
+              "了"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i07"
+          },
+          {
+            "page": 167,
+            "prompt": "(8) 她穿 ________ 一条裙子。",
+            "answer": [
+              "着"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i08"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          167
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "6. 改错句",
+        "sourceHeading": "6 改错句 Correct the sentences Sửa câu sai",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 167,
+            "prompt": "(1) 他吃了饭就躺着床上。",
+            "answer": [
+              "他吃了饭就躺在床上。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 173,
+            "id": "b11-i01"
+          },
+          {
+            "page": 167,
+            "prompt": "(2) 我一进他的房间就看见挂着墙上的画。",
+            "answer": [
+              "我一进他的房间就看见了挂在墙上的画。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 173,
+            "id": "b11-i02"
+          },
+          {
+            "page": 167,
+            "prompt": "(3) 他已经病着一个多星期了。",
+            "answer": [
+              "他已经病了一个多星期了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 173,
+            "id": "b11-i03"
+          },
+          {
+            "page": 167,
+            "prompt": "(4) 我们坐着房间里谈话。",
+            "answer": [
+              "我们在房间里坐着谈话。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i04"
+          },
+          {
+            "page": 167,
+            "prompt": "(5) 中国的商店星期日也不关着门，非常好。",
+            "answer": [
+              "中国的商店星期日也不关门，非常好。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 173,
+            "id": "b11-i05"
+          },
+          {
+            "page": 167,
+            "prompt": "(6) 她穿着一件红大衣在身上。",
+            "answer": [
+              "她穿着一件红大衣。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 173,
+            "id": "b11-i06"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          167
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "7. 综合填空",
+        "sourceHeading": "7 综合填空 Fill in the blanks Điền từ vào chỗ trống",
+        "origin": "source",
+        "instructions": "Điền từ vào chỗ trống",
+        "items": [
+          {
+            "page": 168,
+            "prompt": "王老师已经好几天没有①________我们上课了，因为他有病住院了。老师住院以后，我们班的学生都去医院看②________他，我们都希望老师能早点儿好，因为我们觉得他是个好老师。对我们就像对自己的儿女一样。\n今天早上，我③________走进教室，就看见王老师在讲桌旁边儿站④________。我高兴⑤________向老师问了一声好。我问：“老师，您什么时候出院的？”\n“我前天出的院。听说你也病了，好⑥________吗？”\n“好了。老师，您要保重身体！”\n“谢谢你！”\n这时，同学们都走进教室⑦________了，大家看到王老师又能给我们上课了，都很高兴。老师也高兴地和大家谈⑧________话，问每个同学的情况。我们都知道王老师刚出院，身体还不太好。\n上课铃响了。\n大家一起大声地说：“老师好！”王老师笑⑨________点了点头，也对我们说：“同学们好！”\n老师拿起书要开始讲课了。山本搬了一把椅子，走到老师面前，说：“老师，今天请您坐⑩________讲吧。”\n王老师说：“谢谢，我不累，我不习惯坐着上课。”王老师没有坐。\n“老师，请您坐下讲吧！”这时，班长带着全班同学一起大声地说。\n王老师有点儿激动地看着我们说：“谢谢大家，谢谢同学们！”",
+            "answer": [
+              "给",
+              "过",
+              "一",
+              "着",
+              "地",
+              "了",
+              "来",
+              "着",
+              "着",
+              "着"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 173,
+            "id": "b12-i01"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          168
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "8. 写汉字",
+        "sourceHeading": "8 写汉字 Learn to write Viết chữ Hán",
+        "origin": "source",
+        "instructions": "Viết chữ Hán",
+        "items": [
+          {
+            "page": 169,
+            "hanzi": "扛",
+            "id": "b13-i01"
+          },
+          {
+            "page": 169,
+            "hanzi": "伙",
+            "id": "b13-i02"
+          },
+          {
+            "page": 169,
+            "hanzi": "挂",
+            "id": "b13-i03"
+          },
+          {
+            "page": 169,
+            "hanzi": "摆",
+            "id": "b13-i04"
+          },
+          {
+            "page": 169,
+            "hanzi": "摄",
+            "id": "b13-i05"
+          },
+          {
+            "page": 169,
+            "hanzi": "穿",
+            "id": "b13-i06"
+          },
+          {
+            "page": 169,
+            "hanzi": "裙",
+            "id": "b13-i07"
+          },
+          {
+            "page": 169,
+            "hanzi": "讲",
+            "id": "b13-i08"
+          },
+          {
+            "page": 169,
+            "hanzi": "娘",
+            "id": "b13-i09"
+          },
+          {
+            "page": 169,
+            "hanzi": "郎",
+            "id": "b13-i10"
+          },
+          {
+            "page": 169,
+            "hanzi": "帅",
+            "id": "b13-i11"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          169
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 158,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 159,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 160,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 161,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 162,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 163,
+        "blockIds": [
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 164,
+        "blockIds": [
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 165,
+        "blockIds": [
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 166,
+        "blockIds": [
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 167,
+        "blockIds": [
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 168,
+        "blockIds": [
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 169,
+        "blockIds": [
+          "b13"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v3/l10",
+    "sourceSha256": "1cf734ce55c9e140abd4d53c0c50c1adc51e4307edeba29e5287250b57414bdb",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 203105,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 16655,
+        "endMs": 21800,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 22965,
+        "endMs": 26465,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 27045,
+        "endMs": 45695,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 46735,
+        "endMs": 48185,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 48965,
+        "endMs": 51000,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 51835,
+        "endMs": 57445,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 58295,
+        "endMs": 58670,
+        "tokens": [
+          {
+            "text": "对",
+            "pinyin": "Duì",
+            "startMs": 58295,
+            "endMs": 58530
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 60035,
+        "endMs": 64265,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 65455,
+        "endMs": 67515,
+        "tokens": [
+          {
+            "text": "里",
+            "pinyin": "Lǐ",
+            "startMs": 65465,
+            "endMs": 65715
+          },
+          {
+            "text": "边",
+            "pinyin": "biān",
+            "startMs": 65715,
+            "endMs": 66105
+          },
+          {
+            "text": "正",
+            "pinyin": "zhèng",
+            "startMs": 66105,
+            "endMs": 66295
+          },
+          {
+            "text": "开",
+            "pinyin": "kāi",
+            "startMs": 66325,
+            "endMs": 66565
+          },
+          {
+            "text": "着",
+            "pinyin": "zhe",
+            "startMs": 66565,
+            "endMs": 66695
+          },
+          {
+            "text": "会",
+            "pinyin": "huì",
+            "startMs": 66695,
+            "endMs": 67005
+          },
+          {
+            "text": "呢",
+            "pinyin": "ne",
+            "startMs": 67005,
+            "endMs": 67175
+          },
+          {
+            "text": "吗",
+            "pinyin": "ma",
+            "startMs": 67175,
+            "endMs": 67475
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 68785,
+        "endMs": 77340,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 78585,
+        "endMs": 82860,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i12",
+        "startMs": 83715,
+        "endMs": 85095,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i13",
+        "startMs": 85882,
+        "endMs": 86851,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i14",
+        "startMs": 87625,
+        "endMs": 88500,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 95965,
+        "endMs": 97660,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 99115,
+        "endMs": 103500,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 104685,
+        "endMs": 109255,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 110105,
+        "endMs": 170855,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 172345,
+        "endMs": 174720,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 176255,
+        "endMs": 195920,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 196745,
+        "endMs": 197695,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [
+    "b01-i09"
+  ],
+  "presentation": {},
+  "notes": {},
+  "approvals": {}
+}

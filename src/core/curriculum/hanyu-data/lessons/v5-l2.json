@@ -1,0 +1,2611 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v5/l2",
+    "titleHanzi": "第二课 一封信",
+    "titleVi": "BÀI 2 MỘT BỨC THƯ",
+    "pdfStart": 29,
+    "pdfEnd": 41,
+    "goals": [],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Bài đọc",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "items": [
+          {
+            "page": 29,
+            "hanzi": "爸爸妈妈：",
+            "pinyin": "Bàba māma:",
+            "meaning": "Bố mẹ:",
+            "id": "b01-i01"
+          },
+          {
+            "page": 29,
+            "hanzi": "你们好！爸爸还那么忙吗？一定要注意身体啊。",
+            "pinyin": "Nǐmen hǎo! Bàba hái nàme máng ma? Yīdìng yào zhùyì shēntǐ a.",
+            "meaning": "Con chào bố mẹ! Bố còn bận thế không? Nhất định phải chú ý sức khỏe nhé.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 29,
+            "hanzi": "你们寄来的生日礼物上星期就收到了。我现在一切都很好，吃得好、睡得好，学习也不错。你们就放心吧。",
+            "pinyin": "Nǐmen jì lái de shēngrì lǐwù shàng xīngqī jiù shōudào le. Wǒ xiànzài yīqiè dōu hěn hǎo, chī de hǎo, shuì de hǎo, xuéxí yě búcuò. Nǐmen jiù fàngxīn ba.",
+            "meaning": "Món quà sinh nhật bố mẹ gửi tuần trước con đã nhận được rồi. Hiện tại mọi thứ của con đều rất tốt, ăn ngon, ngủ ngon, học tập cũng không tệ. Bố mẹ cứ yên tâm nhé.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 29,
+            "hanzi": "刚来时是有很多地方不习惯，但是现在基本上已经习惯了这里的生活。学习上也没有什么问题。中国人常说“在家靠父母，出门靠朋友”，我现在交了好多朋友。今天给你们发回去的几张照片，第一张就是我们全班同学一起给我过生日的情景。我们班有十八个同学，分别来自亚洲、非洲、欧洲、美洲、澳洲等五大洲十一个国家。能跟这么多同学一起学习，认识这么多世界各国来的朋友，我感到非常高兴。大家一起学习，一起聊天儿，一起参加各种课外活动，同学们互相关心，互相帮助，非常团结。所以我每天都过得很愉快。站在我旁边那",
+            "pinyin": "Gāng lái shí shì yǒu hěnduō dìfang bù xíguàn, dànshì xiànzài jīběn shang yǐjīng xíguàn le zhèlǐ de shēnghuó. Xuéxí shàng yě méiyǒu shénme wèntí. Zhōngguó rén cháng shuō “zài jiā kào fùmǔ, chūmén kào péngyou”, wǒ xiànzài jiāo le hǎoduō péngyou. Jīntiān gěi nǐmen fā huíqù de jǐ zhāng zhàopiàn, dì yī zhāng jiù shì wǒmen quánbān tóngxué yìqǐ gěi wǒ guò shēngrì de qíngjǐng. Wǒmen bān yǒu shíbā gè tóngxué, fēnbié láizì Yàzhōu, Fēizhōu, Ōuzhōu, Měizhōu, Àozhōu děng wǔ dàzhōu shíyī gè guójiā. Néng gēn zhème duō tóngxué yìqǐ xuéxí, rènshi zhème duō shìjiè gè guó lái de péngyou, wǒ gǎndào fēicháng gāoxìng. Dàjiā yìqǐ xuéxí, yìqǐ liáotiānr, yìqǐ cānjiā gèzhǒng kèwài huódòng, tóngxuémen hùxiāng guānxīn, hùxiāng bāngzhù, fēicháng tuánjié. Suǒyǐ wǒ měitiān dōu guò de hěn yúkuài. Zhàn zài wǒ pángbiān nà",
+            "meaning": "Lúc mới đến có rất nhiều điều không quen, nhưng bây giờ cơ bản đã quen với cuộc sống ở đây. Về việc học cũng không có vấn đề gì. Người Trung Quốc thường nói \"ở nhà nhờ cha mẹ, ra cửa nhờ bạn bè\", hiện tại con đã kết giao được rất nhiều bạn. Mấy bức ảnh hôm nay gửi về cho bố mẹ, bức ảnh đầu tiên chính là cảnh tượng cả lớp cùng con đón sinh nhật. Lớp chúng con có 18 bạn học, đến từ 11 quốc gia thuộc 5 đại châu Á, Phi, Âu, Mỹ, Úc. Có thể cùng nhiều bạn học như vậy học tập, quen biết nhiều bạn bè khắp nơi trên thế giới như vậy, con cảm thấy vô cùng vui mừng. Mọi người cùng nhau học tập, cùng nhau trò chuyện, cùng nhau tham gia các hoạt động ngoại khóa, các bạn quan tâm lẫn nhau, giúp đỡ lẫn nhau, vô cùng đoàn kết. Cho nên mỗi ngày con đều trải qua rất vui vẻ. Đứng ở bên cạnh con",
+            "id": "b01-i04"
+          },
+          {
+            "page": 30,
+            "hanzi": "个高个子，黄头发，蓝眼睛的小伙子，就是我的好朋友，长得很帅吧。我们俩常常一起玩儿，还一起学打太极拳。",
+            "pinyin": "gè gāogèzi, huáng tóufa, lán yǎnjing de xiǎohuǒzi, jiù shì wǒ de hǎo péngyou, zhǎng de hěn shuài ba. Wǒmen liǎ chángcháng yīqǐ wánr, hái yīqǐ xué dǎ tàijíquán.",
+            "meaning": "là một chàng trai cao gầy, tóc vàng, mắt xanh, chính là người bạn tốt của con, trông rất đẹp trai phải không? Hai đứa tụi con thường chơi cùng nhau, còn cùng nhau học đánh Thái Cực Quyền.",
+            "id": "b01-i05"
+          },
+          {
+            "page": 30,
+            "hanzi": "第二张就是我学太极拳时拍下来的。现在我每星期有两个下午去体育馆学打太极拳。太极拳是一种很有意思的运动，动作柔和缓慢，优美舒展，又有增强体质、预防疾病的作用，所以，是一项很受欢迎的体育运动。我每次练完以后，都觉得全身特别舒服。回国后我想教爸爸妈妈学打太极拳。",
+            "pinyin": "Dì èr zhāng jiù shì wǒ xué tàijíquán shí pāi xiàlái de. Xiànzài wǒ měi xīngqī yǒu liǎng gè xiàwǔ qù tǐyùguǎn xué dǎ tàijíquán. Tàijíquán shì yì zhǒng hěn yǒuyìsi de yùndòng, dòngzuò róuhé huǎnmàn, yōuměi shūzhǎn, yòu yǒu zēngqiáng tǐzhì, yùfáng jíbìng de zuòyòng, suǒyǐ, shì yí xiàng hěn shòu huānyíng de tǐyù yùndòng. Wǒ měicì liàn wán yǐhòu, dōu juéde quánshēn tèbié shūfu. Huí guó hòu wǒ xiǎng jiāo bàba māma xué dǎ tàijíquán.",
+            "meaning": "Bức ảnh thứ hai chính là lúc con học Thái Cực Quyền được chụp lại. Hiện tại mỗi tuần con có hai buổi chiều đến nhà thi đấu học đánh Thái Cực Quyền. Thái Cực Quyền là một môn thể thao rất thú vị, động tác mềm mại chậm rãi, ưu mỹ khoan khoái, lại có tác dụng tăng cường thể chất, phòng ngừa bệnh tật, cho nên là một môn thể thao rất được hoan nghênh. Mỗi lần tập xong, con đều thấy toàn thân vô cùng dễ chịu. Sau khi về nước con muốn dạy bố mẹ học đánh Thái Cực Quyền.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 30,
+            "hanzi": "第三张是我在用毛笔画画儿，写汉字。除了学习汉语以外，我还参加了一个书画学习班，学用毛笔写字，画中国画儿，我觉得十分有趣。上星期我画了一幅竹子，写了一首唐诗，老师说我画得很好，还把它拿去，挂在学校的展览橱窗里展出了，我看了以后觉得又高兴又不好意思。朋友们看到以后，都向我表示祝贺。",
+            "pinyin": "Dì sān zhāng shì wǒ zài yòng máobǐ huà huàr, xiě hànzì. Chúle xuéxí hànyǔ yǐwài, wǒ hái cānjiā le yí gè shūhuà xuéxí bān, xué yòng máobǐ xiě zì, huà zhōngguó huàr, wǒ juéde shífēn yǒuqù. Shàng xīngqī wǒ huà le yì fú zhúzi, xiě le yì shǒu tángshī, lǎoshī shuō wǒ huà de hěn hǎo, hái bǎ tā ná qù, guà zài xuéxiào de zhǎnlǎn chúchuāng lǐ zhǎnchū le, wǒ kàn le yǐhòu juéde yòu gāoxīng yòu bù hǎoyìsi. Péngyoumen kàn dào yǐhòu, dōu xiàng wǒ biǎoshì zhùhè.",
+            "meaning": "Bức thứ ba là lúc con đang dùng bút lông vẽ tranh, viết chữ Hán. Ngoài việc học tiếng Trung ra, con còn tham gia một lớp học thư pháp, học dùng bút lông viết chữ, vẽ tranh Trung Quốc, con cảm thấy vô cùng thú vị. Tuần trước con đã vẽ một bức tranh trúc, viết một bài thơ Đường, thầy giáo nói con vẽ rất đẹp, còn mang nó đi treo trong tủ trưng bày của trường để triển lãm, xem xong cảm thấy vừa vui vừa ngại. Các bạn nhìn thấy rồi đều gửi lời chúc mừng tới con.",
+            "id": "b01-i07"
+          },
+          {
+            "page": 30,
+            "hanzi": "对了，我还学会了用筷子吃饭。最后一张就是我在用筷子吃饭。前天我们去吃北京烤鸭时，我让朋友把我用筷子吃饭的样子照了下来，你们看看，怎么样？好玩儿吧。",
+            "pinyin": "Duìle, wǒ hái xuéhuì le yòng kuàizi chīfàn. Zuìhòu yì zhāng jiù shì wǒ zài yòng kuàizi chīfàn. Qiántiān wǒmen qù chī Běijīng kǎoyā shí, wǒ ràng péngyou bǎ wǒ yòng kuàizi chīfàn de yàngzi zhào le xiàlái, nǐmen kànkan, zěnmeyàng? Hǎowánr ba.",
+            "meaning": "Đúng rồi, con còn học được cách dùng đũa ăn cơm. Bức cuối cùng chính là lúc con dùng đũa ăn cơm. Hôm kia lúc chúng con đi ăn vịt quay Bắc Kinh, con đã bảo bạn chụp lại dáng vẻ con dùng đũa ăn cơm, bố mẹ xem thử, thế nào? Vui chứ ạ.",
+            "id": "b01-i08"
+          },
+          {
+            "page": 31,
+            "hanzi": "爸爸妈妈担心北京的冬天太冷，怕我不适应。可我一点儿也不觉得冷。也许北京也变暖和了吧。在家的时候，一到冬天我都会感冒一两次，来中国快半年了，因为每天坚持锻炼，连一次病也没得过。就写到这儿吧。我要跟朋友一起出去了。祝爸爸妈妈身体健康！",
+            "pinyin": "Bàba māma dānxīn Běijīng de dōngtiān tài lěng, pà wǒ bú shìyìng. Kě wǒ yìdiǎnr yě bù juéde lěng. Yěxǔ Běijīng yě biàn nuǎnhuo le ba. Zài jiā de shíhou, yí dào dōngtiān wǒ dōu huì gǎnmào yì liǎng cì, lái Zhōngguó kuài bànnián le, yīnwèi měitiān jiānchí duànliàn, lián yí cì bìng yě méi dé guò. Jiù xiě dào zhèr ba. Wǒ yào gēn péngyou yìqǐ chūqù le. Zhù bàba māma shēntǐ jiànkāng!",
+            "meaning": "Bố mẹ lo mùa đông Bắc Kinh quá lạnh, sợ con không thích nghi được. Nhưng con không thấy lạnh chút nào. Có lẽ Bắc Kinh cũng đã ấm lên rồi. Lúc ở nhà, cứ đến mùa đông là con đều bị cảm cúm một hai lần, đến Trung Quốc gần nửa năm rồi, vì ngày nào cũng kiên trì rèn luyện, đến một lần ốm cũng chưa từng bị. Viết đến đây thôi nhé. Con phải đi ra ngoài cùng bạn bè rồi. Chúc bố mẹ sức khỏe dồi dào!",
+            "id": "b01-i09"
+          },
+          {
+            "page": 31,
+            "hanzi": "玛丽\n一月二十八日",
+            "pinyin": "Mǎlì\nYīyuè èrshíbā rì",
+            "meaning": "Mary\nNgày 28 tháng 1",
+            "id": "b01-i10"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "comprehension",
+        "title": "Trả lời câu hỏi theo nội dung bài học",
+        "sourceHeading": "回答课文问题 Answer the questions according to the text",
+        "origin": "source",
+        "items": [
+          {
+            "page": 31,
+            "prompt": "(1) 玛丽现在在哪儿？",
+            "answerSource": "model-suggested",
+            "id": "b02-i01",
+            "answer": [
+              "玛丽现在在中国北京。"
+            ]
+          },
+          {
+            "page": 31,
+            "prompt": "(2) 她现在生活得怎么样？",
+            "answerSource": "model-suggested",
+            "id": "b02-i02",
+            "answer": [
+              "她基本上已经适应了这里的生活，吃得好、睡得好，学习也不错，每天都很愉快。"
+            ]
+          },
+          {
+            "page": 31,
+            "prompt": "(3) 她参加了一个什么班？",
+            "answerSource": "model-suggested",
+            "id": "b02-i03",
+            "answer": [
+              "她参加了一个书画学习班。"
+            ]
+          },
+          {
+            "page": 31,
+            "prompt": "(4) 她以前会用筷子吗？",
+            "answerSource": "model-suggested",
+            "id": "b02-i04",
+            "answer": [
+              "以前不会，后来学会了用筷子吃饭。"
+            ]
+          },
+          {
+            "page": 31,
+            "prompt": "(5) 她来中国多长时间了？",
+            "answerSource": "model-suggested",
+            "id": "b02-i05",
+            "answer": [
+              "她来中国快半年了。"
+            ]
+          },
+          {
+            "page": 31,
+            "prompt": "(6) 介绍一下这几张照片。",
+            "answerSource": "model-suggested",
+            "id": "b02-i06",
+            "answer": [
+              "按照信里的介绍，第一张是全班同学给她过生日的照片；第二张是她练太极拳的照片；第三张是她用毛笔画画儿、写汉字的照片；最后一张是她用筷子吃饭的照片。"
+            ]
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          31
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí New Words",
+        "origin": "source",
+        "items": [
+          {
+            "page": 31,
+            "hanzi": "封",
+            "pinyin": "fēng",
+            "hanViet": "phong",
+            "wordType": "lượng từ",
+            "meaning": "bức, lá (thư)",
+            "id": "b03-i01"
+          },
+          {
+            "page": 31,
+            "hanzi": "上",
+            "pinyin": "shàng",
+            "hanViet": "thượng",
+            "wordType": "danh từ",
+            "meaning": "trước (về thứ tự hoặc thời gian)",
+            "id": "b03-i02"
+          },
+          {
+            "page": 31,
+            "hanzi": "基本上",
+            "pinyin": "jīběn shang",
+            "hanViet": "cơ bản thượng",
+            "wordType": "phó từ",
+            "meaning": "về cơ bản, cơ bản là",
+            "id": "b03-i03"
+          },
+          {
+            "page": 31,
+            "hanzi": "基本",
+            "pinyin": "jīběn",
+            "hanViet": "cơ bản",
+            "wordType": "hình dung từ",
+            "meaning": "cơ bản, căn bản",
+            "id": "b03-i04"
+          },
+          {
+            "page": 31,
+            "hanzi": "交",
+            "pinyin": "jiāo",
+            "hanViet": "giao",
+            "wordType": "động từ",
+            "meaning": "kết giao, giao du, kết bạn",
+            "id": "b03-i05"
+          },
+          {
+            "page": 31,
+            "hanzi": "分别",
+            "pinyin": "fēnbié",
+            "hanViet": "phân biệt",
+            "wordType": "phó từ",
+            "meaning": "lần lượt, riêng biệt",
+            "id": "b03-i06"
+          },
+          {
+            "page": 31,
+            "hanzi": "来自",
+            "pinyin": "láizì",
+            "hanViet": "lai tự",
+            "wordType": "động từ",
+            "meaning": "đến từ, xuất phát từ",
+            "id": "b03-i07"
+          },
+          {
+            "page": 31,
+            "hanzi": "自",
+            "pinyin": "zì",
+            "hanViet": "tự",
+            "wordType": "giới từ",
+            "meaning": "từ",
+            "id": "b03-i08"
+          },
+          {
+            "page": 31,
+            "hanzi": "等",
+            "pinyin": "děng",
+            "hanViet": "đẳng",
+            "wordType": "trợ từ",
+            "meaning": "vân vân, v.v.",
+            "id": "b03-i09"
+          },
+          {
+            "page": 31,
+            "hanzi": "洲",
+            "pinyin": "zhōu",
+            "hanViet": "châu",
+            "wordType": "danh từ",
+            "meaning": "châu lục",
+            "id": "b03-i10"
+          },
+          {
+            "page": 31,
+            "hanzi": "课外",
+            "pinyin": "kèwài",
+            "hanViet": "khóa ngoại",
+            "wordType": "danh từ",
+            "meaning": "ngoại khóa, ngoài giờ học",
+            "id": "b03-i11"
+          },
+          {
+            "page": 32,
+            "hanzi": "关心",
+            "pinyin": "guānxīn",
+            "hanViet": "quan tâm",
+            "wordType": "động từ",
+            "meaning": "quan tâm",
+            "id": "b03-i12"
+          },
+          {
+            "page": 32,
+            "hanzi": "团结",
+            "pinyin": "tuánjié",
+            "hanViet": "đoàn kết",
+            "wordType": "hình dung từ",
+            "meaning": "đoàn kết",
+            "id": "b03-i13"
+          },
+          {
+            "page": 32,
+            "hanzi": "站",
+            "pinyin": "zhàn",
+            "hanViet": "trạm",
+            "wordType": "động từ",
+            "meaning": "đứng, đứng dậy",
+            "id": "b03-i14"
+          },
+          {
+            "page": 32,
+            "hanzi": "黄",
+            "pinyin": "huáng",
+            "hanViet": "hoàng",
+            "wordType": "hình dung từ",
+            "meaning": "màu vàng",
+            "id": "b03-i15"
+          },
+          {
+            "page": 32,
+            "hanzi": "个子",
+            "pinyin": "gèzi",
+            "hanViet": "cá tử",
+            "wordType": "danh từ",
+            "meaning": "vóc dáng, chiều cao",
+            "id": "b03-i16"
+          },
+          {
+            "page": 32,
+            "hanzi": "柔和",
+            "pinyin": "róuhé",
+            "hanViet": "nhu hòa",
+            "wordType": "hình dung từ",
+            "meaning": "nhẹ nhàng, mềm mại, ôn hòa",
+            "id": "b03-i17"
+          },
+          {
+            "page": 32,
+            "hanzi": "缓慢",
+            "pinyin": "huǎnmàn",
+            "hanViet": "hoãn mạn",
+            "wordType": "hình dung từ",
+            "meaning": "chậm rãi, chậm chạp",
+            "id": "b03-i18"
+          },
+          {
+            "page": 32,
+            "hanzi": "优美",
+            "pinyin": "yōuměi",
+            "hanViet": "ưu mỹ",
+            "wordType": "hình dung từ",
+            "meaning": "đẹp đẽ, uyển chuyển, ưu mỹ",
+            "id": "b03-i19"
+          },
+          {
+            "page": 32,
+            "hanzi": "舒展",
+            "pinyin": "shūzhǎn",
+            "hanViet": "thư triển",
+            "wordType": "hình dung từ",
+            "meaning": "thư giãn, duỗi thẳng, thoải mái",
+            "id": "b03-i20"
+          },
+          {
+            "page": 32,
+            "hanzi": "增强",
+            "pinyin": "zēngqiáng",
+            "hanViet": "tăng cường",
+            "wordType": "động từ",
+            "meaning": "tăng cường, nâng cao",
+            "id": "b03-i21"
+          },
+          {
+            "page": 32,
+            "hanzi": "体质",
+            "pinyin": "tǐzhì",
+            "hanViet": "thể chất",
+            "wordType": "danh từ",
+            "meaning": "thể chất, sức khỏe",
+            "id": "b03-i22"
+          },
+          {
+            "page": 32,
+            "hanzi": "预防",
+            "pinyin": "yùfáng",
+            "hanViet": "dự phòng",
+            "wordType": "động từ",
+            "meaning": "phòng ngừa, dự phòng",
+            "id": "b03-i23"
+          },
+          {
+            "page": 32,
+            "hanzi": "疾病",
+            "pinyin": "jíbìng",
+            "hanViet": "tật bệnh",
+            "wordType": "danh từ",
+            "meaning": "bệnh tật",
+            "id": "b03-i24"
+          },
+          {
+            "page": 32,
+            "hanzi": "作用",
+            "pinyin": "zuòyòng",
+            "hanViet": "tác dụng",
+            "wordType": "danh từ, động từ",
+            "meaning": "tác dụng, ảnh hưởng",
+            "id": "b03-i25"
+          },
+          {
+            "page": 32,
+            "hanzi": "项",
+            "pinyin": "xiàng",
+            "hanViet": "hạng",
+            "wordType": "lượng từ",
+            "meaning": "môn, hạng mục (lượng từ cho các mục, hoạt động)",
+            "id": "b03-i26"
+          },
+          {
+            "page": 32,
+            "hanzi": "后",
+            "pinyin": "hòu",
+            "hanViet": "hậu",
+            "wordType": "danh từ",
+            "meaning": "sau, sau khi",
+            "id": "b03-i27"
+          },
+          {
+            "page": 32,
+            "hanzi": "毛笔",
+            "pinyin": "máobǐ",
+            "hanViet": "mao bút",
+            "wordType": "danh từ",
+            "meaning": "bút lông",
+            "id": "b03-i28"
+          },
+          {
+            "page": 32,
+            "hanzi": "书画",
+            "pinyin": "shūhuà",
+            "hanViet": "thư họa",
+            "wordType": "danh từ",
+            "meaning": "thư họa (thư pháp và hội họa)",
+            "id": "b03-i29"
+          },
+          {
+            "page": 32,
+            "hanzi": "竹子",
+            "pinyin": "zhúzi",
+            "hanViet": "trúc tử",
+            "wordType": "danh từ",
+            "meaning": "cây trúc, cây tre",
+            "id": "b03-i30"
+          },
+          {
+            "page": 32,
+            "hanzi": "诗",
+            "pinyin": "shī",
+            "hanViet": "thi",
+            "wordType": "danh từ",
+            "meaning": "thơ, bài thơ",
+            "id": "b03-i31"
+          },
+          {
+            "page": 32,
+            "hanzi": "橱窗",
+            "pinyin": "chúchuāng",
+            "hanViet": "trù song",
+            "wordType": "danh từ",
+            "meaning": "tủ kính trưng bày, bảng tin có kính",
+            "id": "b03-i32"
+          },
+          {
+            "page": 32,
+            "hanzi": "展出",
+            "pinyin": "zhǎnchū",
+            "hanViet": "triển xuất",
+            "wordType": "động từ",
+            "meaning": "triển lãm, trưng bày",
+            "id": "b03-i33"
+          },
+          {
+            "page": 33,
+            "hanzi": "表示",
+            "pinyin": "biǎoshì",
+            "hanViet": "biểu thị",
+            "wordType": "động từ",
+            "meaning": "biểu thị, bày tỏ",
+            "id": "b03-i34"
+          },
+          {
+            "page": 33,
+            "hanzi": "筷子",
+            "pinyin": "kuàizi",
+            "hanViet": "khoái tử",
+            "wordType": "danh từ",
+            "meaning": "đũa",
+            "id": "b03-i35"
+          },
+          {
+            "page": 33,
+            "hanzi": "好玩儿",
+            "pinyin": "hǎowánr",
+            "hanViet": "hảo ngoan nhi",
+            "wordType": "hình dung từ",
+            "meaning": "vui, thú vị",
+            "id": "b03-i36"
+          },
+          {
+            "page": 33,
+            "hanzi": "适应",
+            "pinyin": "shìyìng",
+            "hanViet": "thích ứng",
+            "wordType": "động từ",
+            "meaning": "thích nghi, thích ứng",
+            "id": "b03-i37"
+          },
+          {
+            "page": 33,
+            "hanzi": "健康",
+            "pinyin": "jiànkāng",
+            "hanViet": "kiện khang",
+            "wordType": "hình dung từ",
+            "meaning": "khỏe mạnh, sức khỏe",
+            "id": "b03-i38"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          31,
+          32,
+          33
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Địa danh",
+        "sourceHeading": "专名 Zhuānmíng Proper Names",
+        "origin": "source",
+        "items": [
+          {
+            "page": 33,
+            "hanzi": "亚洲",
+            "pinyin": "Yàzhōu",
+            "hanViet": "Á Châu",
+            "meaning": "Châu Á",
+            "id": "b04-i01"
+          },
+          {
+            "page": 33,
+            "hanzi": "非洲",
+            "pinyin": "Fēizhōu",
+            "hanViet": "Phi Châu",
+            "meaning": "Châu Phi",
+            "id": "b04-i02"
+          },
+          {
+            "page": 33,
+            "hanzi": "澳洲",
+            "pinyin": "Àozhōu",
+            "hanViet": "Úc Châu",
+            "meaning": "Châu Úc",
+            "id": "b04-i03"
+          },
+          {
+            "page": 33,
+            "hanzi": "美洲",
+            "pinyin": "Měizhōu",
+            "hanViet": "Mỹ Châu",
+            "meaning": "Châu Mỹ",
+            "id": "b04-i04"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          33
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì Notes",
+        "origin": "source",
+        "items": [
+          {
+            "page": 33,
+            "title": "唐诗 Tángshī Thơ Đường",
+            "explanation": "唐代的诗歌。唐即唐朝（公元618～907），是中国古代最繁荣的朝代之一。都城是长安，现在陕西省西安。\nThơ Đường. Đường tức là thời đại nhà Đường (618 ~ 907) một trong những triều đại phát triển thịnh vượng nhất trong lịch sử cổ đại Trung Hoa, thủ đô là Trường An, nay là thành phố Tây An, tỉnh Thiểm Tây.",
+            "id": "b05-i01"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          33
+        ]
+      },
+      {
+        "kind": "wordUsage",
+        "format": "word-usage",
+        "title": "Ngữ pháp",
+        "sourceHeading": "词语用法 Cíyǔ yòngfǎ Usage",
+        "origin": "source",
+        "items": [
+          {
+            "page": 33,
+            "title": "靠",
+            "explanation": "Dựa vào, nhờ, gần, kế bên. (依靠: Dựa vào, nhờ)",
+            "examples": [
+              {
+                "hanzi": "中国人常说“在家靠父母，出门靠朋友”，我现在交了好多朋友。",
+                "pinyin": "Zhōngguó rén cháng shuō “zài jiā kào fùmǔ, chūmén kào péngyou”, wǒ xiànzài jiāo le hǎoduō péngyou.",
+                "meaning": "Người Trung Quốc thường nói “ở nhà nhờ cha mẹ, ra cửa nhờ bạn bè”, hiện tại tôi đã kết giao được rất nhiều bạn.",
+                "segments": [
+                  {
+                    "text": "中国人常说“在家靠父母，出门靠朋友”，我现在交了好多朋友。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "父母死得很早，他能上到大学，全靠学校和国家的帮助。",
+                "pinyin": "Fùmǔ sǐ de hěn zǎo, tā néng shàng dào dàxué, quán kào xuéxiào hé guójiā de bāngzhù.",
+                "meaning": "Cha mẹ mất rất sớm, anh ấy có thể học lên đại học, hoàn toàn nhờ sự giúp đỡ của nhà trường và đất nước.",
+                "segments": [
+                  {
+                    "text": "父母死得很早，他能上到大学，全靠学校和国家的帮助。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们一家全靠父亲的工资生活。",
+                "pinyin": "Wǒmen yì jiā quán kào fùqīn de gōngzī shēnghuó.",
+                "meaning": "Cả nhà chúng tôi hoàn toàn dựa vào tiền lương của bố để sinh sống.",
+                "segments": [
+                  {
+                    "text": "我们一家全靠父亲的工资生活。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          33
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Gần hoặc sát vào nơi khác",
+        "sourceHeading": "",
+        "origin": "source",
+        "items": [
+          {
+            "page": 34,
+            "hanzi": "我的家乡，前边临着一条河，后边靠着一座小山，是有名的风景区。",
+            "pinyin": "Wǒ de jiāxiāng, qiánbiān línzhe yì tiáo hé, hòubian kàozhe yí zuò xiǎoshān, shì yǒumíng de fēngjǐng qū.",
+            "meaning": "Quê hương tôi, phía trước giáp một con sông, phía sau tựa vào một ngọn núi nhỏ, là một khu phong cảnh nổi tiếng.",
+            "examples": [
+              {
+                "hanzi": "我的家乡，前边临着一条河，后边靠着一座小山，是有名的风景区。",
+                "pinyin": "Wǒ de jiāxiāng, qiánbiān línzhe yì tiáo hé, hòubian kàozhe yí zuò xiǎoshān, shì yǒumíng de fēngjǐng qū.",
+                "meaning": "Quê hương tôi, phía trước giáp một con sông, phía sau tựa vào một ngọn núi nhỏ, là một khu phong cảnh nổi tiếng.",
+                "segments": [
+                  {
+                    "text": "我的家乡，前边临着一条河，后边靠着一座小山，是有名的风景区。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          },
+          {
+            "page": 34,
+            "hanzi": "屋子里，靠墙放着一张桌子。",
+            "pinyin": "Wūzi lǐ, kào qiáng fàngzhe yì zhāng zhuōzi.",
+            "meaning": "Trong phòng, kê một cái bàn sát tường.",
+            "examples": [
+              {
+                "hanzi": "屋子里，靠墙放着一张桌子。",
+                "pinyin": "Wūzi lǐ, kào qiáng fàngzhe yì zhāng zhuōzi.",
+                "meaning": "Trong phòng, kê một cái bàn sát tường.",
+                "segments": [
+                  {
+                    "text": "屋子里，靠墙放着一张桌子。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i02"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          34
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Dựa vào người hoặc vật khác",
+        "sourceHeading": "",
+        "origin": "source",
+        "items": [
+          {
+            "page": 34,
+            "hanzi": "别靠在我身上。",
+            "pinyin": "Bié kào zài wǒ shēnshang.",
+            "meaning": "Đừng tựa vào người tôi.",
+            "examples": [
+              {
+                "hanzi": "别靠在我身上。",
+                "pinyin": "Bié kào zài wǒ shēnshang.",
+                "meaning": "Đừng tựa vào người tôi.",
+                "segments": [
+                  {
+                    "text": "别",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "靠",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "在",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "我身上。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01"
+          },
+          {
+            "page": 34,
+            "hanzi": "他靠着沙发睡着了。",
+            "pinyin": "Tā kàozhe shāfā shuìzháo le.",
+            "meaning": "Anh ấy tựa vào ghế sô-pha ngủ thiếp đi rồi.",
+            "examples": [
+              {
+                "hanzi": "他靠着沙发睡着了。",
+                "pinyin": "Tā kàozhe shāfā shuìzháo le.",
+                "meaning": "Anh ấy tựa vào ghế sô-pha ngủ thiếp đi rồi.",
+                "segments": [
+                  {
+                    "text": "他靠着沙发睡着了。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i02"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          34
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "各 Toàn bộ, mỗi một, các",
+        "sourceHeading": "(二) 各",
+        "origin": "source",
+        "instructions": "指在某个范围内的所有个体。用在名词或量词前。",
+        "items": [
+          {
+            "page": 34,
+            "hanzi": "能认识这么多世界各国来的朋友，我感到非常高兴。",
+            "pinyin": "Néng rènshi zhème duō shìjiè gè guó lái de péngyǒu, wǒ gǎndào fēicháng gāoxīng.",
+            "meaning": "Có thể quen biết nhiều bạn bè đến từ các nước trên thế giới như thế này, tôi cảm thấy vô cùng vui mừng.",
+            "examples": [
+              {
+                "hanzi": "能认识这么多世界各国来的朋友，我感到非常高兴。",
+                "pinyin": "Néng rènshi zhème duō shìjiè gè guó lái de péngyǒu, wǒ gǎndào fēicháng gāoxīng.",
+                "meaning": "Có thể quen biết nhiều bạn bè đến từ các nước trên thế giới như thế này, tôi cảm thấy vô cùng vui mừng.",
+                "segments": [
+                  {
+                    "text": "能认识这么多世界各国来的朋友，我感到非常高兴。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i01"
+          },
+          {
+            "page": 34,
+            "hanzi": "每天都有全国各地的旅游者来这里参观。",
+            "pinyin": "Měitiān dōu yǒu quánguó gè dì de lǚyóu zhě lái zhèlǐ cānguān.",
+            "meaning": "Ngày nào cũng có khách du lịch từ khắp nơi trên toàn quốc đến đây tham quan.",
+            "examples": [
+              {
+                "hanzi": "每天都有全国各地的旅游者来这里参观。",
+                "pinyin": "Měitiān dōu yǒu quánguó gè dì de lǚyóu zhě lái zhèlǐ cānguān.",
+                "meaning": "Ngày nào cũng có khách du lịch từ khắp nơi trên toàn quốc đến đây tham quan.",
+                "segments": [
+                  {
+                    "text": "每天都有全国各地的旅游者来这里参观。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i02"
+          },
+          {
+            "page": 34,
+            "hanzi": "请各班同学快上车，我们马上就要出发了。",
+            "pinyin": "Qǐng gè bān tóngxué kuài shàng chē, wǒmen mǎshàng jiù yào chūfā le.",
+            "meaning": "Mời học sinh các lớp nhanh chóng lên xe, chúng ta chuẩn bị xuất phát ngay đây.",
+            "examples": [
+              {
+                "hanzi": "请各班同学快上车，我们马上就要出发了。",
+                "pinyin": "Qǐng gè bān tóngxué kuài shàng chē, wǒmen mǎshàng jiù yào chūfā le.",
+                "meaning": "Mời học sinh các lớp nhanh chóng lên xe, chúng ta chuẩn bị xuất phát ngay đây.",
+                "segments": [
+                  {
+                    "text": "请各班同学快上车，我们马上就要出发了。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i03"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          34
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "So sánh: \"各\" và \"每\"",
+        "sourceHeading": "比较: “各” 和 “每”",
+        "origin": "source",
+        "items": [
+          {
+            "page": 34,
+            "title": "Điểm khác biệt 1",
+            "explanation": "都指所有的个体，但意义上的着重点不同。“每”着重于分指，而“各”则着重于遍指。Cả “各” và “每” đều chỉ tất cả mọi cá thể, nhưng nghĩa khác nhau. “每” chỉ cụ thể, “各” chỉ chung chung.",
+            "examples": [
+              {
+                "hanzi": "每个人都有自己的爱好。",
+                "pinyin": "Měi gè rén dōu yǒu zìjǐ de àihào.",
+                "meaning": "Mỗi người đều có sở thích của mình.",
+                "segments": [
+                  {
+                    "text": "每个人都有自己的爱好。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "每星期有一次太极拳课。",
+                "pinyin": "Měi xīngqī yǒu yí cì tàijíquán kè.",
+                "meaning": "Mỗi tuần có một buổi học Thái Cực Quyền.",
+                "segments": [
+                  {
+                    "text": "每星期有一次太极拳课。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b10-i01"
+          },
+          {
+            "page": 34,
+            "title": "Điểm khác biệt 2",
+            "explanation": "“各”可以直接加在一些名词前，“每”要带量词或数量词才能用在名词前（人、家、年、月、日、天、星期、周除外）。",
+            "examples": [
+              {
+                "hanzi": "各国、各学校、各医院、各单位。",
+                "pinyin": "Gè guó, gè xuéxiào, gè yīyuàn, gè dānwèi.",
+                "meaning": "Các nước, các trường học, các bệnh viện, các đơn vị.",
+                "segments": [
+                  {
+                    "text": "各国、各学校、各医院、各单位。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b10-i02"
+          },
+          {
+            "page": 35,
+            "title": "Điểm khác biệt 3",
+            "explanation": "“各”只能跟一部分量词，“每”后可以用各种量词。“每”可以和数量词结合，“各”不能跟数量词结合。",
+            "examples": [
+              {
+                "hanzi": "她穿的每件衣服都很漂亮。",
+                "pinyin": "Tā chuān de měi jiàn yīfu dōu hěn piàoliang.",
+                "meaning": "Mỗi bộ quần áo cô ấy mặc đều rất đẹp.",
+                "segments": [
+                  {
+                    "text": "她穿的每件衣服都很漂亮。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b10-i03"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          34,
+          35
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "表示 Để thể hiện, diễn đạt lời nói, hành động, ý nghĩa, tình cảm",
+        "sourceHeading": "(三) 表示",
+        "origin": "source",
+        "items": [
+          {
+            "page": 35,
+            "title": "Cách dùng 1",
+            "explanation": "用言语行为显出某种思想、感情、态度等。可以带“了”、“过”，可以重叠，可以带名词宾语和动词宾语。",
+            "examples": [
+              {
+                "hanzi": "朋友们知道我考了第一名，都向我表示祝贺。",
+                "pinyin": "Péngyǒu men zhīdào wǒ kǎo le dì yī míng, dōu xiàng wǒ biǎoshì zhùhè.",
+                "meaning": "Bạn bè biết tôi thi được thứ nhất, đều chúc mừng tôi.",
+                "segments": [
+                  {
+                    "text": "朋友们知道我考了第一名，都向我表示祝贺。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我送给老师一张照片，向老师表示感谢。",
+                "pinyin": "Wǒ sòng gěi lǎoshī yì zhāng zhàopiàn, xiàng lǎoshī biǎoshì gǎnxiè.",
+                "meaning": "Tôi tặng thầy giáo một bức ảnh, để bày tỏ sự cảm ơn với thầy.",
+                "segments": [
+                  {
+                    "text": "我送给老师一张照片，向老师表示感谢。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b11-i01"
+          },
+          {
+            "page": 35,
+            "title": "Cách dùng 2",
+            "explanation": "事物本身显出某种意义或者凭借某种事物显出某种意义。",
+            "examples": [
+              {
+                "hanzi": "点头表示同意。",
+                "pinyin": "Diǎntóu biǎoshì tóngyì.",
+                "meaning": "Gật đầu biểu thị đồng ý.",
+                "segments": [
+                  {
+                    "text": "点头表示同意。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "送你玫瑰花表示对你的爱。",
+                "pinyin": "Sòng nǐ méiguī huā biǎoshì duì nǐ de ài.",
+                "meaning": "Tặng bạn hoa hồng để biểu thị tình yêu đối với bạn.",
+                "segments": [
+                  {
+                    "text": "送你玫瑰花表示对你的爱。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b11-i02"
+          },
+          {
+            "page": 35,
+            "title": "Cách dùng 3",
+            "explanation": "显出思想感情的言语、动作或神情。",
+            "examples": [
+              {
+                "hanzi": "你说了以后，他有什么表示？",
+                "pinyin": "Nǐ shuō le yǐhòu, tā yǒu shénme biǎoshì?",
+                "meaning": "Sau khi bạn nói, anh ấy có biểu thị gì không?",
+                "segments": [
+                  {
+                    "text": "你说了以后，他有什么表示？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她这样做是友好的表示。",
+                "pinyin": "Tā zhèyàng zuò shì yǒuhǎo de biǎoshì.",
+                "meaning": "Cô ấy làm như vậy là biểu hiện của sự thân thiện.",
+                "segments": [
+                  {
+                    "text": "她这样做是友好的表示。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b11-i03"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          35
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "又……又…… Vừa... vừa...",
+        "sourceHeading": "(四) 又……又……",
+        "origin": "source",
+        "items": [
+          {
+            "page": 36,
+            "explanation": "表示几个动作或状态、情况累积在一起。",
+            "examples": [
+              {
+                "hanzi": "我看了以后觉得又高兴又不好意思。",
+                "pinyin": "Wǒ kàn le yǐhòu juéde yòu gāoxīng yòu bù hǎoyìsi.",
+                "meaning": "Tôi xem xong cảm thấy vừa vui vừa ngại ngùng.",
+                "segments": [
+                  {
+                    "text": "我看了以后觉得又高兴又不好意思。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她又会唱歌又会跳舞。",
+                "pinyin": "Tā yòu huì chànggē yòu huì tiàowǔ.",
+                "meaning": "Cô ấy vừa biết hát vừa biết nhảy.",
+                "segments": [
+                  {
+                    "text": "她又会唱歌又会跳舞。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这件又便宜又好看。",
+                "pinyin": "Zhè jiàn yòu piányi yòu hǎokàn.",
+                "meaning": "Cái này vừa rẻ vừa đẹp.",
+                "segments": [
+                  {
+                    "text": "这件又便宜又好看。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "title": "又……又…… Vừa... vừa...",
+            "id": "b12-i01"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          36
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "分别 Phân biệt",
+        "sourceHeading": "(五) 分别",
+        "origin": "source",
+        "items": [
+          {
+            "page": 36,
+            "title": "Cách dùng 1",
+            "explanation": "各自，不是共同的，不一起。Riêng biệt từng thứ, không chung.",
+            "examples": [
+              {
+                "hanzi": "我们十八个学生分别来自十一个国家。",
+                "pinyin": "Wǒmen shíbā gè xuéshēng fēnbié láizì shíyī gè guójiā.",
+                "meaning": "Mười tám học sinh chúng tôi đến từ mười một quốc gia khác nhau.",
+                "segments": [
+                  {
+                    "text": "我们十八个学生分别来自十一个国家。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b13-i01"
+          },
+          {
+            "page": 36,
+            "title": "Cách dùng 2",
+            "explanation": "采取不同方式。Dùng nhiều cách khác nhau.",
+            "examples": [
+              {
+                "hanzi": "对不同情况，应该分别对待。",
+                "pinyin": "Duì bùtóng qíngkuàng, yīnggāi fēnbié duìdài.",
+                "meaning": "Đối với các tình huống khác nhau, nên đối xử khác nhau.",
+                "segments": [
+                  {
+                    "text": "对不同情况，应该分别对待。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b13-i02"
+          },
+          {
+            "page": 36,
+            "title": "Cách dùng 3",
+            "explanation": "几个主体对几个对象。Nhiều chủ thể đối với nhiều đối tượng.",
+            "examples": [
+              {
+                "hanzi": "王老师和林老师分别找她俩谈了话，现在她俩的关系好多了。",
+                "pinyin": "Wáng lǎoshī hé Lín lǎoshī fēnbié zhǎo tā liǎ tán le huà, xiànzài tā liǎ de guānxi hǎo duō le.",
+                "meaning": "Thầy Vương và cô Lâm lần lượt tìm hai cô ấy nói chuyện, bây giờ quan hệ của hai cô ấy tốt hơn nhiều rồi.",
+                "segments": [
+                  {
+                    "text": "王老师和林老师分别找她俩谈了话，现在她俩的关系好多了。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b13-i03"
+          },
+          {
+            "id": "b13-i04",
+            "page": 36,
+            "title": "Cách dùng 4",
+            "explanation": "“分别”还是动词或名词。“分别” còn làm động từ hoặc danh từ.",
+            "examples": [
+              {
+                "hanzi": "要注意“已”和“己”这两个汉字的分别。",
+                "pinyin": "Yào zhùyì “yǐ” hé “jǐ” zhè liǎng gè hànzì de fēnbié.",
+                "meaning": "Cần chú ý sự khác biệt giữa hai chữ Hán “已” và “己”.",
+                "segments": [
+                  {
+                    "text": "要注意“已”和“己”这两个汉字的分别。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们分别已经一年了。",
+                "pinyin": "Wǒmen fēnbié yǐjīng yì nián le.",
+                "meaning": "Chúng tôi chia tay nhau đã được một năm rồi.",
+                "segments": [
+                  {
+                    "text": "我们分别已经一年了。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          36
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Ngữ âm - Phân biệt âm và thanh điệu",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "辨音辨调",
+        "items": [
+          {
+            "page": 36,
+            "hanzi": "个子 gèzi",
+            "pinyin": "gèzi",
+            "meaning": "vóc dáng",
+            "id": "b14-i01"
+          },
+          {
+            "page": 36,
+            "hanzi": "各自 gèzì",
+            "pinyin": "gèzì",
+            "meaning": "mỗi người mỗi",
+            "id": "b14-i02"
+          },
+          {
+            "page": 36,
+            "hanzi": "放心 fàngxīn",
+            "pinyin": "fàngxīn",
+            "meaning": "yên tâm",
+            "id": "b14-i03"
+          },
+          {
+            "page": 36,
+            "hanzi": "烦心 fánxīn",
+            "pinyin": "fánxīn",
+            "meaning": "phiền lòng",
+            "id": "b14-i04"
+          },
+          {
+            "page": 36,
+            "hanzi": "柔和 róuhé",
+            "pinyin": "róuhé",
+            "meaning": "mềm mại, dịu dàng",
+            "id": "b14-i05"
+          },
+          {
+            "page": 36,
+            "hanzi": "如何 rúhé",
+            "pinyin": "rúhé",
+            "meaning": "như thế nào",
+            "id": "b14-i06"
+          },
+          {
+            "page": 37,
+            "hanzi": "体质 tǐzhì",
+            "pinyin": "tǐzhì",
+            "meaning": "thể chất",
+            "id": "b14-i07"
+          },
+          {
+            "page": 37,
+            "hanzi": "抵制 dǐzhì",
+            "pinyin": "dǐzhì",
+            "meaning": "tẩy chay, chống lại",
+            "id": "b14-i08"
+          },
+          {
+            "page": 37,
+            "hanzi": "预防 yùfáng",
+            "pinyin": "yùfáng",
+            "meaning": "dự phòng, phòng ngừa",
+            "id": "b14-i09"
+          },
+          {
+            "page": 37,
+            "hanzi": "乙方 yǐfāng",
+            "pinyin": "yǐfāng",
+            "meaning": "bên B",
+            "id": "b14-i10"
+          },
+          {
+            "page": 37,
+            "hanzi": "竹子 zhúzi",
+            "pinyin": "zhúzi",
+            "meaning": "cây tre",
+            "id": "b14-i11"
+          },
+          {
+            "page": 37,
+            "hanzi": "出自 chūzì",
+            "pinyin": "chūzì",
+            "meaning": "xuất từ",
+            "id": "b14-i12"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          36,
+          37
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Đọc thành tiếng",
+        "sourceHeading": "(2) 朗读 Read out the following phrases",
+        "origin": "source",
+        "items": [
+          {
+            "page": 37,
+            "hanzi": "诗中有画，画中有诗",
+            "pinyin": "shī zhōng yǒu huà, huà zhōng yǒu shī",
+            "meaning": "Trong thơ có tranh, trong tranh có thơ",
+            "id": "b15-i01"
+          },
+          {
+            "page": 37,
+            "hanzi": "诗情画意",
+            "pinyin": "shī qíng huà yì",
+            "meaning": "Tình thơ ý họa",
+            "id": "b15-i02"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          37
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ ngữ",
+        "sourceHeading": "(2) 词语 Read out the following phrases",
+        "origin": "source",
+        "items": [
+          {
+            "page": 37,
+            "hanzi": "上星期",
+            "pinyin": "shàng xīngqī",
+            "meaning": "tuần trước",
+            "id": "b16-i01",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "上月",
+            "pinyin": "shàng yuè",
+            "meaning": "tháng trước",
+            "id": "b16-i02",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "上周",
+            "pinyin": "shàng zhōu",
+            "meaning": "tuần trước",
+            "id": "b16-i03",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "上学期",
+            "pinyin": "shàng xuéqī",
+            "meaning": "học kỳ trước",
+            "id": "b16-i04",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "学习上",
+            "pinyin": "xuéxí shàng",
+            "meaning": "về mặt học tập",
+            "id": "b16-i05",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "工作上",
+            "pinyin": "gōngzuò shàng",
+            "meaning": "về mặt công việc",
+            "id": "b16-i06",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "生活上",
+            "pinyin": "shēnghuó shàng",
+            "meaning": "về mặt sinh hoạt",
+            "id": "b16-i07",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "班上",
+            "pinyin": "bān shàng",
+            "meaning": "trong lớp",
+            "id": "b16-i08",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "发信",
+            "pinyin": "fā xìn",
+            "meaning": "gửi thư",
+            "id": "b16-i09",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "发照片",
+            "pinyin": "fā zhàopiàn",
+            "meaning": "gửi ảnh",
+            "id": "b16-i10",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "发伊妹子",
+            "pinyin": "fā yīmèizi",
+            "meaning": "gửi email",
+            "id": "b16-i11",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "发短信",
+            "pinyin": "fā duǎnxìn",
+            "meaning": "gửi tin nhắn",
+            "id": "b16-i12",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "起床后",
+            "pinyin": "qǐchuáng hòu",
+            "meaning": "sau khi ngủ dậy",
+            "id": "b16-i13",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "下课后",
+            "pinyin": "xiàkè hòu",
+            "meaning": "sau khi tan học",
+            "id": "b16-i14",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "吃饭后",
+            "pinyin": "chīfàn hòu",
+            "meaning": "sau khi ăn cơm",
+            "id": "b16-i15",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "回学校后",
+            "pinyin": "huí xuéxiào hòu",
+            "meaning": "sau khi về trường",
+            "id": "b16-i16",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "来自美国",
+            "pinyin": "láizì měiguó",
+            "meaning": "đến từ Mỹ",
+            "id": "b16-i17",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "来自亚洲",
+            "pinyin": "láizì yàzhōu",
+            "meaning": "đến từ Châu Á",
+            "id": "b16-i18",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "来自各国",
+            "pinyin": "láizì gè guó",
+            "meaning": "đến từ các nước",
+            "id": "b16-i19",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "来自上海",
+            "pinyin": "láizì shànghǎi",
+            "meaning": "đến từ Thượng Hải",
+            "id": "b16-i20",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "动作柔和",
+            "pinyin": "dòngzuò róuhé",
+            "meaning": "động tác mềm mại",
+            "id": "b16-i21",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "动作缓慢",
+            "pinyin": "dòngzuò huǎnmàn",
+            "meaning": "động tác chậm rãi",
+            "id": "b16-i22",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "动作优美",
+            "pinyin": "dòngzuò yōuměi",
+            "meaning": "động tác ưu mỹ",
+            "id": "b16-i23",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "动作舒展",
+            "pinyin": "dòngzuò shūzhǎn",
+            "meaning": "động tác thoải mái, duỗi thẳng",
+            "id": "b16-i24",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "预防疾病",
+            "pinyin": "yùfáng jíbìng",
+            "meaning": "phòng ngừa bệnh tật",
+            "id": "b16-i25",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "预防感冒",
+            "pinyin": "yùfáng gǎnmào",
+            "meaning": "phòng ngừa cảm cúm",
+            "id": "b16-i26",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "有作用",
+            "pinyin": "yǒu zuòyòng",
+            "meaning": "có tác dụng",
+            "id": "b16-i27",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "没有作用",
+            "pinyin": "méiyǒu zuòyòng",
+            "meaning": "không có tác dụng",
+            "id": "b16-i28",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "表示感谢",
+            "pinyin": "biǎoshì gǎnxiè",
+            "meaning": "bày tỏ cảm ơn",
+            "id": "b16-i29",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "表示满意",
+            "pinyin": "biǎoshì mǎnyì",
+            "meaning": "bày tỏ hài lòng",
+            "id": "b16-i30",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "没有表示",
+            "pinyin": "méiyǒu biǎoshì",
+            "meaning": "không có biểu thị gì",
+            "id": "b16-i31",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "爱的表示",
+            "pinyin": "ài de biǎoshì",
+            "meaning": "sự biểu thị của tình yêu",
+            "id": "b16-i32",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "很好玩儿",
+            "pinyin": "hěn hǎowánr",
+            "meaning": "rất hay chơi, rất thú vị",
+            "id": "b16-i33",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "不好玩儿",
+            "pinyin": "bù hǎowánr",
+            "meaning": "không thú vị",
+            "id": "b16-i34",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "不太适应",
+            "pinyin": "bú tài shìyìng",
+            "meaning": "không thích ứng lắm",
+            "id": "b16-i35",
+            "hanViet": "cụm từ mở rộng"
+          },
+          {
+            "page": 37,
+            "hanzi": "很难适应",
+            "pinyin": "hěn nán shìyìng",
+            "meaning": "rất khó thích ứng",
+            "id": "b16-i36",
+            "hanViet": "cụm từ mở rộng"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          37
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "(3) 选词填空 Choose words to fill in the blanks",
+        "origin": "source",
+        "instructions": "选词填空",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "课外"
+          },
+          {
+            "id": "2",
+            "text": "发"
+          },
+          {
+            "id": "3",
+            "text": "优美"
+          },
+          {
+            "id": "4",
+            "text": "表示"
+          },
+          {
+            "id": "5",
+            "text": "柔和"
+          },
+          {
+            "id": "6",
+            "text": "放心"
+          },
+          {
+            "id": "7",
+            "text": "适应"
+          },
+          {
+            "id": "8",
+            "text": "首"
+          },
+          {
+            "id": "9",
+            "text": "作用"
+          },
+          {
+            "id": "10",
+            "text": "预防"
+          },
+          {
+            "id": "11",
+            "text": "分别"
+          },
+          {
+            "id": "12",
+            "text": "好玩儿"
+          }
+        ],
+        "items": [
+          {
+            "page": 37,
+            "prompt": "我在这里一切都很好，请爸爸妈妈_______。",
+            "answer": [
+              "放心"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i01"
+          },
+          {
+            "page": 37,
+            "prompt": "我给你们_______过去了几张照片，是我在长城、颐和园照的。",
+            "answer": [
+              "发"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i02"
+          },
+          {
+            "page": 37,
+            "prompt": "我们班一共二十个学生，_______来自七个国家。",
+            "answer": [
+              "分别"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i03"
+          },
+          {
+            "page": 37,
+            "prompt": "她不太喜欢参加这些_______活动。",
+            "answer": [
+              "课外"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i04"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          37
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền vào chỗ trống",
+        "sourceHeading": "选词填空",
+        "origin": "source",
+        "instructions": "Chọn từ trong ngân hàng của phần trước (tiếp theo câu 5–12).",
+        "items": [
+          {
+            "page": 38,
+            "prompt": "(5) 她说话的声音很____，很好听。",
+            "answer": [
+              "柔和"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i01"
+          },
+          {
+            "page": 38,
+            "prompt": "(6) 我们学校就在风景____的西山下。",
+            "answer": [
+              "优美"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i02"
+          },
+          {
+            "page": 38,
+            "prompt": "(7) 打太极拳可以锻炼身体，增强体质，____疾病。",
+            "answer": [
+              "预防"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i03"
+          },
+          {
+            "page": 38,
+            "prompt": "(8) 针灸和按摩对于这些慢性病有很好的____。",
+            "answer": [
+              "作用"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i04"
+          },
+          {
+            "page": 38,
+            "prompt": "(9) 这是一____非常有名的唐诗。",
+            "answer": [
+              "首"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i05"
+          },
+          {
+            "page": 38,
+            "prompt": "(10) 他一次又一次向我____，他喜欢我，可是我已经有男朋友了。",
+            "answer": [
+              "表示"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i06"
+          },
+          {
+            "page": 38,
+            "prompt": "(11) 那是一个非常____的地方，这个星期我们去那儿玩玩吧。",
+            "answer": [
+              "好玩儿"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i07"
+          },
+          {
+            "page": 38,
+            "prompt": "(12) 我还不____这里的气候，冬天太冷，夏天太热。",
+            "answer": [
+              "适应"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i08"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          38
+        ],
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "课外"
+          },
+          {
+            "id": "2",
+            "text": "发"
+          },
+          {
+            "id": "3",
+            "text": "优美"
+          },
+          {
+            "id": "4",
+            "text": "表示"
+          },
+          {
+            "id": "5",
+            "text": "柔和"
+          },
+          {
+            "id": "6",
+            "text": "放心"
+          },
+          {
+            "id": "7",
+            "text": "适应"
+          },
+          {
+            "id": "8",
+            "text": "首"
+          },
+          {
+            "id": "9",
+            "text": "作用"
+          },
+          {
+            "id": "10",
+            "text": "预防"
+          },
+          {
+            "id": "11",
+            "text": "分别"
+          },
+          {
+            "id": "12",
+            "text": "好玩儿"
+          }
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Hoàn thành câu với từ cho sẵn",
+        "sourceHeading": "完成句子",
+        "origin": "source",
+        "instructions": "Hoàn thành câu",
+        "wordBank": [],
+        "items": [
+          {
+            "page": 38,
+            "prompt": "(1) 刚来中国时，觉得____。（一切）",
+            "answer": [
+              "一切都很陌生"
+            ],
+            "answerSource": "open-ended",
+            "id": "b19-i01"
+          },
+          {
+            "page": 38,
+            "prompt": "(2) 我们____，也许能找到。（分别）",
+            "answer": [
+              "分别去找一找"
+            ],
+            "answerSource": "open-ended",
+            "id": "b19-i02"
+          },
+          {
+            "page": 38,
+            "prompt": "(3) ____，我才找到这个地方。（靠）",
+            "answer": [
+              "靠朋友的帮助"
+            ],
+            "answerSource": "open-ended",
+            "id": "b19-i03"
+          },
+          {
+            "page": 38,
+            "prompt": "(4) 这个暑假我一定____。（各）",
+            "answer": [
+              "去各地看看"
+            ],
+            "answerSource": "open-ended",
+            "id": "b19-i04"
+          },
+          {
+            "page": 38,
+            "prompt": "(5) 他对我的帮助很大，我真应该____。（表示）",
+            "answer": [
+              "向他表示感谢"
+            ],
+            "answerSource": "open-ended",
+            "id": "b19-i05"
+          },
+          {
+            "page": 38,
+            "prompt": "(6) 中国菜____。（又……又……）",
+            "answer": [
+              "又好吃又便宜"
+            ],
+            "answerSource": "open-ended",
+            "id": "b19-i06"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          38
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "完成会话",
+        "origin": "source",
+        "instructions": "Hoàn thành hội thoại",
+        "items": [
+          {
+            "page": 38,
+            "prompt": "A: 我对新的东西感兴趣，你呢？\nB: 我对这里的____。（一切）",
+            "answer": [
+              "一切都很感兴趣"
+            ],
+            "answerSource": "open-ended",
+            "id": "b20-i02",
+            "options": []
+          },
+          {
+            "page": 38,
+            "prompt": "A: 你们班有多少国家的学生？\nB: 我们班的同学____。（分别）",
+            "answer": [
+              "分别来自七个国家"
+            ],
+            "answerSource": "open-ended",
+            "id": "b20-i04",
+            "options": []
+          },
+          {
+            "page": 38,
+            "prompt": "A: 你觉得____？\nB: 很好。他讲得又清楚又有意思。",
+            "answer": [
+              "他讲得怎么样"
+            ],
+            "answerSource": "open-ended",
+            "id": "b20-i05",
+            "options": []
+          },
+          {
+            "page": 39,
+            "prompt": "A: 中药____。 （作用）\nB: 当然有作用。我的病就是喝中药以后才好的。",
+            "options": [],
+            "answer": [
+              "真的有作用吗"
+            ],
+            "answerSource": "open-ended",
+            "id": "b20-i07"
+          },
+          {
+            "page": 39,
+            "prompt": "A: 出国以后才知道，还是在家好。\nB: 可是，一个人不能____。（靠）",
+            "options": [],
+            "answer": [
+              "总是靠父母"
+            ],
+            "answerSource": "open-ended",
+            "id": "b20-i10"
+          },
+          {
+            "page": 39,
+            "prompt": "A: 你把礼物送给她以后，____？（表示）\nB: 没有，她一点儿表示也没有，看样子还有点儿不太高兴。",
+            "options": [],
+            "answer": [
+              "她表示感谢了吗"
+            ],
+            "answerSource": "open-ended",
+            "id": "b20-i11"
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          38,
+          39
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "ordering",
+        "title": "Liên kết câu thành đoạn văn",
+        "sourceHeading": "连句成段",
+        "origin": "source",
+        "instructions": "Liên kết câu thành đoạn văn",
+        "items": [
+          {
+            "page": 39,
+            "prompt": "(1) A. 我们每个人的照片都记录了自己人生历程的一段时光，留下了生活的欢乐\nB. 一边看，一边回想照片上的那些人和事，回忆那过去的美好时光\nC. 因此，翻相册、看照片成了我生活中的一大乐趣\nD. 一拿起相册就要翻来翻去看半天",
+            "options": [
+              {
+                "id": "A",
+                "text": "我们每个人的照片都记录了自己人生历程的一段时光，留下了生活的欢乐"
+              },
+              {
+                "id": "B",
+                "text": "一边看，一边回想照片上的那些人和事，回忆那过去的美好时光"
+              },
+              {
+                "id": "C",
+                "text": "因此，翻相册、看照片成了我生活中的一大乐趣"
+              },
+              {
+                "id": "D",
+                "text": "一拿起相册就要翻来翻去看半天"
+              }
+            ],
+            "answer": [
+              "A",
+              "C",
+              "D",
+              "B"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 187,
+            "id": "b21-i01"
+          },
+          {
+            "page": 39,
+            "prompt": "(2) A. 所以说语言是社会交际的工具\nB. 没有社会生活就不会有语言\nC. 语言是在社会生活中产生的\nD. 人在社会生活中跟别人交往需要语言\nE. 你要想把一种语言学好，就要勇敢地去用语言跟别人交际",
+            "options": [
+              {
+                "id": "A",
+                "text": "所以说语言是社会交际的工具"
+              },
+              {
+                "id": "B",
+                "text": "没有社会生活就不会有语言"
+              },
+              {
+                "id": "C",
+                "text": "语言是在社会生活中产生的"
+              },
+              {
+                "id": "D",
+                "text": "人在社会生活中跟别人交往需要语言"
+              },
+              {
+                "id": "E",
+                "text": "你要想把一种语言学好，就要勇敢地去用语言跟别人交际"
+              }
+            ],
+            "answer": [
+              "C",
+              "B",
+              "D",
+              "A",
+              "E"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 187,
+            "id": "b21-i02"
+          }
+        ],
+        "id": "b21",
+        "pages": [
+          39
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 39,
+            "prompt": "(1) 一切的困难我都不怕。",
+            "answer": [
+              "一切困难我都不怕。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 187,
+            "id": "b22-i01"
+          },
+          {
+            "page": 39,
+            "prompt": "(2) 我昨天叫她别去，可是她还是去了，我白告诉她。",
+            "answer": [
+              "我昨天叫她别去，可是她还是去了，我白说了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "id": "b22-i02"
+          },
+          {
+            "page": 40,
+            "prompt": "(3) 他每天早上在公园里打太极拳和气功。",
+            "answer": [
+              "他每天早上在公园里打太极拳，练气功。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "id": "b22-i03"
+          },
+          {
+            "page": 40,
+            "prompt": "(4) 各个国都有不同的习惯和想法。",
+            "answer": [
+              "各国都有不同的习惯和想法。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "id": "b22-i04"
+          },
+          {
+            "page": 40,
+            "prompt": "(5) 我躺在床上翻来倒去不睡着。",
+            "answer": [
+              "我躺在床上翻来倒去睡不着。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "id": "b22-i05"
+          },
+          {
+            "page": 40,
+            "prompt": "(6) 我把这里的景色拍照了下来。",
+            "answer": [
+              "我把这里的景色照了下来。",
+              "我把这里的景色拍了下来。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "id": "b22-i06"
+          }
+        ],
+        "id": "b22",
+        "pages": [
+          39,
+          40
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Biểu đạt theo tình huống",
+        "sourceHeading": "情景表达",
+        "origin": "source",
+        "instructions": "Biểu đạt theo tình huống",
+        "items": [
+          {
+            "page": 40,
+            "prompt": "A. 下列的句子什么时候说？\n(1) 这就是我要告诉你的一切。\n(2) 我还不太适应。\n(3) 我又高兴又不好意思。",
+            "answer": [
+              "（1）把想说的事情都告诉对方以后。（2）刚到一个新环境、还没有习惯时。（3）受到老师表扬、作品被展出时。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b23-i01"
+          },
+          {
+            "page": 40,
+            "prompt": "B. 下列的情况怎么说？\n(1) 怎么说明太极拳的动作？\n(2) 怎么说明太极拳的作用？\n(3) 一个小伙子长得又高又好看，怎么说？",
+            "answer": [
+              "（1）太极拳的动作柔和缓慢，优美舒展。（2）练太极拳有增强体质、预防疾病的作用。（3）这个小伙子长得又高又好看。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b23-i02"
+          }
+        ],
+        "id": "b23",
+        "pages": [
+          40
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "综合填空",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống",
+        "items": [
+          {
+            "page": 40,
+            "prompt": "雪后爬长城\n上星期，女朋友打电话说要来看我，①______我等了一个星期她也没来。为她准备好的鲜花都干了。我想她可能有事来不了了，没想到，昨天她突然来了。\n星期六夜里，下了一场大雪，第二天早上起床一看，外边的雪景很美。这时我突然想带女朋友去长城看雪景。我给她去了个电话，问她愿不愿意去长城。她说她也正要给我打电话，问我想不想去呢。",
+            "answer": [
+              "可是"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "id": "b24-i01"
+          },
+          {
+            "page": 41,
+            "prompt": "太阳②______了，是个好天气。吃了早饭我们就坐车出发了。\n只用了两个多小时，我们③______到了长城。女友说：“‘不到长城非好汉’，今天我们到了长城，也算是好汉了。”长城上没有人，很静。几个工作人员看见我们都笑了，我不知道他们为什么笑。大概他们觉得下这么大的雪还来爬长城很奇怪④______。买了票我们就往上爬，因为有雪，爬不上⑤______。我们刚爬上去几步又滑下来，滑下来再爬上去，很有意思。长城上只有我和女朋友。爬了快一个小时了，我女朋友累⑥______有点儿爬不动了。我要拉她，她不让，一定要自己爬上去。我们爬了差不多两个小时，⑦______爬到了长城最高的地方。站在上边往下看，眼前是一片白色的世界，真美啊！我们在长城上照了很多相，⑧______在长城上边堆了一个大雪人。\n下来的时候，我们一会儿扶着墙走，一会儿坐在地上往下滑，很好玩儿。\n回来以后，虽然很累，但是我们今天玩得非常高兴。\n你要是去长城，最好也在下雪的时候去。",
+            "answer": [
+              "出来",
+              "就",
+              "吧",
+              "去",
+              "得",
+              "才",
+              "还"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 188,
+            "id": "b24-i02"
+          }
+        ],
+        "id": "b24",
+        "pages": [
+          40,
+          41
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词",
+        "origin": "source",
+        "instructions": "Từ bổ sung",
+        "items": [
+          {
+            "page": 41,
+            "hanzi": "干",
+            "pinyin": "gān",
+            "hanViet": "cán",
+            "meaning": "khô",
+            "id": "b25-i01"
+          },
+          {
+            "page": 41,
+            "hanzi": "突然",
+            "pinyin": "tūrán",
+            "hanViet": "đột nhiên",
+            "meaning": "đột ngột, bỗng nhiên",
+            "id": "b25-i02"
+          },
+          {
+            "page": 41,
+            "hanzi": "不到长城非好汉",
+            "pinyin": "bú dào Chángchéng fēi hǎohàn",
+            "hanViet": "bất đáo Trường Thành phi hảo hán",
+            "meaning": "chưa đến Trường Thành chưa phải người hùng",
+            "id": "b25-i03"
+          },
+          {
+            "page": 41,
+            "hanzi": "滑",
+            "pinyin": "huá",
+            "hanViet": "hoạt",
+            "meaning": "trượt chân",
+            "id": "b25-i04"
+          },
+          {
+            "page": 41,
+            "hanzi": "堆",
+            "pinyin": "duī",
+            "hanViet": "đôi",
+            "meaning": "vun thành đống, đắp, chống, chất",
+            "id": "b25-i05"
+          },
+          {
+            "page": 41,
+            "hanzi": "扶",
+            "pinyin": "fú",
+            "hanViet": "phù",
+            "meaning": "dắt, dìu, đỡ, bám",
+            "id": "b25-i06"
+          }
+        ],
+        "id": "b25",
+        "pages": [
+          41
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 29,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 30,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 31,
+        "blockIds": [
+          "b01",
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 32,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 33,
+        "blockIds": [
+          "b03",
+          "b04",
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 34,
+        "blockIds": [
+          "b07",
+          "b08",
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 35,
+        "blockIds": [
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 36,
+        "blockIds": [
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 37,
+        "blockIds": [
+          "b14",
+          "b15",
+          "b16",
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 38,
+        "blockIds": [
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 39,
+        "blockIds": [
+          "b20",
+          "b21",
+          "b22"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 40,
+        "blockIds": [
+          "b22",
+          "b23",
+          "b24"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 41,
+        "blockIds": [
+          "b24",
+          "b25"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v5/l2",
+    "sourceSha256": "44b5d21447f5ff5e74b64844dfe44fef9e42b1d3b4ab12edc232cd7d61613a43",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 296998,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 8945,
+        "endMs": 10210,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 10705,
+        "endMs": 17120,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 18135,
+        "endMs": 32505,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 33375,
+        "endMs": 115075,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 115080,
+        "endMs": 130675,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 132495,
+        "endMs": 177230,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 178335,
+        "endMs": 224675,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 225475,
+        "endMs": 250485,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 250490,
+        "endMs": 287605,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 288791,
+        "endMs": 292119,
+        "tokens": []
+      },
+      {
+        "itemId": "b15-i01",
+        "startMs": 447195,
+        "endMs": 451035,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b14-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b14-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b14-i03": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b14-i04": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b14-i05": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b14-i06": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b14-i07": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b14-i08": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b14-i09": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b14-i10": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b14-i11": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b14-i12": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {
+    "b21-i01": {
+      "itemId": "b21-i01",
+      "mode": "ordering",
+      "sourcePage": 187,
+      "expected": [
+        [
+          "A"
+        ],
+        [
+          "C"
+        ],
+        [
+          "D"
+        ],
+        [
+          "B"
+        ]
+      ],
+      "fingerprint": "[\"b21\",\"ordering\",\"b21-i01\",39,\"(1) A. 我们每个人的照片都记录了自己人生历程的一段时光，留下了生活的欢乐\\nB. 一边看，一边回想照片上的那些人和事，回忆那过去的美好时光\\nC. 因此，翻相册、看照片成了我生活中的一大乐趣\\nD. 一拿起相册就要翻来翻去看半天\",null,[{\"id\":\"A\",\"text\":\"我们每个人的照片都记录了自己人生历程的一段时光，留下了生活的欢乐\"},{\"id\":\"B\",\"text\":\"一边看，一边回想照片上的那些人和事，回忆那过去的美好时光\"},{\"id\":\"C\",\"text\":\"因此，翻相册、看照片成了我生活中的一大乐趣\"},{\"id\":\"D\",\"text\":\"一拿起相册就要翻来翻去看半天\"}],null,[\"A\",\"C\",\"D\",\"B\"],\"source-key\",187]"
+    },
+    "b21-i02": {
+      "itemId": "b21-i02",
+      "mode": "ordering",
+      "sourcePage": 187,
+      "expected": [
+        [
+          "C"
+        ],
+        [
+          "B"
+        ],
+        [
+          "D"
+        ],
+        [
+          "A"
+        ],
+        [
+          "E"
+        ]
+      ],
+      "fingerprint": "[\"b21\",\"ordering\",\"b21-i02\",39,\"(2) A. 所以说语言是社会交际的工具\\nB. 没有社会生活就不会有语言\\nC. 语言是在社会生活中产生的\\nD. 人在社会生活中跟别人交往需要语言\\nE. 你要想把一种语言学好，就要勇敢地去用语言跟别人交际\",null,[{\"id\":\"A\",\"text\":\"所以说语言是社会交际的工具\"},{\"id\":\"B\",\"text\":\"没有社会生活就不会有语言\"},{\"id\":\"C\",\"text\":\"语言是在社会生活中产生的\"},{\"id\":\"D\",\"text\":\"人在社会生活中跟别人交往需要语言\"},{\"id\":\"E\",\"text\":\"你要想把一种语言学好，就要勇敢地去用语言跟别人交际\"}],null,[\"C\",\"B\",\"D\",\"A\",\"E\"],\"source-key\",187]"
+    },
+    "b24-i01": {
+      "itemId": "b24-i01",
+      "mode": "slots",
+      "sourcePage": 188,
+      "expected": [
+        [
+          "可是"
+        ]
+      ],
+      "fingerprint": "[\"b24\",\"cloze\",\"b24-i01\",40,\"雪后爬长城\\n上星期，女朋友打电话说要来看我，①______我等了一个星期她也没来。为她准备好的鲜花都干了。我想她可能有事来不了了，没想到，昨天她突然来了。\\n星期六夜里，下了一场大雪，第二天早上起床一看，外边的雪景很美。这时我突然想带女朋友去长城看雪景。我给她去了个电话，问她愿不愿意去长城。她说她也正要给我打电话，问我想不想去呢。\",null,null,null,[\"可是\"],\"source-key\",188]"
+    },
+    "b24-i02": {
+      "itemId": "b24-i02",
+      "mode": "slots",
+      "sourcePage": 188,
+      "expected": [
+        [
+          "出来"
+        ],
+        [
+          "就"
+        ],
+        [
+          "吧"
+        ],
+        [
+          "去"
+        ],
+        [
+          "得"
+        ],
+        [
+          "才"
+        ],
+        [
+          "还"
+        ]
+      ],
+      "fingerprint": "[\"b24\",\"cloze\",\"b24-i02\",41,\"太阳②______了，是个好天气。吃了早饭我们就坐车出发了。\\n只用了两个多小时，我们③______到了长城。女友说：“‘不到长城非好汉’，今天我们到了长城，也算是好汉了。”长城上没有人，很静。几个工作人员看见我们都笑了，我不知道他们为什么笑。大概他们觉得下这么大的雪还来爬长城很奇怪④______。买了票我们就往上爬，因为有雪，爬不上⑤______。我们刚爬上去几步又滑下来，滑下来再爬上去，很有意思。长城上只有我和女朋友。爬了快一个小时，我女朋友累⑥______有点儿爬不动了。我要拉她，她不让，一定要自己爬上去。我们爬了差不多两个小时，⑦______爬到了长城最高的地方。站在上边往下看，眼前是一片白色的世界，真美啊！我们在长城上照了很多相，⑧______在长城上边堆了一个大雪人。\\n下来的时候，我们一会儿扶着墙走，一会儿坐在地上往下滑，很好玩儿。\\n回来以后，虽然很累，但是我们今天玩得非常高兴。\\n你要是去长城，最好也在下雪的时候去。\",null,null,null,[\"出来\",\"就\",\"吧\",\"去\",\"得\",\"才\",\"还\"],\"source-key\",188]"
+    }
+  }
+}

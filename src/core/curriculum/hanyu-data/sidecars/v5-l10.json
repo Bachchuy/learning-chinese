@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v5/l10",
+  "sourceSha256": "8bda8d54b056f0f8f4b11fc69bd42558586e7c0f3ea1b01d2ee70b9d7b1fab81",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 189745,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 7305,
+      "endMs": 31725,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 33345,
+      "endMs": 46230,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 47065,
+      "endMs": 47775,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 49385,
+      "endMs": 99015,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 100205,
+      "endMs": 117535,
+      "tokens": [
+        {
+          "text": "那",
+          "pinyin": "Nà",
+          "startMs": 100725,
+          "endMs": 100925
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "startMs": 100925,
+          "endMs": 101355
+        },
+        {
+          "text": "听",
+          "pinyin": "tīng",
+          "startMs": 101355,
+          "endMs": 101665
+        },
+        {
+          "text": "从",
+          "pinyin": "cóng",
+          "startMs": 101665,
+          "endMs": 101895
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "startMs": 101895,
+          "endMs": 102005
+        },
+        {
+          "text": "朋",
+          "pinyin": "péng",
+          "startMs": 102005,
+          "endMs": 102305
+        },
+        {
+          "text": "友",
+          "pinyin": "yǒu",
+          "startMs": 102305,
+          "endMs": 102475
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "startMs": 102475,
+          "endMs": 102595
+        },
+        {
+          "text": "建",
+          "pinyin": "jiàn",
+          "startMs": 102595,
+          "endMs": 102925
+        },
+        {
+          "text": "议",
+          "pinyin": "yì",
+          "startMs": 102925,
+          "endMs": 103195
+        },
+        {
+          "text": "从",
+          "pinyin": "cóng",
+          "startMs": 103865,
+          "endMs": 104125
+        },
+        {
+          "text": "此",
+          "pinyin": "cǐ",
+          "startMs": 104125,
+          "endMs": 104545
+        },
+        {
+          "text": "刻",
+          "pinyin": "kè",
+          "startMs": 104595,
+          "endMs": 104935
+        },
+        {
+          "text": "苦",
+          "pinyin": "kǔ",
+          "startMs": 104935,
+          "endMs": 105165
+        },
+        {
+          "text": "学",
+          "pinyin": "xué",
+          "startMs": 105165,
+          "endMs": 105445
+        },
+        {
+          "text": "习",
+          "pinyin": "xí",
+          "startMs": 105445,
+          "endMs": 105865
+        },
+        {
+          "text": "甚",
+          "pinyin": "shèn",
+          "startMs": 106705,
+          "endMs": 106985
+        },
+        {
+          "text": "至",
+          "pinyin": "zhì",
+          "startMs": 106985,
+          "endMs": 107345
+        },
+        {
+          "text": "下",
+          "pinyin": "xià",
+          "startMs": 107375,
+          "endMs": 107705
+        },
+        {
+          "text": "班",
+          "pinyin": "bān",
+          "startMs": 107705,
+          "endMs": 107945
+        },
+        {
+          "text": "之",
+          "pinyin": "zhī",
+          "startMs": 107945,
+          "endMs": 108145
+        },
+        {
+          "text": "后",
+          "pinyin": "hòu",
+          "startMs": 108145,
+          "endMs": 108565
+        },
+        {
+          "text": "仍",
+          "pinyin": "réng",
+          "startMs": 109115,
+          "endMs": 109425
+        },
+        {
+          "text": "然",
+          "pinyin": "rán",
+          "startMs": 109425,
+          "endMs": 109865
+        },
+        {
+          "text": "留",
+          "pinyin": "liú",
+          "startMs": 109895,
+          "endMs": 110155
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "startMs": 110155,
+          "endMs": 110385
+        },
+        {
+          "text": "办",
+          "pinyin": "bàn",
+          "startMs": 110385,
+          "endMs": 110635
+        },
+        {
+          "text": "公",
+          "pinyin": "gōng",
+          "startMs": 110635,
+          "endMs": 110845
+        },
+        {
+          "text": "室",
+          "pinyin": "shì",
+          "startMs": 110845,
+          "endMs": 111165
+        },
+        {
+          "text": "加",
+          "pinyin": "jiā",
+          "startMs": 111165,
+          "endMs": 111445
+        },
+        {
+          "text": "班",
+          "pinyin": "bān",
+          "startMs": 111445,
+          "endMs": 111775
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "startMs": 112535,
+          "endMs": 112835
+        },
+        {
+          "text": "常",
+          "pinyin": "cháng",
+          "startMs": 112835,
+          "endMs": 113215
+        },
+        {
+          "text": "常",
+          "pinyin": "cháng",
+          "startMs": 113215,
+          "endMs": 113595
+        },
+        {
+          "text": "开",
+          "pinyin": "kāi",
+          "startMs": 113595,
+          "endMs": 113835
+        },
+        {
+          "text": "夜",
+          "pinyin": "yè",
+          "startMs": 113835,
+          "endMs": 114135
+        },
+        {
+          "text": "车",
+          "pinyin": "chē",
+          "startMs": 114135,
+          "endMs": 114535
+        },
+        {
+          "text": "练",
+          "pinyin": "liàn",
+          "startMs": 114955,
+          "endMs": 115225
+        },
+        {
+          "text": "习",
+          "pinyin": "xí",
+          "startMs": 115225,
+          "endMs": 115485
+        },
+        {
+          "text": "写",
+          "pinyin": "xiě",
+          "startMs": 115485,
+          "endMs": 115865
+        },
+        {
+          "text": "各",
+          "pinyin": "gè",
+          "startMs": 115865,
+          "endMs": 116135
+        },
+        {
+          "text": "种",
+          "pinyin": "zhǒng",
+          "startMs": 116135,
+          "endMs": 116365
+        },
+        {
+          "text": "商",
+          "pinyin": "shāng",
+          "startMs": 116395,
+          "endMs": 116715
+        },
+        {
+          "text": "业",
+          "pinyin": "yè",
+          "startMs": 116715,
+          "endMs": 116845
+        },
+        {
+          "text": "文",
+          "pinyin": "wén",
+          "startMs": 116845,
+          "endMs": 117095
+        },
+        {
+          "text": "件",
+          "pinyin": "jiàn",
+          "startMs": 117095,
+          "endMs": 117395
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 119185,
+      "endMs": 130940,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 131885,
+      "endMs": 147795,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 149215,
+      "endMs": 170245,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 171585,
+      "endMs": 181585,
+      "tokens": []
+    }
+  ]
+}

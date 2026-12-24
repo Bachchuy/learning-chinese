@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v1/l5",
+  "sourceSha256": "e4f1e036bb637dc4eaf41eecf3d6aa4c84001a42d5d9a4c5698b009adba85d4f",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 47875,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 11635,
+      "endMs": 16585,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 22525,
+      "endMs": 29700,
+      "tokens": [
+        {
+          "text": "您",
+          "pinyin": "Nín",
+          "startMs": 22525,
+          "endMs": 22680
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "startMs": 22680,
+          "endMs": 23100
+        },
+        {
+          "text": "请",
+          "pinyin": "Qǐng",
+          "startMs": 24120,
+          "endMs": 24600
+        },
+        {
+          "text": "进",
+          "pinyin": "jìn",
+          "startMs": 24600,
+          "endMs": 25140
+        },
+        {
+          "text": "请",
+          "pinyin": "Qǐng",
+          "startMs": 26080,
+          "endMs": 26560
+        },
+        {
+          "text": "坐",
+          "pinyin": "zuò",
+          "startMs": 26560,
+          "endMs": 27000
+        },
+        {
+          "text": "请",
+          "pinyin": "Qǐng",
+          "startMs": 28340,
+          "endMs": 28820
+        },
+        {
+          "text": "喝",
+          "pinyin": "hē",
+          "startMs": 28820,
+          "endMs": 29160
+        },
+        {
+          "text": "茶",
+          "pinyin": "chá",
+          "startMs": 29160,
+          "endMs": 29500
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 30585,
+      "endMs": 31230,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 32445,
+      "endMs": 33230,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 34545,
+      "endMs": 35860,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 36995,
+      "endMs": 37870,
+      "tokens": [
+        {
+          "text": "不",
+          "pinyin": "Bú",
+          "startMs": 36995,
+          "endMs": 37200
+        },
+        {
+          "text": "太",
+          "pinyin": "tài",
+          "startMs": 37200,
+          "endMs": 37480
+        },
+        {
+          "text": "忙",
+          "pinyin": "máng",
+          "startMs": 37480,
+          "endMs": 37760
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 38975,
+      "endMs": 40305,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 41325,
+      "endMs": 42180,
+      "tokens": []
+    }
+  ]
+}

@@ -1,0 +1,3552 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v5/l5",
+    "titleHanzi": "第五课 回头再说",
+    "titleVi": "Bài 5: Sẽ nói sau",
+    "pdfStart": 66,
+    "pdfEnd": 79,
+    "goals": [
+      "Hiểu và sử dụng các từ vựng, cấu trúc ngữ pháp mới trong bài",
+      "Luyện tập kỹ năng đọc hiểu văn bản về trải nghiệm ở Bắc Kinh",
+      "Hoàn thành các bài tập ứng dụng"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Bài đọc",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "instructions": "Đọc đoạn văn và trả lời câu hỏi.",
+        "items": [
+          {
+            "page": 66,
+            "hanzi": "我刚到北京时，听过一个相声，说北京人的口头语是“吃了吗”。后来我发现，其实，北京人最爱说的一句话是“回头再说”。",
+            "pinyin": "Wǒ gāng dào Běijīng shí, tīng guò yī gè xiàngsheng, shuō Běijīng rén de kǒutóuyǔ shì \"chī le ma\". Hòulái wǒ fāxiàn, qíshí, Běijīng rén zuì ài shuō de yī jù huà shì \"huítóu zàishuō\".",
+            "meaning": "Lần đầu tôi đến Bắc Kinh, từng nghe một vở kịch nói vui rằng câu cửa miệng của người Bắc Kinh là \"Ăn cơm chưa?\". Sau đó tôi phát hiện ra, kỳ thực, câu nói mà người Bắc Kinh thích nói nhất chính là \"Sẽ nói sau\".",
+            "id": "b01-i01"
+          },
+          {
+            "page": 66,
+            "hanzi": "我在香港坐上中国民航的飞机，邻座的一个人用地道的英语问我：“是去北京工作吗？”“不，去留学！”我回答。他是个中国人。我们就这样愉快地聊了一路。临下飞机，他还给了我一张名片，邀请我有空儿到他家去玩。",
+            "pinyin": "Wǒ zài Xiānggǎng zuò shàng Zhōngguó Mínháng de fēijī, línzuò de yī gè rén yòng dìdào de Yīngyǔ wèn wǒ: \"Shì qù Běijīng gōngzuò ma?\" \"Bù, qù liúxué!\" wǒ huídá. Tā shì gè Zhōngguó rén. Wǒmen jiù zhèyàng yúkuài de liáo le yī lù. Lín xià fēijī, tā hái gěi le wǒ yī zhāng míngpiàn, yāoqǐng wǒ yǒu kòngr dào tā jiā qù wán.",
+            "meaning": "Tôi lên chuyến bay của Hàng không Dân dụng Trung Quốc ở Hồng Kông, người ngồi ghế bên cạnh dùng tiếng Anh chuẩn xác hỏi tôi: \"Đi Bắc Kinh làm việc à?\" \"Không, đi du học!\" Tôi trả lời. Anh ấy là người Trung Quốc. Chúng tôi cứ thế vui vẻ trò chuyện suốt dọc đường. Lúc chuẩn bị xuống máy bay, anh ấy còn đưa cho tôi một tấm danh thiếp, mời tôi có thời gian rảnh đến nhà anh ấy chơi.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 66,
+            "hanzi": "到北京后的第二个周末，我给飞机上认识的这位先生打电话。他在电话里热情地说：“有时间来家里玩吧。”我马上高兴起来，说：“太好了，我什么时候去？”他停了一会儿说：“这一段工作太忙，回头再说吧。”可是，几乎每次打电话，他都说欢迎我去他家，同时又带上一句“回头再说”。",
+            "pinyin": "Dào Běijīng hòu de dì èr gè zhōumò, wǒ gěi fēijī shàng rènshi de zhè wèi xiānshēng dǎ diànhuà. Tā zài diànhuà lǐ rèqíng de shuō: \"Yǒu shíjiān lái jiālǐ wán ba.\" Wǒ mǎshàng gāoxìng qǐlái, shuō: \"Tài hǎo le, wǒ shénme shíhou qù?\" Tā tíng le yī huìr shuō: \"Zhè yī duàn gōngzuò tài máng, huítóu zàishuō ba.\" Kěshì, jīhū měi cì dǎ diànhuà, tā dōu shuō huānyíng wǒ qù tā jiā, tóngshí yòu dài shàng yī jù \"huítóu zàishuō\".",
+            "meaning": "Vào cuối tuần thứ hai sau khi đến Bắc Kinh, tôi gọi điện cho vị tiên sinh quen trên máy bay. Ông ấy nhiệt tình nói trong điện thoại: \"Có thời gian thì đến nhà chơi nhé.\" Tôi lập tức vui mừng nói: \"Tuyệt quá, khi nào tôi đi?\" Ông ấy dừng lại một lát rồi nói: \"Dạo này công việc bận lắm, để sau hãy nói nhé.\" Thế nhưng, hầu như mỗi lần gọi điện, ông ấy đều nói hoan nghênh tôi đến nhà ông ấy, đồng thời lại kèm theo một câu \"Sẽ nói sau\".",
+            "id": "b01-i03"
+          },
+          {
+            "page": 66,
+            "hanzi": "我开始想，不是说有空儿就让我去吗，怎么会这样不实在？",
+            "pinyin": "Wǒ kāishǐ xiǎng, bù shì shuō yǒu kòngr jiù ràng wǒ qù ma, zěnme huì zhèyàng bù shízài?",
+            "meaning": "Tôi bắt đầu nghĩ, chẳng phải nói có thời gian rảnh thì để tôi đến sao, sao lại không thành thật như vậy?",
+            "id": "b01-i04"
+          },
+          {
+            "page": 67,
+            "hanzi": "在三次“回头再说”之后，我终于去了他家。他和太太都十分热情，买菜做饭，准备了满满一桌的酒菜让我吃了个够。临了，他还送我好多书。我粗粗一看价钱，要五百多块钱呢，就说：“你给我这么贵的书，我一定要付钱。”他平淡地说：“这些书都是你用得着的，至于钱，回头再说吧。”之后我多次提起给他书钱的事，他都说：“回头再说吧。”",
+            "pinyin": "Zài sān cì \"huítóu zàishuō\" zhīhòu, wǒ zhōngyú qù le tā jiā. Tā hé tàitai dōu shífēn rèqíng, mǎi cài zuò fàn, zhǔnbèi le mǎn mǎn yī zhuō de jiǔcài ràng wǒ chī le gè gòu. Línliǎo, tā hái sòng wǒ hǎoduō shū. Wǒ cūcū yī kàn jiàqian, yào wǔbǎi duō kuài qián ne, jiù shuō: \"Nǐ gěi wǒ zhème guì de shū, wǒ yīdìng yào fù qián.\" Tā píngdàn de shuō: \"Zhèxiē shū dōu shì nǐ yòngdezháo de, zhìyú qián, huítóu zàishuō ba.\" Zhīhòu wǒ duō cì tíqǐ gěi tā shū qián de shì, tā dōu shuō: \"Huítóu zàishuō ba.\"",
+            "meaning": "Sau ba lần \"sẽ nói sau\", cuối cùng tôi cũng đến nhà anh ấy. Anh ấy và vợ đều vô cùng nhiệt tình, đi chợ nấu cơm, chuẩn bị một bàn đầy rượu và thức ăn để tôi ăn thỏa thích. Lúc về, anh ấy còn tặng tôi rất nhiều sách. Tôi nhìn sơ qua giá tiền, cũng phải hơn năm trăm tệ, liền nói: \"Anh tặng em những cuốn sách đắt tiền thế này, em nhất định phải trả tiền.\" Anh ấy bình thản nói: \"Những cuốn sách này đều là em dùng đến, còn về tiền bạc, để sau hãy nói nhé.\" Sau đó tôi nhiều lần nhắc đến chuyện đưa tiền sách cho anh ấy, anh ấy đều nói: \"Sẽ nói sau nhé.\"",
+            "id": "b01-i05"
+          },
+          {
+            "page": 67,
+            "hanzi": "在北京的日子里，我经常听到“回头再说”这句话。它让我感到的不只是客气的推辞，更多的是温暖的等待。",
+            "pinyin": "Zài Běijīng de rìzi lǐ, wǒ jīngcháng tīng dào \"huítóu zàishuō\" zhè jù huà. Tā ràng wǒ gǎndào de bù zhǐ shì kèqi de tuīcí, gèng duō de shì wēnnuǎn de děngdài.",
+            "meaning": "Những ngày ở Bắc Kinh, tôi thường nghe câu nói \"Sẽ nói sau\". Nó khiến tôi cảm nhận không chỉ là sự từ chối khách sáo, mà nhiều hơn thế chính là sự chờ đợi ấm áp.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 67,
+            "hanzi": "那天，我在建国门上了地铁。这是我来中国后第一次坐地铁，以前从来没有坐过中国的地铁。车上人很多，下了地铁，上到地面时，我才发现那不是我要去的地方，因为没有找到熟悉的375路汽车站。正在我左顾右盼的时候，身后有两个小伙子主动跟我打招呼，我没有理他们。过了一会儿，他们看我还站在那里，就问我要去哪儿。我向他们打听去375路车站怎么走。他们说，375路车站在西直门，而这儿是复兴门，离西直门还远着呢。当他们知道我要回学校时，就说：“上车吧，我们正好要去颐和园方向，可以带你一段。”我犹豫了一下才上了他们的车。一路上我没有说话，因为我不想多跟不认识的人打交道。到了学校门口我下了车，掏出钱来要给他们的时候，两个小伙子笑着说：“我们又不是出租车，只是顺路送送你，怎么能要钱呢？”听了他们的话，我心里一热，忙向他们表示感谢，问他们叫什么名字，住在哪儿，可是他们已经把车发动起来，对我招招手说：“没准儿以后我们还会见面呢，回头再说吧。”说着就把车开走了。我愣在那里不知道说什么好。至今我也没有再见过这两个热情友好的小伙子。",
+            "pinyin": "Nà tiān, wǒ zài Jiànguómén shàng le dìtiě. Zhè shì wǒ lái Zhōngguó hòu dì yī cì zuò dìtiě, yǐqián cónglái méiyǒu zuò guò Zhōngguó de dìtiě. Chē shàng rén hěn duō, xià le dìtiě, shàng dào dìmiàn shí, wǒ cái fāxiàn nà bú shì wǒ yào qù de dìfang, yīnwèi méiyǒu zhǎo dào shúxī de 375 lù qìchēzhàn. Zhèngzài wǒ zuǒgùyòupàn de shíhou, shēnhòu yǒu liǎng gè xiǎohuǒzi zhǔdòng gēn wǒ dǎ zhāohu, wǒ méiyǒu lǐ tāmen. Guò le yī huìr, tāmen kàn wǒ hái zhàn zài nàlǐ, jiù wèn wǒ yào qù nǎr. Wǒ xiàng tāmen dǎtīng qù 375 lù chēzhàn zěnme zǒu. Tāmen shuō, 375 lù chēzhàn zài Xīzhímén, ér zhèr shì Fùxīngmén, lí Xīzhímén hái yuǎn zhe ne. Dāng tāmen zhīdào wǒ yào huí xuéxiào shí, jiù shuō: \"Shàng chē ba, wǒmen zhènghǎo yào qù Yíhéyuán fāngxiàng, kěyǐ dài nǐ yī duàn.\" Wǒ yóuyù le yīxià cái shàng le tāmen de chē. Yī lùshang wǒ méiyǒu shuōhuà, yīnwèi wǒ bùxiǎng duō gēn bù rènshi de rén dǎ jiāodao. Dào le xuéxiào ménkǒu wǒ xià le chē, tāochū qián lái yào gěi tāmen de shíhou, liǎng gè xiǎohuǒzi xiào zhe shuō: \"Wǒmen yòu bú shì chūzūchē, zhǐ shì shùnlù sòng sòng nǐ, zěnme néng yào qián ne?\" Tīng le tāmen de huà, wǒ xīn lǐ yī rè, máng xiàng tāmen biǎoshì gǎnxiè, wèn tāmen jiào shénme míngzi, zhù zài nǎr, kěshì tāmen yǐjīng bǎ chē fādòng qǐlái, duì wǒ zhāo zhāo shǒu shuō: \"Méizhǔnr yǐhòu wǒmen hái huì jiànmiàn ne, huítóu zàishuō ba.\" Shuō zhe jiù bǎ chē kāi zǒu le. Wǒ lèng zài nàlǐ bù zhīdào shuō shénme hǎo. Zhìjīn wǒ yě méiyǒu zài jiàn guò zhè liǎng gè rèqíng yǒuhǎo de xiǎohuǒzi.",
+            "meaning": "Hôm đó, tôi lên tàu điện ngầm ở Kiến Quốc Môn. Đây là lần đầu tiên tôi đi tàu điện ngầm sau khi đến Trung Quốc, trước đây chưa từng đi tàu điện ngầm ở Trung Quốc. Trên xe rất đông người, xuống tàu điện ngầm, lúc lên mặt đất, tôi mới phát hiện đó không phải là nơi tôi muốn đến, bởi vì không tìm thấy trạm xe buýt tuyến 375 quen thuộc. Lúc tôi đang nhìn trước ngó sau, phía sau có hai thanh niên chủ động chào tôi, tôi không để ý đến họ. Một lát sau, họ thấy tôi vẫn đứng ở đó, liền hỏi tôi muốn đi đâu. Tôi dò hỏi họ đường đi đến trạm xe buýt 375. Họ nói, trạm xe buýt 375 ở Tây Trực Môn, còn đây là Phục Hưng Môn, cách Tây Trực Môn còn xa lắm. Khi họ biết tôi muốn về trường, liền nói: \"Lên xe đi, bọn mình có thể đi hướng Di Hoà Viên, có thể cho bạn đi nhờ một đoạn.\" Tôi do dự một lúc mới lên xe của họ. Suốt dọc đường tôi không nói gì, bởi vì tôi không muốn giao thiệp nhiều với người không quen biết. Đến cổng trường tôi xuống xe, lúc móc tiền ra định đưa cho họ, hai thanh niên cười nói: \"Bọn mình có phải taxi đâu, chỉ là tiện đường đưa bạn đi, sao lại có thể lấy tiền chứ?\" Nghe lời họ nói, lòng tôi nóng lên, vội bày tỏ lòng cảm ơn với họ, hỏi họ tên gì, sống ở đâu, thế nhưng họ đã khởi động xe, vẫy tay với tôi nói: \"Biết đâu sau này chúng ta còn gặp lại, nói sau nhé.\" Nói rồi lái xe đi mất. Tôi ngẩn người ở đó không biết nói gì cho phải. Cho đến nay tôi vẫn chưa gặp lại hai thanh niên nhiệt tình tốt bụng này.",
+            "id": "b01-i07"
+          },
+          {
+            "page": 67,
+            "hanzi": "我还要在北京学习和生活很久，和中国人打交道的日子还长着呢，可能还会遇到更多有意思的事，咱们也回头再说吧。",
+            "pinyin": "Wǒ hái yào zài Běijīng xuéxí hé shēnghuó hěn jiǔ, hé Zhōngguó rén dǎ jiāodao de rìzi hái cháng zhe ne, kěnéng hái huì yù dào gèng duō yǒuyìsi de shì, zánmen yě huítóu zàishuō ba.",
+            "meaning": "Tôi còn phải học tập và sinh sống ở Bắc Kinh lâu dài, những ngày giao thiệp với người Trung Quốc hãy còn dài, có lẽ sẽ còn gặp nhiều chuyện thú vị hơn nữa, chúng ta cũng để sau hãy nói nhé.",
+            "id": "b01-i08"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          66,
+          67
+        ]
+      },
+      {
+        "id": "b25",
+        "kind": "comprehension",
+        "format": "comprehension",
+        "title": "Trả lời câu hỏi theo bài khóa",
+        "sourceHeading": "回答课文问题 Answer the questions according to the text",
+        "pages": [
+          68
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b25-i01",
+            "page": 68,
+            "prompt": "(1) 作者是怎么认识第一个北京人的？",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b25-i02",
+            "page": 68,
+            "prompt": "(2) 这个北京人的口头语是什么？",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b25-i03",
+            "page": 68,
+            "prompt": "(3) 作者为什么打了三次电话才被邀请去他家？",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b25-i04",
+            "page": 68,
+            "prompt": "(4) 他送给作者了什么东西？",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b25-i05",
+            "page": 68,
+            "prompt": "(5) 作者第一次坐地铁的时候，他要在哪儿换车？",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b25-i06",
+            "page": 68,
+            "prompt": "(6) 后来他怎么到了要去的地方？",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b25-i07",
+            "page": 68,
+            "prompt": "(7) 作者坐车的时候为什么没说话？",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b25-i08",
+            "page": 68,
+            "prompt": "(8) 说说你在中国遇到的愉快或不愉快的故事。",
+            "answerSource": "open-ended"
+          }
+        ],
+        "instructions": "Trả lời câu hỏi theo nội dung bài học"
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí",
+        "origin": "source",
+        "items": [
+          {
+            "page": 68,
+            "hanzi": "回头",
+            "pinyin": "huítóu",
+            "hanViet": "(hồi đầu)",
+            "wordType": "(副)",
+            "meaning": "tí nữa, sau này",
+            "id": "b02-i01"
+          },
+          {
+            "page": 68,
+            "hanzi": "再说",
+            "pinyin": "zàishuō",
+            "hanViet": "(tái thuyết)",
+            "wordType": "(动)",
+            "meaning": "sau sẽ hay, sẽ nói",
+            "id": "b02-i02"
+          },
+          {
+            "page": 68,
+            "hanzi": "口头语",
+            "pinyin": "kǒutóuyǔ",
+            "hanViet": "(khẩu đầu ngữ)",
+            "wordType": "(名)",
+            "meaning": "câu cửa miệng",
+            "id": "b02-i03"
+          },
+          {
+            "page": 68,
+            "hanzi": "其实",
+            "pinyin": "qíshí",
+            "hanViet": "(kỳ thực)",
+            "wordType": "(副)",
+            "meaning": "thực ra, kỳ thực thì",
+            "id": "b02-i04"
+          },
+          {
+            "page": 68,
+            "hanzi": "民航",
+            "pinyin": "mínháng",
+            "hanViet": "(dân hàng)",
+            "wordType": "(名)",
+            "meaning": "hàng không dân dụng",
+            "id": "b02-i05"
+          },
+          {
+            "page": 68,
+            "hanzi": "邻座",
+            "pinyin": "línzuò",
+            "hanViet": "(lân tọa)",
+            "wordType": "(名)",
+            "meaning": "chỗ ngồi bên cạnh",
+            "id": "b02-i06"
+          },
+          {
+            "page": 68,
+            "hanzi": "地道",
+            "pinyin": "didao",
+            "hanViet": "(địa đạo)",
+            "wordType": "(形)",
+            "meaning": "chính cống",
+            "id": "b02-i07"
+          },
+          {
+            "page": 68,
+            "hanzi": "回答",
+            "pinyin": "huídá",
+            "hanViet": "(hồi đáp)",
+            "wordType": "(动)",
+            "meaning": "trả lời",
+            "id": "b02-i08"
+          },
+          {
+            "page": 68,
+            "hanzi": "名片",
+            "pinyin": "míngpiàn",
+            "hanViet": "(danh phiến)",
+            "wordType": "(名)",
+            "meaning": "danh thiếp",
+            "id": "b02-i09"
+          },
+          {
+            "page": 68,
+            "hanzi": "几乎",
+            "pinyin": "jīhū",
+            "hanViet": "(cơ hồ)",
+            "wordType": "(副)",
+            "meaning": "hầu như, gần như",
+            "id": "b02-i10"
+          },
+          {
+            "page": 68,
+            "hanzi": "同时",
+            "pinyin": "tóngshí",
+            "hanViet": "(đồng thời)",
+            "wordType": "(名)",
+            "meaning": "đồng thời",
+            "id": "b02-i11"
+          },
+          {
+            "page": 68,
+            "hanzi": "实在",
+            "pinyin": "shízài",
+            "hanViet": "(thực tại)",
+            "wordType": "(形、副)",
+            "meaning": "thật thà, thật sự",
+            "id": "b02-i12"
+          },
+          {
+            "page": 68,
+            "hanzi": "太太",
+            "pinyin": "tàitai",
+            "hanViet": "(thái thái)",
+            "wordType": "(名)",
+            "meaning": "vợ, phu nhân, bà chủ",
+            "id": "b02-i13"
+          },
+          {
+            "page": 68,
+            "hanzi": "之后",
+            "pinyin": "zhīhòu",
+            "hanViet": "(chi hậu)",
+            "wordType": "(名)",
+            "meaning": "sau, sau này",
+            "id": "b02-i14"
+          },
+          {
+            "page": 68,
+            "hanzi": "临了",
+            "pinyin": "línliǎo",
+            "hanViet": "(lâm liễu)",
+            "wordType": "(副)",
+            "meaning": "cuối cùng",
+            "id": "b02-i15"
+          },
+          {
+            "page": 69,
+            "hanzi": "粗",
+            "pinyin": "cū",
+            "hanViet": "(thô)",
+            "wordType": "(形)",
+            "meaning": "to, sơ sơ, dối, cồng kềnh",
+            "id": "b02-i16"
+          },
+          {
+            "page": 69,
+            "hanzi": "价钱",
+            "pinyin": "jiàqian",
+            "hanViet": "(giá tiền)",
+            "wordType": "(名)",
+            "meaning": "giá cả",
+            "id": "b02-i17"
+          },
+          {
+            "page": 69,
+            "hanzi": "付",
+            "pinyin": "fù",
+            "hanViet": "(phó)",
+            "wordType": "(动)",
+            "meaning": "trả tiền",
+            "id": "b02-i18"
+          },
+          {
+            "page": 69,
+            "hanzi": "平淡",
+            "pinyin": "píngdàn",
+            "hanViet": "(bình đạm)",
+            "wordType": "(形)",
+            "meaning": "bình thường, bình thản",
+            "id": "b02-i19"
+          },
+          {
+            "page": 69,
+            "hanzi": "至于",
+            "pinyin": "zhìyú",
+            "hanViet": "(chí vu)",
+            "wordType": "(介、动)",
+            "meaning": "đến nỗi, còn về, đến mức",
+            "id": "b02-i20"
+          },
+          {
+            "page": 69,
+            "hanzi": "推辞",
+            "pinyin": "tuīcí",
+            "hanViet": "(thôi từ)",
+            "wordType": "(动)",
+            "meaning": "từ chối, khước từ",
+            "id": "b02-i21"
+          },
+          {
+            "page": 69,
+            "hanzi": "温暖",
+            "pinyin": "wēnnuǎn",
+            "hanViet": "(ôn noãn)",
+            "wordType": "(形)",
+            "meaning": "ấm áp",
+            "id": "b02-i22"
+          },
+          {
+            "page": 69,
+            "hanzi": "等待",
+            "pinyin": "děngdài",
+            "hanViet": "(đẳng đãi)",
+            "wordType": "(动)",
+            "meaning": "chờ đợi",
+            "id": "b02-i23"
+          },
+          {
+            "page": 69,
+            "hanzi": "地面",
+            "pinyin": "dìmiàn",
+            "hanViet": "(địa diện)",
+            "wordType": "(名)",
+            "meaning": "mặt đất, mặt sàn",
+            "id": "b02-i24"
+          },
+          {
+            "page": 69,
+            "hanzi": "熟悉",
+            "pinyin": "shúxī",
+            "hanViet": "(thục tất)",
+            "wordType": "(形)",
+            "meaning": "quen thuộc, am hiểu",
+            "id": "b02-i25"
+          },
+          {
+            "page": 69,
+            "hanzi": "路",
+            "pinyin": "lù",
+            "hanViet": "(lộ)",
+            "wordType": "(名)",
+            "meaning": "đường, con đường",
+            "id": "b02-i26"
+          },
+          {
+            "page": 69,
+            "hanzi": "左顾右盼",
+            "pinyin": "zuǒ gù yòu pàn",
+            "hanViet": "(tả cố hữu phán)",
+            "meaning": "nhìn trước ngó sau",
+            "id": "b02-i27"
+          },
+          {
+            "page": 69,
+            "hanzi": "主动",
+            "pinyin": "zhǔdòng",
+            "hanViet": "(chủ động)",
+            "wordType": "(形)",
+            "meaning": "chủ động",
+            "id": "b02-i28"
+          },
+          {
+            "page": 69,
+            "hanzi": "打招呼",
+            "pinyin": "dǎ zhāohu",
+            "hanViet": "(đả chiêu hô)",
+            "meaning": "chào hỏi",
+            "id": "b02-i29"
+          },
+          {
+            "page": 69,
+            "hanzi": "理",
+            "pinyin": "lǐ",
+            "hanViet": "(lí)",
+            "wordType": "(动)",
+            "meaning": "để ý tới, ngó ngàng tới",
+            "id": "b02-i30"
+          },
+          {
+            "page": 69,
+            "hanzi": "犹豫",
+            "pinyin": "yóuyù",
+            "hanViet": "(do dự)",
+            "wordType": "(形)",
+            "meaning": "lưỡng lự, chần chừ",
+            "id": "b02-i31"
+          },
+          {
+            "page": 69,
+            "hanzi": "打交道",
+            "pinyin": "dǎ jiāodao",
+            "hanViet": "(đả giao đạo)",
+            "meaning": "làm bạn",
+            "id": "b02-i32"
+          },
+          {
+            "page": 69,
+            "hanzi": "顺路",
+            "pinyin": "shùn lù",
+            "hanViet": "(thuận lộ)",
+            "meaning": "tiện, thuận đường",
+            "id": "b02-i33"
+          },
+          {
+            "page": 69,
+            "hanzi": "发动",
+            "pinyin": "fādòng",
+            "hanViet": "(phát động)",
+            "wordType": "(动)",
+            "meaning": "khởi động, bắt đầu",
+            "id": "b02-i34"
+          },
+          {
+            "page": 69,
+            "hanzi": "招手",
+            "pinyin": "zhāo shǒu",
+            "hanViet": "(chiêu thủ)",
+            "meaning": "vẫy tay",
+            "id": "b02-i35"
+          },
+          {
+            "page": 69,
+            "hanzi": "没准儿",
+            "pinyin": "méizhǔnr",
+            "hanViet": "(một chuẩn nhi)",
+            "wordType": "(动)",
+            "meaning": "chưa biết chừng",
+            "id": "b02-i36"
+          },
+          {
+            "page": 69,
+            "hanzi": "见面",
+            "pinyin": "jiàn miàn",
+            "hanViet": "(kiến diện)",
+            "meaning": "gặp nhau",
+            "id": "b02-i37"
+          },
+          {
+            "page": 69,
+            "hanzi": "愣",
+            "pinyin": "lèng",
+            "hanViet": "(lăng)",
+            "wordType": "(动)",
+            "meaning": "ngây, ngẩn, sửng sốt",
+            "id": "b02-i38"
+          },
+          {
+            "page": 69,
+            "hanzi": "至今",
+            "pinyin": "zhìjīn",
+            "hanViet": "(chí kim)",
+            "wordType": "(副)",
+            "meaning": "đến/tới nay",
+            "id": "b02-i39"
+          },
+          {
+            "page": 70,
+            "hanzi": "日子",
+            "pinyin": "rìzi",
+            "hanViet": "(nhật tự)",
+            "wordType": "(名)",
+            "meaning": "ngày, thời gian, cuộc sống",
+            "id": "b02-i40"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          68,
+          69,
+          70
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Danh mục tên riêng",
+        "sourceHeading": "专名 Zhuǎnmíng Proper Names",
+        "origin": "source",
+        "items": [
+          {
+            "page": 70,
+            "hanzi": "中国民航",
+            "pinyin": "Zhōngguó Mínháng",
+            "hanViet": "(Trung Quốc Dân Hàng)",
+            "meaning": "Hàng không dân dụng Trung Quốc",
+            "id": "b03-i01"
+          },
+          {
+            "page": 70,
+            "hanzi": "西直门",
+            "pinyin": "Xīzhímén",
+            "hanViet": "(Tây Trực Môn)",
+            "meaning": "Tây Trực Môn (địa danh ở Bắc Kinh)",
+            "id": "b03-i02"
+          },
+          {
+            "page": 70,
+            "hanzi": "复兴门",
+            "pinyin": "Fùxīngmén",
+            "hanViet": "(Phúc Hưng Môn)",
+            "meaning": "Phúc Hưng Môn (địa danh ở Bắc Kinh)",
+            "id": "b03-i03"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          70
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì Notes",
+        "origin": "source",
+        "items": [
+          {
+            "page": 70,
+            "title": "临了，他还送我好多书",
+            "explanation": "“了”读作：liǎo。结束。“临了”表示结束的时候。“了” đọc là “liǎo”. Kết thúc. “临了” chỉ thời điểm kết thúc.",
+            "id": "b04-i01"
+          },
+          {
+            "page": 70,
+            "title": "我多次提起给他书钱的事",
+            "explanation": "“提起”是“谈到”、“说到”的意思。“提起” nghĩa là “nhắc nhở”, “nói tới”.",
+            "id": "b04-i02",
+            "examples": [
+              {
+                "hanzi": "一提起这件事我就生气。",
+                "pinyin": "Yì tíqǐ zhè jiàn shì wǒ jiù shēngqì.",
+                "meaning": "Hễ nhắc tới chuyện này là tôi lại tức giận.",
+                "segments": [
+                  {
+                    "text": "一提起这件事我就生气。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "page": 70,
+            "title": "正在我左顾右盼的时候",
+            "explanation": "“左顾右盼”：向左右或周围看。“左顾右盼” là nhìn quanh, nhìn ngược ngó xuôi, nhìn trước ngó sau.",
+            "id": "b04-i03"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          70
+        ]
+      },
+      {
+        "kind": "wordUsage",
+        "format": "word-usage",
+        "title": "Cách dùng từ: (一) 再说",
+        "sourceHeading": "词语用法 Cíyǔ yòngfǎ Usage",
+        "origin": "source",
+        "items": [
+          {
+            "page": 70,
+            "title": "再说",
+            "explanation": "表示等到有时间、有条件、有机会时再考虑或办理。有时表示对他人的要求委婉地拒绝或推托。（Xem giải thích và ví dụ ở mục ngữ pháp bên dưới）",
+            "id": "b05-i01"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          70
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp: (一) 再说 — Rồi sau hẵng hay",
+        "sourceHeading": "求委婉地拒绝或推托。",
+        "origin": "source",
+        "items": [
+          {
+            "page": 71,
+            "title": "再说 — Rồi sau hẵng hay",
+            "explanation": "表示等到有时间、有条件、有机会时再考虑或办理。有时表示对他人的要求委婉地拒绝或推托。\n\"再说\" is used to suggest that something be considered or handled until the time or condition allows, or until the opportunity is right. Sometimes it implies an indirect refusal to requests, e. g.\n\"再说\" nghĩa là đợi đến khi có thời gian, có điều kiện, có cơ hội sẽ nghĩ tiếp hoặc giải quyết. \"再说\" có khi dùng để từ chối khéo một yêu cầu.",
+            "examples": [
+              {
+                "hanzi": "其实，北京人最爱说的一句话是“回头再说”。",
+                "pinyin": "Qíshí, Běijīng rén zuì ài shuō de yí jù huà shì \"huítóu zàishuō\".",
+                "meaning": "Thực ra, câu nói mà người Bắc Kinh thích nói nhất là \"hôm sau rồi tính\" (để sau hãy hay).",
+                "segments": [
+                  {
+                    "text": "其实",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "北京人",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "最",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "爱",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "句话",
+                    "role": "object"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "“",
+                    "role": "other"
+                  },
+                  {
+                    "text": "回头再说",
+                    "role": "other"
+                  },
+                  {
+                    "text": "”",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这件事以后再说吧。",
+                "pinyin": "Zhè jiàn shì yǐhòu zàishuō ba.",
+                "meaning": "Chuyện này để sau hãy nói đi.",
+                "segments": [
+                  {
+                    "text": "这件",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "事",
+                    "role": "object"
+                  },
+                  {
+                    "text": "以后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "再说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 你不是想买一套《汉语大词典》吗？\nB: 我今天没有带钱，以后再说吧。",
+                "pinyin": "A: Nǐ bú shì xiǎng mǎi yí tào \"Hànyǔ Dà Cídiǎn\" ma?\nB: Wǒ jīntiān méiyǒu dài qián, yǐhòu zàishuō ba.",
+                "meaning": "A: Chẳng phải bạn muốn mua một bộ \"Hán ngữ đại từ điển\" sao?\nB: Hôm nay tôi không mang tiền, để sau rồi tính nhé.",
+                "segments": [
+                  {
+                    "text": "A: 你不是想买一套《汉语大词典》吗？\nB: 我今天没有带钱，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "以后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "再说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 我们明天去颐和园吧。\nB: 明天我还有别的事，以后有空儿再说吧。",
+                "pinyin": "A: Wǒmen míngtiān qù Yíhéyuán ba.\nB: Míngtiān wǒ hái yǒu bié de shì, yǐhòu yǒu kòngr zàishuō ba.",
+                "meaning": "A: Ngày mai chúng ta đi Di Hoà Viên nhé.\nB: Ngày mai tôi còn việc khác, khi nào rảnh rồi hãy tính.",
+                "segments": [
+                  {
+                    "text": "A: 我们明天去颐和园吧。\nB: 明天我还有别的事，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "以后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "有空儿",
+                    "role": "other"
+                  },
+                  {
+                    "text": "再说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          71
+        ],
+        "instructions": "Biểu thị sự từ chối uyển chuyển hoặc thoái thác"
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Biểu thị sự thực, thực ra",
+        "sourceHeading": "(二) 其实 actually; in fact Kì thực, thực ra",
+        "origin": "source",
+        "items": [
+          {
+            "page": 71,
+            "title": "Biểu thị sự thực, thực ra",
+            "explanation": "表示所说的情况是真实的，有更正，解释或补充上文的作用。用在动词或主语前边。\n\"其实\" indicates that what is to be said is true. It functions to rectify, explain or complement a stated fact or an assumption. It is used before a verb or subject, e. g.\n\"其实\" thường đặt trước động từ hoặc chủ ngữ diễn đạt việc nói đến là có thực, mang tính cải chính, giải thích, bổ sung cho phân câu phía trước.",
+            "examples": [
+              {
+                "hanzi": "他普通话说得很好，大家都以为他是北京人，其实他是上海人。",
+                "pinyin": "Tā pǔtōnghuà shuō de hěn hǎo, dàjiā dōu yǐwéi tā shì Běijīng rén, qíshí tā shì Shànghǎi rén.",
+                "meaning": "Tiếng phổ thông của anh ấy nói rất tốt, mọi người đều tưởng là người Bắc Kinh, thực ra anh ấy là người Thượng Hải.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "普通话",
+                    "role": "object"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "很好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "大家",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "以为",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "北京人",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "其实",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上海人",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "看她的样子只有三十多岁，其实她都四十多了。",
+                "pinyin": "Kàn tā de yàngzi zhǐ yǒu sānshí duō suì, qíshí tā dōu sìshí duō le.",
+                "meaning": "Nhìn bộ dạng cô ấy chỉ có hơn ba mươi tuổi, thực ra cô ấy đã hơn bốn mươi rồi.",
+                "segments": [
+                  {
+                    "text": "看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "她",
+                    "role": "object"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "样子",
+                    "role": "object"
+                  },
+                  {
+                    "text": "只有",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "三十",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "多",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "岁",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "其实",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "四十",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "多",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "其实早上你不用叫他，他自己能醒。",
+                "pinyin": "Qíshí zǎoshang nǐ bú yòng jiào tā, tā zìjǐ néng xǐng.",
+                "meaning": "Thực ra buổi sáng bạn không cần gọi anh ấy, anh ấy tự có thể tỉnh dậy.",
+                "segments": [
+                  {
+                    "text": "其实",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "早上",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不用",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "叫",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "他",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "自己",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "能",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "醒",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          71
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Thật như thế, thực sự",
+        "sourceHeading": "(三) 实在 sincere; honest; really; indeed Thật như thế",
+        "origin": "source",
+        "items": [
+          {
+            "page": 71,
+            "title": "Thật như thế, thực sự",
+            "explanation": "诚实，不虚假 honest, unfeigned Thành thực, không giả dối.",
+            "examples": [
+              {
+                "hanzi": "我开始想，不是说有空儿就让我去吗？怎么会这样不实在？",
+                "pinyin": "Wǒ kāishǐ xiǎng, bú shì shuō yǒu kòngr jiù ràng wǒ qù ma? Zěnme huì zhèyàng bù shízài?",
+                "meaning": "Tôi bắt đầu nghĩ, chẳng phải nói có thời gian rảnh thì để tôi đến sao? Sao lại không thành thật như vậy?",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "开始",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "空儿",
+                    "role": "object"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "让",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "object"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吗",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  },
+                  {
+                    "text": "怎么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "会",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "这样",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "实在",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "跟这个小伙子没交谈几句，就觉得他挺实在。",
+                "pinyin": "Gēn zhège xiǎohuǒzi méi jiāotán jǐ jù, jiù juéde tā tǐng shízài.",
+                "meaning": "Trò chuyện với chàng trai này chưa được mấy câu, đã cảm thấy cậu ấy khá thành thật.",
+                "segments": [
+                  {
+                    "text": "跟",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "这个",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "小伙子",
+                    "role": "object"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "交谈",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "几",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "句",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "觉得",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "挺",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "实在",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "如果没有实实在在的本领，你就很难在比赛中取胜。",
+                "pinyin": "Rúguǒ méiyǒu shíshí zàizài de běnlǐng, nǐ jiù hěn nán zài bǐsài zhōng qǔshèng.",
+                "meaning": "Nếu không có bản lĩnh thiết thực, bạn sẽ rất khó giành chiến thắng trong cuộc thi.",
+                "segments": [
+                  {
+                    "text": "如果",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "没有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "实实在在",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "本领",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "难",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "在",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "比赛",
+                    "role": "object"
+                  },
+                  {
+                    "text": "中",
+                    "role": "other"
+                  },
+                  {
+                    "text": "取胜",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01"
+          },
+          {
+            "page": 72,
+            "title": "Thật như thế, thực sự",
+            "explanation": "的确，真的 indeed, really Đích thực, thật",
+            "examples": [
+              {
+                "hanzi": "要把汉语说得跟中国人一样好，实在不容易。",
+                "pinyin": "Yào bǎ Hànyǔ shuō de gēn Zhōngguó rén yíyàng hǎo, shízài bù róngyì.",
+                "meaning": "Muốn nói tiếng Hán giỏi như người Trung Quốc thì thực sự không dễ.",
+                "segments": [
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "跟",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "中国人",
+                    "role": "object"
+                  },
+                  {
+                    "text": "一样",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "实在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "容易",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这件事你去问她自己吧，我实在不知道。",
+                "pinyin": "Zhè jiàn shì nǐ qù wèn tā zìjǐ ba, wǒ shízài bù zhīdào.",
+                "meaning": "Chuyện này bạn đi hỏi chính cô ấy đi, tôi thực sự không biết.",
+                "segments": [
+                  {
+                    "text": "这件",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "事",
+                    "role": "object"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "问",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "她",
+                    "role": "object"
+                  },
+                  {
+                    "text": "自己",
+                    "role": "object"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "实在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "知道",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我实在不能再喝了，已经喝了不少了。",
+                "pinyin": "Wǒ shízài bù néng zài hē le, yǐjīng hē le bù shǎo le.",
+                "meaning": "Tôi thực sự không thể uống nữa, đã uống khá nhiều rồi.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "实在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "能",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "再",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "喝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "已经",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "喝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "不少",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i02"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          71,
+          72
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Biểu thị cần, cần đến",
+        "sourceHeading": "(四) 用得着 find sth. useful Cần, cần đến",
+        "origin": "source",
+        "items": [
+          {
+            "page": 72,
+            "title": "Biểu thị cần, cần đến",
+            "explanation": "需要，有用。否定式“用不着”，表示不需要，不用。\n\"用得着\" means \"in need of\" or \"useful\". Its negative form is \"用不着\", which means \"not in need of\", \"need not\" or \"find it not useful\", e. g.\n\"用得着\" nghĩa là cần, có ích cho. Phủ định dùng \"用不着\" tức chẳng cần, không ích gì cho... Thí dụ:",
+            "examples": [
+              {
+                "hanzi": "他平淡地说：“这些书都是你用得着的，至于钱，以后再说吧。”",
+                "pinyin": "Tā píngdàn de shuō: \"Zhèxiē shū dōu shì nǐ yòngdezháo de, zhìyú qián, yǐhòu zàishuō ba.\"",
+                "meaning": "Anh ấy thản nhiên nói: \"Những sách này đều là cậu cần dùng đến, còn về tiền, để sau rồi tính.\"",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "平淡",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "地",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "：",
+                    "role": "other"
+                  },
+                  {
+                    "text": "“",
+                    "role": "other"
+                  },
+                  {
+                    "text": "这些",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "书",
+                    "role": "object"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "用得着",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "至于",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "钱",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "以后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "再说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  },
+                  {
+                    "text": "”",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这台电脑我已经用不着了，如果你用得着的话就送给你吧。",
+                "pinyin": "Zhè tái diànnǎo wǒ yǐjīng yòngbuzháo le, rúguǒ nǐ yòngdezháo de huà jiù sòng gěi nǐ ba.",
+                "meaning": "Chiếc máy tính này tôi đã không cần dùng nữa rồi, nếu bạn cần dùng thì tặng bạn nhé.",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "台",
+                    "role": "other"
+                  },
+                  {
+                    "text": "电脑",
+                    "role": "object"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "已经",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "用不着",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "如果",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "用得着",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "话",
+                    "role": "other"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "送",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "给",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "object"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "家里太乱了，用不着的东西就卖了吧。",
+                "pinyin": "Jiālǐ tài luàn le, yòngbuzháo de dōngxi jiù mài le ba.",
+                "meaning": "Trong nhà lộn xộn quá, đồ dùng không cần đến thì bán đi thôi.",
+                "segments": [
+                  {
+                    "text": "家里",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "太",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "乱",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "用不着",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "东西",
+                    "role": "object"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "卖",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "有什么意见你就好好说，用不着生这么大气。",
+                "pinyin": "Yǒu shénme yìjiàn nǐ jiù hǎohǎo shuō, yòngbuzháo shēng zhème dà qì.",
+                "meaning": "Có ý kiến gì thì bạn cứ nói đàng hoàng, không cần phải nổi giận lớn thế.",
+                "segments": [
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "什么",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "意见",
+                    "role": "object"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好好",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "用不着",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "生",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "这么",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "大",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "气",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i01"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          72
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Biểu thị còn như, còn về",
+        "sourceHeading": "(五) 至于 as for, (go) sofar as to Còn như, còn về",
+        "origin": "source",
+        "items": [
+          {
+            "page": 72,
+            "title": "Biểu thị còn như, còn về",
+            "explanation": "用在句子或分句开头，引另一话题。“至于”后边的名词、动词等就是话题。\n\"至于\" is used at the beginning of a sentence or a clause to bring in another topic. The verbs, nouns, etc. that follow \"至于\" are the new topics.\n\"至于\" đặt ở đầu câu hoặc đầu phân câu để lái sang chủ đề khác. Danh từ, động từ đứng sau \"至于\" là những chủ đề đó.",
+            "examples": [
+              {
+                "hanzi": "他平淡地说：“这些书都是你用得着的，至于钱，以后再说吧。”",
+                "pinyin": "Tā píngdàn de shuō: \"Zhèxiē shū dōu shì nǐ yòngdezháo de, zhìyú qián, yǐhòu zàishuō ba.\"",
+                "meaning": "Anh ấy thản nhiên nói: \"Những sách này đều là cậu cần dùng đến, còn về tiền, để sau rồi tính.\"",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "平淡",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "地",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "：",
+                    "role": "other"
+                  },
+                  {
+                    "text": "“",
+                    "role": "other"
+                  },
+                  {
+                    "text": "这些",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "书",
+                    "role": "object"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "用得着",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "至于",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "钱",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "以后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "再说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  },
+                  {
+                    "text": "”",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我知道这是四川菜，至于怎么做的，我就不知道了。",
+                "pinyin": "Wǒ zhīdào zhè shì Sìchuān cài, zhìyú zěnme zuò de, wǒ jiù bù zhīdào le.",
+                "meaning": "Tôi biết đây là món Tứ Xuyên, còn về cách làm thế nào thì tôi không biết nữa.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "知道",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "这",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "四川菜",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "至于",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "怎么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "做",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "知道",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这只是我的一点儿意见，至于你们接受不接受，那我就不管了。",
+                "pinyin": "Zhè zhǐ shì wǒ de yì diǎnr yìjiàn, zhìyú nǐmen jiēshòu bù jiēshòu, nà wǒ jiù bù guǎn le.",
+                "meaning": "Đây chỉ là một chút ý kiến của tôi, còn việc các bạn tiếp nhận hay không thì tôi không quản nữa.",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "只是",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "的一点儿",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "意见",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "至于",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "你们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "接受",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "接受",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "那",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不管",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "听说她病了，至于什么病，可能玛丽清楚，你去问问玛丽吧。",
+                "pinyin": "Tīngshuō tā bìng le, zhìyú shénme bìng, kěnéng Mǎlì qīngchǔ, nǐ qù wènwen Mǎlì ba.",
+                "meaning": "Nghe nói cô ấy ốm rồi, còn bệnh gì thì có lẽ Mary rõ, bạn đi hỏi Mary xem sao.",
+                "segments": [
+                  {
+                    "text": "听说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "病",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "至于",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "什么",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "病",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "可能",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "玛丽",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "清楚",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "问问",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "玛丽",
+                    "role": "object"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b10-i01"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          72
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Phát âm - Ngữ âm",
+        "sourceHeading": "练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "Phân biệt âm, thanh điệu",
+        "items": [
+          {
+            "page": 73,
+            "hanzi": "其实 qíshí - 启事 qǐshì",
+            "pinyin": "qíshí - qǐshì",
+            "id": "b11-i01"
+          },
+          {
+            "page": 73,
+            "hanzi": "民航 mínháng - 迷航 míháng",
+            "pinyin": "mínháng - míháng",
+            "id": "b11-i02"
+          },
+          {
+            "page": 73,
+            "hanzi": "招手 zhāoshǒu - 招收 zhāoshōu",
+            "pinyin": "zhāoshǒu - zhāoshōu",
+            "id": "b11-i03"
+          },
+          {
+            "page": 73,
+            "hanzi": "地道 didao - 地道 dìdào",
+            "pinyin": "didao - dìdào",
+            "id": "b11-i04"
+          },
+          {
+            "page": 73,
+            "hanzi": "熟悉 shúxī - 梳洗 shūxǐ",
+            "pinyin": "shúxī - shūxǐ",
+            "id": "b11-i05"
+          },
+          {
+            "page": 73,
+            "hanzi": "犹豫 yóuyù - 由于 yóuyú",
+            "pinyin": "yóuyù - yóuyú",
+            "id": "b11-i06"
+          },
+          {
+            "page": 73,
+            "hanzi": "地面 dìmiàn - 体面 tǐmiàn",
+            "pinyin": "dìmiàn - tǐmiàn",
+            "id": "b11-i07"
+          },
+          {
+            "page": 73,
+            "hanzi": "打听 dǎting - 大厅 dàtīng",
+            "pinyin": "dǎting - dàtīng",
+            "id": "b11-i08"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          73
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Đọc thành tiếng các thành ngữ",
+        "sourceHeading": "(2) 朗读 Read out the following idioms Đọc thành tiếng",
+        "origin": "source",
+        "items": [
+          {
+            "page": 73,
+            "hanzi": "入乡随俗",
+            "pinyin": "rù xiāng suí sú",
+            "meaning": "Nhập gia tùy tục",
+            "id": "b12-i01"
+          },
+          {
+            "page": 73,
+            "hanzi": "事在人为",
+            "pinyin": "shì zài rén wéi",
+            "meaning": "Việc do người làm",
+            "id": "b12-i02"
+          },
+          {
+            "page": 73,
+            "hanzi": "拳不离手",
+            "pinyin": "quán bù lí shǒu",
+            "meaning": "Văn ôn võ luyện",
+            "id": "b12-i03"
+          },
+          {
+            "page": 73,
+            "hanzi": "曲不离口",
+            "pinyin": "qǔ bù lí kǒu",
+            "meaning": "Hát lắm thành quen",
+            "id": "b12-i04"
+          },
+          {
+            "page": 73,
+            "hanzi": "熟能生巧",
+            "pinyin": "shú néng shēng qiǎo",
+            "meaning": "Trăm hay không bằng tay quen",
+            "id": "b12-i05"
+          },
+          {
+            "page": 73,
+            "hanzi": "勤能补拙",
+            "pinyin": "qín néng bǔ zhuó",
+            "meaning": "Cần năng bổ chuyết (Cần cù bù thông minh)",
+            "id": "b12-i06"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          73
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ ngữ",
+        "sourceHeading": "(2) 词语 Read out the following phrases Từ ngữ",
+        "origin": "source",
+        "items": [
+          {
+            "page": 73,
+            "hanzi": "邀请朋友",
+            "pinyin": "yāoqǐng péngyǒu",
+            "meaning": "mời bạn bè",
+            "id": "b13-i01"
+          },
+          {
+            "page": 73,
+            "hanzi": "邀请客人",
+            "pinyin": "yāoqǐng kèrén",
+            "meaning": "mời khách",
+            "id": "b13-i02"
+          },
+          {
+            "page": 73,
+            "hanzi": "热情邀请",
+            "pinyin": "rèqíng yāoqǐng",
+            "meaning": "nhiệt tình mời",
+            "id": "b13-i03"
+          },
+          {
+            "page": 73,
+            "hanzi": "受到邀请",
+            "pinyin": "shòudào yāoqǐng",
+            "meaning": "được mời",
+            "id": "b13-i04"
+          },
+          {
+            "page": 73,
+            "hanzi": "说得平淡",
+            "pinyin": "shuō de píngdàn",
+            "meaning": "nói một cách bình thản",
+            "id": "b13-i05"
+          },
+          {
+            "page": 73,
+            "hanzi": "生活平淡",
+            "pinyin": "shēnghuó píngdàn",
+            "meaning": "cuộc sống bình dị",
+            "id": "b13-i06"
+          },
+          {
+            "page": 73,
+            "hanzi": "平淡地说",
+            "pinyin": "píngdàn de shuō",
+            "meaning": "bình thản nói",
+            "id": "b13-i07"
+          },
+          {
+            "page": 73,
+            "hanzi": "过得很平淡",
+            "pinyin": "guò de hěn píngdàn",
+            "meaning": "sống rất bình lặng",
+            "id": "b13-i08"
+          },
+          {
+            "page": 73,
+            "hanzi": "发现问题",
+            "pinyin": "fāxiàn wèntí",
+            "meaning": "phát hiện vấn đề",
+            "id": "b13-i09"
+          },
+          {
+            "page": 73,
+            "hanzi": "发现错误",
+            "pinyin": "fāxiàn cuòwù",
+            "meaning": "phát hiện lỗi",
+            "id": "b13-i10"
+          },
+          {
+            "page": 73,
+            "hanzi": "发现变化",
+            "pinyin": "fāxiàn biànhuà",
+            "meaning": "phát hiện thay đổi",
+            "id": "b13-i11"
+          },
+          {
+            "page": 73,
+            "hanzi": "发现新事物",
+            "pinyin": "fāxiàn xīn shìwù",
+            "meaning": "phát hiện sự vật mới",
+            "id": "b13-i12"
+          },
+          {
+            "page": 73,
+            "hanzi": "准备考试",
+            "pinyin": "zhǔnbèi kǎoshì",
+            "meaning": "chuẩn bị thi",
+            "id": "b13-i13"
+          },
+          {
+            "page": 73,
+            "hanzi": "准备午饭",
+            "pinyin": "zhǔnbèi wǔfàn",
+            "meaning": "chuẩn bị cơm trưa",
+            "id": "b13-i14"
+          },
+          {
+            "page": 73,
+            "hanzi": "准备出发",
+            "pinyin": "zhǔnbèi chūfā",
+            "meaning": "chuẩn bị xuất phát",
+            "id": "b13-i15"
+          },
+          {
+            "page": 73,
+            "hanzi": "没有准备",
+            "pinyin": "méiyǒu zhǔnbèi",
+            "meaning": "chưa chuẩn bị",
+            "id": "b13-i16"
+          },
+          {
+            "page": 73,
+            "hanzi": "跟他打交道",
+            "pinyin": "gēn tā dǎ jiāodào",
+            "meaning": "quan hệ giao thiệp với anh ấy",
+            "id": "b13-i17"
+          },
+          {
+            "page": 73,
+            "hanzi": "好打交道",
+            "pinyin": "hǎo dǎ jiāodào",
+            "meaning": "dễ giao thiệp",
+            "id": "b13-i18"
+          },
+          {
+            "page": 73,
+            "hanzi": "不好打交道",
+            "pinyin": "bù hǎo dǎ jiāodào",
+            "meaning": "khó giao thiệp",
+            "id": "b13-i19"
+          },
+          {
+            "page": 73,
+            "hanzi": "常打交道",
+            "pinyin": "cháng dǎ jiāodào",
+            "meaning": "thường xuyên giao thiệp",
+            "id": "b13-i20"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          73
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "(3) 选词填空 Choose from the following words to fill in the blanks",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống",
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "打交道"
+          },
+          {
+            "id": "w2",
+            "text": "地道"
+          },
+          {
+            "id": "w3",
+            "text": "没准儿"
+          },
+          {
+            "id": "w4",
+            "text": "实在"
+          },
+          {
+            "id": "w5",
+            "text": "再说"
+          },
+          {
+            "id": "w6",
+            "text": "打招呼"
+          },
+          {
+            "id": "w7",
+            "text": "至于"
+          },
+          {
+            "id": "w8",
+            "text": "犹豫"
+          },
+          {
+            "id": "w9",
+            "text": "不仅仅"
+          },
+          {
+            "id": "w10",
+            "text": "其实"
+          }
+        ],
+        "items": [
+          {
+            "page": 74,
+            "prompt": "(1) 今天没有时间了，我们明天________吧。",
+            "answer": [
+              "再说"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i01"
+          },
+          {
+            "page": 74,
+            "prompt": "(2) 你看他像中国人，________他是日本人。",
+            "answer": [
+              "其实"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i02"
+          },
+          {
+            "page": 74,
+            "prompt": "(3) 她汉语说得真________。",
+            "answer": [
+              "地道"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i03"
+          },
+          {
+            "page": 74,
+            "prompt": "(4) 我________想不起来把钥匙放在什么地方了。",
+            "answer": [
+              "实在"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i04"
+          },
+          {
+            "page": 74,
+            "prompt": "(5) 我听说他要去台湾开会，________什么时候去我就不知道了。",
+            "answer": [
+              "至于"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i05"
+          },
+          {
+            "page": 74,
+            "prompt": "(6) 我已经努力了，________能不能毕业，就很难说了。",
+            "answer": [
+              "至于"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i06"
+          },
+          {
+            "page": 74,
+            "prompt": "(7) 中国人________的方法很多，像“你去哪儿了？”、“你吃了吗？”等都是。",
+            "answer": [
+              "打招呼"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i07"
+          },
+          {
+            "page": 74,
+            "prompt": "(8) 这件事情你不能再________了，应该决定了。",
+            "answer": [
+              "犹豫"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i08"
+          },
+          {
+            "page": 74,
+            "prompt": "(9) 你把你的地址告诉我，________我还有机会去你们国家旅行呢。",
+            "answer": [
+              "没准儿"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i09"
+          },
+          {
+            "page": 74,
+            "prompt": "(10) 她现在不来，________今天就不来了。",
+            "answer": [
+              "没准儿"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i10"
+          },
+          {
+            "page": 74,
+            "prompt": "(11) 学习汉语________是学习语言，还要了解中国的社会和文化。",
+            "answer": [
+              "不仅仅"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i11"
+          },
+          {
+            "page": 74,
+            "prompt": "(12) 学了汉语，以后跟中国人________就方便多了。",
+            "answer": [
+              "打交道"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i12"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          74
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ trong ngoặc để điền vào chỗ trống",
+        "sourceHeading": "B.",
+        "origin": "source",
+        "items": [
+          {
+            "page": 74,
+            "prompt": "(1) 我早就________去书市买书比较便宜，所以今天我一定要去书市逛逛。",
+            "options": [
+              {
+                "id": "A",
+                "text": "听说"
+              },
+              {
+                "id": "B",
+                "text": "打听"
+              }
+            ],
+            "answer": [
+              "听说"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i01"
+          },
+          {
+            "page": 74,
+            "prompt": "(2) ________他不在这个公司了，你能不能帮我________一下，他到哪个公司去了。",
+            "options": [
+              {
+                "id": "A",
+                "text": "听说"
+              },
+              {
+                "id": "B",
+                "text": "打听"
+              }
+            ],
+            "answer": [
+              "听说",
+              "打听"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i02"
+          },
+          {
+            "page": 74,
+            "prompt": "(3) 她从小在北京长大，汉语说得很________，开始时我还以为她是中国人呢。",
+            "options": [
+              {
+                "id": "A",
+                "text": "地道"
+              },
+              {
+                "id": "B",
+                "text": "流利"
+              }
+            ],
+            "answer": [
+              "地道"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i03"
+          },
+          {
+            "page": 75,
+            "prompt": "(4) 她这人说话________，你不要听她的。",
+            "options": [
+              {
+                "id": "A",
+                "text": "没准儿"
+              },
+              {
+                "id": "B",
+                "text": "不一定"
+              }
+            ],
+            "answer": [
+              "没准儿"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i04"
+          },
+          {
+            "page": 75,
+            "prompt": "(5) 今天的晚会，他________参加得了，我们不要等他了。",
+            "options": [
+              {
+                "id": "A",
+                "text": "没准儿"
+              },
+              {
+                "id": "B",
+                "text": "不一定"
+              }
+            ],
+            "answer": [
+              "不一定"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i05"
+          },
+          {
+            "page": 75,
+            "prompt": "(6) 都快九点了, 又下这么大雨，今天________她不来了。",
+            "options": [
+              {
+                "id": "A",
+                "text": "没准儿"
+              },
+              {
+                "id": "B",
+                "text": "不一定"
+              }
+            ],
+            "answer": [
+              "没准儿"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b15-i06"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          74,
+          75
+        ],
+        "instructions": "Chọn từ trong từng cặp và điền theo thứ tự các ô trống."
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Hoàn thành câu",
+        "sourceHeading": "(4) 完成句子 Complete the following sentences",
+        "origin": "source",
+        "items": [
+          {
+            "page": 75,
+            "prompt": "(1) 爬到这儿，我已经很累了，他们还要往上爬，________。（实在）",
+            "answer": [
+              "我实在爬不动了"
+            ],
+            "answerSource": "open-ended",
+            "id": "b16-i01"
+          },
+          {
+            "page": 75,
+            "prompt": "(2) ________，我愿意跟她交朋友。（实在）",
+            "answer": [
+              "她这个人很实在"
+            ],
+            "answerSource": "open-ended",
+            "id": "b16-i02"
+          },
+          {
+            "page": 75,
+            "prompt": "(3) 她告诉我下个月要来中国，________。（至于）",
+            "answer": [
+              "至于具体哪一天来我还不知道"
+            ],
+            "answerSource": "open-ended",
+            "id": "b16-i03"
+          },
+          {
+            "page": 75,
+            "prompt": "(4) 我听说过这本书，________。（至于）",
+            "answer": [
+              "至于内容是什么我不太清楚"
+            ],
+            "answerSource": "open-ended",
+            "id": "b16-i04"
+          },
+          {
+            "page": 75,
+            "prompt": "(5) 我的作业还没有做完呢，晚上看不看电影，________。（犹豫）",
+            "answer": [
+              "我还在犹豫"
+            ],
+            "answerSource": "open-ended",
+            "id": "b16-i05"
+          },
+          {
+            "page": 75,
+            "prompt": "(6) 我最后一次去上海还是两年前，以后________。（再也）",
+            "answer": [
+              "再也没去过"
+            ],
+            "answerSource": "open-ended",
+            "id": "b16-i06"
+          },
+          {
+            "page": 75,
+            "prompt": "(7) 虽然她说要买，________。（其实）",
+            "answer": [
+              "其实她根本没带钱"
+            ],
+            "answerSource": "open-ended",
+            "id": "b16-i07"
+          },
+          {
+            "page": 75,
+            "prompt": "(8) 从那次跟他见面以后，________。（至今）",
+            "answer": [
+              "至今没有再见过他"
+            ],
+            "answerSource": "open-ended",
+            "id": "b16-i08"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          75
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành bài hội thoại",
+        "sourceHeading": "(5) 完成会话 Complete the following dialogues",
+        "origin": "source",
+        "items": [
+          {
+            "page": 75,
+            "prompt": "(1) A: 好久没去爬山了，这个星期日咱们去爬山，好吗？\nB: 这个星期日我实在没时间，________。（回头）",
+            "answer": [
+              "回头再说吧"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i01"
+          },
+          {
+            "page": 75,
+            "prompt": "(2) A: 给你买邮票的钱。\nB: 我这儿有钱，________。（回头）",
+            "answer": [
+              "回头再给我吧"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i02"
+          },
+          {
+            "page": 75,
+            "prompt": "(3) A: 他长得真像外国人。\nB: ________。（其实）",
+            "answer": [
+              "其实他是中国人"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i03"
+          },
+          {
+            "id": "b17-i04",
+            "page": 76,
+            "prompt": "(4) A：你觉得他这个人怎么样？\nB：我觉得______。（实在）",
+            "answer": [
+              "他这个人很实在"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b17-i05",
+            "page": 76,
+            "prompt": "(5) A：都快八点了，他怎么还不来呢？\nB：______。（没准儿）",
+            "answer": [
+              "没准儿他有事来不了了"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b17-i06",
+            "page": 76,
+            "prompt": "(6) A：你说我去不去留学呢？\nB：这是多好的机会呀，______。（犹豫）",
+            "answer": [
+              "别再犹豫了"
+            ],
+            "answerSource": "open-ended"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          75,
+          76
+        ]
+      },
+      {
+        "id": "b23",
+        "kind": "exercises",
+        "format": "ordering",
+        "title": "Sắp xếp câu thành đoạn văn",
+        "sourceHeading": "6 连句成段",
+        "origin": "source",
+        "pages": [
+          76
+        ],
+        "items": [
+          {
+            "id": "b23-i01",
+            "page": 76,
+            "prompt": "(1) A. 可能是因为那里从来没有去过外国人吧\nB. 一天我跟一个中国朋友去了他的家乡——一个小山村\nC. 所以我一到，很多人就都围着我看\nD. 走到路上，常常听到孩子们叫：“外国人，外国人！”\nE. 我想这是因为我的头发太黄，眼睛太蓝，跟他们长得不一样，所以他们感到奇怪",
+            "options": [
+              {
+                "id": "A",
+                "text": "可能是因为那里从来没有去过外国人吧"
+              },
+              {
+                "id": "B",
+                "text": "一天我跟一个中国朋友去了他的家乡——一个小山村"
+              },
+              {
+                "id": "C",
+                "text": "所以我一到，很多人就都围着我看"
+              },
+              {
+                "id": "D",
+                "text": "走到路上，常常听到孩子们叫：“外国人，外国人！”"
+              },
+              {
+                "id": "E",
+                "text": "我想这是因为我的头发太黄，眼睛太蓝，跟他们长得不一样，所以他们感到奇怪"
+              }
+            ],
+            "answer": [
+              "B",
+              "A",
+              "C",
+              "D",
+              "E"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 189
+          },
+          {
+            "id": "b23-i02",
+            "page": 76,
+            "prompt": "(2) A. 我也是名胜古迹，不能免费参观，如果你们要看我，就快来买票\nB. 他们一听都哈哈大笑起来\nC. 中国人15块，外国人10块\nD. 看那么多人跟着我，我就站住了，对他们说\nE. 看到他们笑得那么开心，我觉得这些孩子非常可爱",
+            "options": [
+              {
+                "id": "A",
+                "text": "我也是名胜古迹，不能免费参观，如果你们要看我，就快来买票"
+              },
+              {
+                "id": "B",
+                "text": "他们一听都哈哈大笑起来"
+              },
+              {
+                "id": "C",
+                "text": "中国人15块，外国人10块"
+              },
+              {
+                "id": "D",
+                "text": "看那么多人跟着我，我就站住了，对他们说"
+              },
+              {
+                "id": "E",
+                "text": "看到他们笑得那么开心，我觉得这些孩子非常可爱"
+              }
+            ],
+            "answer": [
+              "D",
+              "A",
+              "C",
+              "B",
+              "E"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 189
+          }
+        ]
+      },
+      {
+        "id": "b24",
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "7 改错句",
+        "origin": "source",
+        "pages": [
+          76,
+          77
+        ],
+        "items": [
+          {
+            "id": "b24-i01",
+            "page": 76,
+            "prompt": "(1) 中国人常常打招呼我“你去哪儿了？”",
+            "answer": [
+              "中国人常常跟我打招呼说“你去哪儿了？”"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 189
+          },
+          {
+            "id": "b24-i02",
+            "page": 77,
+            "prompt": "(2) 他们家有四口人，他和妻子，两个女儿子。",
+            "answer": [
+              "他们家有四口人，他、妻子和两个女儿。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 189
+          },
+          {
+            "id": "b24-i03",
+            "page": 77,
+            "prompt": "(3) 我打交道了一个中国同学，她是个美丽的姑娘。",
+            "answer": [
+              "我认识了一个中国同学，她是个美丽的姑娘。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 189
+          },
+          {
+            "id": "b24-i04",
+            "page": 77,
+            "prompt": "(4) 他们招手我，但是我不想理他们。",
+            "answer": [
+              "他们向我招手，但是我不想理他们。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 189
+          },
+          {
+            "id": "b24-i05",
+            "page": 77,
+            "prompt": "(5) 今天天气不好，你要穿多衣服，不至于感冒。",
+            "answer": [
+              "今天天气不好，你要多穿衣服，不要感冒了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 189
+          },
+          {
+            "id": "b24-i06",
+            "page": 77,
+            "prompt": "(6) 我至今没把香港去过。",
+            "answer": [
+              "我至今没去过香港。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Biểu đạt theo tình huống",
+        "sourceHeading": "情景表达",
+        "origin": "source",
+        "instructions": "Biểu đạt theo tình huống",
+        "items": [
+          {
+            "page": 77,
+            "prompt": "A. 下面的句子可能在什么时候说？ (1) 我们愉快地聊了一路。",
+            "answerSource": "model-suggested",
+            "id": "b19-i01",
+            "answer": [
+              "和朋友一起旅行，在路上一直愉快地聊天儿，事后谈起那段经历时。"
+            ]
+          },
+          {
+            "page": 77,
+            "prompt": "(2) 有空儿来家里玩吧。",
+            "answerSource": "model-suggested",
+            "id": "b19-i02",
+            "answer": [
+              "跟朋友告别，希望他有时间来自己家做客时。"
+            ]
+          },
+          {
+            "page": 77,
+            "prompt": "(3) 最近太忙，回头再说吧。",
+            "answerSource": "model-suggested",
+            "id": "b19-i03",
+            "answer": [
+              "最近没有时间处理某件事，想以后再谈时。"
+            ]
+          },
+          {
+            "page": 77,
+            "prompt": "B. 下面的情况怎么说？ (1) 朋友邀请你去他家，可是你正好有事，又不能决定什么时候去。你怎么对他说？ (至于)",
+            "answerSource": "model-suggested",
+            "id": "b19-i04",
+            "answer": [
+              "谢谢你的邀请，可是我今天正好有事。至于什么时候去，我以后再告诉你吧。"
+            ]
+          },
+          {
+            "page": 77,
+            "prompt": "(2) 朋友问你暑假后还要不要继续在中国学习，你现在还决定不了。(犹豫)",
+            "answerSource": "model-suggested",
+            "id": "b19-i05",
+            "answer": [
+              "暑假后要不要继续在中国学习，我还在犹豫。"
+            ]
+          },
+          {
+            "page": 77,
+            "prompt": "(3) 你要回国了，有些东西不需要了，你想把它们送朋友，你怎么对朋友说？ (用不着)",
+            "answerSource": "model-suggested",
+            "id": "b19-i06",
+            "answer": [
+              "这些东西我回国以后就用不着了，送给你吧。"
+            ]
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          77
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "占座位",
+        "sourceHeading": "综合填空",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống",
+        "items": [
+          {
+            "page": 78,
+            "id": "b20-i01",
+            "prompt": "我是去年九月到这个大学学习的。以前曾在另一个学校学过一年汉语。刚来中国时我只是想看看，玩玩儿，没想好好学，对自己没有什么要求，常常不上课，跟朋友一起到外边去逛。来到这个学校以后，才发现过去的一年真是白过了，学到的东西太少了，汉语水平一点儿也没有提高。而且，我从来没去过学校的图书馆。",
+            "answer": [],
+            "answerSource": "none"
+          },
+          {
+            "page": 78,
+            "id": "b20-i02",
+            "prompt": "这一天，因为要准备考试，宿舍楼里不太安静，我只好去图书馆复习。到阅览室一看，一个空座位也没有，所有的座位都已经有人了。这时一个中国同学让我坐他的位子，我觉得很不好意思。他还告诉我，要想在这儿看书①______应该早点儿来。",
+            "answer": [
+              "就"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 189
+          },
+          {
+            "page": 78,
+            "id": "b20-i03",
+            "prompt": "第二天上午我没有课，所以吃了早饭就又到图书馆去了，心想这次一定能找到一个好座位。②______进去以后，还是没有空座位，因为中国同学去得比我早得多。",
+            "answer": [
+              "没想到/可是"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 189
+          },
+          {
+            "page": 78,
+            "id": "b20-i04",
+            "prompt": "第三天，我一吃完早饭，就急急忙忙往图书馆跑去，远远看到一群人站在图书馆门口等着开门。天啊！这么早就来了这么多人。",
+            "answer": [],
+            "answerSource": "none"
+          },
+          {
+            "page": 78,
+            "id": "b20-i05",
+            "prompt": "大门一开，人们就都往里走，③______也随着人流挤了进去，还好，这次我得到了一个座位。坐在座位上，我想了好久，中国同学的学习热情怎么这么高?他们为什么这么努力呢?",
+            "answer": [
+              "我"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 189
+          },
+          {
+            "page": 78,
+            "id": "b20-i06",
+            "prompt": "后来，我认识④______一个中国同学。看到她星期天也不休息，就问她，你们为什么这么努力呢?⑤______看了我一眼，觉得我问的问题很奇怪，不过还是回答了我的问题，而且很认真。她说:“在中国考大学不容易，很多同学因为少一分就进不了大学的门，所以，我们大学生总是感到身上有很重的责任。要说为什么，我可以告诉你，一是为了我们国家的富强，⑥______是为了我自己的未来。”",
+            "answer": [
+              "了",
+              "她",
+              "二"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 189
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          78
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "占座位",
+        "sourceHeading": "综合填空",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống",
+        "items": [
+          {
+            "page": 79,
+            "id": "b21-i01",
+            "prompt": "我明白了。我想我应该⑦______他们学习。从此以后，我差不多每天都来图书馆和中国同学一起学习。在拥挤的人群中，我学会了珍惜时间，⑧______学到了很多书本上没有的东西。",
+            "answer": [
+              "向",
+              "也"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 189
+          }
+        ],
+        "id": "b21",
+        "pages": [
+          79
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 79,
+            "hanzi": "占",
+            "pinyin": "zhàn",
+            "hanViet": "(chiếm)",
+            "meaning": "Chiếm, đoạt",
+            "id": "b22-i01"
+          },
+          {
+            "page": 79,
+            "hanzi": "白",
+            "pinyin": "bái",
+            "hanViet": "(bạch)",
+            "meaning": "Trắng tay, mất công, vô ích",
+            "id": "b22-i02"
+          },
+          {
+            "page": 79,
+            "hanzi": "热情",
+            "pinyin": "rèqíng",
+            "hanViet": "(nhiệt tình)",
+            "meaning": "Nhiệt tình",
+            "id": "b22-i03"
+          },
+          {
+            "page": 79,
+            "hanzi": "奇怪",
+            "pinyin": "qíguài",
+            "hanViet": "(kỳ quái)",
+            "meaning": "Lạ, kỳ lạ",
+            "id": "b22-i04"
+          },
+          {
+            "page": 79,
+            "hanzi": "责任",
+            "pinyin": "zérèn",
+            "hanViet": "(trách nhiệm)",
+            "meaning": "Trách nhiệm",
+            "id": "b22-i05"
+          },
+          {
+            "page": 79,
+            "hanzi": "富强",
+            "pinyin": "fùqiáng",
+            "hanViet": "(phú cường)",
+            "meaning": "Giàu mạnh",
+            "id": "b22-i06"
+          },
+          {
+            "page": 79,
+            "hanzi": "未来",
+            "pinyin": "wèilái",
+            "hanViet": "(vị lai)",
+            "meaning": "Tương lai",
+            "id": "b22-i07"
+          },
+          {
+            "page": 79,
+            "hanzi": "拥挤",
+            "pinyin": "yōngjǐ",
+            "hanViet": "(ủng tễ)",
+            "meaning": "Chen chúc, chen lấn",
+            "id": "b22-i08"
+          },
+          {
+            "page": 79,
+            "hanzi": "珍惜",
+            "pinyin": "zhēnxī",
+            "hanViet": "(trân tích)",
+            "meaning": "Quí trọng",
+            "id": "b22-i09"
+          }
+        ],
+        "id": "b22",
+        "pages": [
+          79
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 66,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 67,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 68,
+        "blockIds": [
+          "b25",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 69,
+        "blockIds": [
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 70,
+        "blockIds": [
+          "b02",
+          "b03",
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 71,
+        "blockIds": [
+          "b06",
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 72,
+        "blockIds": [
+          "b08",
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 73,
+        "blockIds": [
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 74,
+        "blockIds": [
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 75,
+        "blockIds": [
+          "b15",
+          "b16",
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 76,
+        "blockIds": [
+          "b17",
+          "b23",
+          "b24"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 77,
+        "blockIds": [
+          "b24",
+          "b19"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 78,
+        "blockIds": [
+          "b20"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 79,
+        "blockIds": [
+          "b21",
+          "b22"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v5/l5",
+    "sourceSha256": "92b8aa8d68044532a38e1225481acdc3854955c06e01e943c7e10e0e9e227f2c",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 357595,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 8365,
+        "endMs": 27745,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 29165,
+        "endMs": 62545,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 64105,
+        "endMs": 110435,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 111765,
+        "endMs": 121275,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 121280,
+        "endMs": 170235,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 171665,
+        "endMs": 184795,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 185705,
+        "endMs": 334165,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 335765,
+        "endMs": 352170,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b20-i01": {
+      "role": "context",
+      "category": "passage-context",
+      "target": null
+    },
+    "b20-i04": {
+      "role": "context",
+      "category": "passage-context",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {
+    "b23-i01": {
+      "itemId": "b23-i01",
+      "mode": "ordering",
+      "sourcePage": 189,
+      "expected": [
+        [
+          "B"
+        ],
+        [
+          "A"
+        ],
+        [
+          "C"
+        ],
+        [
+          "D"
+        ],
+        [
+          "E"
+        ]
+      ],
+      "fingerprint": "[\"b23\",\"ordering\",\"b23-i01\",76,\"(1) A. 可能是因为那里从来没有去过外国人吧\\nB. 一天我跟一个中国朋友去了他的家乡——一个小山村\\nC. 所以我一到，很多人就都围着我看\\nD. 走到路上，常常听到孩子们叫：“外国人，外国人！”\\nE. 我想这是因为我的头发太黄，眼睛太蓝，跟他们长得不一样，所以他们感到奇怪\",null,[{\"id\":\"A\",\"text\":\"可能是因为那里从来没有去过外国人吧\"},{\"id\":\"B\",\"text\":\"一天我跟一个中国朋友去了他的家乡——一个小山村\"},{\"id\":\"C\",\"text\":\"所以我一到，很多人就都围着我看\"},{\"id\":\"D\",\"text\":\"走到路上，常常听到孩子们叫：“外国人，外国人！”\"},{\"id\":\"E\",\"text\":\"我想这是因为我的头发太黄，眼睛太蓝，跟他们长得不一样，所以他们感到奇怪\"}],null,[\"B\",\"A\",\"C\",\"D\",\"E\"],\"source-key\",189]"
+    },
+    "b23-i02": {
+      "itemId": "b23-i02",
+      "mode": "ordering",
+      "sourcePage": 189,
+      "expected": [
+        [
+          "D"
+        ],
+        [
+          "A"
+        ],
+        [
+          "C"
+        ],
+        [
+          "B"
+        ],
+        [
+          "E"
+        ]
+      ],
+      "fingerprint": "[\"b23\",\"ordering\",\"b23-i02\",76,\"(2) A. 我也是名胜古迹，不能免费参观，如果你们要看我，就快来买票\\nB. 他们一听都哈哈大笑起来\\nC. 中国人15块，外国人10块\\nD. 看那么多人跟着我，我就站住了，对他们说\\nE. 看到他们笑得那么开心，我觉得这些孩子非常可爱\",null,[{\"id\":\"A\",\"text\":\"我也是名胜古迹，不能免费参观，如果你们要看我，就快来买票\"},{\"id\":\"B\",\"text\":\"他们一听都哈哈大笑起来\"},{\"id\":\"C\",\"text\":\"中国人15块，外国人10块\"},{\"id\":\"D\",\"text\":\"看那么多人跟着我，我就站住了，对他们说\"},{\"id\":\"E\",\"text\":\"看到他们笑得那么开心，我觉得这些孩子非常可爱\"}],null,[\"D\",\"A\",\"C\",\"B\",\"E\"],\"source-key\",189]"
+    },
+    "b20-i02": {
+      "itemId": "b20-i02",
+      "mode": "slots",
+      "sourcePage": 189,
+      "expected": [
+        [
+          "就"
+        ]
+      ],
+      "fingerprint": "[\"b20\",\"cloze\",\"b20-i02\",78,\"这一天，因为要准备考试，宿舍楼里不太安静，我只好去图书馆复习。到阅览室一看，一个空座位也没有，所有的座位都已经有人了。这时一个中国同学让我坐他的位子，我觉得很不好意思。他还告诉我，要想在这儿看书①______应该早点儿来。\",null,null,null,[\"就\"],\"source-key\",189]"
+    },
+    "b20-i03": {
+      "itemId": "b20-i03",
+      "mode": "slots",
+      "sourcePage": 189,
+      "expected": [
+        [
+          "没想到",
+          "可是"
+        ]
+      ],
+      "fingerprint": "[\"b20\",\"cloze\",\"b20-i03\",78,\"第二天上午我没有课，所以吃了早饭就又到图书馆去了，心想这次一定能找到一个好座位。②______进去以后，还是没有空座位，因为中国同学去得比我早得多。\",null,null,null,[\"没想到/可是\"],\"source-key\",189]"
+    },
+    "b20-i05": {
+      "itemId": "b20-i05",
+      "mode": "slots",
+      "sourcePage": 189,
+      "expected": [
+        [
+          "我"
+        ]
+      ],
+      "fingerprint": "[\"b20\",\"cloze\",\"b20-i05\",78,\"大门一开，人们就都往里走，③______也随着人流挤了进去，还好，这次我得到了一个座位。坐在座位上，我想了好久，中国同学的学习热情怎么这么高?他们为什么这么努力呢?\",null,null,null,[\"我\"],\"source-key\",189]"
+    },
+    "b20-i06": {
+      "itemId": "b20-i06",
+      "mode": "slots",
+      "sourcePage": 189,
+      "expected": [
+        [
+          "了"
+        ],
+        [
+          "她"
+        ],
+        [
+          "二"
+        ]
+      ],
+      "fingerprint": "[\"b20\",\"cloze\",\"b20-i06\",78,\"后来，我认识④______一个中国同学。看到她星期天也不休息，就问她，你们为什么这么努力呢?⑤______看了我一眼，觉得我问的问题很奇怪，不过还是回答了我的问题，而且很认真。她说:“在中国考大学不容易，很多同学因为少一分就进不了大学的门，所以，我们大学生总是感到身上有很重的责任。要说为什么，我可以告诉你，一是为了我们国家的富强，⑥______是为了我自己的未来。”\",null,null,null,[\"了\",\"她\",\"二\"],\"source-key\",189]"
+    },
+    "b21-i01": {
+      "itemId": "b21-i01",
+      "mode": "slots",
+      "sourcePage": 189,
+      "expected": [
+        [
+          "向"
+        ],
+        [
+          "也"
+        ]
+      ],
+      "fingerprint": "[\"b21\",\"cloze\",\"b21-i01\",79,\"我明白了。我想我应该⑦______他们学习。从此以后，我差不多每天都来图书馆和中国同学一起学习。在拥挤的人群中，我学会了珍惜时间，⑧______学到了很多书本上没有的东西。\",null,null,null,[\"向\",\"也\"],\"source-key\",189]"
+    }
+  }
+}

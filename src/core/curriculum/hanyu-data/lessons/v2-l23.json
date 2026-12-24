@@ -1,0 +1,2325 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v2/l23",
+    "titleHanzi": "第二十三课 学校里边有邮局吗",
+    "titleVi": "Bài 23 Trong trường có bưu điện không",
+    "pdfStart": 108,
+    "pdfEnd": 125,
+    "goals": [
+      "Hỏi đường đi, vị trí và khoảng cách",
+      "Sử dụng các phương hướng từ"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "items": [
+          {
+            "page": 108,
+            "speaker": "山本",
+            "hanzi": "学校 里边 有 邮局 吗？",
+            "pinyin": "Xuéxiào lǐbian yǒu yóujú ma?",
+            "meaning": "Trong trường học có bưu điện không?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 108,
+            "speaker": "张东",
+            "hanzi": "有。",
+            "pinyin": "Yǒu.",
+            "meaning": "Có.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 108,
+            "speaker": "山本",
+            "hanzi": "邮局 在 哪儿？",
+            "pinyin": "Yóujú zài nǎr?",
+            "meaning": "Bưu điện ở đâu?",
+            "id": "b01-i03"
+          },
+          {
+            "page": 108,
+            "speaker": "张东",
+            "hanzi": "在 图书馆 西边。",
+            "pinyin": "Zài túshūguǎn xībian.",
+            "meaning": "Ở phía tây thư viện.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 108,
+            "speaker": "山本",
+            "hanzi": "离 这儿 远 吗？",
+            "pinyin": "Lí zhèr yuǎn ma?",
+            "meaning": "Cách đây có xa không?",
+            "id": "b01-i05"
+          },
+          {
+            "page": 108,
+            "speaker": "张东",
+            "hanzi": "不 远。 很 近。",
+            "pinyin": "Bù yuǎn. Hěn jìn.",
+            "meaning": "Không xa. Rất gần.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 109,
+            "speaker": "山本",
+            "hanzi": "图书馆 东边 是 什么 地方？",
+            "pinyin": "Túshūguǎn dōngbian shì shénme dìfang?",
+            "meaning": "Phía đông thư viện là nơi nào?",
+            "id": "b01-i07"
+          },
+          {
+            "page": 109,
+            "speaker": "张东",
+            "hanzi": "图书馆 东边 是 一个 足球场。",
+            "pinyin": "Túshūguǎn dōngbian shì yí ge zúqiúchǎng.",
+            "meaning": "Phía đông thư viện là một sân bóng đá.",
+            "id": "b01-i08"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          108,
+          109
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "items": [
+          {
+            "page": 109,
+            "speaker": "玛丽",
+            "hanzi": "劳驾，我 打听 一下儿，博物馆 在 哪儿？",
+            "pinyin": "Láojià, wǒ dǎting yíxiàr, bówùguǎn zài nǎr?",
+            "meaning": "Làm phiền, cho tôi hỏi thăm chút, bảo tàng ở đâu?",
+            "id": "b02-i01"
+          },
+          {
+            "page": 109,
+            "speaker": "路人",
+            "hanzi": "博物馆 在 东边，在 和平 公园 和 人民 广场 中间。",
+            "pinyin": "Bówùguǎn zài dōngbian, zài Hépíng Gōngyuán hé Rénmín Guǎngchǎng zhōngjiān.",
+            "meaning": "Bảo tàng ở phía đông, ở giữa công viên Hòa Bình và quảng trường Nhân Dân.",
+            "id": "b02-i02"
+          },
+          {
+            "page": 109,
+            "speaker": "玛丽",
+            "hanzi": "离 这儿 有 多 远？",
+            "pinyin": "Lí zhèr yǒu duō yuǎn?",
+            "meaning": "Cách đây bao xa?",
+            "id": "b02-i03"
+          },
+          {
+            "page": 109,
+            "speaker": "路人",
+            "hanzi": "从 这儿 到 那儿 大概 有 七 八 百 米。",
+            "pinyin": "Cóng zhèr dào nàr dàgài yǒu qī bā bǎi mǐ.",
+            "meaning": "Từ đây đến đó khoảng bảy tám trăm mét.",
+            "id": "b02-i04"
+          },
+          {
+            "page": 109,
+            "speaker": "玛丽",
+            "hanzi": "怎么 走 呢？",
+            "pinyin": "Zěnme zǒu ne?",
+            "meaning": "Đi thế nào đây?",
+            "id": "b02-i05"
+          },
+          {
+            "page": 109,
+            "speaker": "路人",
+            "hanzi": "你 从 这儿 一直 往 东 走，到 红绿灯 那儿 往 左 拐，马路 东边 有 一 座 白色 的 大楼，那 就是 博物馆。",
+            "pinyin": "Nǐ cóng zhèr yìzhí wǎng dōng zǒu, dào hónglǜdēng nàr wǎng zuǒ guǎi, mǎlù dōngbian yǒu yí zuò báisè de dà lóu, nà jiù shì bówùguǎn.",
+            "meaning": "Bạn từ đây đi thẳng về hướng đông, đến chỗ đèn xanh đèn đỏ thì rẽ trái, phía đông đường lớn có một tòa nhà lớn màu trắng, đó chính là bảo tàng.",
+            "id": "b02-i06"
+          },
+          {
+            "page": 110,
+            "speaker": "玛丽",
+            "hanzi": "谢谢 您！",
+            "pinyin": "Xièxie nín!",
+            "meaning": "Cảm ơn ông/bà!",
+            "id": "b02-i07"
+          },
+          {
+            "page": 110,
+            "speaker": "路人",
+            "hanzi": "不 客气。",
+            "pinyin": "Bú kèqi.",
+            "meaning": "Không có chi.",
+            "id": "b02-i08"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          109,
+          110
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí New Words - Từ mới",
+        "origin": "source",
+        "items": [
+          {
+            "page": 110,
+            "hanzi": "边",
+            "pinyin": "biān",
+            "hanViet": "biên",
+            "wordType": "名",
+            "meaning": "bên, cạnh",
+            "id": "b03-i01"
+          },
+          {
+            "page": 110,
+            "hanzi": "东边",
+            "pinyin": "dōngbian",
+            "hanViet": "đông biên",
+            "wordType": "名",
+            "meaning": "phía đông",
+            "id": "b03-i02"
+          },
+          {
+            "page": 110,
+            "hanzi": "西边",
+            "pinyin": "xībian",
+            "hanViet": "tây biên",
+            "wordType": "名",
+            "meaning": "phía tây",
+            "id": "b03-i03"
+          },
+          {
+            "page": 110,
+            "hanzi": "南边",
+            "pinyin": "nánbian",
+            "hanViet": "nam biên",
+            "wordType": "名",
+            "meaning": "phía nam",
+            "id": "b03-i04"
+          },
+          {
+            "page": 110,
+            "hanzi": "北边",
+            "pinyin": "běibian",
+            "hanViet": "bắc biên",
+            "wordType": "名",
+            "meaning": "phía bắc",
+            "id": "b03-i05"
+          },
+          {
+            "page": 110,
+            "hanzi": "前边",
+            "pinyin": "qiánbian",
+            "hanViet": "tiền biên",
+            "wordType": "名",
+            "meaning": "phía trước",
+            "id": "b03-i06"
+          },
+          {
+            "page": 110,
+            "hanzi": "后边",
+            "pinyin": "hòubian",
+            "hanViet": "hậu biên",
+            "wordType": "名",
+            "meaning": "phía sau",
+            "id": "b03-i07"
+          },
+          {
+            "page": 110,
+            "hanzi": "左边",
+            "pinyin": "zuǒbian",
+            "hanViet": "tả biên",
+            "wordType": "名",
+            "meaning": "bên trái",
+            "id": "b03-i08"
+          },
+          {
+            "page": 110,
+            "hanzi": "右边",
+            "pinyin": "yòubian",
+            "hanViet": "hữu biên",
+            "wordType": "名",
+            "meaning": "bên phải",
+            "id": "b03-i09"
+          },
+          {
+            "page": 110,
+            "hanzi": "里边",
+            "pinyin": "lǐbian",
+            "hanViet": "lý biên",
+            "wordType": "名",
+            "meaning": "bên trong",
+            "id": "b03-i10"
+          },
+          {
+            "page": 110,
+            "hanzi": "外边",
+            "pinyin": "wàibian",
+            "hanViet": "ngoại biên",
+            "wordType": "名",
+            "meaning": "bên ngoài",
+            "id": "b03-i11"
+          },
+          {
+            "page": 110,
+            "hanzi": "上边",
+            "pinyin": "shàngbian",
+            "hanViet": "thượng biên",
+            "wordType": "名",
+            "meaning": "bên trên",
+            "id": "b03-i12"
+          },
+          {
+            "page": 110,
+            "hanzi": "下边",
+            "pinyin": "xiàbian",
+            "hanViet": "hạ biên",
+            "wordType": "名",
+            "meaning": "bên dưới",
+            "id": "b03-i13"
+          },
+          {
+            "page": 110,
+            "hanzi": "离",
+            "pinyin": "lí",
+            "hanViet": "ly",
+            "wordType": "介",
+            "meaning": "cách",
+            "id": "b03-i14"
+          },
+          {
+            "page": 110,
+            "hanzi": "远",
+            "pinyin": "yuǎn",
+            "hanViet": "viễn",
+            "wordType": "形",
+            "meaning": "xa",
+            "id": "b03-i15"
+          },
+          {
+            "page": 110,
+            "hanzi": "近",
+            "pinyin": "jìn",
+            "hanViet": "cận",
+            "wordType": "形",
+            "meaning": "gần",
+            "id": "b03-i16"
+          },
+          {
+            "page": 110,
+            "hanzi": "地方",
+            "pinyin": "dìfang",
+            "hanViet": "địa phương",
+            "wordType": "名",
+            "meaning": "chỗ, nơi",
+            "id": "b03-i17"
+          },
+          {
+            "page": 110,
+            "hanzi": "足球场",
+            "pinyin": "zúqiúchǎng",
+            "hanViet": "túc cầu trường",
+            "wordType": "名",
+            "meaning": "sân bóng đá",
+            "id": "b03-i18"
+          },
+          {
+            "page": 110,
+            "hanzi": "足球",
+            "pinyin": "zúqiú",
+            "hanViet": "túc cầu",
+            "wordType": "名",
+            "meaning": "bóng đá",
+            "id": "b03-i19"
+          },
+          {
+            "page": 111,
+            "hanzi": "劳驾",
+            "pinyin": "láojià",
+            "hanViet": "lao giá",
+            "wordType": "动",
+            "meaning": "làm phiền, làm ơn",
+            "id": "b03-i20"
+          },
+          {
+            "page": 111,
+            "hanzi": "打听",
+            "pinyin": "dǎting",
+            "hanViet": "đả thính",
+            "wordType": "动",
+            "meaning": "hỏi, dò hỏi",
+            "id": "b03-i21"
+          },
+          {
+            "page": 111,
+            "hanzi": "博物馆",
+            "pinyin": "bówùguǎn",
+            "hanViet": "bác vật quán",
+            "wordType": "名",
+            "meaning": "bảo tàng",
+            "id": "b03-i22"
+          },
+          {
+            "page": 111,
+            "hanzi": "和平",
+            "pinyin": "hépíng",
+            "hanViet": "hòa bình",
+            "wordType": "名",
+            "meaning": "hòa bình",
+            "id": "b03-i23"
+          },
+          {
+            "page": 111,
+            "hanzi": "广场",
+            "pinyin": "guǎngchǎng",
+            "hanViet": "quảng trường",
+            "wordType": "名",
+            "meaning": "quảng trường",
+            "id": "b03-i24"
+          },
+          {
+            "page": 111,
+            "hanzi": "中间",
+            "pinyin": "zhōngjiān",
+            "hanViet": "trung gian",
+            "wordType": "名",
+            "meaning": "giữa, ở giữa",
+            "id": "b03-i25"
+          },
+          {
+            "page": 111,
+            "hanzi": "从",
+            "pinyin": "cóng",
+            "hanViet": "tòng",
+            "wordType": "介",
+            "meaning": "từ",
+            "id": "b03-i26"
+          },
+          {
+            "page": 111,
+            "hanzi": "到",
+            "pinyin": "dào",
+            "hanViet": "đáo",
+            "wordType": "动",
+            "meaning": "đến",
+            "id": "b03-i27"
+          },
+          {
+            "page": 111,
+            "hanzi": "米",
+            "pinyin": "mǐ",
+            "hanViet": "mễ",
+            "wordType": "量",
+            "meaning": "mét",
+            "id": "b03-i28"
+          },
+          {
+            "page": 111,
+            "hanzi": "一直",
+            "pinyin": "yìzhí",
+            "hanViet": "nhất trực",
+            "wordType": "副",
+            "meaning": "thẳng, một mạch",
+            "id": "b03-i29"
+          },
+          {
+            "page": 111,
+            "hanzi": "红绿灯",
+            "pinyin": "hónglǜdēng",
+            "hanViet": "hồng lục đăng",
+            "wordType": "名",
+            "meaning": "đèn xanh đèn đỏ",
+            "id": "b03-i30"
+          },
+          {
+            "page": 111,
+            "hanzi": "绿",
+            "pinyin": "lǜ",
+            "hanViet": "lục",
+            "wordType": "形",
+            "meaning": "xanh lục",
+            "id": "b03-i31"
+          },
+          {
+            "page": 111,
+            "hanzi": "灯",
+            "pinyin": "dēng",
+            "hanViet": "đăng",
+            "wordType": "名",
+            "meaning": "đèn",
+            "id": "b03-i32"
+          },
+          {
+            "page": 111,
+            "hanzi": "往",
+            "pinyin": "wǎng",
+            "hanViet": "vãng",
+            "wordType": "介",
+            "meaning": "qua, tới",
+            "id": "b03-i33"
+          },
+          {
+            "page": 111,
+            "hanzi": "左",
+            "pinyin": "zuǒ",
+            "hanViet": "tả",
+            "wordType": "名",
+            "meaning": "trái",
+            "id": "b03-i34"
+          },
+          {
+            "page": 111,
+            "hanzi": "右",
+            "pinyin": "yòu",
+            "hanViet": "hữu",
+            "wordType": "名",
+            "meaning": "phải",
+            "id": "b03-i35"
+          },
+          {
+            "page": 111,
+            "hanzi": "拐",
+            "pinyin": "guǎi",
+            "hanViet": "quải",
+            "wordType": "动",
+            "meaning": "rẽ",
+            "id": "b03-i36"
+          },
+          {
+            "page": 111,
+            "hanzi": "马路",
+            "pinyin": "mǎlù",
+            "hanViet": "mã lộ",
+            "wordType": "名",
+            "meaning": "đường lớn, đường phố",
+            "id": "b03-i37"
+          },
+          {
+            "page": 111,
+            "hanzi": "路",
+            "pinyin": "lù",
+            "hanViet": "lộ",
+            "wordType": "名",
+            "meaning": "đường",
+            "id": "b03-i38"
+          },
+          {
+            "page": 111,
+            "hanzi": "座",
+            "pinyin": "zuò",
+            "hanViet": "tọa",
+            "wordType": "量",
+            "meaning": "tòa, chiếc (dùng cho nhà, núi...)",
+            "id": "b03-i39"
+          },
+          {
+            "page": 111,
+            "hanzi": "白色",
+            "pinyin": "báisè",
+            "hanViet": "bạch sắc",
+            "wordType": "形",
+            "meaning": "màu trắng",
+            "id": "b03-i40"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          110,
+          111
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì Notes - Chú thích",
+        "origin": "source",
+        "items": [
+          {
+            "page": 112,
+            "title": "离这儿有多远？",
+            "explanation": "句中“有”表示估量。例如：“有” in the sentence denotes estimation or assessment, e.g. “有” trong câu biểu thị sự ước lượng. Ví dụ:\n(1) 她有二十岁。\n(2) 从这儿到博物馆有两三公里。",
+            "id": "b04-i01"
+          },
+          {
+            "page": 112,
+            "title": "有七八百米",
+            "explanation": "汉语用相邻的两个数词连用表示概数。例如：When two (usually neighbouring) numerals are used together, they suggest an approximate number, amount, or quantity, e.g. Trong tiếng Hán sử dụng hai con số liền nhau biểu thị số xấp xỉ. Ví dụ: 五六百米、三四公里、十七八个、二十三四岁",
+            "id": "b04-i02"
+          },
+          {
+            "page": 112,
+            "title": "多……？",
+            "explanation": "汉语用“多 + 远/高/大/重/长?” 询问距离、高度、年龄、面积、重量、长度等。\nIn Chinese one use “多 + 远 (far) / 高 (tall) / 大 (large) / 重 (weight) / 长 (long)?” etc., to ask about distance, height, size/age, weight, length, etc.\nTrong tiếng Hán dùng “多 + 远/高/大/重/长 ?” dùng để hỏi cự li, độ cao, tuổi tác, diện tích, trọng lượng, độ dài...\n1. 问距离 Asking about distance: Hỏi cự ly\nA: 从学校到博物馆（有）多远？\nB: 有五六公里。\n2. 问高度 Asking about height: Hỏi độ cao\nA: 你多高？\nB: 一米七八。\n3. 问年龄 Asking about age: Hỏi tuổi tác\nA: 小王多大？\nB: 他二十岁。\n4. 问重量 Asking about weight Hỏi trọng lượng:\nA: 这个箱子多重？\nB: 20 公斤。\n5. 问长度 Asking about length Hỏi độ dài:\nA: 长江有多长？\nB: 6300 多公里。",
+            "id": "b04-i03"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          112
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Phương vị từ",
+        "sourceHeading": "四 语法 Yǔfǎ Grammar - Ngữ pháp",
+        "origin": "source",
+        "instructions": "表示方向位置的名词叫方位词。汉语的方位词有：",
+        "items": [
+          {
+            "page": 113,
+            "title": "方位词表",
+            "explanation": "Phương vị từ chỉ phương hướng và vị trí.",
+            "columns": [
+              "",
+              "东",
+              "西",
+              "南",
+              "北",
+              "前",
+              "后",
+              "左",
+              "右",
+              "上",
+              "下",
+              "里",
+              "外"
+            ],
+            "rows": [
+              [
+                "边 biān",
+                "东边",
+                "西边",
+                "南边",
+                "北边",
+                "前边",
+                "后边",
+                "左边",
+                "右边",
+                "上边",
+                "下边",
+                "里边",
+                "外边"
+              ]
+            ],
+            "id": "b05-i01"
+          },
+          {
+            "page": 114,
+            "title": "Cách dùng phương vị từ",
+            "explanation": "Phương vị từ định ngữ khi phía sau phải thêm “的”.",
+            "examples": [
+              {
+                "hanzi": "外边儿的教室",
+                "pinyin": "wàibianr de jiàoshì",
+                "meaning": "Phòng học ở bên ngoài",
+                "segments": [
+                  {
+                    "text": "外边儿",
+                    "role": "other"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "教室",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "里边儿的房间",
+                "pinyin": "lǐbianr de fángjiān",
+                "meaning": "Phòng ở bên trong",
+                "segments": [
+                  {
+                    "text": "里边儿",
+                    "role": "other"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "房间",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "前边儿的同学",
+                "pinyin": "qiánbianr de tóngxué",
+                "meaning": "Bạn học ở phía trước",
+                "segments": []
+              }
+            ],
+            "id": "b05-i02"
+          },
+          {
+            "id": "b05-i03",
+            "page": 114,
+            "title": "Chức năng phương vị từ (chủ ngữ / tân ngữ / định ngữ / trung tâm ngữ)",
+            "explanation": "方位词跟名词一样可以在句中作主语、宾语、定语或中心语。",
+            "examples": [
+              {
+                "hanzi": "（1）里边有人。",
+                "pinyin": "Lǐbian yǒu rén.",
+                "meaning": "Bên trong có người.",
+                "segments": []
+              },
+              {
+                "hanzi": "（2）邮局在西边。",
+                "pinyin": "Yóujú zài xībian.",
+                "meaning": "Bưu điện ở phía tây.",
+                "segments": []
+              },
+              {
+                "hanzi": "（3）左边的椅子是我的。",
+                "pinyin": "Zuǒbian de yǐzi shì wǒ de.",
+                "meaning": "Chiếc ghế bên trái là của tôi.",
+                "segments": []
+              },
+              {
+                "hanzi": "（4）前边的学生是我们班的。",
+                "pinyin": "Qiánbian de xuésheng shì wǒmen bān de.",
+                "meaning": "Học sinh phía trước là lớp chúng tôi.",
+                "segments": []
+              },
+              {
+                "hanzi": "（5）图书馆里边有很多阅览室。",
+                "pinyin": "Túshūguǎn lǐbian yǒu hěn duō yuèlǎnshì.",
+                "meaning": "Bên trong thư viện có nhiều phòng đọc.",
+                "segments": []
+              }
+            ]
+          },
+          {
+            "id": "b05-i04",
+            "page": 114,
+            "title": "Phương vị từ làm trung tâm ngữ & lược bớt “边”",
+            "explanation": "1. 方位词作中心语时，前边一般不用“的”。(Khi phương vị từ làm trung tâm ngữ, phía trước không dùng “的”.)\n2. “里边”和“上边”和前边的名词结合时，“边”常常省略。\n3. 在国名和地名后边，不能再用“里”。(Phía sau tên nước và tên địa phương không thể dùng “里”.)",
+            "examples": [
+              {
+                "hanzi": "教室里边 / 学校外边 / 邮局东边",
+                "pinyin": "jiàoshì lǐbian / xuéxiào wàibian / yóujú dōngbian",
+                "meaning": "trong phòng học / ngoài trường / phía đông bưu điện",
+                "segments": []
+              },
+              {
+                "hanzi": "（7）屋子里有很多人。",
+                "pinyin": "Wūzi lǐ yǒu hěn duō rén.",
+                "meaning": "Trong phòng có rất nhiều người.",
+                "segments": []
+              },
+              {
+                "hanzi": "（8）桌子上有很多书。",
+                "pinyin": "Zhuōzi shàng yǒu hěn duō shū.",
+                "meaning": "Trên bàn có rất nhiều sách.",
+                "segments": []
+              },
+              {
+                "hanzi": "不能说：* 在中国里  * 在北京里",
+                "pinyin": "Bù néng shuō: * zài Zhōngguó lǐ  * zài Běijīng lǐ",
+                "meaning": "Không thể nói: * 在中国里  * 在北京里",
+                "segments": []
+              }
+            ]
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          113,
+          114
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Biểu đạt sự tồn tại",
+        "sourceHeading": "(二) 存在的表达 Expressions of being",
+        "origin": "source",
+        "instructions": "“在”表示某事物的方位和处所",
+        "items": [
+          {
+            "page": 114,
+            "title": "在",
+            "explanation": "“在” biểu thị phương vị và nơi chốn của một sự vật nào đó.",
+            "examples": [],
+            "id": "b06-i01",
+            "formula": [
+              {
+                "text": "名词（表示人或事物） + 在 + 方位词/处所词语",
+                "role": "other"
+              }
+            ],
+            "columns": [
+              "名词 Danh từ",
+              "在",
+              "方位/处所词 phương vị/chỉ nơi chốn"
+            ],
+            "rows": [
+              [
+                "邮局",
+                "在",
+                "东边。"
+              ],
+              [
+                "食堂",
+                "在",
+                "那边。"
+              ],
+              [
+                "玛丽",
+                "在",
+                "教室里（边）。"
+              ]
+            ]
+          },
+          {
+            "page": 115,
+            "title": "有",
+            "explanation": "“有” biểu thị sự tồn tại của người hoặc vật nào đó.",
+            "examples": [],
+            "id": "b06-i02",
+            "formula": [
+              {
+                "text": "方位词/处所词语 + 有 + 名词（表示存在的人或物）",
+                "role": "other"
+              }
+            ],
+            "columns": [
+              "处所词语 từ chỉ nơi chốn",
+              "（没）有",
+              "事物名词/数量名词组 danh từ / tổ hợp danh từ số lượng từ"
+            ],
+            "rows": [
+              [
+                "学校里边",
+                "有",
+                "一个邮局。"
+              ],
+              [
+                "邮局旁边",
+                "有",
+                "一个商店。"
+              ],
+              [
+                "门前",
+                "有",
+                "很多自行车。"
+              ],
+              [
+                "我的宿舍里",
+                "没有",
+                "电话。"
+              ]
+            ]
+          },
+          {
+            "id": "b06-i03",
+            "page": 115,
+            "title": "3. 是",
+            "explanation": "当知道某处有某人或某物时，要求确指某人是谁、某物是什么时，用：“方位词/处所词 + 是 + 名词”。",
+            "formula": [
+              {
+                "text": "方位词/处所词 + 是 + 名词",
+                "role": "other"
+              }
+            ],
+            "columns": [
+              "处所词语",
+              "是",
+              "事物名词"
+            ],
+            "rows": [
+              [
+                "这个包里",
+                "是",
+                "什么东西？"
+              ],
+              [
+                "这个包里",
+                "是",
+                "书和词典。"
+              ],
+              [
+                "玛丽前边",
+                "是",
+                "麦克。"
+              ]
+            ]
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          114,
+          115
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Giới từ “离”、“从”、“往”",
+        "sourceHeading": "(三) 介词“离”、“从”、“往” Prepositions “离”, “从”, “往”",
+        "origin": "source",
+        "instructions": "介词“离”、“从”、“往”都可以和处所词一起放在动词前边作状语，表示动作地点、起点、方向等。",
+        "items": [
+          {
+            "page": 116,
+            "title": "离",
+            "explanation": "表示距离：离 + 处所词 (Biểu thị cự ly: 离 + từ chỉ địa điểm)",
+            "examples": [
+              {
+                "hanzi": "北京离上海 1462 公里。",
+                "pinyin": "běijīng lí shànghǎi yì sì liù èr gōnglǐ.",
+                "meaning": "Bắc Kinh cách Thượng Hải 1462 ki-lô-mét.",
+                "segments": [
+                  {
+                    "text": "北京",
+                    "role": "other"
+                  },
+                  {
+                    "text": "离",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "上海 ",
+                    "role": "other"
+                  },
+                  {
+                    "text": "1462 公里",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "（上海离北京 1462 公里。）",
+                "pinyin": "(Shànghǎi lí Běijīng 1462 gōnglǐ.)",
+                "meaning": "(Thượng Hải cách Bắc Kinh 1462 km.)",
+                "segments": []
+              },
+              {
+                "hanzi": "不能说：* 北京从上海 1462 公里。（* 上海从北京 1462 公里。）",
+                "pinyin": "Bù néng shuō: * Běijīng cóng Shànghǎi 1462 gōnglǐ.",
+                "meaning": "Không thể nói: * 北京从上海 1462 公里。",
+                "segments": []
+              }
+            ],
+            "id": "b07-i01"
+          },
+          {
+            "id": "b07-i02",
+            "page": 116,
+            "title": "从",
+            "explanation": "表示起点：从 + 方位词/处所词/时间词 (Biểu thị điểm xuất phát)",
+            "examples": [
+              {
+                "hanzi": "（2）太阳从东边升起。",
+                "pinyin": "Tàiyáng cóng dōngbian shēngqǐ.",
+                "meaning": "Mặt trời mọc từ phía đông.",
+                "segments": []
+              },
+              {
+                "hanzi": "（3）他从美国来中国。",
+                "pinyin": "Tā cóng Měiguó lái Zhōngguó.",
+                "meaning": "Anh ấy từ Mỹ đến Trung Quốc.",
+                "segments": []
+              },
+              {
+                "hanzi": "（4）我们从八点开始上课。",
+                "pinyin": "Wǒmen cóng bā diǎn kāishǐ shàng kè.",
+                "meaning": "Chúng tôi bắt đầu học từ 8 giờ.",
+                "segments": []
+              },
+              {
+                "hanzi": "（5）玛丽从学校去大使馆。",
+                "pinyin": "Mǎlì cóng xuéxiào qù dàshǐguǎn.",
+                "meaning": "Mary từ trường đến đại sứ quán.",
+                "segments": []
+              }
+            ]
+          },
+          {
+            "id": "b07-i03",
+            "page": 117,
+            "title": "往",
+            "explanation": "表示方向：往 + 方位词/处所词 (Biểu thị phương hướng)",
+            "examples": [
+              {
+                "hanzi": "（6）从这儿往东走。",
+                "pinyin": "Cóng zhèr wǎng dōng zǒu.",
+                "meaning": "Từ đây đi về phía đông.",
+                "segments": []
+              },
+              {
+                "hanzi": "（7）我要往那边去，你呢？",
+                "pinyin": "Wǒ yào wǎng nàbian qù, nǐ ne?",
+                "meaning": "Tôi muốn đi về phía kia, còn bạn?",
+                "segments": []
+              },
+              {
+                "hanzi": "（8）往前一直走就是博物馆。",
+                "pinyin": "Wǎng qián yìzhí zǒu jiù shì bówùguǎn.",
+                "meaning": "Đi thẳng về phía trước chính là bảo tàng.",
+                "segments": []
+              }
+            ]
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          116,
+          117
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "tone",
+        "title": "Ngữ âm",
+        "sourceHeading": "五 语音 Yǔyīn Phonetics - Ngữ âm",
+        "origin": "source",
+        "instructions": "动词“有”、“是”表示存在时要轻读。",
+        "items": [
+          {
+            "page": 117,
+            "speaker": "A",
+            "hanzi": "学校里边有’邮局吗？",
+            "pinyin": "Xuéxiào lǐbian yǒu ’yóujú ma?",
+            "meaning": "Trong trường học có bưu điện không?",
+            "id": "b08-i01"
+          },
+          {
+            "page": 117,
+            "speaker": "B",
+            "hanzi": "学校里边有’邮局。",
+            "pinyin": "Xuéxiào lǐbian yǒu ’yóujú.",
+            "meaning": "Trong trường học có bưu điện.",
+            "id": "b08-i02"
+          },
+          {
+            "id": "b08-i03",
+            "page": 117,
+            "speaker": "A",
+            "hanzi": "宿舍楼东边儿是’什么地方？",
+            "pinyin": "Sùshèlóu dōngbianr shì ’shénme dìfang?",
+            "meaning": "Phía đông tòa ký túc xá là nơi nào?"
+          },
+          {
+            "id": "b08-i04",
+            "page": 117,
+            "speaker": "B",
+            "hanzi": "宿舍楼东边儿是一个’足球场。",
+            "pinyin": "Sùshèlóu dōngbianr shì yí ge ’zúqiúchǎng.",
+            "meaning": "Phía đông tòa ký túc xá là một sân bóng đá."
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          117
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Bài tập ngữ âm",
+        "sourceHeading": "六 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "辨音辨调",
+        "items": [
+          {
+            "page": 117,
+            "prompt": "Phân biệt âm thanh, thanh điệu",
+            "columns": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "rows": [
+              [
+                "dìfang",
+                "dīfáng",
+                "zúqiú",
+                "chūqiū"
+              ],
+              [
+                "gōnglǐ",
+                "kōngqì",
+                "zhōngjiān",
+                "zhòngdiǎn"
+              ],
+              [
+                "yìzhí",
+                "yì zhī",
+                "dà lóu",
+                "dǎ qiú"
+              ]
+            ],
+            "id": "b09-i01"
+          },
+          {
+            "id": "b09-i02",
+            "page": 117,
+            "prompt": "(2) 多音节词 Multisyllabic liaison Đọc liền nhiều âm tiết",
+            "rows": [
+              [
+                "dōngbian",
+                "xībian",
+                "nánbian",
+                "běibian"
+              ],
+              [
+                "shàngbian",
+                "xiàbian",
+                "zuǒbian",
+                "yòubian"
+              ],
+              [
+                "lǐbian",
+                "wàibian",
+                "qiánbian",
+                "hòubian"
+              ]
+            ]
+          },
+          {
+            "id": "b09-i03",
+            "page": 117,
+            "prompt": "(3) 朗读 Read out the following phrases Đọc thành tiếng (trang PDF 117–118)",
+            "rows": [
+              [
+                "往前走",
+                "往后走",
+                "往左走",
+                "往右走"
+              ],
+              [
+                "往东跑",
+                "往西开",
+                "往南看",
+                "往北去"
+              ],
+              [
+                "往里坐",
+                "往外坐",
+                "往左拐",
+                "往右拐"
+              ],
+              [
+                "食堂在哪儿",
+                "图书馆在哪儿",
+                "医院在哪儿",
+                ""
+              ],
+              [
+                "邮局在哪儿",
+                "博物馆在哪儿",
+                "银行在哪儿",
+                ""
+              ],
+              [
+                "到学校",
+                "到医院",
+                "到北京",
+                ""
+              ],
+              [
+                "到红绿灯那儿",
+                "去朋友那儿",
+                "在老师那儿",
+                ""
+              ],
+              [
+                "离家不远",
+                "离学校很近",
+                "离这儿很远",
+                ""
+              ],
+              [
+                "有多长",
+                "有多远",
+                "有多大",
+                ""
+              ]
+            ]
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          117,
+          118
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词 Supplementary words",
+        "origin": "source",
+        "instructions": "Từ bổ sung",
+        "items": [
+          {
+            "page": 118,
+            "hanzi": "平方米",
+            "pinyin": "píngfāngmǐ",
+            "wordType": "",
+            "meaning": "mét vuông",
+            "id": "b10-i01",
+            "hanViet": "bình phương mễ"
+          },
+          {
+            "page": 118,
+            "hanzi": "高",
+            "pinyin": "gāo",
+            "wordType": "",
+            "meaning": "high; tall / cao",
+            "id": "b10-i02",
+            "hanViet": "cao"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          118
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "替换 Substitution exercises",
+        "origin": "source",
+        "instructions": "Bài tập thay thế",
+        "items": [
+          {
+            "page": 118,
+            "prompt": "Mẫu:\nA: 这个包里有什么？\nB: 有一些书和一本词典。\nTừ/cụm từ thay thế (lần lượt): 一个手机/两本书；一件毛衣/一些日用品；两本杂志/一些照片；几个橘子/一些中药",
+            "id": "b11-i04",
+            "answer": [
+              "A: 这个包里有什么？\nB: 有一个手机和两本书。",
+              "A: 这个包里有什么？\nB: 有一件毛衣和一些日用品。",
+              "A: 这个包里有什么？\nB: 有两本杂志和一些照片。",
+              "A: 这个包里有什么？\nB: 有几个橘子和一些中药。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 118,
+            "prompt": "Mẫu:\nA: 学校里边有邮局吗？\nB: 有。\nTừ/cụm từ thay thế (lần lượt): 银行；医院；书店；饭店",
+            "id": "b11-i05",
+            "answer": [
+              "A: 学校里边有银行吗？\nB: 有。",
+              "A: 学校里边有医院吗？\nB: 有。",
+              "A: 学校里边有书店吗？\nB: 有。",
+              "A: 学校里边有饭店吗？\nB: 有。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 119,
+            "prompt": "Mẫu:\nA: 邮局在哪儿？\nB: 在东边。\nA: 离这儿远不远？\nB: 不远。\nTừ/cụm từ thay thế (lần lượt): 西边；前边；南边；后边；北边；里边",
+            "id": "b11-i06",
+            "answer": [
+              "A: 邮局在哪儿？\nB: 在西边。\nA: 离这儿远不远？\nB: 不远。",
+              "A: 邮局在哪儿？\nB: 在前边。\nA: 离这儿远不远？\nB: 不远。",
+              "A: 邮局在哪儿？\nB: 在南边。\nA: 离这儿远不远？\nB: 不远。",
+              "A: 邮局在哪儿？\nB: 在后边。\nA: 离这儿远不远？\nB: 不远。",
+              "A: 邮局在哪儿？\nB: 在北边。\nA: 离这儿远不远？\nB: 不远。",
+              "A: 邮局在哪儿？\nB: 在里边。\nA: 离这儿远不远？\nB: 不远。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 119,
+            "prompt": "Mẫu:\nA: 去邮局怎么走？\nB: 从这儿一直往东走，到红绿灯那儿往右拐。\nTừ/cụm từ thay thế (lần lượt): 西；南；北；前",
+            "id": "b11-i07",
+            "answer": [
+              "A: 去邮局怎么走？\nB: 从这儿一直往西走，到红绿灯那儿往右拐。",
+              "A: 去邮局怎么走？\nB: 从这儿一直往南走，到红绿灯那儿往右拐。",
+              "A: 去邮局怎么走？\nB: 从这儿一直往北走，到红绿灯那儿往右拐。",
+              "A: 去邮局怎么走？\nB: 从这儿一直往前走，到红绿灯那儿往右拐。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 119,
+            "prompt": "Mẫu:\nA: 学校西边是什么地方？\nB: 西边是一个超市。\nTừ/cụm từ thay thế (lần lượt): 医院；书店；邮局；博物馆",
+            "id": "b11-i08",
+            "answer": [
+              "A: 学校西边是什么地方？\nB: 西边是一个医院。",
+              "A: 学校西边是什么地方？\nB: 西边是一个书店。",
+              "A: 学校西边是什么地方？\nB: 西边是一个邮局。",
+              "A: 学校西边是什么地方？\nB: 西边是一个博物馆。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 119,
+            "prompt": "Mẫu:\nA: 博物馆有多远？\nB: 大概七八百米。\nTừ/cụm từ thay thế (lần lượt): 这个房间/大/二三十平方米；那个楼/高/三四百米；这个箱子/重/二三十公斤；那条河/长/四五千公里",
+            "id": "b11-i09",
+            "answer": [
+              "A: 这个房间有多大？\nB: 大概二三十平方米。",
+              "A: 那个楼有多高？\nB: 大概三四百米。",
+              "A: 这个箱子有多重？\nB: 大概二三十公斤。",
+              "A: 那条河有多长？\nB: 大概四五千公里。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          118,
+          119
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "multiple-choice",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "选词填空 Choose the right words to fill in the blanks",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống",
+        "items": [
+          {
+            "page": 120,
+            "prompt": "(1) ________ 这儿一直往前走，到红绿灯那儿往左拐。",
+            "options": [
+              {
+                "id": "A",
+                "text": "在"
+              },
+              {
+                "id": "B",
+                "text": "离"
+              },
+              {
+                "id": "C",
+                "text": "从"
+              },
+              {
+                "id": "D",
+                "text": "到"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i01"
+          },
+          {
+            "page": 120,
+            "prompt": "(2) 我们学校就 ________ 公园东边。",
+            "options": [
+              {
+                "id": "A",
+                "text": "是"
+              },
+              {
+                "id": "B",
+                "text": "在"
+              },
+              {
+                "id": "C",
+                "text": "有"
+              },
+              {
+                "id": "D",
+                "text": "从"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i02"
+          },
+          {
+            "page": 120,
+            "prompt": "(3) 我 ________ 学校去公园，她 ________ 家去。",
+            "options": [
+              {
+                "id": "A",
+                "text": "在"
+              },
+              {
+                "id": "B",
+                "text": "离"
+              },
+              {
+                "id": "C",
+                "text": "往"
+              },
+              {
+                "id": "D",
+                "text": "从"
+              }
+            ],
+            "answer": [
+              "D",
+              "C"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i03"
+          },
+          {
+            "page": 120,
+            "prompt": "(4) 邮局东边 ________ 中国银行。",
+            "options": [
+              {
+                "id": "A",
+                "text": "有"
+              },
+              {
+                "id": "B",
+                "text": "在"
+              },
+              {
+                "id": "C",
+                "text": "是"
+              },
+              {
+                "id": "D",
+                "text": "到"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i04"
+          },
+          {
+            "page": 120,
+            "prompt": "(5) 学校西边 ________ 超市、公园和书店，还 ________ 一个电影院。",
+            "options": [
+              {
+                "id": "A",
+                "text": "是"
+              },
+              {
+                "id": "B",
+                "text": "在"
+              },
+              {
+                "id": "C",
+                "text": "有"
+              },
+              {
+                "id": "D",
+                "text": "往"
+              }
+            ],
+            "answer": [
+              "A",
+              "C"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i05"
+          },
+          {
+            "page": 120,
+            "prompt": "(6) 我先去上海，再 ________ 上海去广州。",
+            "options": [
+              {
+                "id": "A",
+                "text": "在"
+              },
+              {
+                "id": "B",
+                "text": "离"
+              },
+              {
+                "id": "C",
+                "text": "从"
+              },
+              {
+                "id": "D",
+                "text": "给"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i06"
+          },
+          {
+            "page": 120,
+            "prompt": "(7) 我常 ________ 爸爸妈妈打电话，不常写信。",
+            "options": [
+              {
+                "id": "A",
+                "text": "跟"
+              },
+              {
+                "id": "B",
+                "text": "往"
+              },
+              {
+                "id": "C",
+                "text": "给"
+              },
+              {
+                "id": "D",
+                "text": "到"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i07"
+          },
+          {
+            "page": 120,
+            "prompt": "(8) 明天我 ________ 朋友一起去商店买东西。",
+            "options": [
+              {
+                "id": "A",
+                "text": "跟"
+              },
+              {
+                "id": "B",
+                "text": "给"
+              },
+              {
+                "id": "C",
+                "text": "从"
+              },
+              {
+                "id": "D",
+                "text": "在"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i08"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          120
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "完成会话 Complete the dialogues",
+        "origin": "source",
+        "instructions": "Hoàn thành hội thoại",
+        "items": [
+          {
+            "page": 120,
+            "prompt": "A: ____________________?\nB: 这是我的书包。",
+            "id": "b13-i01",
+            "answer": [
+              "这是谁的书包"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 120,
+            "prompt": "A: ____________________?\nB: 里边有一个手机。",
+            "id": "b13-i02",
+            "answer": [
+              "书包里边有什么"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 120,
+            "prompt": "A: ____________________?\nB: 我的手机是新的。",
+            "id": "b13-i03",
+            "answer": [
+              "你的手机是新的还是旧的"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 121,
+            "prompt": "A: ____________________?\nB: 还有一个钱包（qiánbāo: wallet）。（ví tiền）",
+            "id": "b13-i04",
+            "answer": [
+              "还有什么"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 121,
+            "prompt": "A: ____________________?\nB: 我的钱包是黑色的。",
+            "id": "b13-i05",
+            "answer": [
+              "你的钱包是什么颜色的"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 121,
+            "prompt": "A: ____________________?\nB: 钱包里有五百多块钱。",
+            "id": "b13-i06",
+            "answer": [
+              "钱包里有多少钱"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 121,
+            "prompt": "A: ____________________?\nB: 还有一本汉语词典。",
+            "id": "b13-i07",
+            "answer": [
+              "书包里还有什么"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          120,
+          121
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句 Correct the sentences",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 121,
+            "prompt": "(1) 博物馆是马路的东边。",
+            "id": "b14-i01",
+            "answer": [
+              "博物馆在马路的东边。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 121,
+            "prompt": "(2) 你喝咖啡或者喝茶？",
+            "id": "b14-i02",
+            "answer": [
+              "你喝咖啡还是喝茶？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 121,
+            "prompt": "(3) 我们学校图书馆很多有中文书。",
+            "id": "b14-i03",
+            "answer": [
+              "我们学校图书馆有很多中文书。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 121,
+            "prompt": "(4) 我们班有十七、十八个学生。",
+            "id": "b14-i04",
+            "answer": [
+              "我们班有十七八个学生。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 121,
+            "prompt": "(5) 桌子上有一些本书。",
+            "id": "b14-i05",
+            "answer": [
+              "桌子上有一些书。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 121,
+            "prompt": "(6) 今天的天气一点儿冷。",
+            "id": "b14-i06",
+            "answer": [
+              "今天的天气有一点儿冷。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          121
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "open-writing",
+        "title": "Trả lời câu hỏi theo tình huống thực tế",
+        "sourceHeading": "根据实际情况回答下列问题 Answer the questions according to actual situations",
+        "origin": "source",
+        "instructions": "Trả lời câu hỏi theo tình huống thực tế",
+        "items": [
+          {
+            "page": 121,
+            "prompt": "(1) 你住哪儿？",
+            "id": "b15-i01",
+            "answer": [
+              "我住在学校的宿舍里。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b15-i02",
+            "page": 122,
+            "prompt": "(2) 你住的地方离学校远吗？"
+          },
+          {
+            "id": "b15-i03",
+            "page": 122,
+            "prompt": "(3) 你每天怎么来学校？"
+          },
+          {
+            "id": "b15-i04",
+            "page": 122,
+            "prompt": "(4) 你住的地方有书店吗？"
+          },
+          {
+            "id": "b15-i05",
+            "page": 122,
+            "prompt": "(5) 你常去书店买书吗？"
+          },
+          {
+            "id": "b15-i06",
+            "page": 122,
+            "prompt": "(6) 你骑车去还是坐车去？"
+          },
+          {
+            "id": "b15-i07",
+            "page": 122,
+            "prompt": "(7) 你一个人去还是跟朋友一起去？"
+          },
+          {
+            "id": "b15-i08",
+            "page": 122,
+            "prompt": "(8) 你喜欢看什么书？"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          121,
+          122
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Nói theo nội dung tranh",
+        "sourceHeading": "看图说话",
+        "origin": "source",
+        "instructions": "Describe the pictures Nói theo nội dung tranh",
+        "items": [
+          {
+            "page": 122,
+            "prompt": "例：A: 车站在哪儿？ B: 车站在北边。\nA: 车站西边是什么地方？ B: 是旅馆。\nNhìn hai tranh PDF 122–123: (1) bản đồ đường phố, (2) vị trí các nhân vật trên xe. Dùng từ chỉ phương hướng/vị trí để hỏi đáp.",
+            "answerSource": "model-suggested",
+            "id": "b16-i01",
+            "answer": [
+              "A: 银行在哪儿？ B: 银行在马路西边。",
+              "A: 电影院在哪儿？ B: 电影院在马路东边。",
+              "A: 王老师坐在哪儿？ B: 王老师坐在山本幸子和林老师中间。",
+              "A: 林老师旁边是谁？ B: 是王老师。"
+            ]
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          122
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Diễn đạt thành đoạn văn",
+        "sourceHeading": "成段表达",
+        "origin": "source",
+        "instructions": "Express yourself Diễn đạt thành đoạn văn",
+        "items": [
+          {
+            "page": 123,
+            "hanzi": "我迷路了",
+            "pinyin": "Wǒ mí lù le",
+            "meaning": "Tôi bị lạc đường",
+            "id": "b17-i01"
+          },
+          {
+            "page": 123,
+            "hanzi": "星期天，我一个人去城里玩儿。要回学校的时候，已经很晚了。我迷路了，不知道公共汽车站在哪儿。",
+            "pinyin": "Xīngqītiān, wǒ yí gè rén qù chéng lǐ wánr. Yào huí xuéxiào de shíhou, yǐjīng hěn wǎn le. Wǒ mí lù le, bù zhīdào gōnggòng qìchē zhàn zài nǎr.",
+            "meaning": "Chủ nhật, tôi đi chơi một mình trong thành phố. Lúc muốn về trường thì đã rất muộn rồi. Tôi bị lạc đường, không biết trạm xe buýt ở đâu.",
+            "id": "b17-i02"
+          },
+          {
+            "page": 123,
+            "hanzi": "我问一个人，去语言大学怎么坐车，那个人说，他不是北京人，不知道。这时候来了一辆出租车。",
+            "pinyin": "Wǒ wèn yí gè rén, qù Yǔyán Dàxué zěnme zuò chē, nà gè rén shuō, tā bú shì Běijīng rén, bù zhīdào. Zhè shíhòu lái le yí liàng chūzū chē.",
+            "meaning": "Tôi hỏi một người xem đi Đại học Ngôn ngữ đi xe thế nào, người đó nói anh ấy không phải người Bắc Kinh, không biết. Lúc này có một chiếc taxi tới.",
+            "id": "b17-i03"
+          },
+          {
+            "page": 123,
+            "hanzi": "司机问我：“小姐，你去哪儿？”",
+            "pinyin": "Sījī wèn wǒ: \"Xiǎojiě, nǐ qù nǎr?\"",
+            "meaning": "Tài xế hỏi tôi: \"Cô gái, cô đi đâu?\"",
+            "id": "b17-i04"
+          },
+          {
+            "page": 123,
+            "hanzi": "“回学校，”我说：“能告诉我去语言大学怎么走吗？”",
+            "pinyin": "\"Huí xuéxiào,\" wǒ shuō: \"Néng gàosù wǒ qù Yǔyán Dàxué zěnme zǒu ma?\"",
+            "meaning": "\"Về trường,\" tôi nói: \"Có thể cho tôi biết đi Đại học Ngôn ngữ đi thế nào không?\"",
+            "id": "b17-i05"
+          },
+          {
+            "page": 123,
+            "hanzi": "他说：“上车吧，我送你回学校。”我说：“对不起，我不坐出租车，我要坐公共汽车。”",
+            "pinyin": "Tā shuō: \"Shàng chē ba, wǒ sòng nǐ huí xuéxiào.\" Wǒ shuō: \"Duìbuqǐ, wǒ bú zuò chūzū chē, wǒ yào zuò gōnggòng qìchē.\"",
+            "meaning": "Anh ấy nói: \"Lên xe đi, tôi đưa cô về trường.\" Tôi nói: \"Xin lỗi, tôi không đi taxi, tôi muốn đi xe buýt.\"",
+            "id": "b17-i06"
+          },
+          {
+            "page": 123,
+            "hanzi": "这时候，前边有几个学生，我问他们去语言大学怎么走。一个男生说：“你是留学生吧？”我说：“是，我是语言大学的学生。”他说：“你跟我们一起走吧，我们是北京大学的。你们学校就在我们学校东边。”",
+            "pinyin": "Zhè shíhòu, qiánbian yǒu jǐ gè xuéshēng, wǒ wèn tāmen qù Yǔyán Dàxué zěnme zǒu. Yí gè nánshēng shuō: \"Nǐ shì liúxuéshēng ba?\" Wǒ shuō: \"Shì, wǒ shì Yǔyán Dàxué de xuéshēng.\" Tā shuō: \"Nǐ gēn wǒmen yìqǐ zǒu ba, wǒmen shì Běijīng Dàxué de. Nǐmen xuéxiào jiù zài wǒmen xuéxiào dōngbian.\"",
+            "meaning": "Lúc này, phía trước có mấy học sinh, tôi hỏi các cậu ấy đi Đại học Ngôn ngữ đi thế nào. Một nam sinh nói: \"Bạn là lưu học sinh à?\" Tôi nói: \"Phải, tôi là học sinh Đại học Ngôn ngữ.\" Cậu ấy nói: \"Bạn đi cùng chúng tôi đi, chúng tôi là người Đại học Bắc Kinh. Trường các bạn ở ngay phía đông trường chúng tôi.\"",
+            "id": "b17-i07"
+          },
+          {
+            "page": 123,
+            "hanzi": "我跟他们一起到了车站。他们对我说：“从这儿坐 375 路车，就可以到你们学校。”",
+            "pinyin": "Wǒ gēn tāmen yìqǐ dào le chēzhàn. Tāmen duì wǒ shuō: \"Cóng zhèr zuò 375 lù chē, jiù kěyǐ dào nǐmen xuéxiào.\"",
+            "meaning": "Tôi cùng họ đến trạm xe. Họ nói với tôi: \"Từ đây đi xe số 375, có thể đến trường các bạn.\"",
+            "id": "b17-i08"
+          },
+          {
+            "page": 123,
+            "hanzi": "上车以后，他们给我买票，我给他们钱，他们不要。那个男生",
+            "pinyin": "Shàng chē yǐhòu, tāmen gěi wǒ mǎi piào, wǒ gěi tāmen qián, tāmen bú yào. Nà gè nánshēng",
+            "meaning": "Lên xe rồi, họ mua vé cho tôi, tôi đưa tiền cho họ, họ không lấy. Cậu nam sinh đó",
+            "id": "b17-i09"
+          },
+          {
+            "page": 124,
+            "hanzi": "说：“算了吧，才一块钱。”车到了学校门口，我要下车的时候，想对他们说很多话，可是我只会说“谢谢、再见”。",
+            "pinyin": "shuō: \"Suàn le ba, cái yí kuài qián.\" Chē dào le xuéxiào ménkǒu, wǒ yào xià chē de shíhòu, xiǎng duì tāmen shuō hěn duō huà, kěshì wǒ zhǐ huì shuō \"Xièxie, zàijiàn\".",
+            "meaning": "nói: \"Thôi được rồi, mới có một tệ thôi.\" Xe đến cổng trường, lúc tôi sắp xuống xe, muốn nói với họ rất nhiều lời, thế nhưng tôi chỉ biết nói \"Cảm ơn, tạm biệt\".",
+            "id": "b17-i10"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          123,
+          124
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 124,
+            "hanzi": "迷路",
+            "pinyin": "mí lù",
+            "hanViet": "mê lộ",
+            "wordType": "Động từ",
+            "meaning": "lạc đường",
+            "id": "b18-i01"
+          },
+          {
+            "page": 124,
+            "hanzi": "公共汽车",
+            "pinyin": "gōnggòng qìchē",
+            "hanViet": "công cộng khí xa",
+            "wordType": "Danh từ",
+            "meaning": "xe buýt",
+            "id": "b18-i02"
+          },
+          {
+            "page": 124,
+            "hanzi": "出租车",
+            "pinyin": "chūzūchē",
+            "hanViet": "xuất tô xa",
+            "wordType": "Danh từ",
+            "meaning": "xe taxi",
+            "id": "b18-i03"
+          },
+          {
+            "page": 124,
+            "hanzi": "司机",
+            "pinyin": "sījī",
+            "hanViet": "tư cơ",
+            "wordType": "Danh từ",
+            "meaning": "lái xe",
+            "id": "b18-i04"
+          },
+          {
+            "page": 124,
+            "hanzi": "算了吧",
+            "pinyin": "suàn le ba",
+            "hanViet": "toán liễu ba",
+            "wordType": "Thành ngữ",
+            "meaning": "thôi được rồi",
+            "id": "b18-i05"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          124
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "写汉字",
+        "origin": "source",
+        "items": [
+          {
+            "page": 124,
+            "hanzi": "从",
+            "answerSource": "none",
+            "id": "b19-i01"
+          },
+          {
+            "page": 124,
+            "hanzi": "到",
+            "answerSource": "none",
+            "id": "b19-i02"
+          },
+          {
+            "page": 124,
+            "hanzi": "直",
+            "answerSource": "none",
+            "id": "b19-i03"
+          },
+          {
+            "page": 124,
+            "hanzi": "里",
+            "answerSource": "none",
+            "id": "b19-i04"
+          },
+          {
+            "page": 124,
+            "hanzi": "左",
+            "answerSource": "none",
+            "id": "b19-i05"
+          },
+          {
+            "page": 124,
+            "hanzi": "右",
+            "answerSource": "none",
+            "id": "b19-i06"
+          },
+          {
+            "page": 124,
+            "hanzi": "南",
+            "answerSource": "none",
+            "id": "b19-i07"
+          },
+          {
+            "page": 124,
+            "hanzi": "边",
+            "answerSource": "none",
+            "id": "b19-i08"
+          },
+          {
+            "page": 125,
+            "hanzi": "间",
+            "answerSource": "none",
+            "id": "b19-i09"
+          },
+          {
+            "page": 125,
+            "hanzi": "足",
+            "answerSource": "none",
+            "id": "b19-i10"
+          },
+          {
+            "page": 125,
+            "hanzi": "球",
+            "answerSource": "none",
+            "id": "b19-i11"
+          },
+          {
+            "page": 125,
+            "hanzi": "远",
+            "answerSource": "none",
+            "id": "b19-i12"
+          },
+          {
+            "page": 125,
+            "hanzi": "红",
+            "answerSource": "none",
+            "id": "b19-i13"
+          },
+          {
+            "page": 125,
+            "hanzi": "灯",
+            "answerSource": "none",
+            "id": "b19-i14"
+          },
+          {
+            "page": 125,
+            "hanzi": "往",
+            "answerSource": "none",
+            "id": "b19-i15"
+          },
+          {
+            "page": 125,
+            "hanzi": "路",
+            "answerSource": "none",
+            "id": "b19-i16"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          124,
+          125
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 108,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 109,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 110,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 111,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 112,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 113,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 114,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 115,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 116,
+        "blockIds": [
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 117,
+        "blockIds": [
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 118,
+        "blockIds": [
+          "b09",
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 119,
+        "blockIds": [
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 120,
+        "blockIds": [
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 121,
+        "blockIds": [
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 122,
+        "blockIds": [
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 123,
+        "blockIds": [
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 124,
+        "blockIds": [
+          "b17",
+          "b18",
+          "b19"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 125,
+        "blockIds": [
+          "b19"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v2/l23",
+    "sourceSha256": "fb0613002b1176543dce785d52fb965dade233b3c7f0f583570be514969d4a6b",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 101322,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 18235,
+        "endMs": 20600,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 21845,
+        "endMs": 22440,
+        "tokens": [
+          {
+            "text": "有",
+            "pinyin": "Yǒu",
+            "startMs": 21845,
+            "endMs": 22220
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 23805,
+        "endMs": 25285,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 26465,
+        "endMs": 28300,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 29445,
+        "endMs": 30740,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 32115,
+        "endMs": 34180,
+        "tokens": [
+          {
+            "text": "不",
+            "pinyin": "Bù",
+            "startMs": 32140,
+            "endMs": 32300
+          },
+          {
+            "text": "远",
+            "pinyin": "yuǎn",
+            "startMs": 32300,
+            "endMs": 32640
+          },
+          {
+            "text": "很",
+            "pinyin": "Hěn",
+            "startMs": 33400,
+            "endMs": 33740
+          },
+          {
+            "text": "近",
+            "pinyin": "jìn",
+            "startMs": 33740,
+            "endMs": 34080
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 35455,
+        "endMs": 38350,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 39535,
+        "endMs": 43130,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 52595,
+        "endMs": 57620,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 58925,
+        "endMs": 66175,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 67755,
+        "endMs": 69480,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 70435,
+        "endMs": 74410,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 75715,
+        "endMs": 76830,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 78075,
+        "endMs": 92240,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 93145,
+        "endMs": 94240,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 95145,
+        "endMs": 96090,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b09-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b16-i01": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p14-b16-i01-21.png",
+          "label": "Bản đồ",
+          "width": 623,
+          "height": 391,
+          "role": "question"
+        },
+        {
+          "src": "/curriculum/hanyu/images/p14-b16-i01-22.png",
+          "label": "Vị trí trên xe",
+          "width": 596,
+          "height": 412,
+          "role": "question"
+        }
+      ]
+    },
+    "b09-i03": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

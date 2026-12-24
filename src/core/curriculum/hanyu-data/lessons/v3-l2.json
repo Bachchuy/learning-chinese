@@ -1,0 +1,2288 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v3/l2",
+    "titleHanzi": "第二课 我们那儿的冬天跟北京一样冷",
+    "titleVi": "BÀI 2 Mùa đông ở chỗ chúng tôi lạnh như ở Bắc Kinh",
+    "pdfStart": 31,
+    "pdfEnd": 46,
+    "goals": [
+      "Nói về sự so sánh thời tiết, khí hậu, thời gian",
+      "Diễn đạt sự khác biệt và tương đồng"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc - (一) 我们那儿的冬天跟北京一样冷",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Bài đọc",
+        "items": [
+          {
+            "page": 31,
+            "speaker": "田芳",
+            "hanzi": "罗兰，你们国家的时间跟北京不一样吧？",
+            "pinyin": "Luólán, nǐmen guójiā de shíjiān gēn Běijīng bù yíyàng ba?",
+            "meaning": "La Lan, thời gian nước các bạn không giống với Bắc Kinh phải không?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 31,
+            "speaker": "罗兰",
+            "hanzi": "当然不一样。我们那儿跟北京有七个小时的时差呢。",
+            "pinyin": "Dāngrán bù yíyàng. Wǒmen nàr gēn Běijīng yǒu qī gè xiǎoshí de shíchā ne.",
+            "meaning": "Đương nhiên không giống rồi. Chỗ chúng tôi cách Bắc Kinh bảy tiếng chênh lệch thời gian cơ.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 31,
+            "speaker": "田芳",
+            "hanzi": "你们那儿早还是北京早？",
+            "pinyin": "Nǐmen nàr zǎo háishi Běijīng zǎo?",
+            "meaning": "Chỗ các bạn sớm hay Bắc Kinh sớm?",
+            "id": "b01-i03"
+          },
+          {
+            "page": 31,
+            "speaker": "罗兰",
+            "hanzi": "北京比我们那儿早七个小时。现在在北京是上午八点多，我们那儿才夜里一点多。",
+            "pinyin": "Běijīng bǐ wǒmen nàr zǎo qī gè xiǎoshí. Xiànzài zài Běijīng shì shàngwǔ bā diǎn duō, wǒmen nàr cái yèli yì diǎn duō.",
+            "meaning": "Bắc Kinh sớm hơn chỗ chúng tôi bảy tiếng. Bây giờ ở Bắc Kinh là hơn 8 giờ sáng, chỗ chúng tôi mới hơn 1 giờ đêm.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 31,
+            "speaker": "田芳",
+            "hanzi": "季节跟北京一样吗？",
+            "pinyin": "Jìjié gēn Běijīng yíyàng ma?",
+            "meaning": "Mùa có giống với Bắc Kinh không?",
+            "id": "b01-i05"
+          },
+          {
+            "page": 31,
+            "speaker": "罗兰",
+            "hanzi": "季节跟北京一样，也是春、夏、秋、冬四个季节。",
+            "pinyin": "Jìjié gēn Běijīng yíyàng, yě shì chūn, xià, qiū, dōng sì gè jìjié.",
+            "meaning": "Các mùa giống với Bắc Kinh, cũng là bốn mùa xuân, hạ, thu, đông.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 31,
+            "speaker": "田芳",
+            "hanzi": "气候跟北京一样不一样？",
+            "pinyin": "Qìhòu gēn Běijīng yíyàng bù yíyàng?",
+            "meaning": "Khí hậu có giống với Bắc Kinh không?",
+            "id": "b01-i07"
+          },
+          {
+            "page": 31,
+            "speaker": "罗兰",
+            "hanzi": "不一样。北京的夏天很热，我们那儿夏天没有这么热。",
+            "pinyin": "Bù yíyàng. Běijīng de xiàtiān hěn rè, wǒmen nàr xiàtiān méiyǒu zhème rè.",
+            "meaning": "Không giống. Mùa hè Bắc Kinh rất nóng, mùa hè chỗ chúng tôi không nóng thế này.",
+            "id": "b01-i08"
+          },
+          {
+            "page": 31,
+            "speaker": "田芳",
+            "hanzi": "冬天冷不冷？",
+            "pinyin": "Dōngtiān lěng bù lěng?",
+            "meaning": "Mùa đông có lạnh không?",
+            "id": "b01-i09"
+          },
+          {
+            "page": 32,
+            "speaker": "罗兰",
+            "hanzi": "冬天跟北京一样冷，但是不常刮大风。",
+            "pinyin": "Dōngtiān gēn Běijīng yíyàng lěng, dànshì bù cháng guā dà fēng.",
+            "meaning": "Mùa đông lạnh như Bắc Kinh, nhưng không hay thổi gió lớn.",
+            "id": "b01-i10"
+          },
+          {
+            "page": 32,
+            "speaker": "田芳",
+            "hanzi": "常下雪吗？",
+            "pinyin": "Cháng xià xuě ma?",
+            "meaning": "Hay có tuyết rơi không?",
+            "id": "b01-i11"
+          },
+          {
+            "page": 32,
+            "speaker": "罗兰",
+            "hanzi": "不但常常下雪，而且下得很大。北京呢？",
+            "pinyin": "Búdàn chángcháng xià xuě, érqiě xià de hěn dà. Běijīng ne?",
+            "meaning": "Không những thường xuyên có tuyết rơi, mà còn rơi rất lớn. Còn Bắc Kinh thì sao?",
+            "id": "b01-i12"
+          },
+          {
+            "page": 32,
+            "speaker": "田芳",
+            "hanzi": "北京冬天不常下雪。",
+            "pinyin": "Běijīng dōngtiān bù cháng xià xuě.",
+            "meaning": "Mùa đông Bắc Kinh không hay có tuyết rơi.",
+            "id": "b01-i13"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          31,
+          32
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc - (二) 我跟你不一样",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Bài đọc",
+        "items": [
+          {
+            "page": 32,
+            "speaker": "麦克",
+            "hanzi": "这次你考得怎么样？",
+            "pinyin": "Zhè cì nǐ kǎo de zěnmeyàng?",
+            "meaning": "Lần này cậu thi thế nào?",
+            "id": "b02-i01"
+          },
+          {
+            "page": 32,
+            "speaker": "玛丽",
+            "hanzi": "还可以，综合课考了95分，听力跟阅读一样，都是90分，口语考得不太好，只考了85分。你呢？",
+            "pinyin": "Hái kěyǐ, zōnghé kè kǎo le 95 fēn, tīnglì gēn yuèdú yíyàng, dōu shì 90 fēn, kǒuyǔ kǎo de bú tài hǎo, zhǐ kǎo le 85 fēn. Nǐ ne?",
+            "meaning": "Cũng tạm được, môn Tổng hợp thi được 95 điểm, Nghe hiểu giống Đọc hiểu, đều là 90 điểm, Nói thi không được tốt lắm, chỉ thi được 85 điểm. Còn cậu?",
+            "id": "b02-i02"
+          },
+          {
+            "page": 32,
+            "speaker": "麦克",
+            "hanzi": "你比我考得好。我的阅读跟你考得一样，综合课和听力课都没有你考得好，只得了80分。",
+            "pinyin": "Nǐ bǐ wǒ kǎo de hǎo. Wǒ de yuèdú gēn nǐ kǎo de yíyàng, zōnghé kè hé tīnglì kè dōu méiyǒu nǐ kǎo de hǎo, zhǐ dé le 80 fēn.",
+            "meaning": "Cậu thi tốt hơn tớ. Phần Đọc của tớ thi giống cậu, môn Tổng hợp và Nghe đều không thi tốt bằng cậu, chỉ được 80 điểm.",
+            "id": "b02-i03"
+          },
+          {
+            "page": 32,
+            "speaker": "玛丽",
+            "hanzi": "听写我没考好，有的汉字不会写。",
+            "pinyin": "Tīngxiě wǒ méi kǎo hǎo, yǒu de hànzì bú huì xiě.",
+            "meaning": "Phần Nghe viết tớ thi không tốt, có chữ Hán không biết viết.",
+            "id": "b02-i04"
+          },
+          {
+            "page": 32,
+            "speaker": "麦克",
+            "hanzi": "好了，不谈考试了。我问你，周末有什么打算？出去玩儿吗？",
+            "pinyin": "Hǎo le, bù tán kǎoshì le. Wǒ wèn nǐ, zhōumò yǒu shénme dǎsuàn? Chūqù wánr ma?",
+            "meaning": "Thôi đi, không bàn chuyện thi cử nữa. Tớ hỏi cậu, cuối tuần có dự định gì không? Đi chơi chứ?",
+            "id": "b02-i05"
+          },
+          {
+            "page": 32,
+            "speaker": "玛丽",
+            "hanzi": "出去。最近，我常常到历史博物馆去参观。",
+            "pinyin": "Chūqù. Zuìjìn, wǒ chángcháng dào lìshǐ bówùguǎn qù cānguān.",
+            "meaning": "Đi chứ. Gần đây, tớ hay đến Bảo tàng Lịch sử để tham quan.",
+            "id": "b02-i06"
+          },
+          {
+            "page": 32,
+            "speaker": "麦克",
+            "hanzi": "是吗？你怎么对历史产生兴趣了？",
+            "pinyin": "Shì ma? Nǐ zěnme duì lìshǐ chǎnshēng xìngqù le?",
+            "meaning": "Thế à? Sao cậu lại sinh hứng thú với lịch sử vậy?",
+            "id": "b02-i07"
+          },
+          {
+            "page": 32,
+            "speaker": "玛丽",
+            "hanzi": "学了京剧以后，我就对中国历史产生了兴趣。有一天，我在书店买到了一本画册，是介绍中国历史的。看了以后，就想到历史博物馆去看看。",
+            "pinyin": "Xué le jīngjù yǐhòu, wǒ jiù duì Zhōngguó lìshǐ chǎnshēng le xìngqù. Yǒu yì tiān, wǒ zài shūdiàn mǎi dào le yì běn huàcè, shì jièshào Zhōngguó lìshǐ de. Kàn le yǐhòu, jiù xiǎng dào lìshǐ bówùguǎn qù kànkan.",
+            "meaning": "Sau khi học Kinh kịch, tớ liền sinh hứng thú với lịch sử Trung Quốc. Có một hôm, tớ mua được một tập tranh ở hiệu sách, giới thiệu về lịch sử Trung Quốc. Xem xong, liền muốn đến Bảo tàng Lịch sử xem thử.",
+            "id": "b02-i08"
+          },
+          {
+            "page": 32,
+            "speaker": "麦克",
+            "hanzi": "你打算研究中国历史吗？",
+            "pinyin": "Nǐ dǎsuàn yánjiū Zhōngguó lìshǐ ma?",
+            "meaning": "Cậu định nghiên cứu lịch sử Trung Quốc à?",
+            "id": "b02-i09"
+          },
+          {
+            "page": 33,
+            "speaker": "玛丽",
+            "hanzi": "不，我只是对中国历史感兴趣。",
+            "pinyin": "Bù, wǒ zhǐshì duì Zhōngguó lìshǐ gǎn xìngqù.",
+            "meaning": "Không, tớ chỉ có hứng thú với lịch sử Trung Quốc thôi.",
+            "id": "b02-i10"
+          },
+          {
+            "page": 33,
+            "speaker": "麦克",
+            "hanzi": "我跟你不一样，你喜欢老的，我喜欢新的。我对中国改革开放以后的一切都很感兴趣。",
+            "pinyin": "Wǒ gēn nǐ bù yíyàng, nǐ xǐhuan lǎo de, wǒ xǐhuan xīn de. Wǒ duì Zhōngguó gǎigé kāifàng yǐhòu de yíqiè dōu hěn gǎn xìngqù.",
+            "meaning": "Tớ không giống cậu, cậu thích cái cũ, tớ thích cái mới. Tớ rất có hứng thú với tất cả mọi thứ ở Trung Quốc sau cải cách mở cửa.",
+            "id": "b02-i11"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          32,
+          33
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới - 生词",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "instructions": "Từ mới",
+        "items": [
+          {
+            "page": 33,
+            "hanzi": "国家",
+            "pinyin": "guójiā",
+            "hanViet": "(quốc gia)",
+            "wordType": "(名)",
+            "meaning": "quốc gia",
+            "id": "b03-i01"
+          },
+          {
+            "page": 33,
+            "hanzi": "一样",
+            "pinyin": "yíyàng",
+            "hanViet": "(nhất dạng)",
+            "wordType": "(形)",
+            "meaning": "như nhau, giống nhau",
+            "id": "b03-i02"
+          },
+          {
+            "page": 33,
+            "hanzi": "时差",
+            "pinyin": "shíchā",
+            "hanViet": "(thời sai)",
+            "wordType": "(名)",
+            "meaning": "sự chênh lệch thời gian",
+            "id": "b03-i03"
+          },
+          {
+            "page": 33,
+            "hanzi": "夜",
+            "pinyin": "yè",
+            "hanViet": "(dạ)",
+            "wordType": "(名)",
+            "meaning": "đêm",
+            "id": "b03-i04"
+          },
+          {
+            "page": 33,
+            "hanzi": "季节",
+            "pinyin": "jìjié",
+            "hanViet": "(quý tiết)",
+            "wordType": "(名)",
+            "meaning": "mùa, vụ, thời kỳ",
+            "id": "b03-i05"
+          },
+          {
+            "page": 33,
+            "hanzi": "春(天)",
+            "pinyin": "chūn (tiān)",
+            "hanViet": "(xuân thiên)",
+            "wordType": "(名)",
+            "meaning": "mùa xuân",
+            "id": "b03-i06"
+          },
+          {
+            "page": 33,
+            "hanzi": "夏(天)",
+            "pinyin": "xià (tiān)",
+            "hanViet": "(hạ thiên)",
+            "wordType": "(名)",
+            "meaning": "mùa hè",
+            "id": "b03-i07"
+          },
+          {
+            "page": 33,
+            "hanzi": "秋(天)",
+            "pinyin": "qiū (tiān)",
+            "hanViet": "(thu thiên)",
+            "wordType": "(名)",
+            "meaning": "mùa thu",
+            "id": "b03-i08"
+          },
+          {
+            "page": 33,
+            "hanzi": "热",
+            "pinyin": "rè",
+            "hanViet": "(nhiệt)",
+            "wordType": "(形)",
+            "meaning": "nóng",
+            "id": "b03-i09"
+          },
+          {
+            "page": 33,
+            "hanzi": "冷",
+            "pinyin": "lěng",
+            "hanViet": "(lãnh)",
+            "wordType": "(形)",
+            "meaning": "lạnh",
+            "id": "b03-i10"
+          },
+          {
+            "page": 33,
+            "hanzi": "刮风",
+            "pinyin": "guā fēng",
+            "hanViet": "(quát phong)",
+            "wordType": "",
+            "meaning": "gió thổi",
+            "id": "b03-i11"
+          },
+          {
+            "page": 33,
+            "hanzi": "风",
+            "pinyin": "fēng",
+            "hanViet": "(phong)",
+            "wordType": "(名)",
+            "meaning": "gió",
+            "id": "b03-i12"
+          },
+          {
+            "page": 33,
+            "hanzi": "下雪",
+            "pinyin": "xià xuě",
+            "hanViet": "(hạ tuyết)",
+            "wordType": "",
+            "meaning": "tuyết rơi",
+            "id": "b03-i13"
+          },
+          {
+            "page": 33,
+            "hanzi": "雪",
+            "pinyin": "xuě",
+            "hanViet": "(tuyết)",
+            "wordType": "(名)",
+            "meaning": "tuyết",
+            "id": "b03-i14"
+          },
+          {
+            "page": 33,
+            "hanzi": "下雨",
+            "pinyin": "xià yǔ",
+            "hanViet": "(hạ vũ)",
+            "wordType": "",
+            "meaning": "mưa rơi",
+            "id": "b03-i15"
+          },
+          {
+            "page": 33,
+            "hanzi": "不但……而且……",
+            "pinyin": "búdàn... érqiě...",
+            "hanViet": "(bất đán... nhi thả)",
+            "wordType": "",
+            "meaning": "không những... mà còn",
+            "id": "b03-i16"
+          },
+          {
+            "page": 33,
+            "hanzi": "得",
+            "pinyin": "dé",
+            "hanViet": "(đắc)",
+            "wordType": "(动)",
+            "meaning": "đạt được",
+            "id": "b03-i17"
+          },
+          {
+            "page": 33,
+            "hanzi": "分",
+            "pinyin": "fēn",
+            "hanViet": "(phân)",
+            "wordType": "(量)",
+            "meaning": "điểm",
+            "id": "b03-i18"
+          },
+          {
+            "page": 34,
+            "hanzi": "听写",
+            "pinyin": "tīngxiě",
+            "hanViet": "(thính tả)",
+            "wordType": "(动)",
+            "meaning": "nghe viết, chính tả",
+            "id": "b03-i19"
+          },
+          {
+            "page": 34,
+            "hanzi": "周末",
+            "pinyin": "zhōumò",
+            "hanViet": "(chu mạt)",
+            "wordType": "(名)",
+            "meaning": "cuối tuần",
+            "id": "b03-i20"
+          },
+          {
+            "page": 34,
+            "hanzi": "出去",
+            "pinyin": "chūqu",
+            "hanViet": "(xuất khứ)",
+            "wordType": "(动)",
+            "meaning": "đi ra",
+            "id": "b03-i21"
+          },
+          {
+            "page": 34,
+            "hanzi": "历史",
+            "pinyin": "lìshǐ",
+            "hanViet": "(lịch sử)",
+            "wordType": "(名)",
+            "meaning": "lịch sử",
+            "id": "b03-i22"
+          },
+          {
+            "page": 34,
+            "hanzi": "产生",
+            "pinyin": "chǎnshēng",
+            "hanViet": "(sản sinh)",
+            "wordType": "(动)",
+            "meaning": "sản sinh, nảy sinh, xuất hiện",
+            "id": "b03-i23"
+          },
+          {
+            "page": 34,
+            "hanzi": "画册",
+            "pinyin": "huàcè",
+            "hanViet": "(họa sách)",
+            "wordType": "(名)",
+            "meaning": "tập tranh",
+            "id": "b03-i24"
+          },
+          {
+            "page": 34,
+            "hanzi": "研究",
+            "pinyin": "yánjiū",
+            "hanViet": "(nghiên cứu)",
+            "wordType": "(动、名)",
+            "meaning": "nghiên cứu",
+            "id": "b03-i25"
+          },
+          {
+            "page": 34,
+            "hanzi": "只是",
+            "pinyin": "zhǐshì",
+            "hanViet": "(chỉ thị)",
+            "wordType": "(副)",
+            "meaning": "chỉ là, có điều là",
+            "id": "b03-i26"
+          },
+          {
+            "page": 34,
+            "hanzi": "老",
+            "pinyin": "lǎo",
+            "hanViet": "(lão)",
+            "wordType": "(形)",
+            "meaning": "già, cũ",
+            "id": "b03-i27"
+          },
+          {
+            "page": 34,
+            "hanzi": "改革",
+            "pinyin": "gǎigé",
+            "hanViet": "(cải cách)",
+            "wordType": "(动、名)",
+            "meaning": "cải cách, sửa đổi",
+            "id": "b03-i28"
+          },
+          {
+            "page": 34,
+            "hanzi": "开放",
+            "pinyin": "kāifàng",
+            "hanViet": "(khai phóng)",
+            "wordType": "(动)",
+            "meaning": "mở cửa, rộng mở",
+            "id": "b03-i29"
+          },
+          {
+            "page": 34,
+            "hanzi": "一切",
+            "pinyin": "yíqiè",
+            "hanViet": "(nhất thiết)",
+            "wordType": "(形、代)",
+            "meaning": "tất cả",
+            "id": "b03-i30"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          33,
+          34
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "instructions": "Chú thích",
+        "items": [
+          {
+            "page": 34,
+            "title": "好了",
+            "explanation": "Trong hội thoại, \"好了\" dùng để khuyên răn hoặc nhắc nhở đối phương rằng mình đang muốn dừng một cuộc đàm thoại (một hành động nào đó). Phía sau thường xuất hiện phần câu tương ứng.",
+            "examples": [
+              {
+                "hanzi": "好了，不谈这个了。我问你……",
+                "pinyin": "Hǎo le, bù tán zhège le. Wǒ wèn nǐ......",
+                "meaning": "Thôi, không bàn chuyện này nữa. Tớ hỏi cậu...",
+                "segments": [
+                  {
+                    "text": "好了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "谈",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "这个",
+                    "role": "object"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "问",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "object"
+                  },
+                  {
+                    "text": "……",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "好了，今天先讲到这儿吧。",
+                "pinyin": "Hǎo le, jīntiān xiān jiǎng dào zhèr ba.",
+                "meaning": "Thôi, hôm nay giảng đến đây trước nhé.",
+                "segments": [
+                  {
+                    "text": "好了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "今天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "先",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "讲",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "到",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "这儿",
+                    "role": "object"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "好了，我们该走了。",
+                "pinyin": "Hǎo le, wǒmen gāi zǒu le.",
+                "meaning": "Thôi, chúng ta phải đi rồi.",
+                "segments": [
+                  {
+                    "text": "好了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "该",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "走",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i01"
+          },
+          {
+            "page": 34,
+            "title": "我只是对历史感兴趣",
+            "explanation": "Chẳng qua tôi thích lịch sử.",
+            "examples": [],
+            "id": "b04-i02"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          34
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Câu so sánh: 跟……一样/不一样",
+        "sourceHeading": "四 语法 Yǔfǎ Grammar - Ngữ pháp",
+        "origin": "source",
+        "items": [
+          {
+            "page": 35,
+            "title": "跟……一样/不一样",
+            "explanation": "Biểu thị kết quả so sánh giống nhau hoặc không giống nhau.",
+            "examples": [
+              {
+                "hanzi": "这件红毛衣 500 元，那件蓝毛衣也是 500 元 → 这件毛衣跟那件价钱一样。",
+                "pinyin": "Zhè jiàn hóng máoyī wǔbǎi yuán, nà jiàn lán máoyī yě shì wǔbǎi yuán → Zhè jiàn máoyī gēn nà jiàn jiàqián yíyàng.",
+                "meaning": "Áo len đỏ này 500 tệ, áo len xanh kia cũng 500 tệ → Áo len này giá tiền giống áo len kia.",
+                "segments": [
+                  {
+                    "text": "这件红毛衣 500 元，那件蓝毛衣也是 500 元 → 这件毛衣跟那件价钱一样。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "小王 20 岁，小张也 20 岁 → 小王跟小张一样大。",
+                "pinyin": "Xiǎo Wáng èrshí suì, Xiǎo Zhāng yě èrshí suì → Xiǎo Wáng gēn Xiǎo Zhāng yíyàng dà.",
+                "meaning": "Tiểu Vương 20 tuổi, Tiểu Trương cũng 20 tuổi → Tiểu Vương lớn bằng Tiểu Trương.",
+                "segments": [
+                  {
+                    "text": "小王 20 岁，小张也 20 岁 → 小王跟小张一样大。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我喜欢听音乐，她也喜欢听音乐 → 她跟我一样喜欢听音乐。",
+                "pinyin": "Wǒ xǐhuān tīng yīnyuè, tā yě xǐhuān tīng yīnyuè → Tā gēn wǒ yíyàng xǐhuān tīng yīnyuè.",
+                "meaning": "Tôi thích nghe nhạc, cô ấy cũng thích nghe nhạc → Cô ấy thích nghe nhạc giống tôi.",
+                "segments": [
+                  {
+                    "text": "我喜欢听音乐，她也喜欢听音乐 → 她跟我一样喜欢听音乐。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          },
+          {
+            "page": 36,
+            "title": "跟……不一样",
+            "explanation": "Biểu thị kết quả so sánh không giống nhau.",
+            "examples": [
+              {
+                "hanzi": "这件衣服 400 元，那件衣服 600 元 → 这件衣服跟那件衣服价钱不一样。",
+                "pinyin": "Zhè jiàn yīfu sìbǎi yuán, nà jiàn yīfu liùbǎi yuán → Zhè jiàn yīfu gēn nà jiàn yīfu jiàqián bù yíyàng.",
+                "meaning": "Bộ quần áo này 400 tệ, bộ kia 600 tệ → Bộ quần áo này giá tiền không giống bộ kia.",
+                "segments": [
+                  {
+                    "text": "这件衣服 400 元，那件衣服 600 元 → 这件衣服跟那件衣服价钱不一样。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这双皮鞋 25 号，那双皮鞋 26 号 → 这双皮鞋跟那双不一样大。",
+                "pinyin": "Zhè shuāng píxié èrshíwǔ hào, nà shuāng píxié èrshíliù hào → Zhè shuāng píxié gēn nà shuāng bù yíyàng dà.",
+                "meaning": "Đôi giày da này cỡ 25, đôi giày da kia cỡ 26 → Đôi giày da này cỡ không giống đôi kia.",
+                "segments": [
+                  {
+                    "text": "这双皮鞋 25 号，那双皮鞋 26 号 → 这双皮鞋跟那双不一样大。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "姐姐喜欢跳舞，弟弟喜欢唱歌 → 姐姐跟弟弟的爱好不一样。／姐姐的爱好跟弟弟不一样。",
+                "pinyin": "Jiějie xǐhuān tiàowǔ, dìdi xǐhuān chànggē → Jiějie gēn dìdi de àihào bù yíyàng. / Jiějie de àihào gēn dìdi bù yíyàng.",
+                "meaning": "Chị gái thích múa, em trai thích hát → Sở thích của chị và em trai không giống nhau. / Sở thích của chị gái không giống em trai.",
+                "segments": [
+                  {
+                    "text": "姐姐喜欢跳舞，弟弟喜欢唱歌 → 姐姐跟弟弟的爱好不一样。／姐姐的爱好跟弟弟不一样。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i02"
+          },
+          {
+            "page": 36,
+            "title": "跟……一样/不一样 (định ngữ)",
+            "explanation": "Cấu trúc \"跟……一样/不一样\" còn có thể làm định ngữ.",
+            "examples": [
+              {
+                "hanzi": "他有一辆跟你这辆颜色一样的车。",
+                "pinyin": "Tā yǒu yī liàng gēn nǐ zhè liàng yánsè yīyàng de chē.",
+                "meaning": "Anh ấy có một chiếc xe có màu sắc giống chiếc xe của bạn.",
+                "segments": [
+                  {
+                    "text": "他有一辆跟你这辆颜色一样的车。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我买了一本跟你那本一样的词典。",
+                "pinyin": "Wǒ mǎile yī běn gēn nǐ nà běn yīyàng de cídiǎn.",
+                "meaning": "Tôi đã mua một cuốn từ điển giống cuốn của bạn.",
+                "segments": [
+                  {
+                    "text": "我买了一本跟你那本一样的词典。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i03"
+          },
+          {
+            "page": 37,
+            "title": "不跟……一样",
+            "explanation": "“跟……不一样”还可以说“不跟……一样”。",
+            "examples": [
+              {
+                "hanzi": "我跟你不一样高。也可以说：我不跟你一样高。",
+                "pinyin": "Wǒ gēn nǐ bù yíyàng gāo. Yě kěyǐ shuō: Wǒ bù gēn nǐ yíyàng gāo.",
+                "meaning": "Tôi cao không giống bạn. Cũng có thể nói: Tôi không cao giống bạn.",
+                "segments": [
+                  {
+                    "text": "我跟你不一样高。也可以说：我不跟你一样高。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我的词典不跟你的一样。也可以说：我的词典跟你的不一样。",
+                "pinyin": "Wǒ de cídiǎn bù gēn nǐ de yíyàng. Yě kěyǐ shuō: Wǒ de cídiǎn gēn nǐ de bù yíyàng.",
+                "meaning": "Từ điển của tôi không giống với từ điển của bạn. Cũng có thể nói: Từ điển của tôi và của bạn không giống nhau.",
+                "segments": [
+                  {
+                    "text": "我的词典不跟你的一样。也可以说：我的词典跟你的不一样。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i04"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          35,
+          36,
+          37
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "不但……而且……",
+        "sourceHeading": "四 语法 Yǔfǎ Grammar - Ngữ pháp",
+        "origin": "source",
+        "items": [
+          {
+            "page": 37,
+            "title": "不但……而且……",
+            "explanation": "“不但……而且……” dùng để liên kết câu phức, biểu đạt ý nghĩa tăng tiến dần. Khi hai phân câu đều thuộc một chủ ngữ, “不但” phải đặt sau chủ ngữ của câu thứ nhất. Khi chủ ngữ của hai phân câu không giống nhau, “不但” phải đặt trước chủ ngữ của phân câu thứ nhất.",
+            "examples": [
+              {
+                "hanzi": "他不但会说英语，而且还会法语。",
+                "pinyin": "Tā búdàn huì shuō Yīngyǔ, érqiě hái huì Fǎyǔ.",
+                "meaning": "Anh ấy không những biết nói tiếng Anh, mà còn biết nói tiếng Pháp.",
+                "segments": [
+                  {
+                    "text": "他不但会说英语，而且还会法语。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她不但喜欢唱歌，而且唱得不错。",
+                "pinyin": "Tā búdàn xǐhuān chànggē, érqiě chàng de búcuò.",
+                "meaning": "Cô ấy không những thích hát, mà còn hát rất khá.",
+                "segments": [
+                  {
+                    "text": "她不但喜欢唱歌，而且唱得不错。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "不但她会说汉语，而且她妹妹也会说汉语。",
+                "pinyin": "Búdàn tā huì shuō Hànyǔ, érqiě tā mèimei yě huì shuō Hànyǔ.",
+                "meaning": "Không những cô ấy biết nói tiếng Trung, mà em gái cô ấy cũng biết nói tiếng Trung.",
+                "segments": [
+                  {
+                    "text": "不但她会说汉语，而且她妹妹也会说汉语。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          37
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "items": [
+          {
+            "page": 37,
+            "prompt": "1) 辨音辨调 Phân biệt âm, thanh điệu",
+            "columns": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "rows": [
+              [
+                "jìjié",
+                "jùjué",
+                "yíyàng",
+                "yìyàng"
+              ],
+              [
+                "jiāxiāng",
+                "jiāqiáng",
+                "qìhòu",
+                "jīgòu"
+              ],
+              [
+                "zhǐshì",
+                "zhīshi",
+                "yíqiè",
+                "yìxiē"
+              ]
+            ],
+            "answerSource": "none",
+            "id": "b07-i01"
+          },
+          {
+            "page": 37,
+            "prompt": "2) 朗读 Đọc thành tiếng các cụm từ sau",
+            "answerSource": "none",
+            "readingRef": "这两个一样 / 这两张桌子一样 / 这两辆汽车颜色不一样 / 这两件毛衣大小不一样 / 他考得跟玛丽一样好 / 他说得跟玛丽一样流利 / 我跟你一样喜欢唱歌 / 我跟你一样喜欢旅行 / 不但好而且很便宜 / 不但会唱而且唱得很好",
+            "id": "b07-i02",
+            "rows": [
+              [
+                "这两个一样",
+                "这两张桌子一样"
+              ],
+              [
+                "这两辆汽车颜色不一样",
+                "这两件毛衣大小不一样"
+              ],
+              [
+                "他考得跟玛丽一样好",
+                "他说得跟玛丽一样流利"
+              ],
+              [
+                "我跟你一样喜欢唱歌",
+                "我跟你一样喜欢旅行"
+              ],
+              [
+                "不但好而且很便宜",
+                "不但会唱而且唱得很好"
+              ]
+            ]
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          37,
+          38
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "items": [
+          {
+            "page": 38,
+            "prompt": "Mẫu:\nA: 你们国家的气候跟这儿一样吗？\nB: 跟这儿不一样。\nTừ thay thế: 你的电脑/他的；他的手机/我的；你的词典/这本；这件毛衣/你的；你的想法/你朋友的；玛丽的兴趣/麦克的",
+            "answerSource": "model-suggested",
+            "id": "b08-i01",
+            "answer": [
+              "A: 你的电脑跟他的一样吗？\nB: 跟他的不一样。",
+              "A: 他的手机跟我的一样吗？\nB: 跟你的不一样。",
+              "A: 你的词典跟这本一样吗？\nB: 跟这本不一样。",
+              "A: 这件毛衣跟你的一样吗？\nB: 跟我的不一样。",
+              "A: 你的想法跟你朋友的一样吗？\nB: 跟我朋友的不一样。",
+              "A: 玛丽的兴趣跟麦克的一样吗？\nB: 跟麦克的不一样。"
+            ]
+          },
+          {
+            "page": 38,
+            "prompt": "Mẫu:\nA: 你们那儿的冬天跟这儿一样冷吗？\nB: 我们那儿的冬天比这儿还冷。\nTừ thay thế: 这个教室/那个/大；弟弟/你/高；这儿的夏天/北京/热；那儿的冬天/上海/冷；这件毛衣/那件/长；这个手机/那个/贵",
+            "answerSource": "model-suggested",
+            "id": "b08-i02",
+            "answer": [
+              "A: 这个教室跟那个一样大吗？\nB: 这个教室比那个还大。",
+              "A: 弟弟跟你一样高吗？\nB: 弟弟比我还高。",
+              "A: 这儿的夏天跟北京一样热吗？\nB: 这儿的夏天比北京还热。",
+              "A: 那儿的冬天跟上海一样冷吗？\nB: 那儿的冬天比上海还冷。",
+              "A: 这件毛衣跟那件一样长吗？\nB: 这件毛衣比那件还长。",
+              "A: 这个手机跟那个一样贵吗？\nB: 这个手机比那个还贵。"
+            ]
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          38
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Hội thoại 3 & 4",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "",
+        "items": [
+          {
+            "page": 39,
+            "speaker": "A",
+            "hanzi": "她对中国的历史很感兴趣，你呢？",
+            "pinyin": "Tā duì Zhōngguó de lìshǐ hěn gǎn xìngqù, nǐ ne?",
+            "meaning": "Cô ấy rất có hứng thú với lịch sử Trung Quốc, còn bạn?",
+            "id": "b09-i01"
+          },
+          {
+            "page": 39,
+            "speaker": "B",
+            "hanzi": "我跟她一样感兴趣。",
+            "pinyin": "Wǒ gēn tā yíyàng gǎn xìngqù.",
+            "meaning": "Mình có hứng thú giống cô ấy.",
+            "id": "b09-i02"
+          },
+          {
+            "page": 39,
+            "speaker": "A",
+            "hanzi": "她考得怎么样？",
+            "pinyin": "Tā kǎo de zěnmeyàng?",
+            "meaning": "Cô ấy thi thế nào?",
+            "id": "b09-i03"
+          },
+          {
+            "page": 39,
+            "speaker": "B",
+            "hanzi": "她考得跟你一样好。",
+            "pinyin": "Tā kǎo de gēn nǐ yíyàng hǎo.",
+            "meaning": "Cô ấy thi tốt giống như bạn.",
+            "id": "b09-i04"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          39
+        ]
+      },
+      {
+        "kind": "other",
+        "format": "matrix",
+        "title": "Từ vựng bổ trợ 1",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 39,
+            "rows": [
+              [
+                "书法",
+                "中国电影"
+              ],
+              [
+                "中国文学",
+                "针灸"
+              ],
+              [
+                "中国画",
+                "京剧"
+              ]
+            ],
+            "id": "b10-i01"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          39
+        ]
+      },
+      {
+        "kind": "other",
+        "format": "matrix",
+        "title": "Từ vựng bổ trợ 2",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 39,
+            "rows": [
+              [
+                "学",
+                "好"
+              ],
+              [
+                "说",
+                "流利"
+              ],
+              [
+                "唱",
+                "好听"
+              ],
+              [
+                "写",
+                "漂亮"
+              ],
+              [
+                "跑",
+                "快"
+              ],
+              [
+                "来",
+                "早"
+              ]
+            ],
+            "id": "b11-i01"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          39
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Hội thoại 5",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "items": [
+          {
+            "page": 39,
+            "speaker": "",
+            "hanzi": "这儿的冬天不但下雪，而且下得很大。",
+            "pinyin": "Zhèr de dōngtiān búdàn xià xuě, érqiě xià de hěn dà.",
+            "meaning": "Mùa đông ở đây không những có tuyết rơi, mà còn rơi rất lớn.",
+            "id": "b12-i01"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          39
+        ]
+      },
+      {
+        "kind": "other",
+        "format": "matrix",
+        "title": "Từ vựng bổ trợ 3",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 39,
+            "rows": [
+              [
+                "冬天",
+                "很冷",
+                "常常刮风"
+              ],
+              [
+                "她",
+                "会说汉语",
+                "说得很好"
+              ],
+              [
+                "他",
+                "会画画儿",
+                "画得很好"
+              ],
+              [
+                "玛丽",
+                "会唱京剧",
+                "唱得很不错"
+              ],
+              [
+                "她",
+                "想学好汉语",
+                "想研究中国历史"
+              ]
+            ],
+            "id": "b13-i01"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          39
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Hội thoại 6",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "items": [
+          {
+            "page": 40,
+            "speaker": "",
+            "hanzi": "不但我学习汉语，而且弟弟也学习汉语。",
+            "pinyin": "Búdàn wǒ xuéxí Hànyǔ, érqiě dìdi yě xuéxí Hànyǔ.",
+            "meaning": "Không những tôi học tiếng Hán, mà em trai cũng học tiếng Hán.",
+            "id": "b14-i01"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          40
+        ]
+      },
+      {
+        "kind": "other",
+        "format": "matrix",
+        "title": "Từ vựng bổ trợ 4",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 40,
+            "rows": [
+              [
+                "喜欢吃中国菜",
+                "想去旅行"
+              ],
+              [
+                "会说英语",
+                "会打太极拳"
+              ],
+              [
+                "打算延长一年",
+                "对历史感兴趣"
+              ]
+            ],
+            "id": "b15-i01"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          40
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền vào chỗ trống",
+        "sourceHeading": "选词填空",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống.",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "博物馆"
+          },
+          {
+            "id": "2",
+            "text": "刮"
+          },
+          {
+            "id": "3",
+            "text": "一样"
+          },
+          {
+            "id": "4",
+            "text": "秋天"
+          },
+          {
+            "id": "5",
+            "text": "开放"
+          },
+          {
+            "id": "6",
+            "text": "而且"
+          },
+          {
+            "id": "7",
+            "text": "产生"
+          },
+          {
+            "id": "8",
+            "text": "研究"
+          },
+          {
+            "id": "9",
+            "text": "只是"
+          }
+        ],
+        "items": [
+          {
+            "page": 40,
+            "prompt": "一年有四个季节，它们是：春天、夏天、________、冬天。",
+            "answer": [
+              "秋天"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i01"
+          },
+          {
+            "page": 40,
+            "prompt": "我们国家的气候跟这儿不________。",
+            "answer": [
+              "一样"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i02"
+          },
+          {
+            "page": 40,
+            "prompt": "________了一夜大风，天气一下子变冷了。",
+            "answer": [
+              "刮"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i03"
+          },
+          {
+            "page": 40,
+            "prompt": "你打算________这个城市的历史吗？",
+            "answer": [
+              "研究"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i04"
+          },
+          {
+            "page": 40,
+            "prompt": "我________认识她，对她还不太了解。",
+            "answer": [
+              "只是"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i05"
+          },
+          {
+            "page": 40,
+            "prompt": "最近，我对中国画和书法________了兴趣。",
+            "answer": [
+              "产生"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i06"
+          },
+          {
+            "page": 40,
+            "prompt": "我周末常去________参观。",
+            "answer": [
+              "博物馆"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i07"
+          },
+          {
+            "page": 40,
+            "prompt": "改革________以后，中国的变化很大。",
+            "answer": [
+              "开放"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i08"
+          },
+          {
+            "page": 40,
+            "prompt": "这儿的冬天不但冷，________还常常刮风。",
+            "answer": [
+              "而且"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i09"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          40
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Đặt câu với '跟……一样/不一样'",
+        "sourceHeading": "用“跟……一样/不一样”说",
+        "origin": "source",
+        "instructions": "Dùng cụm từ “跟……一样/不一样” để nói.\n例：我住东方宾馆，她也住东方宾馆。→ 她住的地方跟我一样。",
+        "items": [
+          {
+            "page": 41,
+            "prompt": "我的专业是汉语，她的专业也是汉语。",
+            "answer": [
+              "我的专业跟她的一样。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i01"
+          },
+          {
+            "page": 41,
+            "prompt": "我的羽绒服是红的，她的也是红的。",
+            "answer": [
+              "我的羽绒服跟她的颜色一样。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i02"
+          },
+          {
+            "page": 41,
+            "prompt": "我身高1米68，她的身高也是1米68。",
+            "answer": [
+              "我的身高跟她的一样。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i03"
+          },
+          {
+            "page": 41,
+            "prompt": "我语法考试的成绩是95分，她也是95分。",
+            "answer": [
+              "我语法考试的成绩跟她的一样。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i04"
+          },
+          {
+            "page": 41,
+            "prompt": "我喜欢打网球，她也喜欢打网球。",
+            "answer": [
+              "我跟她一样喜欢打网球。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i05"
+          },
+          {
+            "page": 41,
+            "prompt": "她今年19岁，我也是19岁。",
+            "answer": [
+              "我跟她一样，今年都是十九岁。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i06"
+          },
+          {
+            "page": 41,
+            "prompt": "我去上海旅行，她也去上海旅行。",
+            "answer": [
+              "我跟她一样去上海旅行。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i07"
+          },
+          {
+            "page": 41,
+            "prompt": "我买的是《汉英词典》，他买的也是《汉英词典》。",
+            "answer": [
+              "我买的词典跟他的一样。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i08"
+          },
+          {
+            "page": 41,
+            "prompt": "我的车是黑的，她的车是红的。",
+            "answer": [
+              "我的车跟她的颜色不一样。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i09"
+          },
+          {
+            "page": 41,
+            "prompt": "我今年毕业，弟弟明年毕业。",
+            "answer": [
+              "我跟弟弟毕业的时间不一样。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i10"
+          },
+          {
+            "page": 41,
+            "prompt": "我学语言，弟弟学医。",
+            "answer": [
+              "我跟弟弟学的专业不一样。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i11"
+          },
+          {
+            "page": 41,
+            "prompt": "我以后要当翻译，弟弟要当大夫。",
+            "answer": [
+              "我跟弟弟以后想从事的职业不一样。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i12"
+          },
+          {
+            "page": 42,
+            "prompt": "火车每小时200公里，汽车每小时120公里。",
+            "answer": [
+              "火车跟汽车的速度不一样。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i13"
+          },
+          {
+            "page": 42,
+            "prompt": "北京今天29度，广州31度。",
+            "answer": [
+              "北京今天的气温跟广州的不一样。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i14"
+          },
+          {
+            "page": 42,
+            "prompt": "这间屋子30平方米，那间35平方米。",
+            "answer": [
+              "这间屋子跟那间的面积不一样。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i15"
+          },
+          {
+            "page": 42,
+            "prompt": "这件羽绒服350元，那件400元。",
+            "answer": [
+              "这件羽绒服跟那件的价格不一样。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i16"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền từ thích hợp vào chỗ trống",
+        "sourceHeading": "用适当的词填空",
+        "origin": "source",
+        "instructions": "Dùng từ ngữ thích hợp điền vào chỗ trống.\n例：A: 苹果跟橘子一样大吗？ B: 不一样大。苹果比橘子大。",
+        "items": [
+          {
+            "page": 42,
+            "prompt": "A: 这座楼________那座楼一样高吗？\nB: 不一样高。那座楼________这座楼高。",
+            "answer": [
+              "跟",
+              "比"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b18-i01"
+          },
+          {
+            "page": 42,
+            "prompt": "A: 这本书________那本一样难吗？\nB: 不一样难。这本________那本容易一点儿。",
+            "answer": [
+              "跟",
+              "比"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b18-i02"
+          },
+          {
+            "page": 42,
+            "prompt": "A: 他________你一样大吗？\nB: 不一样大，我________他大一岁。",
+            "answer": [
+              "跟",
+              "比"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b18-i03"
+          },
+          {
+            "page": 42,
+            "prompt": "A: 这两瓶酒一样贵吗？\nB: 不一样贵，这瓶________________得多。",
+            "answer": [
+              "比那瓶贵"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b18-i04"
+          },
+          {
+            "page": 42,
+            "prompt": "A: 这两个箱子一样重吗？\nB: 不一样重，这个________那个重。",
+            "answer": [
+              "比"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b18-i05"
+          },
+          {
+            "page": 42,
+            "prompt": "A: 这两个地方一样冷吗？\nB: 不一样冷，这儿________________得多。",
+            "answer": [
+              "比那儿冷"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b18-i06"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          42
+        ]
+      },
+      {
+        "id": "b19-open",
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Trả lời theo tình huống thực tế",
+        "sourceHeading": "6 根据实际情况回答下列问题",
+        "origin": "source",
+        "instructions": "Trả lời theo tình huống thực tế của em; đáp án là ví dụ minh họa.",
+        "pages": [
+          43
+        ],
+        "items": [
+          {
+            "id": "b19-open-i01",
+            "page": 43,
+            "prompt": "(1) 山本的书包是蓝的，你的书包跟她的颜色一样吗？",
+            "answer": [
+              "我的书包跟她的颜色不一样，是黑色的。"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b19-open-i02",
+            "page": 43,
+            "prompt": "(2) 爱德华周末想去书店，你想跟他一起去吗？",
+            "answer": [
+              "我想跟他一起去。"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b19-open-i03",
+            "page": 43,
+            "prompt": "(3) 山本喜欢爬山，你的爱好跟她的一样吗？",
+            "answer": [
+              "我的爱好跟她的一样，我也喜欢爬山。"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b19-open-i04",
+            "page": 43,
+            "prompt": "(4) 我喜欢吃中国菜，你跟我一样吗？",
+            "answer": [
+              "我跟你一样，也喜欢吃中国菜。"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b19-open-i05",
+            "page": 43,
+            "prompt": "(5) 罗兰考了90分，你考得跟她一样好吗？",
+            "answer": [
+              "我考得跟她一样好，也考了90分。"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b19-open-i06",
+            "page": 43,
+            "prompt": "(6) 麦克不喝啤酒，你呢？",
+            "answer": [
+              "我也不喝啤酒。"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b19-open-i07",
+            "page": 43,
+            "prompt": "(7) 我们国家没有冬天，你们国家呢？",
+            "answer": [
+              "我们国家有冬天。"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b19-open-i08",
+            "page": 43,
+            "prompt": "(8) 玛丽对中国历史很感兴趣，你呢？",
+            "answer": [
+              "我也对中国历史很感兴趣。"
+            ],
+            "answerSource": "open-ended"
+          }
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "7 改错句 Correct the sentences",
+        "origin": "source",
+        "instructions": "Sửa câu sai.",
+        "items": [
+          {
+            "id": "b19-i05",
+            "page": 43,
+            "prompt": "(1) 他写了汉字跟你一样好。",
+            "answer": [
+              "他写汉字写得跟你一样好。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170
+          },
+          {
+            "id": "b19-i06",
+            "page": 43,
+            "prompt": "(2) 我们班的学生比他们班一样多。",
+            "answer": [
+              "我们班的学生跟他们班一样多。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170
+          },
+          {
+            "page": 44,
+            "prompt": "(3) 爸爸也妈妈一样，身体很好。",
+            "answer": [
+              "爸爸跟妈妈一样，身体也很好。",
+              "爸爸妈妈身体都很好。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b19-i01"
+          },
+          {
+            "page": 44,
+            "prompt": "(4) 今天跟昨天冷一样。",
+            "answer": [
+              "今天跟昨天一样冷。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b19-i02"
+          },
+          {
+            "page": 44,
+            "prompt": "(5) 我们国家跟中国一样气候。",
+            "answer": [
+              "我们国家的气候跟中国一样。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b19-i03"
+          },
+          {
+            "page": 44,
+            "prompt": "(6) 我的书包跟他的一样红颜色。",
+            "answer": [
+              "我的书包跟他的颜色一样。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b19-i04"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          43,
+          44
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Đọc nói sau khi đọc bài khóa",
+        "sourceHeading": "读后说 Read and express. Luyện nói sau khi đọc bài khóa.",
+        "origin": "source",
+        "instructions": "Luyện nói sau khi đọc bài khóa.",
+        "items": [
+          {
+            "page": 44,
+            "title": "赛马",
+            "hanzi": "两千多年前，有个人叫田忌（Tián Jì），很喜欢赛马。一天，国王对他说：“听说你又买了一些好马，我们再赛赛怎么样？”\n田忌知道自己的马没有国王的好，但是又不好意思说不赛，就答应了。\n田忌和国王的马，都分三等：上等、中等、下等。比赛进行三场，每场赛三次，按最后的得分决定输赢。\n比赛开始了。第一场，田忌用同等级的马跟国王赛，田忌的马都没有国王的跑得快，结果三次都输了。\n田忌输了第一场，心里很不高兴。这时一个朋友对他说，你不能这样赛，我告诉你一个办法……",
+            "pinyin": "Liǎng qiān duō nián qián, yǒu gè rén jiào Tián Jì, hěn xǐhuān sàimǎ. Yì tiān, guówáng duì tā shuō: “Tīngshuō nǐ yòu mǎi le yìxiē hǎo mǎ, wǒmen zài sàisai zěnmeyàng?”\nTián Jì zhīdào zìjǐ de mǎ méiyǒu guówáng de hǎo, dànshì yòu bù hǎoyìsi shuō bú sài, jiù dāying le.\nTián Jì hé guówáng de mǎ, dōu fēn sānděng: shàngděng, zhōngděng, xiàděng. Bǐsài jìnxíng sān chǎng, měi chǎng sài sān cì, àn zuìhòu de défēn juédìng shūyíng.\nBǐsài kāishǐ le. Dì yī chǎng, Tián Jì yòng tóng děngjí de mǎ gēn guówáng sài, Tián Jì de mǎ dōu méiyǒu guówáng de pǎo de kuài, jiéguǒ sān cì dōu shū le.\nTián Jì shū le dì yī chǎng, xīnlǐ hěn bù gāoxìng. Zhè shí yí gè péngyou duì tā shuō, nǐ bù néng zhèyàng sài, wǒ gàosu nǐ yí gè bànfǎ……",
+            "meaning": "Hơn hai nghìn năm trước, có một người tên là Điền Kỵ, rất thích đua ngựa. Một hôm, quốc vương nói với ông ấy: “Nghe nói anh lại mua được một ít ngựa tốt, chúng ta đấu lại xem thế nào?”\nĐiền Kỵ biết ngựa của mình không tốt bằng ngựa của quốc vương, nhưng lại ngại không dám nói không đấu, nên đành nhận lời.\nNgựa của Điền Kỵ và quốc vương đều chia làm ba hạng: thượng đẳng, trung đẳng, hạ đẳng. Cuộc thi tiến hành ba trận, mỗi trận đấu ba lần, căn cứ vào điểm số cuối cùng để quyết định thắng thua.\nCuộc thi bắt đầu. Trận thứ nhất, Điền Kỵ dùng ngựa cùng đẳng cấp đấu với quốc vương, ngựa của Điền Kỵ đều chạy không nhanh bằng ngựa của quốc vương, kết quả cả ba lần đều thua.\nĐiền Kỵ thua trận thứ nhất, trong lòng rất không vui. Lúc này một người bạn nói với ông ấy, anh không thể đấu thế này, tôi nói cho anh một cách……",
+            "id": "b20-i01"
+          },
+          {
+            "page": 45,
+            "hanzi": "第二场比赛开始了。田忌先用下等马跟国王的上等马赛，结果田忌输了。大家都想，这场比赛田忌又要输。但是第二次比赛，当国王用中等马时，田忌却用了上等马。田忌的上等马比国王的中等马跑得快，这次田忌赢了。第三次，田忌用中等马跟国王的下等马赛，结果又赢了。这样，第二场比赛国王输了。\n第三场跟第二场一样，田忌用同样的方法又赢了国王。\n比赛的结果是二比一，田忌赢了。",
+            "pinyin": "Dì èr chǎng bǐsài kāishǐ le. Tián Jì xiān yòng xiàděng mǎ gēn guówáng de shàngděng mǎ sài, jiéguǒ Tián Jì shū le. Dàjiā dōu xiǎng, zhè chǎng bǐsài Tián Jì yòu yào shū. Dànshì dì èr cì bǐsài, dāng guówáng yòng zhōngděng mǎ shí, Tián Jì què yòng le shàngděng mǎ. Tián Jì de shàngděng mǎ bǐ guówáng de zhōngděng mǎ pǎo de kuài, zhè cì Tián Jì yíng le. Dì sān cì, Tián Jì yòng zhōngděng mǎ gēn guówáng de xiàděng mǎ sài, jiéguǒ yòu yíng le. Zhèyàng, dì èr chǎng bǐsài guówáng shū le.\nDì sān chǎng gēn dì èr chǎng yíyàng, Tián Jì yòng tóngyàng de fāngfǎ yòu yíng le guówáng.\nBǐsài de jiéguǒ shì èr bǐ yī, Tián Jì yíng le.",
+            "meaning": "Trận đấu thứ hai bắt đầu. Điền Kỵ trước tiên dùng ngựa hạ đẳng đấu với ngựa thượng đẳng của quốc vương, kết quả Điền Kỵ thua. Mọi người đều nghĩ, trận đấu này Điền Kỵ lại sắp thua rồi. Nhưng lần đấu thứ hai, khi quốc vương dùng ngựa trung đẳng, Điền Kỵ lại dùng ngựa thượng đẳng. Ngựa thượng đẳng của Điền Kỵ chạy nhanh hơn ngựa trung đẳng của quốc vương, lần này Điền Kỵ thắng. Lần thứ ba, Điền Kỵ dùng ngựa trung đẳng đấu với ngựa hạ đẳng của quốc vương, kết quả lại thắng. Như vậy, trận đấu thứ hai quốc vương thua.\nTrận thứ ba giống trận thứ hai, Điền Kỵ dùng phương pháp tương tự lại thắng quốc vương.\nKết quả cuộc thi là hai thắng một thua (2-1), Điền Kỵ thắng.",
+            "id": "b20-i02"
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          44,
+          45
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充词 Supplementary words Từ bổ sung",
+        "origin": "source",
+        "items": [
+          {
+            "page": 45,
+            "hanzi": "赛",
+            "pinyin": "sài",
+            "hanViet": "tái",
+            "meaning": "thi đấu",
+            "id": "b21-i01"
+          },
+          {
+            "page": 45,
+            "hanzi": "马",
+            "pinyin": "mǎ",
+            "hanViet": "mã",
+            "meaning": "ngựa",
+            "id": "b21-i02"
+          },
+          {
+            "page": 45,
+            "hanzi": "国王",
+            "pinyin": "guówáng",
+            "hanViet": "quốc vương",
+            "meaning": "quốc vương, vua",
+            "id": "b21-i03"
+          },
+          {
+            "page": 45,
+            "hanzi": "等",
+            "pinyin": "děng",
+            "hanViet": "đẳng",
+            "meaning": "đẳng cấp, cấp",
+            "id": "b21-i04"
+          },
+          {
+            "page": 45,
+            "hanzi": "上等",
+            "pinyin": "shàngděng",
+            "hanViet": "thượng đẳng",
+            "meaning": "thượng đẳng",
+            "id": "b21-i05"
+          },
+          {
+            "page": 45,
+            "hanzi": "中等",
+            "pinyin": "zhōngděng",
+            "hanViet": "trung đẳng",
+            "meaning": "trung đẳng",
+            "id": "b21-i06"
+          },
+          {
+            "page": 45,
+            "hanzi": "下等",
+            "pinyin": "xiàděng",
+            "hanViet": "hạ đẳng",
+            "meaning": "hạ đẳng",
+            "id": "b21-i07"
+          }
+        ],
+        "id": "b21",
+        "pages": [
+          45
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "写汉字 Learn to write Viết chữ Hán",
+        "origin": "source",
+        "items": [
+          {
+            "page": 45,
+            "hanzi": "春",
+            "pinyin": "chūn",
+            "meaning": "xuân",
+            "id": "b22-i01"
+          },
+          {
+            "page": 45,
+            "hanzi": "季",
+            "pinyin": "jì",
+            "meaning": "quý",
+            "id": "b22-i02"
+          },
+          {
+            "page": 45,
+            "hanzi": "夏",
+            "pinyin": "xià",
+            "meaning": "hạ",
+            "id": "b22-i03"
+          },
+          {
+            "page": 45,
+            "hanzi": "秋",
+            "pinyin": "qiū",
+            "meaning": "thu",
+            "id": "b22-i04"
+          },
+          {
+            "page": 46,
+            "hanzi": "冬",
+            "pinyin": "dōng",
+            "meaning": "đông",
+            "id": "b22-i05"
+          },
+          {
+            "page": 46,
+            "hanzi": "冷",
+            "pinyin": "lěng",
+            "meaning": "lãnh",
+            "id": "b22-i06"
+          },
+          {
+            "page": 46,
+            "hanzi": "乡",
+            "pinyin": "xiāng",
+            "meaning": "hương",
+            "id": "b22-i07"
+          },
+          {
+            "page": 46,
+            "hanzi": "刮",
+            "pinyin": "guā",
+            "meaning": "quát",
+            "id": "b22-i08"
+          },
+          {
+            "page": 46,
+            "hanzi": "风",
+            "pinyin": "fēng",
+            "meaning": "phong",
+            "id": "b22-i09"
+          },
+          {
+            "page": 46,
+            "hanzi": "夜",
+            "pinyin": "yè",
+            "meaning": "dạ",
+            "id": "b22-i10"
+          },
+          {
+            "page": 46,
+            "hanzi": "而",
+            "pinyin": "ér",
+            "meaning": "nhi",
+            "id": "b22-i11"
+          },
+          {
+            "page": 46,
+            "hanzi": "且",
+            "pinyin": "qiě",
+            "meaning": "thả",
+            "id": "b22-i12"
+          },
+          {
+            "page": 46,
+            "hanzi": "历",
+            "pinyin": "lì",
+            "meaning": "lịch",
+            "id": "b22-i13"
+          },
+          {
+            "page": 46,
+            "hanzi": "史",
+            "pinyin": "shǐ",
+            "meaning": "sử",
+            "id": "b22-i14"
+          },
+          {
+            "page": 46,
+            "hanzi": "改",
+            "pinyin": "gǎi",
+            "meaning": "cải",
+            "id": "b22-i15"
+          },
+          {
+            "page": 46,
+            "hanzi": "放",
+            "pinyin": "fàng",
+            "meaning": "phóng",
+            "id": "b22-i16"
+          }
+        ],
+        "id": "b22",
+        "pages": [
+          45,
+          46
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 31,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 32,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 33,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 34,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 35,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 36,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 37,
+        "blockIds": [
+          "b05",
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 38,
+        "blockIds": [
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 39,
+        "blockIds": [
+          "b09",
+          "b10",
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 40,
+        "blockIds": [
+          "b14",
+          "b15",
+          "b16",
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 41,
+        "blockIds": [
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 42,
+        "blockIds": [
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 43,
+        "blockIds": [
+          "b19-open",
+          "b19"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 44,
+        "blockIds": [
+          "b19",
+          "b20"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 45,
+        "blockIds": [
+          "b20",
+          "b21",
+          "b22"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 46,
+        "blockIds": [
+          "b22"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v3/l2",
+    "sourceSha256": "29d918979785c213673a4709aea992fe461d15110ac5a0b896b4c96e5abd3fa4",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 226125,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 19475,
+        "endMs": 25275,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 25280,
+        "endMs": 32435,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 33345,
+        "endMs": 36740,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 37535,
+        "endMs": 49735,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 50855,
+        "endMs": 53930,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 55465,
+        "endMs": 63190,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 64415,
+        "endMs": 68345,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 69885,
+        "endMs": 76710,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 77995,
+        "endMs": 80000,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 81465,
+        "endMs": 87345,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 88395,
+        "endMs": 90175,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i12",
+        "startMs": 90975,
+        "endMs": 96840,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i13",
+        "startMs": 98415,
+        "endMs": 101540,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 108415,
+        "endMs": 111080,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 112685,
+        "endMs": 128560,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 129615,
+        "endMs": 145625,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 147325,
+        "endMs": 152330,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 153415,
+        "endMs": 164165,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 165135,
+        "endMs": 171045,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 172625,
+        "endMs": 176800,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 178215,
+        "endMs": 197490,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 198875,
+        "endMs": 201630,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 202485,
+        "endMs": 206550,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i11",
+        "startMs": 207955,
+        "endMs": 220865,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {},
+  "notes": {},
+  "approvals": {}
+}

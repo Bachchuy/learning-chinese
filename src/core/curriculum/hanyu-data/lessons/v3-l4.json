@@ -1,0 +1,2471 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v3/l4",
+    "titleHanzi": "快上来吧，要开车了",
+    "titleVi": "NHANH LÊN, XE SẮP CHẠY RỒI",
+    "pdfStart": 63,
+    "pdfEnd": 78,
+    "goals": [
+      "Học các cấu trúc động từ làm bổ ngữ xu hướng",
+      "Mở rộng vốn từ vựng liên quan đến sinh hoạt và hoạt động hàng ngày"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1: Tôi mang cho bạn một số đồ",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "(一) 我给你捎来了一些东西",
+        "items": [
+          {
+            "page": 63,
+            "speaker": "林老师",
+            "hanzi": "王老师吗？我是小林。",
+            "pinyin": "Wáng lǎoshī ma? Wǒ shì Xiǎolín.",
+            "meaning": "Thầy Vương phải không ạ? Em là Tiêu Lâm.",
+            "id": "b01-i01"
+          },
+          {
+            "page": 63,
+            "speaker": "王老师",
+            "hanzi": "啊，小林。你不是到台湾开汉语教学研讨会去了吗？",
+            "pinyin": "A, Xiǎolín. Nǐ bú shì dào Táiwān kāi Hànyǔ jiàoxué yántǎohuì qù le ma?",
+            "meaning": "À, Tiểu Lâm. Chẳng phải em đã đi Đài Loan dự hội thảo giảng dạy tiếng Hán rồi sao?",
+            "id": "b01-i02"
+          },
+          {
+            "page": 63,
+            "speaker": "林老师",
+            "hanzi": "我开完会回来了。昨天晚上刚到家。我回来的时候，经过香港，到小赵家去看了看。",
+            "pinyin": "Wǒ kāi wán huì huílái le. Zuótiān wǎnshang gāng dào jiā. Wǒ huílái de shíhou, jīngguò Xiānggǎng, dào Xiǎo Zhào jiā qù kàn le kàn.",
+            "meaning": "Em họp xong về rồi. Tối hôm qua vừa về đến nhà. Lúc em về, đi qua Hương Cảng, đã ghé nhà Tiểu Triệu thăm một chút.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 63,
+            "speaker": "王老师",
+            "hanzi": "是吗？小赵好吗？",
+            "pinyin": "Shì ma? Xiǎo Zhào hǎo ma?",
+            "meaning": "Thế á? Tiểu Triệu có khỏe không?",
+            "id": "b01-i04"
+          },
+          {
+            "page": 63,
+            "speaker": "林老师",
+            "hanzi": "挺好的。她让我向您问好，还让我给您捎来了一些东西。我想给您送去。",
+            "pinyin": "Tǐng hǎo de. Tā ràng wǒ xiàng nín wènhǎo, hái ràng wǒ gěi nín shāolái le yìxiē dōngxī. Wǒ xiǎng gěi nín sòng qù.",
+            "meaning": "Rất khỏe ạ. Cô ấy nhờ em thăm hỏi thầy, còn nhờ em mang hộ thầy một ít đồ. Em muốn mang đến cho thầy.",
+            "id": "b01-i05"
+          },
+          {
+            "page": 63,
+            "speaker": "王老师",
+            "hanzi": "我过去取吧。",
+            "pinyin": "Wǒ guòqù qǔ ba.",
+            "meaning": "Để tôi qua lấy vậy.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 64,
+            "speaker": "林老师",
+            "hanzi": "不用。我正好要下楼去，顺便就给您带去了。",
+            "pinyin": "Bú yòng. Wǒ zhènghǎo yào xià lóu qù, shùnbiàn jiù gěi nín dài qù le.",
+            "meaning": "Không cần đâu ạ. Em chuẩn bị xuống lầu, tiện thể mang cho thầy luôn.",
+            "id": "b01-i07"
+          },
+          {
+            "page": 64,
+            "speaker": "王老师",
+            "hanzi": "那好，你过来吧。",
+            "pinyin": "Nà hǎo, nǐ guòlái ba.",
+            "meaning": "Vậy được, em qua đây đi.",
+            "id": "b01-i08"
+          },
+          {
+            "page": 64,
+            "speaker": "王老师",
+            "hanzi": "辛苦了！还麻烦你跑一趟。外边冷，快进屋来坐吧。",
+            "pinyin": "Xīnkǔ le! Hái máfan nǐ pǎo yí tàng. Wàibian lěng, kuài jìn wū lái zuò ba.",
+            "meaning": "Vất vả cho em quá! Lại làm phiền em chạy một chuyến. Bên ngoài lạnh, mau vào nhà ngồi đi.",
+            "id": "b01-i09"
+          },
+          {
+            "page": 64,
+            "speaker": "林老师",
+            "hanzi": "不进去了。我爱人还在楼下等我呢，我们要出去办点儿事。",
+            "pinyin": "Bú jìnqù le. Wǒ àiren hái zài lóuxià děng wǒ ne, wǒmen yào chūqù bàn diǎnr shì.",
+            "meaning": "Em không vào nữa ạ. Chồng/vợ em vẫn đang đợi em ở dưới lầu, chúng em phải ra ngoài giải quyết chút việc.",
+            "id": "b01-i10"
+          },
+          {
+            "page": 64,
+            "speaker": "王老师",
+            "hanzi": "我送送你。",
+            "pinyin": "Wǒ sòng sòng nǐ.",
+            "meaning": "Tôi tiễn em.",
+            "id": "b01-i11"
+          },
+          {
+            "page": 64,
+            "speaker": "林老师",
+            "hanzi": "不用送了，请回吧。",
+            "pinyin": "Bú yòng sòng le, qǐng huí ba.",
+            "meaning": "Không cần tiễn đâu ạ, thầy cứ về đi.",
+            "id": "b01-i12"
+          },
+          {
+            "page": 64,
+            "speaker": "王老师",
+            "hanzi": "慢走！",
+            "pinyin": "Màn zǒu!",
+            "meaning": "Đi thong thả!",
+            "id": "b01-i13"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          63,
+          64
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2: Nhanh lên, xe sắp chạy rồi",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "(二) 快上来吧，要开车了",
+        "items": [
+          {
+            "page": 64,
+            "speaker": "林老师",
+            "hanzi": "下边的同学快上来吧，要开车了。",
+            "pinyin": "Xiàbian de tóngxué kuài shànglái ba, yào kāichē le.",
+            "meaning": "Các bạn ở dưới mau lên đây đi, xe sắp chạy rồi.",
+            "id": "b02-i01"
+          },
+          {
+            "page": 64,
+            "speaker": "麦克",
+            "hanzi": "老师，我不上去了，我到后边的五号车去可以吗？我朋友在那儿。",
+            "pinyin": "Lǎoshī, wǒ bú shàngqù le, wǒ dào hòubian de wǔ hào chē qù kěyǐ ma? Wǒ péngyou zài nàr.",
+            "meaning": "Thầy ơi, em không lên nữa, em ra xe số 5 ở phía sau có được không? Bạn em ở đó.",
+            "id": "b02-i02"
+          },
+          {
+            "page": 64,
+            "speaker": "林老师",
+            "hanzi": "你过去吧。玛丽怎么还没上来呢？",
+            "pinyin": "Nǐ guòqù ba. Mǎlì zěnme hái méi shànglái ne?",
+            "meaning": "Em qua đó đi. Sao Mã Lệ vẫn chưa lên xe vậy?",
+            "id": "b02-i03"
+          },
+          {
+            "page": 64,
+            "speaker": "山本",
+            "hanzi": "她忘带照相机了，又回宿舍去拿了，一会儿就回来。啊，她跑来了。玛丽，快点儿，就要开车了。",
+            "pinyin": "Tā wàng dài zhàoxiāngjī le, yòu huí sùshè qù ná le, yíhuìr jiù huílái. Ā, tā pǎo lái le. Mǎlì, kuài diǎnr, jiù yào kāichē le.",
+            "meaning": "Cậu ấy quên mang máy ảnh, lại về ký túc xá lấy rồi, lát nữa sẽ về. A, cậu ấy chạy đến rồi. Mã Lệ, nhanh lên một chút, xe sắp chạy rồi.",
+            "id": "b02-i04"
+          },
+          {
+            "page": 65,
+            "speaker": "玛丽",
+            "hanzi": "对不起，我来晚了。",
+            "pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+            "meaning": "Xin lỗi, tôi đến muộn.",
+            "id": "b02-i05"
+          },
+          {
+            "page": 65,
+            "speaker": "山本",
+            "hanzi": "玛丽，这儿还有座位，你过来吧。",
+            "pinyin": "Mǎlì, zhèr hái yǒu zuòwèi, nǐ guòlái ba.",
+            "meaning": "Mã Lệ, ở đây vẫn còn chỗ ngồi, cậu qua đây đi.",
+            "id": "b02-i06"
+          },
+          {
+            "page": 65,
+            "speaker": "林老师",
+            "hanzi": "请大家注意，我先说一件事。我们今天去参观出土文物展览。这个展览大约要参观两个半小时。参观完以后，四点钟开车回来。要求大家四点准时上车。不回来的同学跟我说一声。听清楚了没有？",
+            "pinyin": "Qǐng dàjiā zhùyì, wǒ xiān shuō yí jiàn shì. Wǒmen jīntiān qù cānguān chūtǔ wénwù zhǎnlǎn. Zhège zhǎnlǎn dàyuē yào cānguān liǎng gè bàn xiǎoshí. Cānguān wán yǐhòu, sì diǎn zhōng kāichē huílái. Yāoqiú dàjiā sì diǎn zhǔnshí shàng chē. Bù huílái de tóngxué gēn wǒ shuō yì shēng. Tīng qīngchu le méiyǒu?",
+            "meaning": "Xin mọi người chú ý, tôi nói trước một việc. Hôm nay chúng ta đi tham quan triển lãm văn vật khai quật. Triển lãm này khoảng tham quan hai tiếng rưỡi. Tham quan xong, bốn giờ đúng lên xe về. Yêu cầu mọi người bốn giờ có mặt lên xe đúng giờ. Bạn nào không về thì nói với tôi một tiếng. Nghe rõ chưa?",
+            "id": "b02-i07"
+          },
+          {
+            "page": 65,
+            "speaker": "留学生",
+            "hanzi": "听清楚了。",
+            "pinyin": "Tīng qīngchu le.",
+            "meaning": "Nghe rõ rồi ạ.",
+            "id": "b02-i08"
+          },
+          {
+            "page": 65,
+            "speaker": "林老师",
+            "hanzi": "要记住开车的时间。都上来了吗？好，师傅，开车吧。",
+            "pinyin": "Yào jìzhù kāichē de shíjiān. Dōu shànglái le ma? Hǎo, shīfu, kāichē ba.",
+            "meaning": "Phải nhớ thời gian xe chạy. Đã lên hết chưa? Được rồi, bác tài, lái xe đi.",
+            "id": "b02-i09"
+          },
+          {
+            "page": 65,
+            "speaker": "山本",
+            "hanzi": "老师，您到这儿来坐吧。",
+            "pinyin": "Lǎoshī, nín dào zhèr lái zuò ba.",
+            "meaning": "Thầy/cô ơi, mời thầy/cô ra đây ngồi ạ.",
+            "id": "b02-i10"
+          },
+          {
+            "page": 65,
+            "speaker": "林老师",
+            "hanzi": "我不过去了，就坐这儿了，你快坐下吧。",
+            "pinyin": "Wǒ bú guòqù le, jiù zuò zhèr le, nǐ kuài zuò xià ba.",
+            "meaning": "Thôi tôi không qua đó nữa, cứ ngồi đây thôi, em mau ngồi xuống đi.",
+            "id": "b02-i11"
+          },
+          {
+            "page": 65,
+            "speaker": "玛丽",
+            "hanzi": "老师，参观完以后，我想到大使馆去看朋友，不回学校去了，可以吗？",
+            "pinyin": "Lǎoshī, cānguān wán yǐhòu, wǒ xiǎng dào dàshǐguǎn qù kàn péngyou, bù huí xuéxiào qù le, kěyǐ ma?",
+            "meaning": "Thầy ơi, tham quan xong, em muốn đến đại sứ quán thăm bạn, không về trường nữa, có được không ạ?",
+            "id": "b02-i12"
+          },
+          {
+            "page": 65,
+            "speaker": "林老师",
+            "hanzi": "可以。",
+            "pinyin": "Kěyǐ.",
+            "meaning": "Được chứ.",
+            "id": "b02-i13"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          64,
+          65
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 65,
+            "hanzi": "送",
+            "pinyin": "sòng",
+            "hanViet": "tống",
+            "wordType": "động từ",
+            "meaning": "tặng, đưa, mang; tiễn",
+            "id": "b03-i01"
+          },
+          {
+            "page": 65,
+            "hanzi": "开会",
+            "pinyin": "kāi huì",
+            "hanViet": "khai hội",
+            "wordType": "động từ",
+            "meaning": "họp",
+            "id": "b03-i02"
+          },
+          {
+            "page": 66,
+            "hanzi": "教学",
+            "pinyin": "jiàoxué",
+            "hanViet": "giáo học",
+            "wordType": "danh từ",
+            "meaning": "giảng dạy",
+            "id": "b03-i03"
+          },
+          {
+            "page": 66,
+            "hanzi": "研讨",
+            "pinyin": "yántǎo",
+            "hanViet": "nghiên thảo",
+            "wordType": "động từ",
+            "meaning": "nghiên cứu",
+            "id": "b03-i04"
+          },
+          {
+            "page": 66,
+            "hanzi": "研讨会",
+            "pinyin": "yántǎohuì",
+            "hanViet": "nghiên thảo hội",
+            "wordType": "danh từ",
+            "meaning": "hội thảo",
+            "id": "b03-i05"
+          },
+          {
+            "page": 66,
+            "hanzi": "经过",
+            "pinyin": "jīngguò",
+            "hanViet": "kinh qua",
+            "wordType": "động từ",
+            "meaning": "trải qua, đi qua",
+            "id": "b03-i06"
+          },
+          {
+            "page": 66,
+            "hanzi": "向",
+            "pinyin": "xiàng",
+            "hanViet": "hướng",
+            "wordType": "giới từ",
+            "meaning": "hướng về",
+            "id": "b03-i07"
+          },
+          {
+            "page": 66,
+            "hanzi": "问好",
+            "pinyin": "wèn hǎo",
+            "hanViet": "vấn hảo",
+            "wordType": "động từ",
+            "meaning": "hỏi thăm",
+            "id": "b03-i08"
+          },
+          {
+            "page": 66,
+            "hanzi": "捎",
+            "pinyin": "shāo",
+            "hanViet": "sảo",
+            "wordType": "động từ",
+            "meaning": "cầm hộ, mang hộ",
+            "id": "b03-i09"
+          },
+          {
+            "page": 66,
+            "hanzi": "过去",
+            "pinyin": "guòqu",
+            "hanViet": "quá khứ",
+            "wordType": "động từ",
+            "meaning": "đi qua, sang",
+            "id": "b03-i10"
+          },
+          {
+            "page": 66,
+            "hanzi": "过来",
+            "pinyin": "guòlai",
+            "hanViet": "quá lai",
+            "wordType": "động từ",
+            "meaning": "đi đến, sang, qua",
+            "id": "b03-i11"
+          },
+          {
+            "page": 66,
+            "hanzi": "门口",
+            "pinyin": "ménkǒu",
+            "hanViet": "môn khẩu",
+            "wordType": "danh từ",
+            "meaning": "cổng, cửa",
+            "id": "b03-i12"
+          },
+          {
+            "page": 66,
+            "hanzi": "辛苦",
+            "pinyin": "xīnkǔ",
+            "hanViet": "tân khổ",
+            "wordType": "tính từ, động từ",
+            "meaning": "vất vả, cực nhọc",
+            "id": "b03-i13"
+          },
+          {
+            "page": 66,
+            "hanzi": "麻烦",
+            "pinyin": "máfán",
+            "hanViet": "ma phiền",
+            "wordType": "động từ, tính từ",
+            "meaning": "phiền toái",
+            "id": "b03-i14"
+          },
+          {
+            "page": 66,
+            "hanzi": "趟",
+            "pinyin": "tàng",
+            "hanViet": "thang",
+            "wordType": "lượng từ",
+            "meaning": "lượt, chuyến",
+            "id": "b03-i15"
+          },
+          {
+            "page": 66,
+            "hanzi": "爱人",
+            "pinyin": "àiren",
+            "hanViet": "ái nhân",
+            "wordType": "danh từ",
+            "meaning": "vợ, chồng",
+            "id": "b03-i16"
+          },
+          {
+            "page": 66,
+            "hanzi": "办事",
+            "pinyin": "bàn shì",
+            "hanViet": "biện sự",
+            "wordType": "động từ",
+            "meaning": "làm việc",
+            "id": "b03-i17"
+          },
+          {
+            "page": 66,
+            "hanzi": "马上",
+            "pinyin": "mǎshàng",
+            "hanViet": "mã thượng",
+            "wordType": "phó từ",
+            "meaning": "lập tức",
+            "id": "b03-i18"
+          },
+          {
+            "page": 66,
+            "hanzi": "慢",
+            "pinyin": "màn",
+            "hanViet": "mạn",
+            "wordType": "tính từ",
+            "meaning": "chậm",
+            "id": "b03-i19"
+          },
+          {
+            "page": 66,
+            "hanzi": "展览馆",
+            "pinyin": "zhǎnlǎnguǎn",
+            "hanViet": "triển lãm quán",
+            "wordType": "danh từ",
+            "meaning": "nhà triển lãm",
+            "id": "b03-i20"
+          },
+          {
+            "page": 66,
+            "hanzi": "展览",
+            "pinyin": "zhǎnlǎn",
+            "hanViet": "triển lãm",
+            "wordType": "động từ, danh từ",
+            "meaning": "triển lãm",
+            "id": "b03-i21"
+          },
+          {
+            "page": 67,
+            "hanzi": "上来",
+            "pinyin": "shànglai",
+            "hanViet": "thượng lai",
+            "wordType": "động từ",
+            "meaning": "lên đây, đi lên",
+            "id": "b03-i22"
+          },
+          {
+            "page": 67,
+            "hanzi": "开车",
+            "pinyin": "kāi chē",
+            "hanViet": "khai xa",
+            "wordType": "động từ",
+            "meaning": "lái xe, xe chạy, khởi hành",
+            "id": "b03-i23"
+          },
+          {
+            "page": 67,
+            "hanzi": "照相机",
+            "pinyin": "zhàoxiàngjī",
+            "hanViet": "chiếu tương cơ",
+            "wordType": "danh từ",
+            "meaning": "máy chụp ảnh",
+            "id": "b03-i24"
+          },
+          {
+            "page": 67,
+            "hanzi": "照相",
+            "pinyin": "zhào xiàng",
+            "hanViet": "chiếu tương",
+            "wordType": "động từ",
+            "meaning": "chụp ảnh",
+            "id": "b03-i25"
+          },
+          {
+            "page": 67,
+            "hanzi": "座位",
+            "pinyin": "zuòwèi",
+            "hanViet": "tọa vị",
+            "wordType": "danh từ",
+            "meaning": "chỗ ngồi",
+            "id": "b03-i26"
+          },
+          {
+            "page": 67,
+            "hanzi": "注意",
+            "pinyin": "zhùyì",
+            "hanViet": "chú ý",
+            "wordType": "động từ",
+            "meaning": "chú ý",
+            "id": "b03-i27"
+          },
+          {
+            "page": 67,
+            "hanzi": "出土",
+            "pinyin": "chū tǔ",
+            "hanViet": "xuất thổ",
+            "wordType": "động từ",
+            "meaning": "khai quật, đào lên (cổ vật)",
+            "id": "b03-i28"
+          },
+          {
+            "page": 67,
+            "hanzi": "文物",
+            "pinyin": "wénwù",
+            "hanViet": "văn vật",
+            "wordType": "danh từ",
+            "meaning": "văn vật, hiện vật",
+            "id": "b03-i29"
+          },
+          {
+            "page": 67,
+            "hanzi": "大约",
+            "pinyin": "dàyuē",
+            "hanViet": "đại ước",
+            "wordType": "phó từ",
+            "meaning": "khoảng",
+            "id": "b03-i30"
+          },
+          {
+            "page": 67,
+            "hanzi": "要求",
+            "pinyin": "yāoqiú",
+            "hanViet": "yêu cầu",
+            "wordType": "động từ, danh từ",
+            "meaning": "yêu cầu",
+            "id": "b03-i31"
+          },
+          {
+            "page": 67,
+            "hanzi": "声",
+            "pinyin": "shēng",
+            "hanViet": "thanh",
+            "wordType": "lượng từ, danh từ",
+            "meaning": "tiếng, âm thanh (lượng từ cho âm thanh)",
+            "id": "b03-i32"
+          },
+          {
+            "page": 67,
+            "hanzi": "清楚",
+            "pinyin": "qīngchu",
+            "hanViet": "thanh sở",
+            "wordType": "tính từ",
+            "meaning": "rõ ràng, thông suốt",
+            "id": "b03-i33"
+          },
+          {
+            "page": 67,
+            "hanzi": "师傅",
+            "pinyin": "shīfu",
+            "hanViet": "sư phụ",
+            "wordType": "danh từ",
+            "meaning": "sư phụ",
+            "id": "b03-i34"
+          },
+          {
+            "page": 67,
+            "hanzi": "大使馆",
+            "pinyin": "dàshǐguǎn",
+            "hanViet": "đại sứ quán",
+            "wordType": "danh từ",
+            "meaning": "đại sứ quán",
+            "id": "b03-i35"
+          },
+          {
+            "page": 67,
+            "hanzi": "大使",
+            "pinyin": "dàshǐ",
+            "hanViet": "đại sứ",
+            "wordType": "danh từ",
+            "meaning": "đại sứ",
+            "id": "b03-i36"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          65,
+          66,
+          67
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Tên riêng",
+        "sourceHeading": "专名 Zhuǎnmíng Proper Names",
+        "origin": "source",
+        "items": [
+          {
+            "page": 67,
+            "hanzi": "台湾",
+            "pinyin": "Táiwān",
+            "hanViet": "Đài Loan",
+            "meaning": "Đài Loan",
+            "id": "b04-i01"
+          },
+          {
+            "page": 67,
+            "hanzi": "香港",
+            "pinyin": "Xiānggǎng",
+            "hanViet": "Hương Cảng",
+            "meaning": "Hồng Kông",
+            "id": "b04-i02"
+          },
+          {
+            "page": 67,
+            "hanzi": "赵",
+            "pinyin": "Zhào",
+            "hanViet": "Triệu",
+            "meaning": "Triệu (họ người Trung Quốc)",
+            "id": "b04-i03"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          67
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì",
+        "origin": "source",
+        "items": [
+          {
+            "page": 68,
+            "title": "小林",
+            "explanation": "中国人比较熟悉的人之间用“小+姓”，称呼年轻人；用“老+姓”称呼年纪大的人。例如：小林，小赵，老王，老张。Cách xưng hô thân thuộc của người Trung Quốc dùng \"小+ họ\" để xưng hô với người trẻ tuổi, còn \"老+ họ\" để xưng hô với người lớn tuổi.",
+            "id": "b05-i01"
+          },
+          {
+            "page": 68,
+            "title": "你不是到台湾开教学研讨会去了吗？",
+            "explanation": "“不是……吗”是个反问句。反问句不要求对方回答。是说话人为了强调肯定或否定的语气，或为了引出下面的话而明知故问。\n“不是…” là câu phản vấn. Câu phản vấn không yêu cầu đối phương trả lời. Người nói vì muốn nhấn mạnh ngữ khí khẳng định hoặc phủ định, hoặc cố tình hỏi để dẫn ra lời phía dưới.",
+            "id": "b05-i02",
+            "examples": [
+              {
+                "hanzi": "你不是北京人吗？为什么不知道这个地方？（我知道你是北京人）",
+                "pinyin": "Nǐ bú shì Běijīngrén ma? Wèishénme bù zhīdào zhège dìfang? (Wǒ zhīdào nǐ shì Běijīngrén.)",
+                "meaning": "Chẳng phải bạn là người Bắc Kinh sao? Sao lại không biết nơi này? (Tôi biết bạn là người Bắc Kinh)",
+                "segments": [
+                  {
+                    "text": "你不是北京人吗？为什么不知道这个地方？（我知道你是北京人）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "昨天你不是去了吗？为什么说不知道？（我知道你去了）",
+                "pinyin": "Zuótiān nǐ bú shì qù le ma? Wèishénme shuō bù zhīdào? (Wǒ zhīdào nǐ qù le.)",
+                "meaning": "Hôm qua chẳng phải bạn đã đi rồi sao? Sao lại nói không biết? (Tôi biết bạn đã đi)",
+                "segments": [
+                  {
+                    "text": "昨天你不是去了吗？为什么说不知道？（我知道你去了）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你不是不喜欢吃米饭吗？（我知道你不喜欢吃米饭）",
+                "pinyin": "Nǐ bú shì bù xǐhuān chī mǐfàn ma? (Wǒ zhīdào nǐ bù xǐhuān chī mǐfàn.)",
+                "meaning": "Chẳng phải bạn không thích ăn cơm sao? (Tôi biết bạn không thích ăn cơm)",
+                "segments": [
+                  {
+                    "text": "你不是不喜欢吃米饭吗？（我知道你不喜欢吃米饭）",
+                    "role": "other"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "page": 68,
+            "title": "慢走",
+            "explanation": "送客时说的客套话。Lời nói khách khí khi tiễn khách.",
+            "id": "b05-i03"
+          },
+          {
+            "page": 68,
+            "title": "还麻烦你跑一趟",
+            "explanation": "“趟”是动量词。表示走动的次数。“趟” là động lượng từ, biểu thị số lần đi lại.",
+            "id": "b05-i04"
+          },
+          {
+            "page": 69,
+            "title": "不回来的同学跟我说一声",
+            "explanation": "“声”量词。表示声音发出的次数。“声”là lượng từ. Biểu thị số lần thanh được phát ra.",
+            "id": "b05-i05"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          68,
+          69
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp",
+        "sourceHeading": "语法 Yǔfǎ",
+        "origin": "source",
+        "items": [
+          {
+            "page": 69,
+            "title": "动作趋向的表达：简单趋向补语：动词 (V) + 来/去",
+            "explanation": "动词“来”和“去”用在一些动词后作补语表示动作趋向，这种补语叫简单趋向补语。表示动作向着说话人或所谈及事物的方向时用“来”；表示动作背着说话人或所谈及事物的方向时用“去”。",
+            "examples": [
+              {
+                "hanzi": "上来吧。",
+                "pinyin": "Shàng lai ba.",
+                "meaning": "Lên đây đi.",
+                "segments": [
+                  {
+                    "text": "上",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "来",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "上课了，快进来吧。",
+                "pinyin": "Shàngkè le, kuài jìn lai ba.",
+                "meaning": "Vào lớp rồi, mau vào đây đi.",
+                "segments": [
+                  {
+                    "text": "上课",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "快",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "进",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "来",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他回家去了。",
+                "pinyin": "Tā huí jiā qù le.",
+                "meaning": "Anh ấy về nhà rồi.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "回家",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          },
+          {
+            "page": 69,
+            "title": "宾语是处所词时的语序",
+            "explanation": "宾语是处所词时，要放在动词之后，“来/去”之前。例如：",
+            "examples": [
+              {
+                "hanzi": "我到小赵家去了。",
+                "pinyin": "Wǒ dào Xiǎo Zhào jiā qù le.",
+                "meaning": "Tôi đi đến nhà Tiểu Triệu rồi.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "到",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "小赵家",
+                    "role": "object"
+                  },
+                  {
+                    "text": "去",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我正好要下楼去。",
+                "pinyin": "Wǒ zhènghǎo yào xià lóu qù.",
+                "meaning": "Tôi vừa khéo sắp xuống lầu.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "正好",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "要",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "下",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "楼",
+                    "role": "object"
+                  },
+                  {
+                    "text": "去",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们进教室去吧。",
+                "pinyin": "Wǒmen jìn jiàoshì qù ba.",
+                "meaning": "Chúng ta đi vào lớp học đi.",
+                "segments": [
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "进",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "教室",
+                    "role": "object"
+                  },
+                  {
+                    "text": "去",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i02"
+          },
+          {
+            "page": 70,
+            "title": "宾语是事物的词语时的语序",
+            "explanation": "宾语是表示事物的词语时，可放在“来/去”之前，也可放在“来/去”之后。例如：",
+            "examples": [
+              {
+                "hanzi": "他带了一个照相机来。",
+                "pinyin": "Tā dài le yí gè zhàoxiàngjī lái.",
+                "meaning": "Anh ấy mang một chiếc máy ảnh đến.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "带",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一个照相机",
+                    "role": "object"
+                  },
+                  {
+                    "text": "来",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他带来了一个照相机。",
+                "pinyin": "Tā dài lái le yí gè zhàoxiàngjī.",
+                "meaning": "Anh ấy mang đến một chiếc máy ảnh.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "带来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一个照相机",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他买来了一本《英汉词典》。",
+                "pinyin": "Tā mǎi lái le yì běn «Yīng-Hàn cídiǎn».",
+                "meaning": "Anh ấy mua về một cuốn từ điển Anh - Trung.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "买来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一本《英汉词典》",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他买了一本《英汉词典》来。",
+                "pinyin": "Tā mǎi le yì běn «Yīng-Hàn cídiǎn» lái.",
+                "meaning": "Anh ấy mua một cuốn từ điển Anh - Trung về.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "买",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一本《英汉词典》",
+                    "role": "object"
+                  },
+                  {
+                    "text": "来",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我给你带来了一些东西。",
+                "pinyin": "Wǒ gěi nǐ dài lái le yì xiē dōngxi.",
+                "meaning": "Tôi mang đến cho bạn một ít đồ đạc.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "给",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "object"
+                  },
+                  {
+                    "text": "带来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一些东西",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我给你带了一些东西来。",
+                "pinyin": "Wǒ gěi nǐ dài le yì xiē dōngxi lái.",
+                "meaning": "Tôi mang đến cho bạn một ít đồ đạc.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "给",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "object"
+                  },
+                  {
+                    "text": "带",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一些东西",
+                    "role": "object"
+                  },
+                  {
+                    "text": "来",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i03"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          69,
+          70
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm",
+        "sourceHeading": "语音 Liànxí Exercises - Bài tập / 语音 Yǔyīn Ngữ âm",
+        "origin": "source",
+        "items": [
+          {
+            "page": 70,
+            "prompt": "辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu",
+            "rows": [
+              [
+                "dōngxi",
+                "dōng xī",
+                "shùnbiàn",
+                "suíbiàn"
+              ],
+              [
+                "máfan",
+                "mǎi fàn",
+                "xīnkǔ",
+                "xìngfú"
+              ],
+              [
+                "zhùyì",
+                "zhǔyi",
+                "wèn hǎo",
+                "wènhào"
+              ],
+              [
+                "yāoqiú",
+                "yāoqǐng",
+                "qīngchu",
+                "qīngchú"
+              ]
+            ],
+            "id": "b07-i01"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          70
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Đọc thành tiếng các cụm từ sau",
+        "sourceHeading": "(2) 朗读 Read out the following phrases.",
+        "origin": "source",
+        "instructions": "Đọc thành tiếng các cụm từ sau.",
+        "items": [
+          {
+            "page": 71,
+            "hanzi": "上来 下来 进来 出来 回来 过来 起来",
+            "pinyin": "shànglái xiàlái jìnlái chūlái huílái guòlái qǐlái",
+            "id": "b08-i01"
+          },
+          {
+            "page": 71,
+            "hanzi": "上去 下去 进去 出去 回去 过去",
+            "pinyin": "shàngqù xiàqù jìnqù chūqù huíqù guòqù",
+            "id": "b08-i02"
+          },
+          {
+            "page": 71,
+            "hanzi": "带来 带去 拿来 拿去 跑来 跑去",
+            "pinyin": "dàilái dàiqù nálái náqù pǎolái pǎoqù",
+            "id": "b08-i03"
+          },
+          {
+            "page": 71,
+            "hanzi": "上楼来 进教室来 回学校来",
+            "pinyin": "shàng lóulái jìn jiàoshì lái huí xuéxiào lái",
+            "id": "b08-i04"
+          },
+          {
+            "page": 71,
+            "hanzi": "下楼去 出教室去 到大使馆去",
+            "pinyin": "xià lóuqù chū jiàoshì qù dào dàshǐguǎn qù",
+            "id": "b08-i05"
+          },
+          {
+            "page": 71,
+            "hanzi": "带来一些东西 买来一本词典",
+            "pinyin": "dài lái yīxiē dōngxī mǎi lái yī běn cídiǎn",
+            "id": "b08-i06"
+          },
+          {
+            "page": 71,
+            "hanzi": "捎一些苹果 带去一件衣服",
+            "pinyin": "shāo yīxiē píngguǒ dài qù yī jiàn yīfú",
+            "id": "b08-i07"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          71
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises.",
+        "origin": "source",
+        "instructions": "Bài tập thay thế.",
+        "items": [
+          {
+            "page": 71,
+            "speaker": "A",
+            "hanzi": "她从台湾回来了吗？",
+            "pinyin": "Tā cóng Táiwān huílái le ma?",
+            "id": "b09-i01",
+            "prompt": "Mẫu:\nA: 她从台湾回来了吗？\nB: 回来了。\nTừ thay thế: 楼下/上来；山上/下来；里边/出来；那边/过来；外边/进来",
+            "answer": [
+              "A: 她从楼下上来了吗？\nB: 上来了。",
+              "A: 她从山上下来了吗？\nB: 下来了。",
+              "A: 她从里边出来了吗？\nB: 出来了。",
+              "A: 她从那边过来了吗？\nB: 过来了。",
+              "A: 她从外边进来了吗？\nB: 进来了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 71,
+            "speaker": "B",
+            "hanzi": "回来了。",
+            "pinyin": "Huílái le.",
+            "id": "b09-i02"
+          },
+          {
+            "page": 71,
+            "prompt": "楼下 / 上来, 山上 / 下来, 里边 / 出来, 那边 / 过来, 外边 / 进来",
+            "id": "b09-i03"
+          },
+          {
+            "page": 71,
+            "speaker": "A",
+            "hanzi": "他上来了吗？",
+            "pinyin": "Tā shànglái le ma?",
+            "id": "b09-i04",
+            "prompt": "Mẫu:\nA: 他上来了吗？\nB: 还没呢，一会儿就上来。\nTừ thay thế: 下来；回来；进来；过来；出来；起来",
+            "answer": [
+              "A: 他下来了吗？\nB: 还没呢，一会儿就下来。",
+              "A: 他回来了吗？\nB: 还没呢，一会儿就回来。",
+              "A: 他进来了吗？\nB: 还没呢，一会儿就进来。",
+              "A: 他过来了吗？\nB: 还没呢，一会儿就过来。",
+              "A: 他出来了吗？\nB: 还没呢，一会儿就出来。",
+              "A: 他起来了吗？\nB: 还没呢，一会儿就起来。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 71,
+            "speaker": "B",
+            "hanzi": "还没呢，一会儿就上来。",
+            "pinyin": "Hái méi ne, yīhuǐ'er jiù shànglái.",
+            "id": "b09-i05"
+          },
+          {
+            "page": 71,
+            "prompt": "下来 / 回来, 进来 / 过来, 出来 / 起来",
+            "id": "b09-i06"
+          },
+          {
+            "page": 72,
+            "speaker": "A",
+            "hanzi": "林老师在楼上等你呢，快上去吧。",
+            "pinyin": "Lín lǎoshī zài lóushàng děng nǐ ne, kuài shàngqù ba.",
+            "id": "b09-i07",
+            "prompt": "Mẫu:\nA: 林老师在楼上等你呢，快上去吧。\nB: 我马上就上去。\nTừ thay thế: 楼下/下去；里边/进去；外边/出去；那边/过去；学校/回去",
+            "answer": [
+              "A: 林老师在楼下等你呢，快下去吧。\nB: 我马上就下去。",
+              "A: 林老师在里边等你呢，快进去吧。\nB: 我马上就进去。",
+              "A: 林老师在外边等你呢，快出去吧。\nB: 我马上就出去。",
+              "A: 林老师在那边等你呢，快过去吧。\nB: 我马上就过去。",
+              "A: 林老师在学校等你呢，快回去吧。\nB: 我马上就回去。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 72,
+            "speaker": "B",
+            "hanzi": "我马上就上去。",
+            "pinyin": "Wǒ mǎshàng jiù shàngqù.",
+            "id": "b09-i08"
+          },
+          {
+            "page": 72,
+            "prompt": "楼下 / 下去, 里边 / 进去, 外边 / 出去, 那边 / 过去, 学校 / 回去",
+            "id": "b09-i09"
+          },
+          {
+            "page": 72,
+            "speaker": "A",
+            "hanzi": "看见玛丽了吗？",
+            "pinyin": "Kànjiàn Mǎlì le ma?",
+            "id": "b09-i10",
+            "prompt": "Mẫu:\nA: 看见玛丽了吗？\nB: 我看见她进教室去了。\nTừ thay thế: 上楼去；下楼去；回宿舍去；到那边去；进图书馆去；出校门去",
+            "answer": [
+              "A: 看见玛丽了吗？\nB: 我看见她上楼去了。",
+              "A: 看见玛丽了吗？\nB: 我看见她下楼去了。",
+              "A: 看见玛丽了吗？\nB: 我看见她回宿舍去了。",
+              "A: 看见玛丽了吗？\nB: 我看见她到那边去了。",
+              "A: 看见玛丽了吗？\nB: 我看见她进图书馆去了。",
+              "A: 看见玛丽了吗？\nB: 我看见她出校门去了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 72,
+            "speaker": "B",
+            "hanzi": "我看见她进教室去了。",
+            "pinyin": "Wǒ kànjiàn tā jìn jiàoshì qù le.",
+            "id": "b09-i11"
+          },
+          {
+            "page": 72,
+            "prompt": "上楼去 / 下楼去, 回宿舍去 / 到那边去, 进图书馆去 / 出校门去",
+            "id": "b09-i12"
+          },
+          {
+            "page": 72,
+            "speaker": "A",
+            "hanzi": "林老师呢？",
+            "pinyin": "Lín lǎoshī ne?",
+            "id": "b09-i13",
+            "prompt": "Mẫu:\nA: 林老师呢？\nB: 她到台湾去了。\nTừ thay thế: 进公园去了；回学校去了；到教室去了；到河那边去了；下楼去了；上山去了",
+            "answer": [
+              "A: 林老师呢？\nB: 她进公园去了。",
+              "A: 林老师呢？\nB: 她回学校去了。",
+              "A: 林老师呢？\nB: 她到教室去了。",
+              "A: 林老师呢？\nB: 她到河那边去了。",
+              "A: 林老师呢？\nB: 她下楼去了。",
+              "A: 林老师呢？\nB: 她上山去了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 72,
+            "speaker": "B",
+            "hanzi": "她到台湾去了。",
+            "pinyin": "Tā dào Táiwān qù le.",
+            "id": "b09-i14"
+          },
+          {
+            "page": 72,
+            "prompt": "进公园去了 / 回学校去了, 到教室去了 / 到河那边去了, 下楼去了 / 上山去了",
+            "id": "b09-i15"
+          },
+          {
+            "page": 72,
+            "speaker": "A",
+            "hanzi": "我给你带来了一本书。",
+            "pinyin": "Wǒ gěi nǐ dài lái le yī běn shū.",
+            "id": "b09-i16",
+            "prompt": "Mẫu:\nA: 我给你带来了一本书。\nB: 谢谢。\nTừ thay thế: 找/一张北京地图；借/一个照相机；买/几张光盘；送/一些饺子；请/一位翻译；拿/一把伞",
+            "answer": [
+              "A: 我给你找来了一张北京地图。\nB: 谢谢。",
+              "A: 我给你借来了一个照相机。\nB: 谢谢。",
+              "A: 我给你买来了几张光盘。\nB: 谢谢。",
+              "A: 我给你送来了一些饺子。\nB: 谢谢。",
+              "A: 我给你请来了一位翻译。\nB: 谢谢。",
+              "A: 我给你拿来了一把伞。\nB: 谢谢。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 72,
+            "speaker": "B",
+            "hanzi": "谢谢。",
+            "pinyin": "Xièxiè.",
+            "id": "b09-i17"
+          },
+          {
+            "page": 73,
+            "prompt": "找 / 一张北京地图, 借 / 一个照相机, 买 / 几张光盘, 送 / 一些饺子, 请 / 一位翻译, 拿 / 一把伞",
+            "id": "b09-i18"
+          },
+          {
+            "page": 73,
+            "speaker": "A",
+            "hanzi": "你给她带去了什么？",
+            "pinyin": "Nǐ gěi tā dài qù le shénme?",
+            "id": "b09-i19",
+            "prompt": "Mẫu:\nA: 你给她带去了什么？\nB: 给她带去了一些水果。\nTừ thay thế: 寄/几张照片；捎/一些中药；送/一些新杂志；拿/一个照相机",
+            "answer": [
+              "A: 你给她寄去了什么？\nB: 给她寄去了几张照片。",
+              "A: 你给她捎去了什么？\nB: 给她捎去了一些中药。",
+              "A: 你给她送去了什么？\nB: 给她送去了一些新杂志。",
+              "A: 你给她拿去了什么？\nB: 给她拿去了一个照相机。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 73,
+            "speaker": "B",
+            "hanzi": "给她带去了一些水果。",
+            "pinyin": "Gěi tā dài qù le yīxiē shuǐguǒ.",
+            "id": "b09-i20"
+          },
+          {
+            "page": 73,
+            "prompt": "寄 / 几张照片, 捎 / 一些中药, 送 / 一些新杂志, 拿 / 一个照相机",
+            "id": "b09-i21"
+          },
+          {
+            "page": 73,
+            "speaker": "A",
+            "hanzi": "你进去的时候，他在做什么呢？",
+            "pinyin": "Nǐ jìnqù de shíhòu, tā zài zuò shénme ne?",
+            "id": "b09-i22",
+            "prompt": "Mẫu:\nA: 你进去的时候，他在做什么呢？\nB: 他正在看书呢。\nTừ thay thế: 听音乐；看电视；睡觉；打电话；做练习；聊天儿",
+            "answer": [
+              "A: 你进去的时候，他在做什么呢？\nB: 他正在听音乐呢。",
+              "A: 你进去的时候，他在做什么呢？\nB: 他正在看电视呢。",
+              "A: 你进去的时候，他在做什么呢？\nB: 他正在睡觉呢。",
+              "A: 你进去的时候，他在做什么呢？\nB: 他正在打电话呢。",
+              "A: 你进去的时候，他在做什么呢？\nB: 他正在做练习呢。",
+              "A: 你进去的时候，他在做什么呢？\nB: 他正在聊天儿呢。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 73,
+            "speaker": "B",
+            "hanzi": "他正在看书呢。",
+            "pinyin": "Tā zhèngzài kàn shū ne.",
+            "id": "b09-i23"
+          },
+          {
+            "page": 73,
+            "prompt": "听音乐 / 看电视 / 睡觉, 打电话 / 做练习 / 聊天儿",
+            "id": "b09-i24"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          71,
+          72,
+          73
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in the blanks. Chọn từ thích hợp điền vào chỗ trống.",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống.",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "准时"
+          },
+          {
+            "id": "2",
+            "text": "取"
+          },
+          {
+            "id": "3",
+            "text": "麻烦"
+          },
+          {
+            "id": "4",
+            "text": "拿"
+          },
+          {
+            "id": "5",
+            "text": "参观"
+          },
+          {
+            "id": "6",
+            "text": "去"
+          },
+          {
+            "id": "7",
+            "text": "顺便"
+          },
+          {
+            "id": "8",
+            "text": "清楚"
+          },
+          {
+            "id": "9",
+            "text": "要求"
+          },
+          {
+            "id": "10",
+            "text": "大约"
+          }
+        ],
+        "items": [
+          {
+            "page": 73,
+            "prompt": "(1) _________ 你给我带一封信去，好吗？",
+            "answer": [
+              "麻烦"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i01"
+          },
+          {
+            "page": 74,
+            "prompt": "(2) 林老师到台湾开教学研讨会 _________ 了。",
+            "answer": [
+              "去"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i02"
+          },
+          {
+            "page": 74,
+            "prompt": "(3) 我进城去看展览，_________ 买了这本画册来，你看怎么样？",
+            "answer": [
+              "顺便"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i03"
+          },
+          {
+            "page": 74,
+            "prompt": "(4) 今天 _________ 展览的人真多！",
+            "answer": [
+              "参观"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i04"
+          },
+          {
+            "page": 74,
+            "prompt": "(5) 老师说明天参观，是上午去还是下午去，我没听 _________。",
+            "answer": [
+              "清楚"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i05"
+          },
+          {
+            "page": 74,
+            "prompt": "(6) 她回宿舍去 _________ 照相机了，我们等一会儿吧。",
+            "answer": [
+              "拿"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i06"
+          },
+          {
+            "page": 74,
+            "prompt": "(7) 我现在到银行 _________ 钱去，你跟我一起去吧。",
+            "answer": [
+              "取"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i07"
+          },
+          {
+            "page": 74,
+            "prompt": "(8) 老师每天七点五十 _________ 到教室。",
+            "answer": [
+              "准时"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i08"
+          },
+          {
+            "page": 74,
+            "prompt": "(9) 老师 _________ 我们多听、多读、多说、多写。",
+            "answer": [
+              "要求"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i09"
+          },
+          {
+            "page": 74,
+            "prompt": "(10) 今天的作业我 _________ 做了两个小时才做完。",
+            "answer": [
+              "大约"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i10"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          73,
+          74
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Đọc các cụm hội thoại sau và nói rõ vị trí của người nói hoặc người được nhắc đến",
+        "sourceHeading": "4 朗读下列各组会话并指出说话人或话中人的位置。 Read out the following dialogues and point out the locations of the speaker or the person referred to. Đọc các cụm hội thoại sau và nói rõ vị trí của người nói hoặc người được nhắc đến trong hội thoại. Ví dụ:",
+        "origin": "source",
+        "instructions": "Đọc các cụm hội thoại sau và nói rõ vị trí của người nói hoặc người được nhắc đến trong hội thoại.",
+        "items": [
+          {
+            "page": 74,
+            "speaker": "例",
+            "hanzi": "A: 就要开车了，快下来吧。\nB: 好，我马上就下去。",
+            "pinyin": "A: Jiù yào kāichē le, kuài xiàlái ba.\nB: Hǎo, wǒ mǎshàng jiù xiàqù.",
+            "prompt": "A 在: 下边\nB 在: 上边",
+            "id": "b11-i01"
+          },
+          {
+            "page": 74,
+            "prompt": "(1) A: 她上来了吗？\nB: 还没有呢。\nA 在：________\nB 在：________",
+            "id": "b11-i02",
+            "answer": [
+              "上边",
+              "上边"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 74,
+            "prompt": "(2) A: 麦克从山上下来了吗？\nB: 他还没下来呢。\nA 在：________\nB 在：________",
+            "id": "b11-i03",
+            "answer": [
+              "山下",
+              "山下"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 74,
+            "prompt": "(3) A: 外边太冷，快进屋来吧。\nB: 我不进去了，家里还有事。\nA 在：________\nB 在：________",
+            "id": "b11-i04",
+            "answer": [
+              "屋里",
+              "屋外"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 74,
+            "prompt": "(4) A: 林老师进教室去了吗？\nB: 刚进去。\nA 在：________\nB 在：________",
+            "id": "b11-i05",
+            "answer": [
+              "教室外",
+              "教室外"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 74,
+            "prompt": "(5) A: 她们从展览馆出来了吗？\nB: 还没出来呢。\nA 在：________\nB 在：________",
+            "id": "b11-i06",
+            "answer": [
+              "展览馆外",
+              "展览馆外"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b11-i07",
+            "page": 75,
+            "prompt": "(6) A: 书店要关门了，我们出去吧。\nB: 走吧。\nA 在：________\nB 在：________",
+            "answer": [
+              "书店里",
+              "书店里"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b11-i08",
+            "page": 75,
+            "prompt": "(7) A: 你爸爸回家去了吗？\nB: 回来了。\nA 在：________\nB 在：________",
+            "answer": [
+              "家外",
+              "家里"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b11-i09",
+            "page": 75,
+            "prompt": "(8) A: 他们过来了吗？\nB: 还没呢。\nA 在：________\nB 在：________",
+            "answer": [
+              "这边",
+              "这边"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          74,
+          75
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Dùng \"来\" hoặc \"去\" điền vào chỗ trống",
+        "sourceHeading": "用“来”或“去”填空",
+        "origin": "source",
+        "instructions": "Fill in the following blanks with \"来\" or \"去\"",
+        "items": [
+          {
+            "page": 75,
+            "prompt": "(1) 他刚从我这儿过_______。",
+            "answer": [
+              "去"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i01"
+          },
+          {
+            "page": 75,
+            "prompt": "(2) 我看见她刚进图书馆_______了。",
+            "answer": [
+              "去"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i02"
+          },
+          {
+            "page": 75,
+            "prompt": "(3) 他上午不在家，出_______了。",
+            "answer": [
+              "去"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i03"
+          },
+          {
+            "page": 75,
+            "prompt": "(4) A: 你进_______的时候，他起_______了没有？\nB: 没起_______呢。\nA: 还发烧吗？\nB: 不发烧了。",
+            "answer": [
+              "来",
+              "来",
+              "来"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i04"
+          },
+          {
+            "page": 75,
+            "prompt": "(5) A: 你爸爸回_______了吗？\nB: 还没有呢。\nA: 他到哪儿_______了？\nB: 他到超市买东西_______了。",
+            "answer": [
+              "来",
+              "去",
+              "去"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i05"
+          },
+          {
+            "page": 75,
+            "prompt": "(6) A: 火车票买_______了吗？\nB: 买_______了。\nA: 哪天的？\nB: 后天下午一点的。",
+            "answer": [
+              "来",
+              "来"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i06"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          75
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "6 改错句 Correct the sentences",
+        "origin": "source",
+        "instructions": "Sửa câu sai.",
+        "items": [
+          {
+            "id": "b12-correction-i01",
+            "page": 75,
+            "prompt": "(1) 玛丽回去宿舍拿照相机了。",
+            "answer": [
+              "玛丽回宿舍拿照相机去了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 171
+          },
+          {
+            "page": 76,
+            "prompt": "(2) 林老师已经上来车了。",
+            "answer": [
+              "林老师已经上车了。",
+              "林老师已经上来了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 171,
+            "id": "b12-i07"
+          },
+          {
+            "page": 76,
+            "prompt": "(3) 他下星期就回去美国了。",
+            "answer": [
+              "他下星期就回美国去了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 171,
+            "id": "b12-i08"
+          },
+          {
+            "page": 76,
+            "prompt": "(4) 要是你回来学校，就给我打电话。",
+            "answer": [
+              "要是你回学校来，就给我打电话。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 171,
+            "id": "b12-i09"
+          },
+          {
+            "page": 76,
+            "prompt": "(5) 他进去展览馆了。",
+            "answer": [
+              "他进展览馆去了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 171,
+            "id": "b12-i10"
+          },
+          {
+            "page": 76,
+            "prompt": "(6) 他喜欢进来我的房间跟我聊天儿。",
+            "answer": [
+              "他喜欢来跟我聊天儿。",
+              "他喜欢来我的房间跟我聊天儿。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 171,
+            "id": "b12-i11"
+          }
+        ],
+        "id": "b12-correction",
+        "pages": [
+          75,
+          76
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Nói như thế nào",
+        "sourceHeading": "怎么说",
+        "origin": "source",
+        "instructions": "How to say it.",
+        "items": [
+          {
+            "page": 76,
+            "prompt": "(1) A: (在家里) 外边很冷，快进屋_______吧。\nB: (在屋外) 我不进_______了。",
+            "answer": [
+              "来",
+              "去"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i01"
+          },
+          {
+            "page": 76,
+            "prompt": "(2) A: (在外边) 王老师在吗？\nB: (在办公室) 不在，他回家_______了。",
+            "answer": [
+              "去"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i02"
+          },
+          {
+            "page": 76,
+            "prompt": "(3) A: (在车上) 你上_______吗？\nB: (在车下) 人太多，我不上_______了。我上那辆车_______。",
+            "answer": [
+              "来",
+              "去",
+              "去"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i03"
+          },
+          {
+            "page": 76,
+            "prompt": "(4) A: (在楼上) 玛丽，你下_______不下_______？\nB: (在楼上) 等等我，我跟你一起下_______。",
+            "answer": [
+              "去",
+              "去",
+              "去"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i04"
+          },
+          {
+            "page": 76,
+            "prompt": "(5) A: (在办公室) 小林，你能过_______一下吗？\nB: (在办公室) 好，我马上过_______。",
+            "answer": [
+              "来",
+              "去"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i05"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          76
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Dùng \"động từ + 来/去\" điền vào chỗ trống",
+        "sourceHeading": "用“动词+来/去”填空",
+        "origin": "source",
+        "instructions": "Fill in the blanks with \"Verb + 来/去\"",
+        "items": [
+          {
+            "page": 77,
+            "prompt": "我正在屋里看书的时候，小林（1）_______了一个电话。她说她刚开完教学研讨会，从台湾（2）_______了。经过香港的时候，她到小赵家去了。小赵让他给我（3）_______一些东西，还（4）_______一封信。小林说：“我给你（5）_______。”我说：“我（6）_______取吧。”她说：“我正好要（7）_______楼（8）_______办点事，顺便就给你（9）_______了。”一会儿，小林从楼下（10）_______了。他给我（11）_______了小赵的东西和信，我说：“麻烦你跑来一趟，快（12）_______屋（13）_______坐一会儿吧。”小林说：“不了，不（14）_______了，我爱人还在楼下等我呢，我们要出去办点事。”说完，她就（15）_______楼（16）_______了。",
+            "answer": [
+              "打来",
+              "回来",
+              "带来",
+              "捎来",
+              "送去",
+              "过去",
+              "上",
+              "去",
+              "带去",
+              "上来",
+              "带来",
+              "进",
+              "来",
+              "进去",
+              "下",
+              "去"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i01"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          77
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Luyện nói sau khi đọc bài khóa",
+        "sourceHeading": "读后说",
+        "origin": "source",
+        "instructions": "Read and express.",
+        "items": [
+          {
+            "page": 77,
+            "hanzi": "今天我带同学们去参观展览。快到出发的时间了，就叫同学们快上车来。我们坐的是三号车，爱德华不想坐这辆车，他朋友在五号车，他想到五号车去，问我行不行，我说，行，你过去吧。\n就要开车了。玛丽还没来。我问玛丽怎么没来。山本说。她忘带照相机了，又回宿舍去拿了，马上就回来。过了一会儿，玛丽跑来了。\n我看同学们都上来了，就对大家说，这个展览大约要参观两个小时。参观完以后，四点钟准时开车回学校。大家要记住开车时间。不回来的同学跟老师说一声。\n说完，我们就出发了。到了展览馆。玛丽对我说，她看完展览以后，要到大使馆去看一个朋友。不跟我们一起回学校去了。",
+            "pinyin": "Jīntiān wǒ dài tóngxuémen qù cānguān zhǎnlǎn. Kuài dào chūfā de shíjiān le, jiù jiào tóngxuémen kuài shàng chē lái. Wǒmen zuò de shì sānhào chē, Àidéhuá bù xiǎng zuò zhè liàng chē, tā péngyou zài wǔhào chē, tā xiǎng dào wǔhào chē qù, wèn wǒ xíng bù xíng, wǒ shuō, xíng, nǐ guòqù ba.\nJiù yào kāichē le. Mǎlì hái méi lái. Wǒ wèn Mǎlì zěnme méi lái. Shānběn shuō. Tā wàng dài zhàoxiāngjī le, yòu huí sùshè qù ná le, mǎshàng jiù huílái. Guò le yíhuìr, Mǎlì pǎolái le.\nWǒ kàn tóngxuémen dōu shànglái le, jiù duì dàjiā shuō, zhège zhǎnlǎn dàyuē yào cānguān liǎng gè xiǎoshí. Cānguān wán yǐhòu, sì diǎn zhōng zhǔnshí kāichē huí xuéxiào. Dàjiā yào jìzhù kāichē shíjiān. Bù huílái de tóngxué gēn lǎoshī shuō yìshēng.\nShuō wán, wǒmen jiù chūfā le. Dàole zhǎnlǎnguǎn. Mǎlì duì wǒ shuō, tā kàn wán zhǎnlǎn yǐhòu, yào dào dàshǐguǎn qù kàn yí gè péngyou. Bù gēn wǒmen yìqǐ huí xuéxiào qù le.",
+            "id": "b15-i01",
+            "meaning": "Hôm nay tôi dẫn các bạn học đi tham quan triển lãm. Sắp đến giờ xuất phát rồi nên tôi gọi các bạn mau lên xe. Chúng tôi đi xe số 3, Edward không muốn đi xe này vì bạn anh ấy ở xe số 5, anh ấy muốn sang xe số 5, hỏi tôi có được không, tôi nói được, cậu qua đó đi.\nSắp chạy xe rồi mà Mary vẫn chưa tới. Tôi hỏi sao Mary chưa đến. Yamamoto nói bạn ấy quên mang máy ảnh nên lại quay về ký túc xá lấy, lát nữa sẽ quay lại ngay. Qua một lúc, Mary chạy tới.\nTôi thấy các bạn đều đã lên xe hết liền nói với mọi người: triển lãm này tham quan khoảng hai tiếng. Tham quan xong đúng 4 giờ xe chạy về trường. Mọi người nhớ kỹ giờ xe chạy, bạn nào không về thì báo với thầy một tiếng.\nNói xong chúng tôi liền xuất phát. Đến nhà triển lãm, Mary nói với tôi rằng sau khi xem xong triển lãm bạn ấy phải đến đại sứ quán thăm một người bạn, không cùng chúng tôi về trường nữa."
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          77,
+          78
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "写汉字",
+        "origin": "source",
+        "instructions": "Learn to write.",
+        "items": [
+          {
+            "page": 78,
+            "hanzi": "辛苦麻烦送展览忘座注约求清楚记使",
+            "id": "b16-i01"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          78
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 63,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 64,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 65,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 66,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 67,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 68,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 69,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 70,
+        "blockIds": [
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 71,
+        "blockIds": [
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 72,
+        "blockIds": [
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 73,
+        "blockIds": [
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 74,
+        "blockIds": [
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 75,
+        "blockIds": [
+          "b11",
+          "b12",
+          "b12-correction"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 76,
+        "blockIds": [
+          "b12-correction",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 77,
+        "blockIds": [
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 78,
+        "blockIds": [
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v3/l4",
+    "sourceSha256": "a8414a1cdf1a007bb7b0eccfc0b1c55ef8244bd9fd1c3e6dfbfef704f2d10e54",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 215395,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 16275,
+        "endMs": 19115,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 20545,
+        "endMs": 28155,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 29385,
+        "endMs": 40565,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 41785,
+        "endMs": 44460,
+        "tokens": [
+          {
+            "text": "是",
+            "pinyin": "Shì",
+            "startMs": 41785,
+            "endMs": 42070
+          },
+          {
+            "text": "吗",
+            "pinyin": "ma",
+            "startMs": 42070,
+            "endMs": 42350
+          },
+          {
+            "text": "小",
+            "pinyin": "Xiǎo",
+            "startMs": 43250,
+            "endMs": 43590
+          },
+          {
+            "text": "赵",
+            "pinyin": "Zhào",
+            "startMs": 43590,
+            "endMs": 43790
+          },
+          {
+            "text": "好",
+            "pinyin": "hǎo",
+            "startMs": 43790,
+            "endMs": 44090
+          },
+          {
+            "text": "吗",
+            "pinyin": "ma",
+            "startMs": 44090,
+            "endMs": 44330
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 45705,
+        "endMs": 56035,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 57045,
+        "endMs": 58195,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 59085,
+        "endMs": 66880,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 68225,
+        "endMs": 70610,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 71475,
+        "endMs": 78490,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 79165,
+        "endMs": 87435,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 88255,
+        "endMs": 89250,
+        "tokens": [
+          {
+            "text": "我",
+            "pinyin": "Wǒ",
+            "startMs": 88255,
+            "endMs": 88450
+          },
+          {
+            "text": "送",
+            "pinyin": "sòng",
+            "startMs": 88450,
+            "endMs": 88690
+          },
+          {
+            "text": "送",
+            "pinyin": "sòng",
+            "startMs": 88690,
+            "endMs": 88850
+          },
+          {
+            "text": "你",
+            "pinyin": "nǐ",
+            "startMs": 88850,
+            "endMs": 89090
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i12",
+        "startMs": 90255,
+        "endMs": 93160,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i13",
+        "startMs": 94135,
+        "endMs": 94760,
+        "tokens": [
+          {
+            "text": "慢",
+            "pinyin": "Màn",
+            "startMs": 94135,
+            "endMs": 94330
+          },
+          {
+            "text": "走",
+            "pinyin": "zǒu",
+            "startMs": 94330,
+            "endMs": 94590
+          }
+        ]
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 101385,
+        "endMs": 105825,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 107185,
+        "endMs": 116535,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 117235,
+        "endMs": 121260,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 122205,
+        "endMs": 136125,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 137205,
+        "endMs": 139405,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 140195,
+        "endMs": 144310,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 145385,
+        "endMs": 175515,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 176935,
+        "endMs": 178270,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 179305,
+        "endMs": 187990,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 188985,
+        "endMs": 191680,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i11",
+        "startMs": 192935,
+        "endMs": 198085,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i12",
+        "startMs": 199065,
+        "endMs": 208320,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i13",
+        "startMs": 209305,
+        "endMs": 210090,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b09-i02": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i01"
+    },
+    "b09-i03": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i01"
+    },
+    "b09-i05": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i04"
+    },
+    "b09-i06": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i04"
+    },
+    "b09-i08": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i07"
+    },
+    "b09-i09": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i07"
+    },
+    "b09-i11": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i10"
+    },
+    "b09-i12": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i10"
+    },
+    "b09-i14": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i13"
+    },
+    "b09-i15": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i13"
+    },
+    "b09-i17": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i16"
+    },
+    "b09-i18": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i16"
+    },
+    "b09-i20": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i19"
+    },
+    "b09-i21": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i19"
+    },
+    "b09-i23": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i22"
+    },
+    "b09-i24": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i22"
+    },
+    "b11-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

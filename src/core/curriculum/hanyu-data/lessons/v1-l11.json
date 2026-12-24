@@ -1,0 +1,1974 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v1/l11",
+    "titleHanzi": "我们都是留学生",
+    "titleVi": "Chúng tôi đều là lưu học sinh",
+    "pdfStart": 104,
+    "pdfEnd": 115,
+    "goals": [
+      "Hỏi và trả lời câu hỏi Yes/No với '...吗?'",
+      "Sử dụng trạng ngữ (đặc biệt là phó từ '也' và '都')"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "instructions": "Thư ký giới thiệu giáo sư Vương với hiệu trưởng...",
+        "items": [
+          {
+            "page": 104,
+            "speaker": "秘书",
+            "hanzi": "我先介绍一下儿，这位是王教授。",
+            "pinyin": "Mìshū, wǒ xiān jièshào yíxiàr, zhè wèi shì Wáng jiàoshòu.",
+            "id": "b01-i01"
+          },
+          {
+            "page": 104,
+            "speaker": "秘书",
+            "hanzi": "这是马校长。",
+            "pinyin": "Zhè shì Mǎ xiàozhǎng.",
+            "id": "b01-i02",
+            "meaning": "Đây là hiệu trưởng Mã."
+          },
+          {
+            "page": 104,
+            "speaker": "校长",
+            "hanzi": "欢迎您，王教授。",
+            "pinyin": "Huānyíng nín, Wáng jiàoshòu.",
+            "id": "b01-i03",
+            "meaning": "Hoan nghênh ngài, giáo sư Vương."
+          },
+          {
+            "page": 104,
+            "speaker": "王教授",
+            "hanzi": "谢谢！",
+            "pinyin": "Xièxie!",
+            "id": "b01-i04",
+            "meaning": "Cảm ơn!"
+          },
+          {
+            "page": 104,
+            "speaker": "田芳",
+            "hanzi": "你是留学生吗？",
+            "pinyin": "Nǐ shì liúxuéshēng ma?",
+            "id": "b01-i05",
+            "meaning": "Bạn là lưu học sinh à?"
+          },
+          {
+            "page": 104,
+            "speaker": "罗兰",
+            "hanzi": "是。",
+            "pinyin": "Shì.",
+            "id": "b01-i06",
+            "meaning": "Phải."
+          },
+          {
+            "page": 105,
+            "speaker": "田芳",
+            "hanzi": "她也是留学生吗？",
+            "pinyin": "Tā yě shì liúxuéshēng ma?",
+            "id": "b01-i07"
+          },
+          {
+            "page": 105,
+            "speaker": "罗兰",
+            "hanzi": "她也是留学生。我们都是留学生。",
+            "pinyin": "Tā yě shì liúxuéshēng. Wǒmen dōu shì liúxuéshēng.",
+            "id": "b01-i08",
+            "meaning": "Cô ấy cũng là lưu học sinh. Chúng tôi đều là lưu học sinh."
+          },
+          {
+            "page": 105,
+            "speaker": "田芳",
+            "hanzi": "他们俩也都是留学生吗？",
+            "pinyin": "Tāmen liǎ yě dōu shì liúxuéshēng ma?",
+            "id": "b01-i09"
+          },
+          {
+            "page": 105,
+            "speaker": "罗兰",
+            "hanzi": "不，他们俩不是留学生。他们都是中国学生。",
+            "pinyin": "Bù, tāmen liǎ bú shì liúxuéshēng. Tāmen dōu shì Zhōngguó xuésheng.",
+            "id": "b01-i10",
+            "meaning": "Không, hai bạn ấy không phải là lưu học sinh. Họ đều là sinh viên Trung Quốc."
+          },
+          {
+            "page": 105,
+            "speaker": "爱德华",
+            "hanzi": "他是中国 人吗？",
+            "pinyin": "Tā shì Zhōngguó rén ma?",
+            "id": "b01-i11",
+            "meaning": "Anh ấy là người Trung Quốc à?"
+          },
+          {
+            "page": 105,
+            "speaker": "李昌浩",
+            "hanzi": "是。",
+            "pinyin": "Shì.",
+            "id": "b01-i12",
+            "meaning": "Phải."
+          },
+          {
+            "page": 105,
+            "speaker": "爱德华",
+            "hanzi": "你也是中国 人吗？",
+            "pinyin": "Nǐ yě shì Zhōngguó rén ma?",
+            "id": "b01-i13",
+            "meaning": "Bạn cũng là người Trung Quốc à?"
+          },
+          {
+            "page": 105,
+            "speaker": "李昌浩",
+            "hanzi": "不是。我是韩国人。",
+            "pinyin": "Bú shì. Wǒ shì Hánguó rén.",
+            "id": "b01-i14",
+            "meaning": "Không phải. Tôi là người Hàn Quốc."
+          },
+          {
+            "page": 105,
+            "speaker": "爱德华",
+            "hanzi": "对不起。",
+            "pinyin": "Duì bu qǐ.",
+            "id": "b01-i15",
+            "meaning": "Xin lỗi."
+          },
+          {
+            "page": 105,
+            "speaker": "李昌浩",
+            "hanzi": "没什么。",
+            "pinyin": "Méi shénme.",
+            "id": "b01-i16",
+            "meaning": "Không có gì."
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          104,
+          105
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí",
+        "origin": "source",
+        "items": [
+          {
+            "page": 106,
+            "hanzi": "秘书",
+            "pinyin": "mìshū",
+            "hanViet": "bí thư",
+            "wordType": "Danh từ",
+            "meaning": "thư ký",
+            "id": "b02-i01"
+          },
+          {
+            "page": 106,
+            "hanzi": "先",
+            "pinyin": "xiān",
+            "hanViet": "tiên",
+            "wordType": "Phó từ",
+            "meaning": "trước, trước tiên",
+            "id": "b02-i02"
+          },
+          {
+            "page": 106,
+            "hanzi": "介绍",
+            "pinyin": "jièshào",
+            "hanViet": "giới thiệu",
+            "wordType": "Động từ",
+            "meaning": "giới thiệu",
+            "id": "b02-i03"
+          },
+          {
+            "page": 106,
+            "hanzi": "一下儿",
+            "pinyin": "yíxiàr",
+            "hanViet": "nhất hạ nhi",
+            "wordType": "Số lượng từ",
+            "meaning": "một chút, một tí",
+            "id": "b02-i04"
+          },
+          {
+            "page": 106,
+            "hanzi": "位",
+            "pinyin": "wèi",
+            "hanViet": "vị",
+            "wordType": "Lượng từ",
+            "meaning": "vị (chỉ người)",
+            "id": "b02-i05"
+          },
+          {
+            "page": 106,
+            "hanzi": "教授",
+            "pinyin": "jiàoshòu",
+            "hanViet": "giáo thụ",
+            "wordType": "Danh từ",
+            "meaning": "giáo sư",
+            "id": "b02-i06"
+          },
+          {
+            "page": 106,
+            "hanzi": "校长",
+            "pinyin": "xiàozhǎng",
+            "hanViet": "hiệu trưởng",
+            "wordType": "Danh từ",
+            "meaning": "hiệu trưởng",
+            "id": "b02-i07"
+          },
+          {
+            "page": 106,
+            "hanzi": "欢迎",
+            "pinyin": "huānyíng",
+            "hanViet": "hoan nghênh",
+            "wordType": "Động từ",
+            "meaning": "hoan nghênh",
+            "id": "b02-i08"
+          },
+          {
+            "page": 106,
+            "hanzi": "留学生",
+            "pinyin": "liúxuéshēng",
+            "hanViet": "lưu học sinh",
+            "wordType": "Danh từ",
+            "meaning": "lưu học sinh",
+            "id": "b02-i09"
+          },
+          {
+            "page": 106,
+            "hanzi": "留学",
+            "pinyin": "liúxué",
+            "hanViet": "lưu học",
+            "wordType": "Động từ",
+            "meaning": "lưu học",
+            "id": "b02-i10"
+          },
+          {
+            "page": 106,
+            "hanzi": "也",
+            "pinyin": "yě",
+            "hanViet": "dã",
+            "wordType": "Phó từ",
+            "meaning": "cũng",
+            "id": "b02-i11"
+          },
+          {
+            "page": 106,
+            "hanzi": "我们",
+            "pinyin": "wǒmen",
+            "hanViet": "ngã môn",
+            "wordType": "Đại từ",
+            "meaning": "chúng tôi",
+            "id": "b02-i12"
+          },
+          {
+            "page": 106,
+            "hanzi": "你们",
+            "pinyin": "nǐmen",
+            "hanViet": "nhĩ môn",
+            "wordType": "Đại từ",
+            "meaning": "các bạn, các anh, các chị",
+            "id": "b02-i13"
+          },
+          {
+            "page": 106,
+            "hanzi": "他们",
+            "pinyin": "tāmen",
+            "hanViet": "tha môn",
+            "wordType": "Đại từ",
+            "meaning": "họ",
+            "id": "b02-i14"
+          },
+          {
+            "page": 106,
+            "hanzi": "都",
+            "pinyin": "dōu",
+            "hanViet": "đô",
+            "wordType": "Phó từ",
+            "meaning": "đều",
+            "id": "b02-i15"
+          },
+          {
+            "page": 106,
+            "hanzi": "俩",
+            "pinyin": "liǎ",
+            "hanViet": "lạng",
+            "wordType": "số từ",
+            "meaning": "hai",
+            "id": "b02-i16"
+          },
+          {
+            "page": 106,
+            "hanzi": "学生",
+            "pinyin": "xuésheng",
+            "hanViet": "học sinh",
+            "wordType": "Danh từ",
+            "meaning": "học sinh",
+            "id": "b02-i17"
+          },
+          {
+            "page": 106,
+            "hanzi": "没什么",
+            "pinyin": "méi shénme",
+            "hanViet": "một thậm ma",
+            "wordType": "Đại từ",
+            "meaning": "không có gì",
+            "id": "b02-i18"
+          },
+          {
+            "page": 106,
+            "hanzi": "马",
+            "pinyin": "Mǎ",
+            "hanViet": "Mã",
+            "wordType": "Danh từ riêng",
+            "meaning": "Họ Mã",
+            "id": "b02-i20"
+          },
+          {
+            "page": 106,
+            "hanzi": "田芳",
+            "pinyin": "Tián Fāng",
+            "hanViet": "Điền Phương",
+            "wordType": "Danh từ riêng",
+            "meaning": "Điền Phương",
+            "id": "b02-i21"
+          },
+          {
+            "page": 106,
+            "hanzi": "罗兰",
+            "pinyin": "Luólán",
+            "hanViet": "Lạc Lan",
+            "wordType": "Danh từ riêng",
+            "meaning": "Roland",
+            "id": "b02-i22"
+          },
+          {
+            "page": 106,
+            "hanzi": "爱德华",
+            "pinyin": "Àidéhuá",
+            "hanViet": "Ái Đức Hoa",
+            "wordType": "Danh từ riêng",
+            "meaning": "Edward",
+            "id": "b02-i23"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          106
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì",
+        "origin": "source",
+        "items": [
+          {
+            "page": 107,
+            "title": "我先介绍一下儿",
+            "explanation": "It means 'First please allow me to introduce...'. Nghĩa là 'Trước tiên tôi xin giới thiệu...'.",
+            "id": "b03-i01"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          107
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp",
+        "sourceHeading": "语法 Yǔfǎ",
+        "origin": "source",
+        "items": [
+          {
+            "page": 107,
+            "title": "怎么问 (1) ……吗？",
+            "explanation": "Interrogation (1); Yes/No questions with '...吗?'. A yes/no question is formed by adding the inquisitive modal particle '吗' to the end of an indicative sentence. Cuối câu trần thuật thêm trợ từ khí '吗' biểu thị sự nghi vấn, tạo thành câu hỏi có - không trong tiếng Hán.",
+            "examples": [
+              {
+                "hanzi": "你是中国人吗？",
+                "pinyin": "Nǐ shì Zhōngguó rén ma?",
+                "meaning": "Bạn là người Trung Quốc phải không?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "other"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "中国人",
+                    "role": "other"
+                  },
+                  {
+                    "text": "吗",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "是。（我是中国人。）",
+                "pinyin": "Shì. (Wǒ shì Zhōngguó rén.)",
+                "meaning": "Vâng. (Tôi là người Trung Quốc.)",
+                "segments": [
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。（我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "中国人。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你是老师吗？",
+                "pinyin": "Nǐ shì lǎoshī ma?",
+                "meaning": "Bạn là giáo viên phải không?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "other"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "老师",
+                    "role": "other"
+                  },
+                  {
+                    "text": "吗",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "不是。我是学生。",
+                "pinyin": "Bú shì. Wǒ shì xuésheng.",
+                "meaning": "Không. Tôi là học sinh.",
+                "segments": [
+                  {
+                    "text": "不是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "学生。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他们都是留学生吗？",
+                "pinyin": "Tāmen dōu shì liúxuéshēng ma?",
+                "meaning": "Họ đều là lưu học sinh phải không?",
+                "segments": [
+                  {
+                    "text": "他们",
+                    "role": "other"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "留学生",
+                    "role": "other"
+                  },
+                  {
+                    "text": "吗",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他们都是留学生。",
+                "pinyin": "Tāmen dōu shì liúxuéshēng.",
+                "meaning": "Họ đều là lưu học sinh.",
+                "segments": [
+                  {
+                    "text": "他们",
+                    "role": "other"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "留学生。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i01"
+          },
+          {
+            "page": 107,
+            "title": "状语",
+            "explanation": "Adverbial. 动词和形容词前面的修饰成分叫状语。副词、形容词等都可以作状语。Thành phần bổ nghĩa đứng trước động từ và hình dung từ gọi là trạng ngữ. Phó từ, hình dung từ ... đều có thể làm trạng ngữ.",
+            "examples": [
+              {
+                "hanzi": "爸爸妈妈都很好。",
+                "pinyin": "Bàba māma dōu hěn hǎo.",
+                "meaning": "Bố mẹ đều rất khỏe.",
+                "segments": [
+                  {
+                    "text": "爸爸妈妈",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "很好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "汉字很难。",
+                "pinyin": "Hànzì hěn nán.",
+                "meaning": "Chữ Hán rất khó.",
+                "segments": [
+                  {
+                    "text": "汉字",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "难",
+                    "role": "adjective"
+                  }
+                ]
+              },
+              {
+                "hanzi": "语法不太难。",
+                "pinyin": "Yǔfǎ bú tài nán.",
+                "meaning": "Ngữ pháp không khó lắm.",
+                "segments": [
+                  {
+                    "text": "语法",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不太",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "难",
+                    "role": "adjective"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i02"
+          },
+          {
+            "page": 107,
+            "title": "副词“也”和“都”",
+            "explanation": "Phó từ “也” và “都” đặt trước động từ hoặc hình dung từ, làm trạng ngữ trong câu. Khi “也” và “都” cùng đứng trước động từ/hình dung từ thì “也” đứng trước “都”.",
+            "examples": [
+              {
+                "hanzi": "他学习汉语，我也学习汉语。",
+                "pinyin": "Tā xuéxí Hànyǔ, wǒ yě xuéxí Hànyǔ.",
+                "meaning": "Anh ấy học tiếng Hán, tôi cũng học tiếng Hán.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "也",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "学习",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他们俩都是留学生。",
+                "pinyin": "Tāmen liǎ dōu shì liúxuéshēng.",
+                "meaning": "Hai người họ đều là lưu học sinh.",
+                "segments": [
+                  {
+                    "text": "他们俩",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "留学生",
+                    "role": "object"
+                  }
+                ]
+              },
+              {
+                "hanzi": "张东是中国人，田芳也是中国人，他们都是中国人。",
+                "pinyin": "Zhāng Dōng shì Zhōngguórén, Tián Fāng yě shì Zhōngguórén, tāmen dōu shì Zhōngguórén.",
+                "meaning": "Trương Đông là người Trung Quốc, Điền Phương cũng là người Trung Quốc, họ đều là người Trung Quốc.",
+                "segments": [
+                  {
+                    "text": "他们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "中国人",
+                    "role": "object"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i03",
+            "constraints": [
+              "Không nói: *我学习也汉语。 / *他们是都留学生。 / *他们都也是留学生。"
+            ]
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          107
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Trọng âm của câu (1)",
+        "sourceHeading": "五 语音 Yǔyīn Phonetics - Ngữ âm",
+        "origin": "source",
+        "instructions": "一个句子，总有一个成分在说话人看来是比较重要的，因而说得要重一些。这个重读的成分就是句重音。\n\nTrong một câu thường có một thành phần tương đối quan trọng đối với người nói, vì thế sẽ được nói nhấn mạnh hơn. Thành phần được nhấn mạnh gọi là trọng âm câu.",
+        "items": [
+          {
+            "page": 108,
+            "title": "1. 简单的主谓句, 谓语要重读。",
+            "explanation": "In a simple subject-predicate sentence, the predicate is stressed. Trong câu chủ - vị đơn giản, vị ngữ được đọc nhấn mạnh.",
+            "examples": [
+              {
+                "hanzi": "我'吃。",
+                "pinyin": "wǒ chī",
+                "meaning": "Tôi ăn.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "'",
+                    "role": "other"
+                  },
+                  {
+                    "text": "吃",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "爸爸'很忙。",
+                "pinyin": "bàba hěn máng",
+                "meaning": "Bố rất bận.",
+                "segments": [
+                  {
+                    "text": "爸爸",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "'",
+                    "role": "other"
+                  },
+                  {
+                    "text": "很忙",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          },
+          {
+            "page": 108,
+            "title": "如果主语是疑问代词, 疑问代词要重读。",
+            "explanation": "If the subject is an interrogative pronoun, it is stressed. Nếu chủ ngữ là đại từ nghi vấn, đại từ nghi vấn được đọc nhấn mạnh.",
+            "examples": [
+              {
+                "hanzi": "'谁去？",
+                "pinyin": "shéi qù",
+                "meaning": "Ai đi?",
+                "segments": [
+                  {
+                    "text": "'",
+                    "role": "other"
+                  },
+                  {
+                    "text": "谁",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "'哪儿是邮局？",
+                "pinyin": "nǎr shì yóujú",
+                "meaning": "Đâu là bưu điện?",
+                "segments": [
+                  {
+                    "text": "'",
+                    "role": "other"
+                  },
+                  {
+                    "text": "哪儿",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "邮局",
+                    "role": "object"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i02"
+          },
+          {
+            "page": 108,
+            "title": "2. 有宾语的句子, 宾语要重读。",
+            "explanation": "If the sentence has an object, the object is stressed. Trong câu có tân ngữ, tân ngữ được đọc nhấn mạnh.",
+            "examples": [
+              {
+                "hanzi": "我学习'汉语。",
+                "pinyin": "wǒ xuéxí hànyǔ",
+                "meaning": "Tôi học tiếng Hán.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "学习",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "'",
+                    "role": "other"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他买'苹果。",
+                "pinyin": "tā mǎi píngguǒ",
+                "meaning": "Anh ấy mua táo.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "买",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "'",
+                    "role": "other"
+                  },
+                  {
+                    "text": "苹果",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i03"
+          },
+          {
+            "page": 109,
+            "title": "3. 有定语、状语的句子, 一般定语、状语要重读。",
+            "explanation": "Normally the attributes and adverbials are stressed. Trong câu có định ngữ, trạng ngữ thì thông thường định ngữ, trạng ngữ được đọc nhấn mạnh.",
+            "examples": [
+              {
+                "hanzi": "我是'中国人。",
+                "pinyin": "wǒ shì zhōngguórén",
+                "meaning": "Tôi là người Trung Quốc.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "'",
+                    "role": "other"
+                  },
+                  {
+                    "text": "中国人",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他'也是留学生。",
+                "pinyin": "tā yě shì liúxuéshēng",
+                "meaning": "Anh ấy cũng là lưu học sinh.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "'",
+                    "role": "other"
+                  },
+                  {
+                    "text": "也是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "留学生",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i04"
+          },
+          {
+            "page": 109,
+            "title": "数词\"一\"和量词组成的定语不重读。",
+            "explanation": "The numeral \"一\" and attributes of classifiers are not stressed. Khi định ngữ do số từ 一 và lượng từ kết hợp tạo thành khi không đọc nhấn mạnh.",
+            "examples": [
+              {
+                "hanzi": "我吃一个'包子。",
+                "pinyin": "wǒ chī yí gè bāozi",
+                "meaning": "Tôi ăn một chiếc bánh bao.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "吃",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一个",
+                    "role": "object"
+                  },
+                  {
+                    "text": "'",
+                    "role": "other"
+                  },
+                  {
+                    "text": "包子",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i05"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          108,
+          109
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "intonation",
+        "title": "Ngữ điệu (1)",
+        "sourceHeading": "(二) 语调 (1) Intonation (1) - Ngữ điệu",
+        "origin": "source",
+        "instructions": "汉语语调有两种：升调和降调。语调升降主要表现在最后一个重读音节上。其后的非重读音节或轻声音节也随之升高或降低。汉语语调是在保持重读音节原来声调的基础上的升高或降低。一般来说，疑问句读升调，陈述句读降调。\n\nTiếng Hán có hai loại ngữ điệu: thăng điệu (lên giọng) và giáng điệu (xuống giọng). Ngữ điệu lên hay xuống chủ yếu được thể hiện ở âm tiết cuối cùng được đọc nhấn mạnh. Những âm tiết không đọc nhấn mạnh hoặc âm tiết thanh nhẹ đứng sau cũng theo đó đọc lên giọng hoặc xuống giọng. Ngữ điệu trong tiếng Hán là sự lên giọng hoặc xuống giọng trên cơ sở giữ nguyên thanh điệu ban đầu của âm tiết được đọc nhấn mạnh. Thông thường, câu nghi vấn đọc lên giọng, câu trần thuật đọc xuống giọng.",
+        "items": [
+          {
+            "page": 109,
+            "hanzi": "你是留学生吗？↑\n我是留学生。↓",
+            "pinyin": "nǐ shì liúxuéshēng ma? wǒ shì liúxuéshēng.",
+            "meaning": "Bạn là lưu học sinh à? - Tôi là lưu học sinh.",
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          109
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Phân biệt âm, thanh điệu",
+        "sourceHeading": "六 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "(1) 辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu",
+        "items": [
+          {
+            "page": 110,
+            "hanzi": "tāmen  dà mén  jiàoshòu  jiāo shū\ndàifu  tàidu  hùshi  hūshì\njīnglǐ  jīnglì  lǜshī  lìshǐ",
+            "id": "b07-i01"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          110
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Đọc liền nhiều âm tiết",
+        "sourceHeading": "六 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "(2) 多音节连读 Multisyllabic liaison Đọc liền nhiều âm tiết",
+        "items": [
+          {
+            "page": 110,
+            "hanzi": "fúwùyuán  shòupiàoyuán\nshòuhuòyuán  lièchēyuán\ngōngchéngshī  shèyǐngshī\nshèjìshī  jiànzhùshī\nZhōngwén ruǎnjiàn  Hàn-Yīng cídiǎn\nxuésheng shítáng  xīnhuá shūdiàn\ngǎigé kāifàng  fánróng fùqiáng\nrénmín xìngfú  měihǎo lǐxiǎng\nshānmíng shuǐxiù  fēngjǐng měilì\nbǎohù huánjìng  fāzhǎn jīngjì\nliǎojiě Zhōngguó  xuéxí Hànyǔ",
+            "id": "b08-i01"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          110
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Nhận biết chữ Hán và đọc",
+        "sourceHeading": "六 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "(2) 认读 Read and learn Nhận biết chữ Hán và đọc",
+        "items": [
+          {
+            "page": 110,
+            "hanzi": "不是  不去  不好  不难\n也是  也去  也买  也要\n都是  都去  都要  都吃\n先去  先吃  先买  先介绍\n也是留学生  都是老师  都是朋友  都是学生",
+            "id": "b09-i01"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          110
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词 Supplementary words Từ bổ sung",
+        "origin": "source",
+        "items": [
+          {
+            "page": 111,
+            "hanzi": "大夫",
+            "pinyin": "dàifu",
+            "wordType": "Danh từ",
+            "meaning": "Bác sĩ",
+            "id": "b10-i01",
+            "hanViet": "đại phu"
+          },
+          {
+            "page": 111,
+            "hanzi": "护士",
+            "pinyin": "hùshi",
+            "wordType": "Danh từ",
+            "meaning": "Hộ lý",
+            "id": "b10-i02",
+            "hanViet": "hộ sĩ"
+          },
+          {
+            "page": 111,
+            "hanzi": "经理",
+            "pinyin": "jīnglǐ",
+            "wordType": "Danh từ",
+            "meaning": "Giám đốc",
+            "id": "b10-i03",
+            "hanViet": "kinh lý"
+          },
+          {
+            "page": 111,
+            "hanzi": "律师",
+            "pinyin": "lǜshī",
+            "wordType": "Danh từ",
+            "meaning": "Luật sư",
+            "id": "b10-i04",
+            "hanViet": "luật sư"
+          },
+          {
+            "page": 111,
+            "hanzi": "记者",
+            "pinyin": "jìzhě",
+            "wordType": "Danh từ",
+            "meaning": "Nhà báo",
+            "id": "b10-i05",
+            "hanViet": "ký giả"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          111
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "3 替换 Substitution exercises Bài tập thay thế",
+        "origin": "source",
+        "items": [
+          {
+            "page": 111,
+            "prompt": "Mẫu:\nA: 你是留学生吗？\nB: 是。（我是留学生。）\nTừ/cụm từ thay thế (lần lượt): 老师；校长；教授；经理；护士；律师",
+            "columns": [
+              "老师",
+              "校长",
+              "教授",
+              "经理",
+              "护士",
+              "律师"
+            ],
+            "id": "b11-i01",
+            "answer": [
+              "A: 你是老师吗？\nB: 是。我是老师。",
+              "A: 你是校长吗？\nB: 是。我是校长。",
+              "A: 你是教授吗？\nB: 是。我是教授。",
+              "A: 你是经理吗？\nB: 是。我是经理。",
+              "A: 你是护士吗？\nB: 是。我是护士。",
+              "A: 你是律师吗？\nB: 是。我是律师。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 111,
+            "prompt": "Mẫu:\nA: 她也是留学生吗？\nB: 她也是留学生。他们都是留学生。\nTừ/cụm từ thay thế (lần lượt): 老师；护士；学生；教授；大夫；营业员",
+            "columns": [
+              "老师",
+              "护士",
+              "学生",
+              "教授",
+              "大夫",
+              "营业员"
+            ],
+            "id": "b11-i02",
+            "answer": [
+              "A: 她也是老师吗？\nB: 她也是老师。他们都是老师。",
+              "A: 她也是护士吗？\nB: 她也是护士。他们都是护士。",
+              "A: 她也是学生吗？\nB: 她也是学生。他们都是学生。",
+              "A: 她也是教授吗？\nB: 她也是教授。他们都是教授。",
+              "A: 她也是大夫吗？\nB: 她也是大夫。他们都是大夫。",
+              "A: 她也是营业员吗？\nB: 她也是营业员。他们都是营业员。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 111,
+            "prompt": "Mẫu:\nA: 她是老师吗？\nB: 不是。（他不是老师。）\nTừ/cụm từ thay thế (lần lượt): 教授；校长；经理；记者；秘书；律师",
+            "columns": [
+              "教授",
+              "校长",
+              "经理",
+              "记者",
+              "秘书",
+              "律师"
+            ],
+            "id": "b11-i03",
+            "answer": [
+              "A: 她是教授吗？\nB: 不是。她不是教授。",
+              "A: 她是校长吗？\nB: 不是。她不是校长。",
+              "A: 她是经理吗？\nB: 不是。她不是经理。",
+              "A: 她是记者吗？\nB: 不是。她不是记者。",
+              "A: 她是秘书吗？\nB: 不是。她不是秘书。",
+              "A: 她是律师吗？\nB: 不是。她不是律师。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b11-i04",
+            "page": 112,
+            "prompt": "Mẫu:\nA: 你也是中国人吗？\nB: 不是。（我不是中国人。）\nTừ/cụm từ thay thế (lần lượt): 美国；法国；韩国；德国；日本；意大利",
+            "columns": [
+              "美国",
+              "法国",
+              "韩国",
+              "德国",
+              "日本",
+              "意大利"
+            ]
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          111,
+          112
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Trả lời câu hỏi",
+        "sourceHeading": "回答问题",
+        "origin": "source",
+        "instructions": "Answer the following questions Trả lời câu hỏi",
+        "items": [
+          {
+            "page": 112,
+            "prompt": "例: A: 你是中国人吗？ B: 不是，我是韩国人。",
+            "id": "b12-i01"
+          },
+          {
+            "page": 112,
+            "prompt": "(1) A: 你是美国人吗？ B: _____, _____",
+            "id": "b12-i02",
+            "answer": [
+              "不是",
+              "我是越南人"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 112,
+            "prompt": "(2) A: 你是老师吗？ B: _____, _____",
+            "id": "b12-i03",
+            "answer": [
+              "不是",
+              "我是学生"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 112,
+            "prompt": "(3) A: 田芳是留学生吗？ B: _____, _____",
+            "id": "b12-i04",
+            "answer": [
+              "不是",
+              "她是中国学生"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 112,
+            "prompt": "(4) A: 你学习英语吗？ B: _____, _____",
+            "id": "b12-i05",
+            "answer": [
+              "不",
+              "我学习汉语"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 112,
+            "prompt": "(5) A: 你们的老师是王老师吗？ B: _____, _____",
+            "id": "b12-i06",
+            "answer": [
+              "是",
+              "我们的老师是王老师"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          112
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "完成会话",
+        "origin": "source",
+        "instructions": "Complete the following dialogues Hoàn thành hội thoại",
+        "items": [
+          {
+            "page": 112,
+            "prompt": "例: A: 你是老师吗？ B: 是。 A: 他也是老师吗？ B: 他也是老师。",
+            "id": "b13-i01"
+          },
+          {
+            "page": 112,
+            "prompt": "(1) A: 他是教授吗？ B: _____. A: _____? B: 她也是教授。",
+            "id": "b13-i02",
+            "answer": [
+              "是",
+              "她也是教授吗"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 113,
+            "prompt": "(2) A: 麦克是留学生吗？ B: _____. A: _____? B: 玛丽也是留学生。",
+            "id": "b13-i03",
+            "answer": [
+              "是",
+              "玛丽也是留学生吗"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 113,
+            "prompt": "(3) A: 田芳是中国学生吗？ B: _____. A: _____? B: 张东也是中国学生。",
+            "id": "b13-i04",
+            "answer": [
+              "是",
+              "张东也是中国学生吗"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 113,
+            "prompt": "(4) A: 你爸爸是大夫吗？ B: _____. A: _____? B: 我妈妈也是大夫。",
+            "id": "b13-i05",
+            "answer": [
+              "是",
+              "你妈妈也是大夫吗"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 113,
+            "prompt": "(5) A: 她们是老师吗？ B: _____. A: _____? B: 我们也是老师。",
+            "id": "b13-i06",
+            "answer": [
+              "是",
+              "你们也是老师吗"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 113,
+            "prompt": "(6) A: 你朋友是律师吗？ B: _____. A: _____? B: 我也是律师。",
+            "id": "b13-i07",
+            "answer": [
+              "是",
+              "你也是律师吗"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          112,
+          113
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Dùng “都” viết lại các câu sau",
+        "sourceHeading": "用“都”改句子",
+        "origin": "source",
+        "instructions": "Rewrite the following sentences with “都” Dùng “都” viết lại các câu sau",
+        "items": [
+          {
+            "page": 113,
+            "prompt": "例: 他是留学生，我也是留学生。 → 我们都是留学生。",
+            "id": "b14-i01"
+          },
+          {
+            "page": 114,
+            "prompt": "(1) 麦克是留学生，玛丽也是留学生。 → ",
+            "id": "b14-i02",
+            "answer": [
+              "麦克和玛丽都是留学生。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 114,
+            "prompt": "(2) 张东是中国人，田芳也是中国人。 → ",
+            "id": "b14-i03",
+            "answer": [
+              "张东和田芳都是中国人。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 114,
+            "prompt": "(3) 你是老师，他也是老师。 → ",
+            "id": "b14-i04",
+            "answer": [
+              "你和他都是老师。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 114,
+            "prompt": "(4) 爸爸是大夫，妈妈也是大夫。 → ",
+            "id": "b14-i05",
+            "answer": [
+              "爸爸和妈妈都是大夫。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 114,
+            "prompt": "(5) 他是教授，她也是教授。 → ",
+            "id": "b14-i06",
+            "answer": [
+              "他和她都是教授。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 114,
+            "prompt": "(6) 他是律师，他朋友也是律师。 → ",
+            "id": "b14-i07",
+            "answer": [
+              "他和他朋友都是律师。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          113,
+          114
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Diễn đạt thành đoạn",
+        "sourceHeading": "成段表达",
+        "origin": "source",
+        "instructions": "Express yourself Diễn đạt thành đoạn",
+        "items": [
+          {
+            "page": 114,
+            "prompt": "你们好！我先介绍一下儿，我叫_____，_____人，是留学生. 这位是_____, 她不是_____人, 她是_____国人. 她也是留学生, 我们都学习汉语. 这两位是中国人, 他叫张东, 她叫田芳, 他们都学习英语, 我们都是好朋友.",
+            "id": "b15-i01",
+            "answer": [
+              "你们好！我先介绍一下儿，我叫安娜，美国人，是留学生。这位是玛丽，她不是美国人，她是法国人。她也是留学生，我们都学习汉语。这两位是中国人，他叫张东，她叫田芳，他们都学习英语，我们都是好朋友。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          114
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sắp xếp từ thành câu",
+        "sourceHeading": "组句",
+        "origin": "source",
+        "instructions": "Construct sentences Sắp xếp từ thành câu",
+        "items": [
+          {
+            "page": 114,
+            "prompt": "例: 留学生 他们 是 都 → 他们都是留学生。",
+            "id": "b16-i01"
+          },
+          {
+            "page": 114,
+            "prompt": "(1) 是 我 不 日本 人",
+            "id": "b16-i02",
+            "answer": [
+              "我不是日本人。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 114,
+            "prompt": "(2) 吗 老师 是 你 也",
+            "id": "b16-i03",
+            "answer": [
+              "你也是老师吗？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 114,
+            "prompt": "(3) 是 校长 他 吗",
+            "id": "b16-i04",
+            "answer": [
+              "他是校长吗？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 114,
+            "prompt": "(4) 也 学生 她 是 中国",
+            "id": "b16-i05",
+            "answer": [
+              "她也是中国学生。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 114,
+            "prompt": "(5) 都 不 我们 留学生 是",
+            "id": "b16-i06",
+            "answer": [
+              "我们都不是留学生。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 114,
+            "prompt": "(6) 大夫 我 爸爸 都 妈妈 是",
+            "id": "b16-i07",
+            "answer": [
+              "我爸爸、妈妈都是大夫。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          114
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "写汉字",
+        "origin": "source",
+        "instructions": "Learn to write Tập viết chữ Hán",
+        "items": [
+          {
+            "page": 115,
+            "hanzi": "先",
+            "id": "b17-i01"
+          },
+          {
+            "page": 115,
+            "hanzi": "介",
+            "id": "b17-i02"
+          },
+          {
+            "page": 115,
+            "hanzi": "绍",
+            "id": "b17-i03"
+          },
+          {
+            "page": 115,
+            "hanzi": "留",
+            "id": "b17-i04"
+          },
+          {
+            "page": 115,
+            "hanzi": "也",
+            "id": "b17-i05"
+          },
+          {
+            "page": 115,
+            "hanzi": "和",
+            "id": "b17-i06"
+          },
+          {
+            "page": 115,
+            "hanzi": "们",
+            "id": "b17-i07"
+          },
+          {
+            "page": 115,
+            "hanzi": "长",
+            "id": "b17-i08"
+          },
+          {
+            "page": 115,
+            "hanzi": "起",
+            "id": "b17-i09"
+          },
+          {
+            "page": 115,
+            "hanzi": "没",
+            "id": "b17-i10"
+          },
+          {
+            "page": 115,
+            "hanzi": "系",
+            "id": "b17-i11"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          115
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 104,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 105,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 106,
+        "blockIds": [
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 107,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 108,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 109,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 110,
+        "blockIds": [
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 111,
+        "blockIds": [
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 112,
+        "blockIds": [
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 113,
+        "blockIds": [
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 114,
+        "blockIds": [
+          "b14",
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 115,
+        "blockIds": [
+          "b17"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v1/l11",
+    "sourceSha256": "b2138cd82dccdb9cdaf3b2b03cee81328bb3ab885aa2ae7bbf25e167fe8a3bc3",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 98705,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 15495,
+        "endMs": 20985,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 21975,
+        "endMs": 23860,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 24765,
+        "endMs": 26830,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 27615,
+        "endMs": 28235,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 36435,
+        "endMs": 38750,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 40025,
+        "endMs": 40550,
+        "tokens": [
+          {
+            "text": "是",
+            "pinyin": "Shì",
+            "startMs": 40100,
+            "endMs": 40420
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 42295,
+        "endMs": 44895,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 46085,
+        "endMs": 52080,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 59935,
+        "endMs": 67645,
+        "tokens": [
+          {
+            "text": "不",
+            "pinyin": "Bù",
+            "startMs": 60125,
+            "endMs": 60495
+          },
+          {
+            "text": "他",
+            "pinyin": "tā",
+            "startMs": 61205,
+            "endMs": 61445
+          },
+          {
+            "text": "们",
+            "pinyin": "men",
+            "startMs": 61445,
+            "endMs": 61665
+          },
+          {
+            "text": "俩",
+            "pinyin": "liǎ",
+            "startMs": 61665,
+            "endMs": 62065
+          },
+          {
+            "text": "不",
+            "pinyin": "bú",
+            "startMs": 62285,
+            "endMs": 62595
+          },
+          {
+            "text": "是",
+            "pinyin": "shì",
+            "startMs": 62595,
+            "endMs": 63055
+          },
+          {
+            "text": "留",
+            "pinyin": "liú",
+            "startMs": 63055,
+            "endMs": 63405
+          },
+          {
+            "text": "学",
+            "pinyin": "xué",
+            "startMs": 63405,
+            "endMs": 63685
+          },
+          {
+            "text": "生",
+            "pinyin": "shēng",
+            "startMs": 63685,
+            "endMs": 64085
+          },
+          {
+            "text": "他",
+            "pinyin": "Tā",
+            "startMs": 64895,
+            "endMs": 65105
+          },
+          {
+            "text": "们",
+            "pinyin": "men",
+            "startMs": 65105,
+            "endMs": 65335
+          },
+          {
+            "text": "都",
+            "pinyin": "dōu",
+            "startMs": 65335,
+            "endMs": 65585
+          },
+          {
+            "text": "是",
+            "pinyin": "shì",
+            "startMs": 65585,
+            "endMs": 66065
+          },
+          {
+            "text": "中",
+            "pinyin": "Zhōng",
+            "startMs": 66255,
+            "endMs": 66645
+          },
+          {
+            "text": "国",
+            "pinyin": "guó",
+            "startMs": 66645,
+            "endMs": 66965
+          },
+          {
+            "text": "学",
+            "pinyin": "xué",
+            "startMs": 66965,
+            "endMs": 67315
+          },
+          {
+            "text": "生",
+            "pinyin": "sheng",
+            "startMs": 67315,
+            "endMs": 67595
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 74455,
+        "endMs": 76595,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i12",
+        "startMs": 77835,
+        "endMs": 78280,
+        "tokens": [
+          {
+            "text": "是",
+            "pinyin": "Shì",
+            "startMs": 77860,
+            "endMs": 78160
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i13",
+        "startMs": 78965,
+        "endMs": 81200,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i14",
+        "startMs": 82215,
+        "endMs": 85570,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i15",
+        "startMs": 86595,
+        "endMs": 87575,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i16",
+        "startMs": 88585,
+        "endMs": 89330,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [
+    "b01-i10"
+  ],
+  "presentation": {
+    "b07-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b08-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b09-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b12-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b13-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b14-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b16-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

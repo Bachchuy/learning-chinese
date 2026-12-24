@@ -1,0 +1,2148 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v2/l17",
+    "titleHanzi": "第十七课 他在做什么呢",
+    "titleVi": "Bài 17: Bạn ấy đang làm gì đấy",
+    "pdfStart": 26,
+    "pdfEnd": 39,
+    "goals": [
+      "Hỏi và trả lời về hành động đang diễn ra",
+      "Cách dùng phó từ đang (zài, zhèngzài, zhèng) và trợ từ ngữ khí (ne)",
+      "Học từ vựng và đàm thoại liên quan đến đời sống hàng ngày"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1: Anh ấy đang làm gì đấy",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "items": [
+          {
+            "page": 26,
+            "hanzi": "(玛丽去找麦克，她问麦克的同屋爱德华，麦克在不在宿舍……)",
+            "pinyin": "(Mǎlì qù zhǎo Màikè, tā wèn Màikè de tóngwū Àidéhuá, Màikè zài bù zài sùshè……)",
+            "meaning": "(玛丽去找麦克，她问麦克的同屋爱德华，麦克在不在宿舍……)",
+            "id": "b01-i01"
+          },
+          {
+            "page": 26,
+            "speaker": "玛丽 / Mǎlì",
+            "hanzi": "麦克在宿舍吗？",
+            "pinyin": "Màikè zài sùshè ma?",
+            "meaning": "Mặc Khắc có ở ký túc xá không?",
+            "id": "b01-i02"
+          },
+          {
+            "page": 26,
+            "speaker": "爱德华 / Àidéhuá",
+            "hanzi": "在。",
+            "pinyin": "Zài.",
+            "meaning": "Có.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 26,
+            "speaker": "玛丽 / Mǎlì",
+            "hanzi": "他在做什么呢？",
+            "pinyin": "Tā zài zuò shénme ne?",
+            "meaning": "Cậu ấy đang làm gì thế?",
+            "id": "b01-i04"
+          },
+          {
+            "page": 26,
+            "speaker": "爱德华 / Àidéhuá",
+            "hanzi": "我出来的时候，他正在听音乐呢。",
+            "pinyin": "Wǒ chūlai de shíhou, tā zhèngzài tīng yīnyuè ne.",
+            "meaning": "Lúc tôi đi ra, cậu ấy đang nghe nhạc.",
+            "id": "b01-i05"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          26
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1 (tiếp theo)",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "items": [
+          {
+            "page": 27,
+            "hanzi": "(玛丽到麦克宿舍……)",
+            "pinyin": "(Mǎlì dào Màikè sùshè……)",
+            "meaning": "(玛丽到麦克宿舍……)",
+            "id": "b02-i01"
+          },
+          {
+            "page": 27,
+            "speaker": "玛丽 / Mǎlì",
+            "hanzi": "你是不是在听音乐呢？",
+            "pinyin": "Nǐ shì bu shì zài tīng yīnyuè ne?",
+            "meaning": "Cậu có phải đang nghe nhạc không?",
+            "id": "b02-i02"
+          },
+          {
+            "page": 27,
+            "speaker": "麦克 / Màikè",
+            "hanzi": "没有，我正听课文录音呢。",
+            "pinyin": "Méiyǒu, wǒ zhèng tīng kèwén lùyīn ne.",
+            "meaning": "Không, tớ đang nghe ghi âm bài khóa.",
+            "id": "b02-i03"
+          },
+          {
+            "page": 27,
+            "speaker": "玛丽 / Mǎlì",
+            "hanzi": "下午你有事儿吗？",
+            "pinyin": "Xiàwǔ nǐ yǒu shìr ma?",
+            "meaning": "Chiều nay cậu có việc gì không?",
+            "id": "b02-i04"
+          },
+          {
+            "page": 27,
+            "speaker": "麦克 / Màikè",
+            "hanzi": "没有事儿。",
+            "pinyin": "Méiyǒu shìr.",
+            "meaning": "Không có việc gì.",
+            "id": "b02-i05"
+          },
+          {
+            "page": 27,
+            "speaker": "玛丽 / Mǎlì",
+            "hanzi": "我们一起去书店，好吗？",
+            "pinyin": "Wǒmen yìqǐ qù shūdiàn, hǎo ma?",
+            "meaning": "Chúng mình cùng đi hiệu sách nhé?",
+            "id": "b02-i06"
+          },
+          {
+            "page": 27,
+            "speaker": "麦克 / Màikè",
+            "hanzi": "你要买什么书？",
+            "pinyin": "Nǐ yào mǎi shénme shū?",
+            "meaning": "Cậu muốn mua sách gì?",
+            "id": "b02-i07"
+          },
+          {
+            "page": 27,
+            "speaker": "玛丽 / Mǎlì",
+            "hanzi": "我想买一本《汉英词典》。",
+            "pinyin": "Wǒ xiǎng mǎi yì běn «Hàn-Yīng Cídiǎn».",
+            "meaning": "Tớ muốn mua một cuốn từ điển Hán - Anh.",
+            "id": "b02-i08"
+          },
+          {
+            "page": 27,
+            "speaker": "麦克 / Màikè",
+            "hanzi": "咱们怎么去呢？",
+            "pinyin": "Zánmen zěnme qù ne?",
+            "meaning": "Chúng mình đi bằng gì đây?",
+            "id": "b02-i09"
+          },
+          {
+            "page": 27,
+            "speaker": "玛丽 / Mǎlì",
+            "hanzi": "坐车去吧。",
+            "pinyin": "Zuò chē qù ba.",
+            "meaning": "Đi xe đi.",
+            "id": "b02-i10"
+          },
+          {
+            "page": 27,
+            "speaker": "麦克 / Màikè",
+            "hanzi": "今天星期六，坐车太挤，骑车去怎么样？",
+            "pinyin": "Jīntiān xīngqīliù, zuò chē tài jǐ, qí chē qù zěnmeyàng?",
+            "meaning": "Hôm nay thứ bảy, đi xe buýt rất đông, đạp xe đi thế nào?",
+            "id": "b02-i11"
+          },
+          {
+            "page": 27,
+            "speaker": "玛丽 / Mǎlì",
+            "hanzi": "行。",
+            "pinyin": "Xíng.",
+            "meaning": "Được.",
+            "id": "b02-i12"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          27
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2: Ai dạy các bạn ngữ pháp",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "items": [
+          {
+            "page": 28,
+            "speaker": "田芳 / Tián Fāng",
+            "hanzi": "玛丽，你们有几门课？",
+            "pinyin": "Mǎlì, nǐmen yǒu jǐ mén kè?",
+            "meaning": "Mary, các cậu có mấy môn học?",
+            "id": "b03-i01"
+          },
+          {
+            "page": 28,
+            "speaker": "玛丽 / Mǎlì",
+            "hanzi": "现在只有四门课：综合课、口语课、听力课和阅读课。",
+            "pinyin": "Xiànzài zhǐ yǒu sì mén kè: zōnghé kè, kǒuyǔ kè, tīnglì kè hé yuèdú kè.",
+            "meaning": "Bây giờ chỉ có bốn môn: môn tổng hợp, môn khẩu ngữ, môn nghe hiểu và môn đọc hiểu.",
+            "id": "b03-i02"
+          },
+          {
+            "page": 28,
+            "speaker": "田芳 / Tián Fāng",
+            "hanzi": "有文化课和体育课吗？",
+            "pinyin": "Yǒu wénhuà kè hé tǐyù kè ma?",
+            "meaning": "Có môn văn hóa và thể dục không?",
+            "id": "b03-i03"
+          },
+          {
+            "page": 28,
+            "speaker": "玛丽 / Mǎlì",
+            "hanzi": "没有。",
+            "pinyin": "Méiyǒu.",
+            "meaning": "Không có.",
+            "id": "b03-i04"
+          },
+          {
+            "page": 28,
+            "speaker": "田芳 / Tián Fāng",
+            "hanzi": "林老师教你们什么？",
+            "pinyin": "Lín lǎoshī jiāo nǐmen shénme?",
+            "meaning": "Thầy/Cô Lâm dạy các cậu cái gì?",
+            "id": "b03-i05"
+          },
+          {
+            "page": 28,
+            "speaker": "玛丽 / Mǎlì",
+            "hanzi": "她教我们听力和阅读。",
+            "pinyin": "Tā jiāo wǒmen tīnglì hé yuèdú.",
+            "meaning": "Cô ấy dạy chúng tớ môn nghe và đọc.",
+            "id": "b03-i06"
+          },
+          {
+            "page": 28,
+            "speaker": "田芳 / Tián Fāng",
+            "hanzi": "谁教你们综合课和口语课？",
+            "pinyin": "Shéi jiāo nǐmen zōnghé kè hé kǒuyǔ kè?",
+            "meaning": "Ai dạy các cậu môn tổng hợp và khẩu ngữ?",
+            "id": "b03-i07"
+          },
+          {
+            "page": 28,
+            "speaker": "玛丽 / Mǎlì",
+            "hanzi": "王老师。",
+            "pinyin": "Wáng lǎoshī.",
+            "meaning": "Thầy/Cô Vương.",
+            "id": "b03-i08"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          28
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí",
+        "origin": "source",
+        "items": [
+          {
+            "page": 28,
+            "hanzi": "在",
+            "pinyin": "zài",
+            "hanViet": "tại",
+            "wordType": "副",
+            "meaning": "đang, ở",
+            "id": "b04-i01"
+          },
+          {
+            "page": 29,
+            "hanzi": "出来",
+            "pinyin": "chūlai",
+            "hanViet": "xuất lai",
+            "wordType": "动",
+            "meaning": "ra đây, ra",
+            "id": "b04-i02"
+          },
+          {
+            "page": 29,
+            "hanzi": "来",
+            "pinyin": "lái",
+            "hanViet": "lai",
+            "wordType": "动",
+            "meaning": "đến, tới",
+            "id": "b04-i03"
+          },
+          {
+            "page": 29,
+            "hanzi": "正在",
+            "pinyin": "zhèngzài",
+            "hanViet": "chính tại",
+            "wordType": "副",
+            "meaning": "đang",
+            "id": "b04-i04"
+          },
+          {
+            "page": 29,
+            "hanzi": "音乐",
+            "pinyin": "yīnyuè",
+            "hanViet": "âm nhạc",
+            "wordType": "名",
+            "meaning": "âm nhạc",
+            "id": "b04-i05"
+          },
+          {
+            "page": 29,
+            "hanzi": "没有",
+            "pinyin": "méiyǒu",
+            "hanViet": "một hữu",
+            "wordType": "副",
+            "meaning": "không có",
+            "id": "b04-i06"
+          },
+          {
+            "page": 29,
+            "hanzi": "正",
+            "pinyin": "zhèng",
+            "hanViet": "chính",
+            "wordType": "副",
+            "meaning": "đang",
+            "id": "b04-i07"
+          },
+          {
+            "page": 29,
+            "hanzi": "录音",
+            "pinyin": "lùyīn",
+            "hanViet": "lục âm",
+            "wordType": "名、动",
+            "meaning": "ghi âm, băng ghi âm",
+            "id": "b04-i08"
+          },
+          {
+            "page": 29,
+            "hanzi": "事",
+            "pinyin": "shì",
+            "hanViet": "sự",
+            "wordType": "名",
+            "meaning": "việc, việc riêng",
+            "id": "b04-i09"
+          },
+          {
+            "page": 29,
+            "hanzi": "书店",
+            "pinyin": "shūdiàn",
+            "hanViet": "thư điếm",
+            "wordType": "名",
+            "meaning": "hiệu sách",
+            "id": "b04-i10"
+          },
+          {
+            "page": 29,
+            "hanzi": "想",
+            "pinyin": "xiǎng",
+            "hanViet": "tưởng",
+            "wordType": "动、能愿",
+            "meaning": "muốn, nhớ",
+            "id": "b04-i11"
+          },
+          {
+            "page": 29,
+            "hanzi": "汉英",
+            "pinyin": "Hàn-Yīng",
+            "hanViet": "Hán - Anh",
+            "meaning": "Hán - Anh",
+            "id": "b04-i12"
+          },
+          {
+            "page": 29,
+            "hanzi": "坐",
+            "pinyin": "zuò",
+            "hanViet": "tọa",
+            "wordType": "动",
+            "meaning": "ngồi, đi (phương tiện)",
+            "id": "b04-i13"
+          },
+          {
+            "page": 29,
+            "hanzi": "挤",
+            "pinyin": "jǐ",
+            "hanViet": "tễ",
+            "wordType": "形、动",
+            "meaning": "bóp, nặn, chen chúc, dồn đống",
+            "id": "b04-i14"
+          },
+          {
+            "page": 29,
+            "hanzi": "骑",
+            "pinyin": "qí",
+            "hanViet": "kỵ",
+            "wordType": "动",
+            "meaning": "cưỡi, đi (xe đạp, xe máy)",
+            "id": "b04-i15"
+          },
+          {
+            "page": 29,
+            "hanzi": "行",
+            "pinyin": "xíng",
+            "hanViet": "hành",
+            "wordType": "动",
+            "meaning": "được, tốt",
+            "id": "b04-i16"
+          },
+          {
+            "page": 29,
+            "hanzi": "门",
+            "pinyin": "mén",
+            "hanViet": "môn",
+            "wordType": "量",
+            "meaning": "môn (học)",
+            "id": "b04-i17"
+          },
+          {
+            "page": 29,
+            "hanzi": "课",
+            "pinyin": "kè",
+            "hanViet": "khóa",
+            "wordType": "名",
+            "meaning": "bài học, môn học",
+            "id": "b04-i18"
+          },
+          {
+            "page": 29,
+            "hanzi": "综合",
+            "pinyin": "zōnghé",
+            "hanViet": "tổng hợp",
+            "wordType": "动",
+            "meaning": "tổng hợp",
+            "id": "b04-i19"
+          },
+          {
+            "page": 29,
+            "hanzi": "口语",
+            "pinyin": "kǒuyǔ",
+            "hanViet": "khẩu ngữ",
+            "wordType": "名",
+            "meaning": "khẩu ngữ",
+            "id": "b04-i20"
+          },
+          {
+            "page": 29,
+            "hanzi": "听力",
+            "pinyin": "tīnglì",
+            "hanViet": "thính lực",
+            "wordType": "名",
+            "meaning": "nghe hiểu",
+            "id": "b04-i21"
+          },
+          {
+            "page": 29,
+            "hanzi": "阅读",
+            "pinyin": "yuèdú",
+            "hanViet": "duyệt độc",
+            "wordType": "名",
+            "meaning": "đọc hiểu",
+            "id": "b04-i22"
+          },
+          {
+            "page": 29,
+            "hanzi": "文化",
+            "pinyin": "wénhuà",
+            "hanViet": "văn hóa",
+            "wordType": "名",
+            "meaning": "văn hóa",
+            "id": "b04-i23"
+          },
+          {
+            "page": 29,
+            "hanzi": "体育",
+            "pinyin": "tǐyù",
+            "hanViet": "thể dục",
+            "wordType": "名",
+            "meaning": "thể dục",
+            "id": "b04-i24"
+          },
+          {
+            "page": 29,
+            "hanzi": "教",
+            "pinyin": "jiāo",
+            "hanViet": "giáo",
+            "wordType": "动",
+            "meaning": "dạy",
+            "id": "b04-i25"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          28,
+          29
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì",
+        "origin": "source",
+        "items": [
+          {
+            "page": 30,
+            "title": "怎么去呢？ How shall we go there? Đi bằng gì vậy?",
+            "explanation": "Trợ từ ngữ khí “呢” dùng ở cuối câu nghi vấn, giúp cho ngữ khí của câu ôn hòa hơn.",
+            "examples": [
+              {
+                "hanzi": "咱们怎么去呢？",
+                "pinyin": "Zánmen zěnme qù ne?",
+                "meaning": "Chúng mình đi bằng gì đây?",
+                "segments": [
+                  {
+                    "text": "咱们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "怎么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他去不去呢？",
+                "pinyin": "Tā qù bu qù ne?",
+                "meaning": "Cậu ấy đi hay không đi vậy?",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "去不去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你上午去还是下午去呢？",
+                "pinyin": "Nǐ shàngwǔ qù háishì xiàwǔ qù ne?",
+                "meaning": "Cậu đi buổi sáng hay buổi chiều thế?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "上午去还是下午去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "B: 咱们坐公共汽车去吧。",
+                "pinyin": "Zánmen zuò gōnggòng qìchē qù ba.",
+                "meaning": "Chúng ta đi xe buýt nhé.",
+                "segments": [
+                  {
+                    "text": "坐公共汽车",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          },
+          {
+            "page": 30,
+            "title": "行 All right. Được",
+            "explanation": "Khi biểu thị sự đồng ý có thể nói: “行”.",
+            "examples": [
+              {
+                "hanzi": "坐车去吧。",
+                "pinyin": "Zuò chē qù ba.",
+                "meaning": "Đi xe đi.",
+                "segments": [
+                  {
+                    "text": "坐车",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "行。",
+                "pinyin": "Xíng.",
+                "meaning": "Được.",
+                "segments": [
+                  {
+                    "text": "行",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i02"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          30
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp",
+        "sourceHeading": "语法 Yǔfǎ",
+        "origin": "source",
+        "items": [
+          {
+            "page": 30,
+            "title": "动作的进行 The progression of an act: 在 / 正 / 正在 + 动词 + 宾语",
+            "explanation": "Động từ đứng trước thêm phó từ “在”、“正”、“正在” hoặc cuối câu thêm “呢” để biểu thị sự tiếp diễn của động tác. Các phó từ trên cũng có thể kết hợp với “呢”.",
+            "examples": [
+              {
+                "hanzi": "麦克正在做什么呢？",
+                "pinyin": "Màikè zhèngzài zuò shénme ne?",
+                "meaning": "Mike đang làm gì vậy?",
+                "segments": [
+                  {
+                    "text": "麦克",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "正在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "做",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "什么",
+                    "role": "object"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他正在看电视呢。",
+                "pinyin": "Tā zhèngzài kàn diànshì ne.",
+                "meaning": "Cậu ấy đang xem TV.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "正在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "电视",
+                    "role": "object"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          30
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Trạng thái tiếp diễn",
+        "sourceHeading": "(一) 动作的进行：在 / 正 / 正在……呢",
+        "origin": "source",
+        "items": [
+          {
+            "page": 31,
+            "speaker": "A",
+            "hanzi": "你在做什么呢？",
+            "pinyin": "Nǐ zài zuò shénme ne?",
+            "meaning": "Bạn đang làm gì thế?",
+            "id": "b07-i01"
+          },
+          {
+            "page": 31,
+            "speaker": "B",
+            "hanzi": "我在听录音呢。",
+            "pinyin": "Wǒ zài tīng lùyīn ne.",
+            "meaning": "Tôi đang nghe băng ghi âm.",
+            "id": "b07-i02"
+          },
+          {
+            "page": 31,
+            "speaker": "A",
+            "hanzi": "他们正做什么呢？",
+            "pinyin": "Tāmen zhèng zuò shénme ne?",
+            "meaning": "Họ đang làm gì thế?",
+            "id": "b07-i03"
+          },
+          {
+            "page": 31,
+            "speaker": "B",
+            "hanzi": "他们正上课呢。",
+            "pinyin": "Tāmen zhèng shàngkè ne.",
+            "meaning": "Họ đang lên lớp.",
+            "id": "b07-i04"
+          },
+          {
+            "page": 31,
+            "title": "用法说明",
+            "explanation": "“正” trọng tâm biểu thị động tác đang tiến hành tương ứng một thời điểm; “在” trọng tâm trạng thái tiến hành của động tác; “正在” kiêm cả hai. Thể phủ định dùng “没（有）” (không dùng “不”): 我没听录音。 / 我没有听音乐。 Các động từ không biểu thị động tác như “是、在、有、来、去、认识” không dùng với “正/在/正在”.",
+            "examples": [
+              {
+                "hanzi": "麦克，你是不是在听音乐呢？",
+                "pinyin": "Màikè, nǐ shì bú shì zài tīng yīnyuè ne?",
+                "meaning": "Mike, có phải cậu đang nghe nhạc không?",
+                "segments": [
+                  {
+                    "text": "麦克",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是不是",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "在",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "听",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "音乐",
+                    "role": "object"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i05",
+            "constraints": [
+              "Không nói: *正在是留学生呢。"
+            ]
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          31
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Câu có hai tân ngữ",
+        "sourceHeading": "(二) 双宾语句",
+        "origin": "source",
+        "items": [
+          {
+            "page": 31,
+            "title": "双宾语句",
+            "explanation": "汉语有些动词可以带两个宾语：第一个叫间接宾语，一般指人；第二个叫直接宾语，一般指事物。 Động từ có thể mang hai tân ngữ thường gặp: 教、给、送、借、还、问、回答.",
+            "examples": [
+              {
+                "hanzi": "王老师教我们课文和语法。",
+                "pinyin": "Wáng lǎoshī jiāo wǒmen kèwén hé yǔfǎ.",
+                "meaning": "Thầy Vương dạy chúng tôi bài khóa và ngữ pháp.",
+                "segments": [
+                  {
+                    "text": "王老师",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "教",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "object"
+                  },
+                  {
+                    "text": "课文和语法",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "玛丽给我一本英文杂志。",
+                "pinyin": "Mǎlì gěi wǒ yì běn yīngwén zázhì.",
+                "meaning": "Mary cho tôi một cuốn tạp chí tiếng Anh.",
+                "segments": [
+                  {
+                    "text": "玛丽",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "给",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "object"
+                  },
+                  {
+                    "text": "一本英文杂志",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "玛丽送我一本汉语词典。",
+                "pinyin": "Mǎlì sòng wǒ yì běn Hànyǔ cídiǎn.",
+                "meaning": "Mary tặng tôi một cuốn từ điển tiếng Hán.",
+                "segments": [
+                  {
+                    "text": "玛丽",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "送",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "object"
+                  },
+                  {
+                    "text": "一本汉语词典",
+                    "role": "object"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          31
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Hỏi phương thức của hành vi động tác",
+        "sourceHeading": "(三) 询问动作行为的方式：怎么 + 动词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 32,
+            "title": "怎么 + 动词",
+            "explanation": "“怎么 + 动词（V）”的形式用来询问动作行为方式或方法，请求对方说明“怎么做某事”。",
+            "examples": [
+              {
+                "hanzi": "咱们怎么去？",
+                "pinyin": "Zánmen zěnme qù?",
+                "meaning": "Chúng ta đi thế nào?",
+                "segments": [
+                  {
+                    "text": "咱们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "怎么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "骑车去吧。",
+                "pinyin": "Qíchē qù ba.",
+                "meaning": "Đi xe đạp nhé.",
+                "segments": [
+                  {
+                    "text": "骑车",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i01"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          32
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm",
+        "sourceHeading": "五 语音 Yǔyīn",
+        "origin": "source",
+        "items": [
+          {
+            "page": 32,
+            "title": "双宾语句子的直接宾语一般要重读",
+            "explanation": "Tân ngữ trực tiếp trong câu có hai tân ngữ, thường phải đọc nhấn mạnh.",
+            "id": "b10-i01",
+            "examples": [
+              {
+                "hanzi": "王老师教我们'课文和'语法。",
+                "pinyin": "Wáng lǎoshī jiāo wǒmen 'kèwén hé 'yǔfǎ.",
+                "meaning": "Thầy Vương dạy chúng tôi bài khóa và ngữ pháp.",
+                "segments": [
+                  {
+                    "text": "课文和语法",
+                    "role": "object"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我问他一个'问题。",
+                "pinyin": "Wǒ wèn tā yí ge 'wèntí.",
+                "meaning": "Tôi hỏi anh ấy một câu hỏi.",
+                "segments": [
+                  {
+                    "text": "问题",
+                    "role": "object"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "page": 32,
+            "title": "句尾用“吧”的疑问句或祈使句读降调",
+            "explanation": "Câu nghi vấn hoặc câu cầu khiến dùng “吧” thì ở cuối câu phải đọc xuống giọng.",
+            "id": "b10-i02",
+            "examples": [
+              {
+                "hanzi": "咱们走吧！↓",
+                "pinyin": "Zánmen zǒu ba! ↓",
+                "meaning": "Chúng mình đi thôi!",
+                "segments": [
+                  {
+                    "text": "走吧",
+                    "role": "verb"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们坐车去吧！↓",
+                "pinyin": "Wǒmen zuò chē qù ba! ↓",
+                "meaning": "Chúng ta ngồi xe đi nhé!",
+                "segments": [
+                  {
+                    "text": "坐车去吧",
+                    "role": "verb"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          32
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Bài tập phát âm",
+        "sourceHeading": "六 练习 Liànxí",
+        "origin": "source",
+        "items": [
+          {
+            "page": 33,
+            "prompt": "辨音辨调 Pronunciations and tones",
+            "rows": [
+              [
+                "zěnme",
+                "zhème",
+                "shíhou",
+                "shítou"
+              ],
+              [
+                "yīnyuè",
+                "Yīngyǔ",
+                "shūdiàn",
+                "shuǐ diàn"
+              ],
+              [
+                "xiànzài",
+                "gāngcái",
+                "tǐyù",
+                "dìlǐ"
+              ]
+            ],
+            "id": "b11-i01"
+          },
+          {
+            "id": "b11-i02",
+            "page": 33,
+            "prompt": "(2) 多音节连读 Đọc liền nhiều âm tiết",
+            "rows": [
+              [
+                "怎么去",
+                "怎么走",
+                "怎么写"
+              ],
+              [
+                "怎么读",
+                "怎么用",
+                "怎么坐车"
+              ],
+              [
+                "他在听音乐",
+                "我在看信",
+                "他在看电视"
+              ],
+              [
+                "正看电视呢",
+                "正听录音呢",
+                "正跟朋友聊天呢"
+              ],
+              [
+                "正在写信呢",
+                "正在打电话呢",
+                "正在买东西呢"
+              ],
+              [
+                "王老师教我们语法",
+                "我问你一个问题",
+                "姐姐给我一本词典"
+              ]
+            ]
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          33
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 33,
+            "hanzi": "打电话",
+            "pinyin": "dǎ diànhuà",
+            "wordType": "Động từ",
+            "meaning": "gọi điện thoại",
+            "id": "b12-i01",
+            "hanViet": "đả điện thoại"
+          },
+          {
+            "page": 33,
+            "hanzi": "飞机",
+            "pinyin": "fēijī",
+            "wordType": "Danh từ",
+            "meaning": "máy bay",
+            "id": "b12-i02",
+            "hanViet": "phi cơ"
+          },
+          {
+            "page": 33,
+            "hanzi": "火车",
+            "pinyin": "huǒchē",
+            "wordType": "Danh từ",
+            "meaning": "tàu hỏa",
+            "id": "b12-i03",
+            "hanViet": "hỏa xa"
+          },
+          {
+            "page": 33,
+            "hanzi": "走路",
+            "pinyin": "zǒu lù",
+            "wordType": "Động từ",
+            "meaning": "đi bộ",
+            "id": "b12-i04",
+            "hanViet": "tẩu lộ"
+          },
+          {
+            "page": 33,
+            "hanzi": "打的",
+            "pinyin": "dǎ dí",
+            "wordType": "Động từ",
+            "meaning": "đi taxi",
+            "id": "b12-i05",
+            "hanViet": "đả đích"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          33
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises",
+        "origin": "source",
+        "items": [
+          {
+            "page": 34,
+            "prompt": "(1) Mẫu:\nA: 他在做什么呢？\nB: 他在听录音呢。\nTừ/cụm từ thay thế (lần lượt): 听音乐；看电视；读课文；预习生词；写汉字；复习语法\n\n(2) Mẫu:\nA: 你去的时候，他正在做什么呢？\nB: 我去的时候，他正在看电视呢。\nTừ/cụm từ thay thế (lần lượt): 看照片；聊天儿；听音乐；读课文；做练习；写汉字\n\n(3) Mẫu:\nA: 我们怎么去？\nB: 骑车去吧。\nTừ/cụm từ thay thế (lần lượt): 坐车；坐火车；坐飞机；走路；打的\n\n(4) Mẫu:\nA: 林老师教你们什么？\nB: 她教我们听力。\nTừ/cụm từ thay thế (lần lượt): 王老师/语法；谢老师/口语；马老师/阅读；张老师/汉字",
+            "id": "b13-i01",
+            "answer": [
+              "Nhóm 1 — A: 他在做什么呢？\nB: 他在听音乐呢。",
+              "Nhóm 1 — A: 他在做什么呢？\nB: 他在看电视呢。",
+              "Nhóm 1 — A: 他在做什么呢？\nB: 他在读课文呢。",
+              "Nhóm 1 — A: 他在做什么呢？\nB: 他在预习生词呢。",
+              "Nhóm 1 — A: 他在做什么呢？\nB: 他在写汉字呢。",
+              "Nhóm 1 — A: 他在做什么呢？\nB: 他在复习语法呢。",
+              "Nhóm 2 — A: 你去的时候，他正在做什么呢？\nB: 我去的时候，他正在看照片呢。",
+              "Nhóm 2 — A: 你去的时候，他正在做什么呢？\nB: 我去的时候，他正在聊天儿呢。",
+              "Nhóm 2 — A: 你去的时候，他正在做什么呢？\nB: 我去的时候，他正在听音乐呢。",
+              "Nhóm 2 — A: 你去的时候，他正在做什么呢？\nB: 我去的时候，他正在读课文呢。",
+              "Nhóm 2 — A: 你去的时候，他正在做什么呢？\nB: 我去的时候，他正在做练习呢。",
+              "Nhóm 2 — A: 你去的时候，他正在做什么呢？\nB: 我去的时候，他正在写汉字呢。",
+              "Nhóm 3 — A: 我们怎么去？\nB: 坐车去吧。",
+              "Nhóm 3 — A: 我们怎么去？\nB: 坐火车去吧。",
+              "Nhóm 3 — A: 我们怎么去？\nB: 坐飞机去吧。",
+              "Nhóm 3 — A: 我们怎么去？\nB: 走路去吧。",
+              "Nhóm 3 — A: 我们怎么去？\nB: 打的去吧。",
+              "Nhóm 4 — A: 王老师教你们什么？\nB: 王老师教我们语法。",
+              "Nhóm 4 — A: 谢老师教你们什么？\nB: 谢老师教我们口语。",
+              "Nhóm 4 — A: 马老师教你们什么？\nB: 马老师教我们阅读。",
+              "Nhóm 4 — A: 张老师教你们什么？\nB: 张老师教我们汉字。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          34
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "ordering",
+        "title": "Xếp từ thành câu",
+        "sourceHeading": "3 组句 Construct sentences",
+        "origin": "source",
+        "items": [
+          {
+            "page": 35,
+            "prompt": "教 阅读 林老师 和 我们 听力",
+            "options": [
+              {
+                "id": "a",
+                "text": "教"
+              },
+              {
+                "id": "b",
+                "text": "阅读"
+              },
+              {
+                "id": "c",
+                "text": "林老师"
+              },
+              {
+                "id": "d",
+                "text": "和"
+              },
+              {
+                "id": "e",
+                "text": "我们"
+              },
+              {
+                "id": "f",
+                "text": "听力"
+              }
+            ],
+            "answer": [
+              "c",
+              "a",
+              "e",
+              "f",
+              "d",
+              "b"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i01"
+          },
+          {
+            "page": 35,
+            "prompt": "给 一本 我爸爸 我 词典",
+            "options": [
+              {
+                "id": "a",
+                "text": "给"
+              },
+              {
+                "id": "b",
+                "text": "一本"
+              },
+              {
+                "id": "c",
+                "text": "我爸爸"
+              },
+              {
+                "id": "d",
+                "text": "我"
+              },
+              {
+                "id": "e",
+                "text": "词典"
+              }
+            ],
+            "answer": [
+              "c",
+              "a",
+              "d",
+              "b",
+              "e"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i02"
+          },
+          {
+            "id": "b14-i03",
+            "page": 35,
+            "prompt": "问题 老师 我们 常常 问",
+            "options": [
+              {
+                "id": "a",
+                "text": "问题"
+              },
+              {
+                "id": "b",
+                "text": "老师"
+              },
+              {
+                "id": "c",
+                "text": "我们"
+              },
+              {
+                "id": "d",
+                "text": "常常"
+              },
+              {
+                "id": "e",
+                "text": "问"
+              }
+            ],
+            "answerSource": "model-suggested",
+            "answer": [
+              "c",
+              "d",
+              "e",
+              "b",
+              "a"
+            ]
+          },
+          {
+            "id": "b14-i04",
+            "page": 35,
+            "prompt": "常常 我 老师 问题 的 回答",
+            "options": [
+              {
+                "id": "a",
+                "text": "常常"
+              },
+              {
+                "id": "b",
+                "text": "我"
+              },
+              {
+                "id": "c",
+                "text": "老师"
+              },
+              {
+                "id": "d",
+                "text": "问题"
+              },
+              {
+                "id": "e",
+                "text": "的"
+              },
+              {
+                "id": "f",
+                "text": "回答"
+              }
+            ],
+            "answerSource": "model-suggested",
+            "answer": [
+              "b",
+              "a",
+              "f",
+              "c",
+              "e",
+              "d"
+            ]
+          },
+          {
+            "id": "b14-i05",
+            "page": 35,
+            "prompt": "我 中文 图书馆 一本 借 书",
+            "options": [
+              {
+                "id": "a",
+                "text": "我"
+              },
+              {
+                "id": "b",
+                "text": "中文"
+              },
+              {
+                "id": "c",
+                "text": "图书馆"
+              },
+              {
+                "id": "d",
+                "text": "一本"
+              },
+              {
+                "id": "e",
+                "text": "借"
+              },
+              {
+                "id": "f",
+                "text": "书"
+              }
+            ],
+            "answerSource": "model-suggested",
+            "answer": [
+              "a",
+              "g",
+              "c",
+              "e",
+              "d",
+              "b",
+              "f"
+            ]
+          },
+          {
+            "id": "b14-i06",
+            "page": 35,
+            "prompt": "买 《汉英词典》 他 想 正 书店 去 呢",
+            "options": [
+              {
+                "id": "a",
+                "text": "买"
+              },
+              {
+                "id": "b",
+                "text": "《汉英词典》"
+              },
+              {
+                "id": "c",
+                "text": "他"
+              },
+              {
+                "id": "d",
+                "text": "想"
+              },
+              {
+                "id": "e",
+                "text": "正"
+              },
+              {
+                "id": "f",
+                "text": "书店"
+              },
+              {
+                "id": "g",
+                "text": "去"
+              },
+              {
+                "id": "h",
+                "text": "呢"
+              }
+            ],
+            "answerSource": "model-suggested",
+            "answer": [
+              "c",
+              "e",
+              "d",
+              "g",
+              "f",
+              "a",
+              "b",
+              "h"
+            ]
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          35
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền tân ngữ thích hợp vào các động từ sau",
+        "sourceHeading": "4 给下列动词加上适当的宾语",
+        "origin": "source",
+        "items": [
+          {
+            "page": 35,
+            "prompt": "复习____ / 复习____ / 复习____ / 复习____",
+            "answer": [
+              "生词",
+              "语法",
+              "课文",
+              "汉字"
+            ],
+            "id": "b15-i01",
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 35,
+            "prompt": "预习____ / 预习____ / 预习____ / 预习____",
+            "answer": [
+              "课文",
+              "生词",
+              "语法",
+              "下一课"
+            ],
+            "id": "b15-i02",
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b15-i03",
+            "page": 35,
+            "prompt": "看____ / 看____ / 看____ / 看____",
+            "answer": [
+              "书",
+              "报",
+              "电影",
+              "电视"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b15-i04",
+            "page": 35,
+            "prompt": "教____ / 教____ / 教____ / 教____",
+            "answer": [
+              "汉语",
+              "英语",
+              "语法",
+              "阅读"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b15-i05",
+            "page": 35,
+            "prompt": "喝____ / 喝____ / 喝____ / 喝____",
+            "answer": [
+              "茶",
+              "水",
+              "咖啡",
+              "啤酒"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "id": "b15-i06",
+            "page": 35,
+            "prompt": "坐____ / 坐____ / 坐____ / 坐____",
+            "answer": [
+              "飞机",
+              "火车",
+              "汽车",
+              "公共汽车"
+            ],
+            "answerSource": "open-ended"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          35
+        ],
+        "instructions": "Điền bốn tân ngữ phù hợp cho mỗi động từ. Các từ dưới đây chỉ là ví dụ, không phải đáp án duy nhất."
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Nói theo nội dung tranh",
+        "sourceHeading": "5 看图说话 Describe the pictures",
+        "origin": "source",
+        "instructions": "Nói theo nội dung tranh",
+        "items": [
+          {
+            "page": 36,
+            "prompt": "Nhìn 8 tranh theo thứ tự (1)–(8). A: 他/她（们）正在做什么？ B: ________。\n(9) 看电视 (kàn diànshì)  (10) 上网 (shàng wǎng)",
+            "id": "b16-i01",
+            "answer": [
+              "他正在看书。",
+              "她正在看报纸。",
+              "她们正在跳舞。",
+              "她正在唱歌。",
+              "他正在喝茶。",
+              "他正在睡觉。",
+              "他正在照相。",
+              "他正在游泳。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          36
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Diễn đạt thành đoạn văn",
+        "sourceHeading": "6 成段表达 Express yourself",
+        "origin": "source",
+        "instructions": "Diễn đạt thành đoạn văn",
+        "items": [
+          {
+            "page": 37,
+            "hanzi": "玛丽来找我的时候，我正在听课文录音呢。我问她有什么事，她说，下午要去书店买书，问我想不想跟她一起去。我也正想去书店。我问她要买什么书，她说，她没有《汉英词典》，想买一本。我也想买一本《汉英词典》。我问她怎么去，她说坐车去，我说，今天星期六，坐车太挤，书店不太远，骑车去比较好。她说行，下午，我们一起骑车去书店。",
+            "pinyin": "Mǎlì lái zhǎo wǒ de shíhòu, wǒ zhèngzài tīng kèwén lùyīn ne. Wǒ wèn tā yǒu shénme shì, tā shuō, xiàwǔ yào qù shūdiàn mǎi shū, wèn wǒ xiǎng bù xiǎng gēn tā yīqǐ qù. Wǒ yě zhèng xiǎng qù shūdiàn. Wǒ wèn tā yào mǎi shénme shū, tā shuō, tā méiyǒu 《Hàn-Yīng cídiǎn》, xiǎng mǎi yī běn. Wǒ yě xiǎng mǎi yī běn 《Hàn-Yīng cídiǎn》. Wǒ wèn tā zěnme qù, tā shuō zuò chē qù, wǒ shuō, jīntiān xīngqíliù, zuò chē tài jǐ, shūdiàn bù tài yuǎn, qí chē qù bǐjiào hǎo. Tā shuō xíng, xiàwǔ, wǒmen yīqǐ qí chē qù shūdiàn.",
+            "meaning": "Khi Mary đến tìm tôi, tôi đang nghe băng bài khóa. Tôi hỏi cô ấy có việc gì, cô ấy nói buổi chiều muốn đi hiệu sách mua sách, hỏi tôi có muốn đi cùng cô ấy không. Tôi cũng đang muốn đi hiệu sách. Tôi hỏi cô ấy muốn mua sách gì, cô ấy nói cô ấy không có từ điển Trung-Anh, muốn mua một cuốn. Tôi cũng muốn mua một cuốn từ điển Trung-Anh. Tôi hỏi cô ấy đi bằng cách nào, cô ấy nói đi xe, tôi nói hôm nay thứ bảy, đi xe rất đông, hiệu sách không xa lắm, đi xe đạp thì tốt hơn. Cô ấy nói được, buổi chiều chúng tôi cùng nhau đi xe đạp đến hiệu sách.",
+            "id": "b17-i01"
+          },
+          {
+            "page": 37,
+            "hanzi": "玛丽要买电话卡（diànhuàkǎ: telephone card），她问服务员（fúwùyuán: attendant）：“小姐，有电话卡吗？”小姐问：“你要100块的还是要50块的？”玛丽说：“我要100块的。”小姐问：“要几张？”玛丽说：“只要一张。”",
+            "pinyin": "Mǎlì yào mǎi diànhuàkǎ (diànhuàkǎ: telephone card), tā wèn fúwùyuán (fúwùyuán: attendant): “Xiǎojiě, yǒu diànhuàkǎ ma?” Xiǎojiě wèn: “Nǐ yào 100 kuài de háishì yào 50 kuài de?” Mǎlì shuō: “Wǒ yào 100 kuài de.” Xiǎojiě wèn: “Yào jǐ zhāng?” Mǎlì shuō: “Zhǐ yào yī zhāng.”",
+            "meaning": "Mary muốn mua thẻ điện thoại, cô ấy hỏi nhân viên phục vụ: 'Cô ơi, có thẻ điện thoại không?' Nhân viên hỏi: 'Bạn muốn loại 100 tệ hay 50 tệ?' Mary nói: 'Tôi muốn loại 100 tệ.' Nhân viên hỏi: 'Lấy mấy chiếc?' Mary nói: 'Chỉ lấy một chiếc.'",
+            "id": "b17-i02"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          37
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Căn cứ tình hình thực tế trả lời câu hỏi dưới đây",
+        "sourceHeading": "7 根据实际情况回答下列问题 Answer the questions according to actual situations",
+        "origin": "source",
+        "instructions": "Căn cứ tình hình thực tế trả lời câu hỏi dưới đây",
+        "items": [
+          {
+            "page": 37,
+            "prompt": "(1) 这个星期六你去哪儿？",
+            "id": "b18-i01",
+            "answer": [
+              "我这个星期六去图书馆。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 37,
+            "prompt": "(2) 你什么时候去？",
+            "id": "b18-i02",
+            "answer": [
+              "我上午九点去。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 37,
+            "prompt": "(3) 你怎么去？",
+            "id": "b18-i03",
+            "answer": [
+              "我坐公共汽车去。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 38,
+            "prompt": "(4) 你跟谁一起去？",
+            "id": "b18-i04",
+            "answer": [
+              "我跟同学一起去。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 38,
+            "prompt": "(5) 晚上你在哪儿吃饭？",
+            "id": "b18-i05",
+            "answer": [
+              "晚上我在家吃饭。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 38,
+            "prompt": "(6) 你现在在哪儿学习汉语？",
+            "id": "b18-i06",
+            "answer": [
+              "我现在在大学学习汉语。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 38,
+            "prompt": "(7) 你们有几个老师？",
+            "id": "b18-i07",
+            "answer": [
+              "我们有两个老师。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 38,
+            "prompt": "(8) 谁教你们课文和语法？",
+            "id": "b18-i08",
+            "answer": [
+              "王老师教我们课文和语法。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          37,
+          38
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "8 写汉字 Learn to write",
+        "origin": "source",
+        "instructions": "Viết chữ Hán",
+        "items": [
+          {
+            "page": 38,
+            "hanzi": "舍",
+            "id": "b19-i01"
+          },
+          {
+            "page": 38,
+            "hanzi": "正",
+            "id": "b19-i02"
+          },
+          {
+            "page": 38,
+            "hanzi": "录",
+            "id": "b19-i03"
+          },
+          {
+            "page": 38,
+            "hanzi": "教",
+            "id": "b19-i04"
+          },
+          {
+            "page": 38,
+            "hanzi": "乐",
+            "id": "b19-i05"
+          },
+          {
+            "page": 38,
+            "hanzi": "事",
+            "id": "b19-i06"
+          },
+          {
+            "page": 38,
+            "hanzi": "想",
+            "id": "b19-i07"
+          },
+          {
+            "page": 39,
+            "hanzi": "坐",
+            "id": "b19-i08"
+          },
+          {
+            "page": 39,
+            "hanzi": "挤",
+            "id": "b19-i09"
+          },
+          {
+            "page": 39,
+            "hanzi": "门",
+            "id": "b19-i10"
+          },
+          {
+            "page": 39,
+            "hanzi": "课",
+            "id": "b19-i11"
+          },
+          {
+            "page": 39,
+            "hanzi": "合",
+            "id": "b19-i12"
+          },
+          {
+            "page": 39,
+            "hanzi": "力",
+            "id": "b19-i13"
+          },
+          {
+            "page": 39,
+            "hanzi": "化",
+            "id": "b19-i14"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          38,
+          39
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 26,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 27,
+        "blockIds": [
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 28,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 29,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 30,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 31,
+        "blockIds": [
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 32,
+        "blockIds": [
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 33,
+        "blockIds": [
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 34,
+        "blockIds": [
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 35,
+        "blockIds": [
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 36,
+        "blockIds": [
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 37,
+        "blockIds": [
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 38,
+        "blockIds": [
+          "b18",
+          "b19"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 39,
+        "blockIds": [
+          "b19"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v2/l17",
+    "sourceSha256": "31f1ef236ca60295a1d48e3acecb66822823a1f547c1104ae801ede0532105df",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 121195,
+    "cues": [
+      {
+        "itemId": "b01-i02",
+        "startMs": 14905,
+        "endMs": 16955,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 18235,
+        "endMs": 18590,
+        "tokens": [
+          {
+            "text": "在",
+            "pinyin": "Zài",
+            "startMs": 18240,
+            "endMs": 18460
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 19385,
+        "endMs": 21000,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 22155,
+        "endMs": 25800,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 27155,
+        "endMs": 29920,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 31035,
+        "endMs": 34885,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 35885,
+        "endMs": 37840,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 38705,
+        "endMs": 39575,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 40555,
+        "endMs": 43390,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 44555,
+        "endMs": 46280,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 47095,
+        "endMs": 50030,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 51085,
+        "endMs": 52990,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 54115,
+        "endMs": 55275,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i11",
+        "startMs": 56545,
+        "endMs": 62750,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i12",
+        "startMs": 63605,
+        "endMs": 64180,
+        "tokens": [
+          {
+            "text": "行",
+            "pinyin": "Xíng",
+            "startMs": 63605,
+            "endMs": 64040
+          }
+        ]
+      },
+      {
+        "itemId": "b03-i01",
+        "startMs": 71525,
+        "endMs": 75915,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i02",
+        "startMs": 77065,
+        "endMs": 86010,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i03",
+        "startMs": 87685,
+        "endMs": 92090,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i04",
+        "startMs": 93105,
+        "endMs": 93830,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i05",
+        "startMs": 95305,
+        "endMs": 98445,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i06",
+        "startMs": 99525,
+        "endMs": 102405,
+        "tokens": []
+      },
+      {
+        "itemId": "b03-i07",
+        "startMs": 103906,
+        "endMs": 109539,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b11-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b16-i01": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p11-b16-i01-12.png",
+          "label": "Tranh 1",
+          "width": 255,
+          "height": 227,
+          "role": "question"
+        },
+        {
+          "src": "/curriculum/hanyu/images/p11-b16-i01-13.png",
+          "label": "Tranh 2",
+          "width": 288,
+          "height": 235,
+          "role": "question"
+        },
+        {
+          "src": "/curriculum/hanyu/images/p11-b16-i01-14.png",
+          "label": "Tranh 3",
+          "width": 289,
+          "height": 239,
+          "role": "question"
+        },
+        {
+          "src": "/curriculum/hanyu/images/p11-b16-i01-15.png",
+          "label": "Tranh 4",
+          "width": 235,
+          "height": 244,
+          "role": "question"
+        },
+        {
+          "src": "/curriculum/hanyu/images/p11-b16-i01-16.png",
+          "label": "Tranh 5",
+          "width": 267,
+          "height": 217,
+          "role": "question"
+        },
+        {
+          "src": "/curriculum/hanyu/images/p11-b16-i01-17.png",
+          "label": "Tranh 6",
+          "width": 308,
+          "height": 209,
+          "role": "question"
+        },
+        {
+          "src": "/curriculum/hanyu/images/p11-b16-i01-18.png",
+          "label": "Tranh 7",
+          "width": 213,
+          "height": 258,
+          "role": "question"
+        },
+        {
+          "src": "/curriculum/hanyu/images/p11-b16-i01-19.png",
+          "label": "Tranh 8",
+          "width": 330,
+          "height": 235,
+          "role": "question"
+        }
+      ]
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}
