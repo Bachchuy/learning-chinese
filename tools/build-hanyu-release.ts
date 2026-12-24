@@ -1,4 +1,6 @@
 import {createHash} from "node:crypto";
+import {execFile} from "node:child_process";
+import {promisify} from "node:util";
 import {copyFile,mkdir,readFile,writeFile} from "node:fs/promises";
 import path from "node:path";
 import type {LessonV2,LessonBlock,LessonItem} from "../src/core/curriculum/lesson-v2";
@@ -19,6 +21,8 @@ type CatalogEntry={volume:number;lesson:number;lessonKey:string;titleHanzi:strin
 type UploadEntry={key:string;localPath:string;sha256:string;bytes:number;contentType:string};
 
 const repo=process.cwd();
+const execFileAsync=promisify(execFile);
+const clipMp3Dir=path.join(repo,".release/clip-mp3");
 const args=process.argv.slice(2),verify=args.includes("--verify"),sourceArg=args.indexOf("--source");
 const root=path.resolve(sourceArg>=0?args[sourceArg+1]??"":path.join(repo,"..","_private-curriculum"));
 const out=path.join(repo,"src/core/curriculum/hanyu-data"),imagesOut=path.join(repo,"public/curriculum/hanyu/images");
@@ -90,8 +94,8 @@ async function main(){
  for(const row of clips){const tag=row.lesson,id=row.itemId,expectedBytes=row.bytes?Number(row.bytes):NaN,expectedSha=row.sha256,isCross=row.source.startsWith("cross-ref:");let file=path.join(root,"v7-candidate-clips",tag,`${id}.wav`),data:Buffer;
   try{data=await readFile(file);}catch{if(!isCross)throw Error(`approved clip missing ${tag}/${id}`);const found=byHash.get(expectedSha);if(!found)throw Error(`cross-ref SHA missing ${tag}/${id}`);file=found;data=await readFile(file);crossRefs++;}
   if(sha(data)!==expectedSha||(!isCross&&data.length!==expectedBytes))throw Error(`approved clip digest mismatch ${tag}/${id}`);
-  const v=volumeOf(tag);if(!v)throw Error(`invalid clip lesson ${tag}`);const key=`clips/hanyu/${tag}/${id}.wav`;
-  manifest.clips[tag]??={};manifest.clips[tag][id]={key,sha256:expectedSha,bytes:data.length,kind:row.kind};addUpload(key,file,data,"audio/wav");mediaBytes+=data.length;
+  const v=volumeOf(tag);if(!v)throw Error(`invalid clip lesson ${tag}`);const mp3=path.join(clipMp3Dir,tag,`${id}.mp3`),key=`clips/hanyu/${tag}/${id}.mp3`;await mkdir(path.dirname(mp3),{recursive:true});await execFileAsync("ffmpeg",["-y","-loglevel","error","-i",file,"-map_metadata","-1","-vn","-ac","1","-codec:a","libmp3lame","-b:a","48k",mp3],{windowsHide:true});const encoded=await readFile(mp3);
+  manifest.clips[tag]??={};manifest.clips[tag][id]={key,sha256:sha(encoded),bytes:encoded.length,kind:row.kind};addUpload(key,mp3,encoded,"audio/mpeg");mediaBytes+=encoded.length;
  }
  if(lessonCount!==76||sidecarCount!==76||crossRefs!==12||imageCount!==42)throw Error(`release count mismatch lessons=${lessonCount} sidecars=${sidecarCount} crossRefs=${crossRefs} images=${imageCount}`);
  outputs.set(path.join(out,"media-manifest.json"),json(manifest));outputs.set(path.join(out,"catalog.json"),json(catalog));

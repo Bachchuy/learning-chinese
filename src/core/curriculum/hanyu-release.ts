@@ -26,7 +26,7 @@ export async function loadHanyuReleaseLesson(volume:number,lessonNo:number,media
   const audio=verifiedReadingAudio(packed.lesson,trackUrl,track.sha256,packed.sidecar);
   const clips:Record<string,ApprovedClip>={};
   for(const [id,item] of Object.entries((manifest.clips[tag]??{}) as Record<string,{key:string;sha256:string;bytes:number;kind:string}>)){
-   if(!/^[a-zA-Z0-9-]+$/.test(id)||!/^clips\/hanyu\/v[1-6]-l\d+\/[a-zA-Z0-9-]+\.wav$/.test(item.key)||!Number.isSafeInteger(item.bytes)||item.bytes<=0||!/^[a-f0-9]{64}$/.test(item.sha256))continue;
+   if(!/^[a-zA-Z0-9-]+$/.test(id)||!/^clips\/hanyu\/v[1-6]-l\d+\/[a-zA-Z0-9-]+\.mp3$/.test(item.key)||!Number.isSafeInteger(item.bytes)||item.bytes<=0||!/^[a-f0-9]{64}$/.test(item.sha256))continue;
    const kind=item.kind==="reading"?"reading":item.kind==="vocabulary"?"vocabulary":null;if(!kind)continue;
    clips[id]={src:`${base}/${item.key}`,kind};
   }

@@ -40,3 +40,12 @@ test("approved V79 corrections are present in the unified public dataset and loa
  assert.ok(loaded);assert.equal(loaded.lesson.lessonKey,"hanyu/v1/l11");assert.ok(loaded.clips && Object.keys(loaded.clips).length>0);
  assert.ok(loaded.audio?.src.startsWith("https://media.example.com/audio/hanyu/v1/l11.mp3"));
 });
+
+test("every approved clip is published as an MP3 object with a sha256 digest",async()=>{
+ const manifest=await read<MediaManifest>("media-manifest.json");
+ let count=0;
+ for(const [tag,clips] of Object.entries(manifest.clips))for(const [id,clip] of Object.entries(clips)){
+  count++;assert.equal(clip.key,`clips/hanyu/${tag}/${id}.mp3`);assert.match(clip.sha256,/^[a-f0-9]{64}$/);
+ }
+ assert.equal(count,937);
+});
