@@ -2,40 +2,17 @@
 
 import { and, eq, inArray, sql } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
-import { removePinyinTones } from "@/core/search-normalize";
 import { loadHanyuReleaseLesson } from "@/core/curriculum/hanyu-release";
 import type { LocalLessonRecord } from "@/core/curriculum/progress-local";
+import {
+  extractLessonVocab,
+  isValidLessonRecord,
+  VALID_HANYU_KEY,
+  VALID_LESSON_KEY,
+} from "@/core/curriculum/vocab-export";
 import { getAuthenticatedUserId } from "@/server/auth/session";
 import { db } from "@/server/db";
 import { deckCards, decks, lessonProgress, words } from "@/server/db/schema";
-
-const validHanyuKey = /^hanyu\/v([1-6])\/l([1-9][0-9]?)$/;
-const validLessonKey = /^[a-z0-9/_-]{1,64}$/;
-const maxFieldsBytes = 65_536;
-
-function isLessonRecord(value: unknown): value is LocalLessonRecord {
-  if (!value || typeof value !== "object" || Array.isArray(value)) {
-    return false;
-  }
-  const record = value as Partial<LocalLessonRecord>;
-  if (
-    record.version !== 1 ||
-    !record.fields ||
-    typeof record.fields !== "object" ||
-    Array.isArray(record.fields) ||
-    !Number.isFinite(record.updatedAt)
-  ) {
-    return false;
-  }
-  if (record.completedAt !== undefined && !Number.isFinite(record.completedAt)) {
-    return false;
-  }
-  try {
-    return JSON.stringify(record.fields).length <= maxFieldsBytes;
-  } catch {
-    return false;
-  }
-}
 
 function dbRecord(row: {
   fields: Record<string, unknown>;
@@ -76,7 +53,7 @@ export async function syncLessonProgress(lessonKey: string, record: LocalLessonR
   if (!userId) {
     return { synced: false as const };
   }
-  if (!validLessonKey.test(lessonKey) || !isLessonRecord(record)) {
+  if (!VALID_LESSON_KEY.test(lessonKey) || !isValidLessonRecord(record)) {
     return { synced: false as const, error: "Tiến độ bài học không hợp lệ." };
   }
   const completedAt = record.completedAt === undefined ? null : new Date(record.completedAt);
@@ -104,7 +81,7 @@ export async function saveLessonVocabToDeck(lessonKey: string) {
       error: "Vui lòng đăng nhập để lưu từ mới vào FSRS.",
     };
   }
-  const match = validHanyuKey.exec(lessonKey);
+  const match = VALID_HANYU_KEY.exec(lessonKey);
   if (!match) {
     return {
       success: false as const,
@@ -122,31 +99,7 @@ export async function saveLessonVocabToDeck(lessonKey: string) {
       error: "Không tìm thấy dữ liệu bài học.",
     };
   }
-  const byHanzi = new Map<
-    string,
-    { hanzi: string; pinyin: string; pinyinClean: string; hanviet: string; meaningVi: string }
-  >();
-  for (const block of loaded.lesson.blocks) {
-    if (block.kind !== "vocabulary") {
-      continue;
-    }
-    for (const item of block.items) {
-      const hanzi = item.hanzi?.trim();
-      const meaningVi = item.meaning?.trim();
-      if (!hanzi || !meaningVi || byHanzi.has(hanzi)) {
-        continue;
-      }
-      const pinyin = item.pinyin?.trim() ?? "";
-      byHanzi.set(hanzi, {
-        hanzi,
-        pinyin,
-        pinyinClean: removePinyinTones(pinyin).replace(/\s+/g, " ").trim(),
-        hanviet: item.hanViet?.trim().toUpperCase() ?? "",
-        meaningVi,
-      });
-    }
-  }
-  const vocab = [...byHanzi.values()];
+  const vocab = extractLessonVocab(loaded.lesson);
   if (vocab.length === 0) {
     return {
       success: false as const,

@@ -12,6 +12,7 @@
     "db:seed": "tsx src/server/db/seed.ts",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
+    "test:integration": "tsx --test tests/database.integration.ts",
     "db:migrate": "tsx src/server/db/migrate.ts",
     "db:health": "tsx src/server/db/health.ts"
   },

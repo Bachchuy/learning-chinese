@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
-import { and, eq } from "drizzle-orm";
+import { and, eq, sql } from "drizzle-orm";
 import postgres from "postgres";
 
 // Explicit opt-in: never fall back to production .env.local.
@@ -11,7 +11,7 @@ process.env.DATABASE_URL = url;
 
 test("database acceptance: isolation, RLS, FSRS, concurrency, rollback", async (t) => {
   const { db } = await import("../src/server/db");
-  const { decks, words, deckCards, cardStates, reviewLogs } = await import("../src/server/db/schema");
+  const { decks, words, deckCards, cardStates, reviewLogs, lessonProgress } = await import("../src/server/db/schema");
   const { readableDeck, ownedDeck } = await import("../src/server/auth/deck-predicates");
   const { persistReview } = await import("../src/server/services/review-write");
   const raw = postgres(url, { max: 1, prepare: false });
@@ -33,6 +33,7 @@ test("database acceptance: isolation, RLS, FSRS, concurrency, rollback", async (
     await t.test("both public roles denied direct table access", async () => {
       for (const role of ["anon","authenticated"]) {
         await assert.rejects(raw.begin(async tx => { await tx.unsafe("set local role "+role); await tx.unsafe("select * from public.words limit 1"); }), (e: unknown) => (e as {code?:string}).code === "42501");
+        await assert.rejects(raw.begin(async tx => { await tx.unsafe("set local role "+role); await tx.unsafe("select * from public.lesson_progress limit 1"); }), (e: unknown) => (e as {code?:string}).code === "42501");
       }
     });
     await t.test("parallel duplicate request results in one persisted review", async () => {
@@ -63,11 +64,52 @@ test("database acceptance: isolation, RLS, FSRS, concurrency, rollback", async (
       assert.equal(after.reps,before.reps);
       assert.equal((await db.select().from(reviewLogs).where(eq(reviewLogs.userId,a))).length,4);
     });
+    await t.test("lesson_progress isolates users and preserves completion on upsert", async () => {
+      const lessonKey = "hanyu/v1/l1";
+      const firstUpdated = new Date("2026-12-20T10:00:00.000Z");
+      const completedAt = new Date("2026-12-21T10:00:00.000Z");
+      await db.insert(lessonProgress).values({
+        userId: a,
+        lessonKey,
+        fields: { visited: true, step: 2 },
+        completedAt,
+        updatedAt: firstUpdated,
+      });
+      assert.equal((await db.select().from(lessonProgress).where(eq(lessonProgress.userId, b))).length, 0);
+      assert.equal((await db.select().from(lessonProgress).where(eq(lessonProgress.userId, a))).length, 1);
+
+      const newerUpdated = new Date("2026-12-22T10:00:00.000Z");
+      await db
+        .insert(lessonProgress)
+        .values({
+          userId: a,
+          lessonKey,
+          fields: { step: 3, extra: "ok" },
+          completedAt: null,
+          updatedAt: newerUpdated,
+        })
+        .onConflictDoUpdate({
+          target: [lessonProgress.userId, lessonProgress.lessonKey],
+          set: {
+            fields: sql`CASE WHEN ${lessonProgress.updatedAt} <= excluded.updated_at THEN ${lessonProgress.fields} || excluded.fields ELSE excluded.fields || ${lessonProgress.fields} END`,
+            completedAt: sql`COALESCE(${lessonProgress.completedAt}, excluded.completed_at)`,
+            updatedAt: sql`GREATEST(${lessonProgress.updatedAt}, excluded.updated_at)`,
+          },
+        });
+      const [merged] = await db
+        .select()
+        .from(lessonProgress)
+        .where(and(eq(lessonProgress.userId, a), eq(lessonProgress.lessonKey, lessonKey)));
+      assert.deepEqual(merged.fields, { visited: true, step: 3, extra: "ok" });
+      assert.equal(merged.completedAt?.getTime(), completedAt.getTime());
+      assert.equal(merged.updatedAt.getTime(), newerUpdated.getTime());
+    });
   } finally {
     for (const who of [a,b]) {
-      await db.delete(reviewLogs).where(eq(reviewLogs.userId,who));
-      await db.delete(cardStates).where(eq(cardStates.userId,who));
-      await db.delete(decks).where(eq(decks.userId,who));
+      await db.delete(lessonProgress).where(eq(lessonProgress.userId, who));
+      await db.delete(reviewLogs).where(eq(reviewLogs.userId, who));
+      await db.delete(cardStates).where(eq(cardStates.userId, who));
+      await db.delete(decks).where(eq(decks.userId, who));
     }
     await raw.end();
     await db.$client.end();
