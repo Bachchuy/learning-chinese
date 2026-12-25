@@ -19,7 +19,7 @@ async function runMigration() {
   console.log("⏳ Bắt đầu chạy migrations vào Supabase PostgreSQL...");
   try {
     await migrate(db, { migrationsFolder: "./drizzle" });
-    console.log("✅ Chạy migration thành công! Toàn bộ 6 bảng đã sẵn sàng.");
+    console.log("✅ Chạy migration thành công! Toàn bộ 7 bảng đã sẵn sàng.");
   } catch (error) {
     console.error("❌ Lỗi khi chạy migration:", error);
     process.exit(1);
