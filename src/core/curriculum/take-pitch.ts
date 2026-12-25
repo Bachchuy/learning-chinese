@@ -11,20 +11,35 @@ const canceled = () => new DOMException("Canceled", "AbortError");
 export class TakePitch {
   private cached: PitchTrace | null = null;
   private pending: Run | null = null;
-  constructor(private samples: Float32Array, private rate: number, private analyze: Analyze = analyzePitchOffThread) {}
+  constructor(
+    private samples: Float32Array,
+    private rate: number,
+    private analyze: Analyze = analyzePitchOffThread
+  ) {}
   get = (signal?: AbortSignal): Promise<PitchTrace> => {
     if (signal?.aborted) return Promise.reject(canceled());
     if (this.cached) return Promise.resolve(this.cached);
     if (!this.pending) {
       const controller = new AbortController();
-      const run: Run = { controller, users: 0, promise: Promise.resolve().then(() => {
-        if (controller.signal.aborted) throw canceled();
-        return this.analyze(this.samples, this.rate, controller.signal);
-      }) };
+      const run: Run = {
+        controller,
+        users: 0,
+        promise: Promise.resolve().then(() => {
+          if (controller.signal.aborted) throw canceled();
+          return this.analyze(this.samples, this.rate, controller.signal);
+        }),
+      };
       this.pending = run;
-      void run.promise.then(value => {
-        if (this.pending === run && !controller.signal.aborted) this.cached = value;
-      }, () => {}).finally(() => { if (this.pending === run) this.pending = null; });
+      void run.promise
+        .then(
+          (value) => {
+            if (this.pending === run && !controller.signal.aborted) this.cached = value;
+          },
+          () => {}
+        )
+        .finally(() => {
+          if (this.pending === run) this.pending = null;
+        });
     }
     const run = this.pending;
     run.users++;
@@ -48,7 +63,14 @@ export class TakePitch {
       };
       signal?.addEventListener("abort", abort, { once: true });
       run.controller.signal.addEventListener("abort", abort, { once: true });
-      run.promise.then(value => { if (finish()) resolve(value); }, err => { if (finish()) reject(err); });
+      run.promise.then(
+        (value) => {
+          if (finish()) resolve(value);
+        },
+        (err) => {
+          if (finish()) reject(err);
+        }
+      );
       if (signal?.aborted || run.controller.signal.aborted) abort();
     });
   };

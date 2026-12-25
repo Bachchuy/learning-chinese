@@ -18,7 +18,10 @@ type Packed = {
 type MediaManifest = {
   schemaVersion: 1;
   tracks: Record<string, { key: string; sha256: string; bytes: number }>;
-  clips: Record<string, Record<string, { key: string; sha256: string; bytes: number; kind: string }>>;
+  clips: Record<
+    string,
+    Record<string, { key: string; sha256: string; bytes: number; kind: string }>
+  >;
 };
 
 export type ApprovedClip = { src: string; kind: "reading" | "vocabulary" };
@@ -77,11 +80,7 @@ export async function loadHanyuReleaseLesson(
     }
     const manifest = await mediaManifest();
     const track = manifest.tracks[tag];
-    if (
-      !track ||
-      !/^audio\/hanyu\/v[1-6]\/l\d+\.mp3$/.test(track.key) ||
-      !mediaBase
-    ) {
+    if (!track || !/^audio\/hanyu\/v[1-6]\/l\d+\.mp3$/.test(track.key) || !mediaBase) {
       return {
         lesson: packed.lesson,
         approvedCorrectionIds: packed.approvedCorrectionIds ?? [],
@@ -110,7 +109,8 @@ export async function loadHanyuReleaseLesson(
       ) {
         continue;
       }
-      const kind = item.kind === "reading" ? "reading" : item.kind === "vocabulary" ? "vocabulary" : null;
+      const kind =
+        item.kind === "reading" ? "reading" : item.kind === "vocabulary" ? "vocabulary" : null;
       if (!kind) {
         continue;
       }

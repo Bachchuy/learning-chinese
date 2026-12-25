@@ -5,9 +5,13 @@ export type SourceStatus = "inventory-only" | "outline-verified" | "reviewed";
 export type LessonRef = Readonly<{ track: TrackId; volume: number; lesson: number }>;
 
 export function lessonKey(ref: LessonRef): string {
-  if (!["hanyu", "spoken", "hsk"].includes(ref.track) ||
-      !Number.isSafeInteger(ref.volume) || ref.volume < 1 ||
-      !Number.isSafeInteger(ref.lesson) || ref.lesson < 1) {
+  if (
+    !["hanyu", "spoken", "hsk"].includes(ref.track) ||
+    !Number.isSafeInteger(ref.volume) ||
+    ref.volume < 1 ||
+    !Number.isSafeInteger(ref.lesson) ||
+    ref.lesson < 1
+  ) {
     throw new Error("Invalid lesson reference");
   }
   return `${ref.track}/v${ref.volume}/l${ref.lesson}`;
@@ -17,7 +21,12 @@ export function lessonKey(ref: LessonRef): string {
 // inferred from Hanyu volume numbers or from the existing HSK 2.0 deck.
 export const curriculumTracks = [
   { id: "hanyu", title: "Giáo trình Hán ngữ", role: "core", status: "outline-verified" },
-  { id: "spoken", title: "Hán ngữ khẩu ngữ tốc thành", role: "supplement", status: "inventory-only" },
+  {
+    id: "spoken",
+    title: "Hán ngữ khẩu ngữ tốc thành",
+    role: "supplement",
+    status: "inventory-only",
+  },
   { id: "hsk", title: "Giáo trình HSK", role: "exam", status: "awaiting-source" },
 ] as const;
 
@@ -81,9 +90,27 @@ export const greetingPilot = {
     { hanzi: "马", pinyin: "mǎ", meaning: "ngựa" },
   ],
   checks: [
-    { id: "tone-1", prompt: "Dấu thanh nào biểu thị thanh 2?", choices: ["ā", "á", "ǎ", "à"], answer: 1, explanation: "Thanh 2 có đường cao độ đi lên." },
-    { id: "aspiration-1", prompt: "Trong cặp b và p, âm nào bật hơi mạnh hơn?", choices: ["b", "p"], answer: 1, explanation: "Pinyin p là âm tắc môi bật hơi." },
-    { id: "greeting-1", prompt: "Chọn cách chào một người khi mới gặp.", choices: ["你好", "马", "白"], answer: 0, explanation: "你好 là lời chào thông dụng." },
+    {
+      id: "tone-1",
+      prompt: "Dấu thanh nào biểu thị thanh 2?",
+      choices: ["ā", "á", "ǎ", "à"],
+      answer: 1,
+      explanation: "Thanh 2 có đường cao độ đi lên.",
+    },
+    {
+      id: "aspiration-1",
+      prompt: "Trong cặp b và p, âm nào bật hơi mạnh hơn?",
+      choices: ["b", "p"],
+      answer: 1,
+      explanation: "Pinyin p là âm tắc môi bật hơi.",
+    },
+    {
+      id: "greeting-1",
+      prompt: "Chọn cách chào một người khi mới gặp.",
+      choices: ["你好", "马", "白"],
+      answer: 0,
+      explanation: "你好 là lời chào thông dụng.",
+    },
   ],
 } as const;
 
