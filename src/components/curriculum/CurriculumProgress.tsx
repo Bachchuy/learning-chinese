@@ -1,13 +1,15 @@
 "use client";
 import {createContext,useContext,useEffect,useState,useSyncExternalStore,type ReactNode,type SetStateAction} from "react";
 import {createClient} from "@/lib/supabase/client";
-import {changeField,parseRecord,storageKey,type LocalLessonRecord} from "@/core/curriculum/progress-local";
+import {changeField,mergeLessonRecord,parseRecord,storageKey,type LocalLessonRecord} from "@/core/curriculum/progress-local";
+import {getCurriculumProgress,syncLessonProgress} from "@/server/actions/curriculum";
 const Scope=createContext<string|null>(null);
 const EVENT="nunepaho-curriculum-progress";
 const ERROR="nunepaho-curriculum-save-error";
 function subscribe(fn:()=>void){window.addEventListener(EVENT,fn);window.addEventListener("storage",fn);return()=>{window.removeEventListener(EVENT,fn);window.removeEventListener("storage",fn);};}
 function serverSnapshot(){return null;}
 function report(){window.dispatchEvent(new Event(ERROR));}
+function pushCloud(lesson:string,record:LocalLessonRecord){void syncLessonProgress(lesson,record).catch(()=>{});}
 export function CurriculumProgressProvider({children}:{children:ReactNode}){
  const [scope,setScope]=useState<string|null>(null),[error,setError]=useState(false),[authError,setAuthError]=useState(false);
  useEffect(()=>{
@@ -18,6 +20,24 @@ export function CurriculumProgressProvider({children}:{children:ReactNode}){
   return()=>{live=false;subscription.unsubscribe();window.removeEventListener(ERROR,listener);};
  },[]);
  const activeScope=scope;
+ useEffect(()=>{
+  if(!activeScope?.startsWith("account:"))return;
+  let cancelled=false;
+  getCurriculumProgress().then(res=>{
+   if(cancelled||!res.authenticated)return;
+   for(const [lesson,remote] of Object.entries(res.records)){
+    try{
+     const local=parseRecord(localStorage.getItem(storageKey(activeScope,lesson)));
+     const merged=mergeLessonRecord(local,remote);
+     if(!merged)continue;
+     localStorage.setItem(storageKey(activeScope,lesson),JSON.stringify(merged));
+     if(merged.updatedAt>remote.updatedAt||(merged.completedAt!==undefined&&remote.completedAt===undefined))pushCloud(lesson,merged);
+    }catch{report();}
+   }
+   window.dispatchEvent(new Event(EVENT));
+  }).catch(()=>{});
+  return()=>{cancelled=true;};
+ },[activeScope]);
  if(!activeScope)return <div className="rounded-2xl border border-slate-200 bg-white p-5 text-sm text-slate-600" role="status">{authError?"Chưa xác định được phiên học. Hãy tải lại khi có kết nối; không ghi đè tiến độ cũ.":"Đang mở không gian học…"}</div>;
  return <Scope.Provider value={activeScope}><div key={activeScope}>{error&&<div role="alert" className="mb-4 rounded-xl border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900">Không lưu được tiến độ trên thiết bị. Hãy giải phóng dung lượng hoặc kiểm tra quyền lưu trữ trước khi tiếp tục. Dữ liệu cũ không bị xóa.</div>}{children}</div></Scope.Provider>;
 }
@@ -26,7 +46,7 @@ export function useLessonVisit(lesson:string){
  const scope=useContext(Scope);
  useEffect(()=>{
   if(!scope)return;
-  try{const key=storageKey(scope,lesson),previous=parseRecord(localStorage.getItem(key));localStorage.setItem(key,JSON.stringify(changeField(previous,"visited",true)));window.dispatchEvent(new Event(EVENT));}catch{report();}
+  try{const key=storageKey(scope,lesson),previous=parseRecord(localStorage.getItem(key)),next=changeField(previous,"visited",true);localStorage.setItem(key,JSON.stringify(next));if(scope.startsWith("account:"))pushCloud(lesson,next);window.dispatchEvent(new Event(EVENT));}catch{report();}
  },[scope,lesson]);
 }
 export function useLessonRecord(lesson:string):LocalLessonRecord|null{
@@ -43,7 +63,9 @@ export function useLessonField<T>(lesson:string,field:string,initial:T):[T,(next
    const key=storageKey(scope,lesson),previous=parseRecord(localStorage.getItem(key));
    const old=(previous?.fields[field]??initial) as T;
    const changed=typeof next==="function"?(next as (v:T)=>T)(old):next;
-   localStorage.setItem(key,JSON.stringify(changeField(previous,field,changed)));
+   const updated=changeField(previous,field,changed);
+   localStorage.setItem(key,JSON.stringify(updated));
+   if(scope.startsWith("account:"))pushCloud(lesson,updated);
    window.dispatchEvent(new Event(EVENT));
   }catch{report();}
  };

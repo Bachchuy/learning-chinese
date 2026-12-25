@@ -18,3 +18,15 @@ export function summarizeProgress(records:Readonly<Record<string,LocalLessonReco
  const active=keys.filter(k=>records[k]&&!completed.includes(k)).sort((a,b)=>(records[b]?.updatedAt??0)-(records[a]?.updatedAt??0));
  return {completed,active,next:active[0]??keys.find(k=>!completed.includes(k))??keys[0]??null};
 }
+export function mergeLessonRecord(local:LocalLessonRecord|null,remote:LocalLessonRecord|null):LocalLessonRecord|null{
+ if(!local)return remote;
+ if(!remote)return local;
+ let completedAt:number|undefined;
+ if(local.completedAt!==undefined&&remote.completedAt!==undefined){
+  completedAt=Math.min(local.completedAt,remote.completedAt);
+ }else{
+  completedAt=local.completedAt??remote.completedAt;
+ }
+ const fields=remote.updatedAt>=local.updatedAt?{...local.fields,...remote.fields}:{...remote.fields,...local.fields};
+ return {version:1,fields,updatedAt:Math.max(local.updatedAt,remote.updatedAt),...(completedAt!==undefined?{completedAt}:{})};
+}

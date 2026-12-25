@@ -7,6 +7,7 @@ import {          //*cài đặt Drizzle ORM cho PostgreSQL (ORM là Object Rela
   boolean,
   uuid,
   real,
+  jsonb,
   uniqueIndex,
   index,
 } from "drizzle-orm/pg-core";
@@ -126,3 +127,21 @@ export const reviewLogs = pgTable("review_logs", {
   scheduledDays: integer("scheduled_days").notNull(),
   reviewedAt: timestamp("reviewed_at").defaultNow().notNull(),
 }, (table) => [uniqueIndex("review_logs_user_request_idx").on(table.userId, table.requestId), index("review_logs_user_date_idx").on(table.userId, table.reviewedAt)]).enableRLS();
+
+// 7. BẢNG LESSON_PROGRESS (Tiến độ bài học Hán Ngữ 76 bài đồng bộ theo tài khoản)
+export const lessonProgress = pgTable(
+  "lesson_progress",
+  {
+    id: serial("id").primaryKey(),
+    userId: text("user_id").notNull(),
+    lessonKey: text("lesson_key").notNull(),
+    fields: jsonb("fields").$type<Record<string, unknown>>().default({}).notNull(),
+    completedAt: timestamp("completed_at"),
+    createdAt: timestamp("created_at").defaultNow().notNull(),
+    updatedAt: timestamp("updated_at").defaultNow().notNull(),
+  },
+  (table) => [
+    uniqueIndex("lesson_progress_user_lesson_idx").on(table.userId, table.lessonKey),
+    index("lesson_progress_user_updated_idx").on(table.userId, table.updatedAt),
+  ]
+).enableRLS();

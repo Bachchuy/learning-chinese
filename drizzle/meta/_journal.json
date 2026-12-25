@@ -22,6 +22,13 @@
       "when": 1796911112302,
       "tag": "0002_restrict_data_api",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1798186031332,
+      "tag": "0003_harsh_lockjaw",
+      "breakpoints": true
     }
   ]
 }
