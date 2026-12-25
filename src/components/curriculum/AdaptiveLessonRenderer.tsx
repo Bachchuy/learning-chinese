@@ -2,7 +2,7 @@
 import {useRef,useState,useEffect} from "react";
 import Link from "next/link";
 import {ArrowLeft,ArrowRight,Volume2,Square,CheckCircle2,Pause,Play} from "lucide-react";
-import {readingSequence,type ReadingAudio} from "@/core/curriculum/reading-karaoke";
+import {readingPassageBounds,activeReadingItem,formatReadingTime,type ReadingAudio} from "@/core/curriculum/reading-karaoke";
 import {GrammarPattern} from "./GrammarPattern";
 import {HanziWriterView} from "@/components/HanziWriterView";
 import {moduleList,activeAudioToken,type LessonV2,type LessonBlock,type LessonItem,type VerifiedAudio} from "@/core/curriculum/lesson-v2";
@@ -71,8 +71,8 @@ export function AdaptiveLessonRenderer({lesson,audio,fullTrack,candidateClips={}
  const key=preview?"preview:"+lesson.lessonKey:lesson.lessonKey;useLessonVisit(key);
  const modules=moduleList(lesson);const [selected,setSelected]=useLessonField(key,"v2-module",modules[0]?.kind??"reading");
  const [showPinyin,setPinyin]=useState(true),[showMeaning,setMeaning]=useState(true);
- const [time,setTime]=useState(-1),[playing,setPlaying]=useState(false),[activeId,setActiveId]=useState<string|null>(null),[autoScroll,setAutoScroll]=useState(false);
-  const player=useRef<HTMLAudioElement>(null),stopAt=useRef<number|null>(null),queue=useRef<VerifiedAudio["cues"]>([]),queueIndex=useRef(-1);
+ const [time,setTime]=useState(-1),[playing,setPlaying]=useState(false),[playMode,setPlayMode]=useState<"idle"|"passage"|"single">("idle"),[activeId,setActiveId]=useState<string|null>(null),[autoScroll,setAutoScroll]=useState(false);
+  const player=useRef<HTMLAudioElement>(null),stopAt=useRef<number|null>(null),modeRef=useRef<"idle"|"passage"|"single">("idle");
  const fullPlayer=useRef<HTMLAudioElement>(null),candidatePlayer=useRef<HTMLAudioElement>(null);
  const [candidateStatus,setCandidateStatus]=useState("");
  function stopCandidate(){candidatePlayer.current?.pause();setCandidateStatus("");}
@@ -90,35 +90,56 @@ export function AdaptiveLessonRenderer({lesson,audio,fullTrack,candidateClips={}
  }
  const corrected=approvedCorrectionIds.length>0;
  const current=modules.find(m=>m.kind===selected)??modules[0],idx=modules.indexOf(current);
-  const ordered=readingSequence(audio);
-  function stop(){player.current?.pause();stopAt.current=null;queue.current=[];queueIndex.current=-1;setPlaying(false);setActiveId(null);setTime(-1);}
-  function begin(cue:VerifiedAudio["cues"][number],sequence:VerifiedAudio["cues"],index:number){
-   const a=player.current;if(!a)return;
-   queue.current=sequence;queueIndex.current=index;stopAt.current=cue.endMs;setActiveId(cue.itemId);setTime(cue.startMs);
-   a.currentTime=cue.startMs/1000;setPlaying(true);void a.play().catch(stop);
-  }
-  function advance(){const next=queue.current[queueIndex.current+1];if(!next){stop();return;}begin(next,queue.current,queueIndex.current+1);}
-  function onTick(){const a=player.current;if(!a||queueIndex.current<0)return;const ms=a.currentTime*1000;if(stopAt.current!==null&&ms>=stopAt.current-25){advance();return;}setTime(ms);}
+ const passageBounds=readingPassageBounds(audio);
+ function stop(){player.current?.pause();stopAt.current=null;modeRef.current="idle";setPlayMode("idle");setPlaying(false);setActiveId(null);setTime(-1);}
+ function playPassage(){
+  stopCandidate();fullPlayer.current?.pause();
+  const a=player.current,bounds=readingPassageBounds(audio);if(!a||!audio||!bounds)return;
+  modeRef.current="passage";stopAt.current=bounds.endMs;setPlayMode("passage");setTime(bounds.startMs);setActiveId(activeReadingItem(audio,bounds.startMs));
+  a.currentTime=bounds.startMs/1000;setPlaying(true);void a.play().catch(stop);
+ }
+ function playSentence(id:string){
+  stopCandidate();fullPlayer.current?.pause();
+  const a=player.current,cue=audio?.cues.find(c=>c.itemId===id);if(!a||!cue)return;
+  modeRef.current="single";stopAt.current=cue.endMs;setPlayMode("single");setActiveId(cue.itemId);setTime(cue.startMs);
+  a.currentTime=cue.startMs/1000;setPlaying(true);void a.play().catch(stop);
+ }
+ function onTick(){
+  const a=player.current;if(!a||modeRef.current==="idle")return;
+  const ms=a.currentTime*1000;
+  if(stopAt.current!==null&&ms>=stopAt.current-25){stop();return;}
+  setTime(ms);
+  if(modeRef.current==="passage")setActiveId(activeReadingItem(audio,ms));
+ }
   useEffect(()=>{let frame=0;const tick=()=>{if(player.current&&!player.current.paused)onTick();frame=requestAnimationFrame(tick);};if(playing)frame=requestAnimationFrame(tick);return()=>cancelAnimationFrame(frame);});
-  function play(id?:string){stopCandidate();fullPlayer.current?.pause();const a=player.current;if(!a||!audio)return;const cue=id?audio.cues.find(c=>c.itemId===id):ordered[0];if(!cue)return;const sequence=id?[cue]:ordered;begin(cue,sequence,0);}
-  function pauseResume(){const a=player.current;if(!a||!activeId)return;if(a.paused){setPlaying(true);void a.play().catch(stop);}else{a.pause();setPlaying(false);}}
-  function seekReading(value:number){const a=player.current;if(!a||!activeId)return;const cue=audio?.cues.find(c=>c.itemId===activeId);if(!cue)return;const ms=cue.startMs+Math.min(100,Math.max(0,value))/100*(cue.endMs-cue.startMs);a.currentTime=ms/1000;setTime(ms);}
+  function pauseResume(){const a=player.current;if(!a||playMode==="idle")return;if(a.paused){setPlaying(true);void a.play().catch(stop);}else{a.pause();setPlaying(false);}}
+  function seekReading(value:number){
+   const a=player.current;if(!a||playMode==="idle"||!audio)return;
+   if(playMode==="passage"){
+    const bounds=readingPassageBounds(audio);if(!bounds)return;
+    const ms=bounds.startMs+Math.min(1000,Math.max(0,value))/1000*(bounds.endMs-bounds.startMs);
+    a.currentTime=ms/1000;setTime(ms);setActiveId(activeReadingItem(audio,ms));return;
+   }
+   const cue=audio.cues.find(c=>c.itemId===activeId);if(!cue)return;
+   const ms=cue.startMs+Math.min(100,Math.max(0,value))/100*(cue.endMs-cue.startMs);
+   a.currentTime=ms/1000;setTime(ms);
+  }
 if(!current)return <p>Chưa có học liệu.</p>;
  return <div className="mx-auto max-w-5xl space-y-5 rounded-2xl bg-[#F8FAFC] p-3 sm:p-5"><header className="space-y-2"><div className="flex flex-wrap items-center gap-2"><p className="text-xs font-semibold text-blue-700">{preview?(corrected?"BẢN HỌC V79 · CHƯA NGHIỆM THU":"BẢN NHÁP · CHƯA NGHIỆM THU"):(corrected?"BÀI HỌC · CÓ HIỆU ĐÍNH V79":"BÀI HỌC")}</p>{corrected&&<span data-v79-corrected="true" className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-900">Có hiệu đính V79 · mốc từng chữ tạm thời</span>}</div><h1 lang="zh-Hans" className="hanzi text-4xl font-bold">{lesson.titleHanzi}</h1><p className="text-lg text-slate-700">{lesson.titleVi}</p><p className="text-sm text-slate-600">Phần {idx+1}/{modules.length} · {current.label}</p><div className="flex gap-1">{modules.map((m,i)=><span key={m.kind} className={"h-2 flex-1 rounded-full "+(i===idx?"bg-blue-700":"bg-slate-200")}/>)}</div></header>
    {selected==="reading"&&audio&&<div className="space-y-3 rounded-2xl border border-slate-200 bg-white p-4">
    <div className="flex flex-wrap items-center gap-2">
-    <button type="button" className={primary} onClick={()=>activeId?stop():play()}>{activeId?<Square className="inline size-4"/>:<Volume2 className="inline size-4"/>} {activeId?"Dừng bài khóa":"Nghe bài khóa"}</button>
-    {activeId&&<button type="button" className={secondary} onClick={pauseResume}>{playing?<Pause className="inline size-4"/>:<Play className="inline size-4"/>} {playing?"Tạm dừng":"Phát tiếp"}</button>}
+    <button type="button" className={primary} onClick={()=>playMode!=="idle"?stop():playPassage()}>{playMode!=="idle"?<Square className="inline size-4"/>:<Volume2 className="inline size-4"/>} {playMode==="passage"?"Dừng bài khóa":playMode==="single"?"Dừng câu đang nghe":"Nghe bài khóa"}</button>
+    {playMode!=="idle"&&<button type="button" className={secondary} onClick={pauseResume}>{playing?<Pause className="inline size-4"/>:<Play className="inline size-4"/>} {playing?"Tạm dừng":"Phát tiếp"}</button>}
     <label className="ml-auto flex min-h-11 items-center gap-2 text-sm text-slate-700"><input type="checkbox" checked={autoScroll} onChange={e=>setAutoScroll(e.target.checked)}/> Tự cuộn</label>
    </div>
-   {activeId&&(()=>{const c=audio.cues.find(x=>x.itemId===activeId);return c?<label className="block text-xs text-slate-600">Tua câu đang nghe<input className="mt-1 w-full accent-blue-700" type="range" min={0} max={100} step={1} value={Math.round(Math.max(0,Math.min(100,(time-c.startMs)/(c.endMs-c.startMs)*100)))} onChange={e=>seekReading(Number(e.target.value))} aria-label="Tua trong câu"/></label>:null;})()}
-   <p role="status" className="text-xs text-slate-600">{activeId?"Đang nghe bản thu gốc theo mốc từng câu":"Chỉ phát phần Bài khóa; tự dừng trước Từ mới."}</p>
+   {playMode==="passage"&&passageBounds?<label className="block text-xs text-slate-600">Tua bài khóa · {formatReadingTime(Math.max(0,time))} / {formatReadingTime(passageBounds.endMs)}<input className="mt-1 w-full accent-blue-700" type="range" min={0} max={1000} step={1} value={Math.round(Math.max(0,Math.min(1000,(time-passageBounds.startMs)/(passageBounds.endMs-passageBounds.startMs)*1000)))} onChange={e=>seekReading(Number(e.target.value))} aria-label="Tua bài khóa"/></label>:playMode==="single"&&activeId?(()=>{const c=audio.cues.find(x=>x.itemId===activeId);return c?<label className="block text-xs text-slate-600">Tua câu đang nghe · {formatReadingTime(Math.max(0,time))} / {formatReadingTime(c.endMs)}<input className="mt-1 w-full accent-blue-700" type="range" min={0} max={100} step={1} value={Math.round(Math.max(0,Math.min(100,(time-c.startMs)/(c.endMs-c.startMs)*100)))} onChange={e=>seekReading(Number(e.target.value))} aria-label="Tua trong câu"/></label>:null;})():null}
+   <p role="status" className="text-xs text-slate-600">{playMode==="passage"?"Đang nghe toàn bộ bài khóa liền mạch từ bản thu gốc (tự dừng trước Từ mới).":playMode==="single"?"Đang nghe riêng một câu từ bản thu gốc.":"Phát liền mạch toàn bộ Bài khóa từ bản thu gốc; tự dừng trước Từ mới."}</p>
   </div>}
 {fullTrack&&<aside className="rounded-2xl border border-blue-200 bg-blue-50 p-4 space-y-2"><p className="font-semibold text-blue-900"><Volume2 className="inline size-5"/> Audio giáo trình — toàn bài</p><audio ref={fullPlayer} onPlay={()=>{stopCandidate();stop();}} key={fullTrack} controls preload="none" src={fullTrack} className="w-full max-w-full" aria-label="Nghe toàn bộ bản thu giáo trình"/><p className="text-xs text-slate-700">Bản thu gốc; chưa đồng bộ hoàn toàn theo từng câu hoặc từ vựng.</p>{Object.keys(candidateClips).length>0&&<p className="text-xs text-slate-700">Có {Object.keys(candidateClips).length} mục nghe thử (bản thu và giọng tổng hợp được ghi nhãn riêng); chưa duyệt phát âm và ranh giới.</p>}{candidateStatus&&<p role="status" className="text-sm text-blue-900">{candidateStatus} <button className={secondary} onClick={stopCandidate}>Dừng đoạn thử</button></p>}<audio ref={candidatePlayer} preload="none" onEnded={stopCandidate} onError={()=>setCandidateStatus("Không phát được đoạn tách thử nghiệm.")}/></aside>}
  <div className="grid gap-4 md:grid-cols-[180px_minmax(0,1fr)]"><nav className="flex flex-wrap gap-2 md:flex-col" aria-label="Nội dung bài">{modules.map(m=><button key={m.kind} className={secondary+(m.kind===current.kind?" bg-blue-50 text-blue-800 border-blue-300":"")} aria-current={m.kind===current.kind?"step":undefined} onClick={()=>{stop();stopCandidate();setSelected(m.kind);}}>{m.label}</button>)}</nav>
  <section className="min-w-0 space-y-4" style={{minWidth:0,maxWidth:"100%",overflowWrap:"anywhere"}}><h2 className="text-xl font-bold">{current.label}</h2>{current.kind==="reading"&&<div className="flex flex-wrap gap-2"><button className={secondary} aria-pressed={showPinyin} onClick={()=>setPinyin(v=>!v)}>{showPinyin?"Ẩn Pinyin":"Hiện Pinyin"}</button><button className={secondary} aria-pressed={showMeaning} onClick={()=>setMeaning(v=>!v)}>{showMeaning?"Ẩn nghĩa":"Hiện nghĩa"}</button>{!audio&&<p className="self-center text-xs text-slate-600">Chưa có mốc audio đã xác minh.</p>}</div>}
  {current.blocks.map(b=><div key={b.id} className="space-y-3"><h3 className="font-semibold">{b.title}</h3>{b.origin==="supplement"&&<p className="text-xs text-slate-600">Nội dung bổ trợ</p>}{b.instructions&&<p className="text-sm text-slate-600">{b.instructions}</p>}{notes[b.id]&&<p className="rounded-xl border border-slate-300 bg-slate-50 p-3 text-sm leading-6"><strong>Lưu ý nguồn: </strong>{notes[b.id]}</p>}
- {b.kind==="reading"?<Reading b={b} audio={audio} time={time} activeId={activeId} autoScroll={autoScroll} showPinyin={showPinyin} showMeaning={showMeaning} onPlay={play} candidateClips={candidateClips} candidateLabels={candidateLabels} onCandidate={playCandidate}/>:b.items.map(i=>{
+ {b.kind==="reading"?<Reading b={b} audio={audio} time={time} activeId={activeId} autoScroll={autoScroll} showPinyin={showPinyin} showMeaning={showMeaning} onPlay={playSentence} candidateClips={candidateClips} candidateLabels={candidateLabels} onCandidate={playCandidate}/>:b.items.map(i=>{
   const hanzi=i.hanzi?.trim(), title=i.title?.trim(), pinyin=i.pinyin?.trim(), prompt=i.prompt?.trim();
   const heading=hanzi||title||pinyin||prompt;
   const chineseHeading=heading&&/\p{Script=Han}/u.test(heading)&&!/\p{Script=Latin}/u.test(heading);

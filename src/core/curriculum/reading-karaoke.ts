@@ -41,3 +41,17 @@ export function readingSequence(audio:ReadingAudio|undefined):Cue[]{
  for(const cue of bounded)if(!chosen.length||cue.startMs>=chosen[chosen.length-1].endMs)chosen.push(cue);
  return chosen;
 }
+export function readingPassageBounds(audio:ReadingAudio|undefined):{startMs:number;endMs:number}|undefined{
+ if(!audio)return;
+ const endMs=audio.firstVocabularyMs!==null&&audio.firstVocabularyMs>0?audio.firstVocabularyMs:audio.durationMs;
+ return endMs>0?{startMs:0,endMs}:undefined;
+}
+export function activeReadingItem(audio:ReadingAudio|undefined,ms:number):string|null{
+ if(!audio||!Number.isFinite(ms)||ms<0)return null;
+ for(const cue of readingSequence(audio))if(ms>=cue.startMs&&ms<cue.endMs)return cue.itemId;
+ return null;
+}
+export function formatReadingTime(ms:number):string{
+ const clamped=Number.isFinite(ms)&&ms>0?ms:0,total=Math.floor(clamped/1000);
+ return `${Math.floor(total/60)}:${String(total%60).padStart(2,"0")}`;
+}

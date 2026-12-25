@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import type {LessonV2} from "../src/core/curriculum/lesson-v2";
-import {verifiedReadingAudio,readingSequence} from "../src/core/curriculum/reading-karaoke";
+import {verifiedReadingAudio,readingSequence,readingPassageBounds,activeReadingItem,formatReadingTime} from "../src/core/curriculum/reading-karaoke";
 
 const lesson={schemaVersion:2,lessonKey:"hanyu/v1/l3",blocks:[{id:"b01",kind:"reading",items:[{id:"a",hanzi:"你好！",pinyin:"Nǐ hǎo!"},{id:"b",hanzi:"好。",pinyin:"Hǎo."},{id:"c",hanzi:"你呢？",pinyin:"Nǐ ne?"},{id:"d",hanzi:"谢谢。",pinyin:"Xièxie."}]},{id:"b02",kind:"vocabulary",items:[{id:"word",hanzi:"你好",pinyin:"Nǐ hǎo"}]}]} as unknown as LessonV2;
 const cue=(id:string,a:number,b:number,tokens:unknown[]=[])=>({itemId:id,startMs:a,endMs:b,tokens});
@@ -42,4 +42,37 @@ test("reading sequence excludes post-vocabulary text and overlapping cues",()=>{
  assert.ok(audio);
  assert.deepEqual(readingSequence(audio).map(x=>x.itemId),["a","b"]);
  assert.deepEqual(readingSequence(undefined),[]);
+});
+
+test("reading passage bounds use firstVocabularyMs or fall back to durationMs",()=>{
+ const audio=verifiedReadingAudio(lesson,"track","digest",sample);
+ assert.ok(audio);
+ assert.deepEqual(readingPassageBounds(audio),{startMs:0,endMs:9000});
+ const noVocab=verifiedReadingAudio(lesson,"track","digest",{...sample,firstVocabularyMs:null});
+ assert.ok(noVocab);
+ assert.deepEqual(readingPassageBounds(noVocab),{startMs:0,endMs:10500});
+ assert.equal(readingPassageBounds(undefined),undefined);
+});
+
+test("active reading item highlights only within cue bounds and stays null in gaps",()=>{
+ const audio=verifiedReadingAudio(lesson,"track","digest",sample);
+ assert.ok(audio);
+ assert.equal(activeReadingItem(audio,0),null);
+ assert.equal(activeReadingItem(audio,500),null);
+ assert.equal(activeReadingItem(audio,1000),"a");
+ assert.equal(activeReadingItem(audio,2099),"a");
+ assert.equal(activeReadingItem(audio,2100),null);
+ assert.equal(activeReadingItem(audio,2200),null);
+ assert.equal(activeReadingItem(audio,2300),"b");
+ assert.equal(activeReadingItem(audio,2999),"b");
+ assert.equal(activeReadingItem(audio,3000),null);
+ assert.equal(activeReadingItem(audio,9600),null);
+ assert.equal(activeReadingItem(undefined,1500),null);
+});
+
+test("format reading time clamps negative and formats minutes seconds",()=>{
+ assert.equal(formatReadingTime(0),"0:00");
+ assert.equal(formatReadingTime(59000),"0:59");
+ assert.equal(formatReadingTime(65000),"1:05");
+ assert.equal(formatReadingTime(-100),"0:00");
 });
