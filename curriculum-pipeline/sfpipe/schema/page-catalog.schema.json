@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PageCatalog",
+  "type": "object",
+  "required": ["pdfPage", "printedPage", "status", "uncertainRegions", "sections"],
+  "properties": {
+    "pdfPage": { "type": "integer", "minimum": 1 },
+    "printedPage": { "type": ["integer", "string", "null"] },
+    "status": { "type": "string", "enum": ["complete", "partial", "failed"] },
+    "uncertainRegions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["heading", "kind", "continuesFromPrevious", "items"],
+        "properties": {
+          "heading": { "type": ["string", "null"] },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "reading",
+              "comprehension",
+              "vocabulary",
+              "proper_names",
+              "notes",
+              "grammar",
+              "phonetics",
+              "exercises",
+              "writing",
+              "other"
+            ]
+          },
+          "continuesFromPrevious": { "type": "boolean" },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "role",
+                "bookNo",
+                "hanzi",
+                "pinyin",
+                "hanViet",
+                "meaningVi",
+                "wordType",
+                "speaker",
+                "verbatim",
+                "rows",
+                "choices",
+                "locator",
+                "certainty",
+                "notes",
+                "continuesFromPrevious"
+              ],
+              "properties": {
+                "role": {
+                  "type": "string",
+                  "enum": [
+                    "main",
+                    "sub",
+                    "proper_name",
+                    "utterance",
+                    "narration",
+                    "heading",
+                    "example",
+                    "question",
+                    "subquestion",
+                    "table",
+                    "writing",
+                    "non_learning",
+                    "other"
+                  ]
+                },
+                "bookNo": { "type": ["string", "integer", "null"] },
+                "hanzi": { "type": ["string", "null"] },
+                "pinyin": { "type": ["string", "null"] },
+                "hanViet": { "type": ["string", "null"] },
+                "meaningVi": { "type": ["string", "null"] },
+                "wordType": { "type": ["string", "null"] },
+                "speaker": { "type": ["string", "null"] },
+                "verbatim": { "type": ["string", "null"] },
+                "rows": {
+                  "type": ["array", "null"],
+                  "items": {
+                    "type": "array",
+                    "items": { "type": ["string", "null"] }
+                  }
+                },
+                "choices": {
+                  "type": ["array", "null"],
+                  "items": { "type": "string" }
+                  },
+                "locator": { "type": ["string", "null"] },
+                "certainty": { "type": "string", "enum": ["high", "medium", "uncertain"] },
+                "notes": {
+                  "type": "array",
+                  "items": { "type": "string" }
+                },
+                "continuesFromPrevious": { "type": "boolean" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

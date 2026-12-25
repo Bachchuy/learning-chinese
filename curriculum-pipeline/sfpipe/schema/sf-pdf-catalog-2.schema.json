@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "sf-pdf-catalog-2",
+  "type": "object",
+  "required": [
+    "schema",
+    "lesson",
+    "sourceFile",
+    "expectedSourceSha256",
+    "expectedPdfPages",
+    "status",
+    "pageCoverage",
+    "sections",
+    "counts",
+    "issues",
+    "uninspectedPages"
+  ],
+  "properties": {
+    "schema": { "const": "sf-pdf-catalog-2" },
+    "lesson": { "type": "string", "minLength": 1 },
+    "sourceFile": { "type": "string", "minLength": 1 },
+    "expectedSourceSha256": { "type": ["string", "null"] },
+    "expectedPdfPages": { "type": ["integer", "null"], "minimum": 1 },
+    "status": { "type": "string", "enum": ["complete", "partial", "blocked"] },
+    "pageCoverage": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pdfPage", "printedPage", "status", "sectionIds", "uncertainRegions"],
+        "properties": {
+          "pdfPage": { "type": "integer", "minimum": 1 },
+          "printedPage": { "type": ["integer", "string", "null"] },
+          "status": { "type": "string", "enum": ["complete", "partial", "failed"] },
+          "sectionIds": { "type": "array", "items": { "type": "string" } },
+          "uncertainRegions": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sectionId", "order", "heading", "kind", "pdfPages", "items"],
+        "properties": {
+          "sectionId": { "type": "string" },
+          "order": { "type": "integer", "minimum": 1 },
+          "heading": { "type": ["string", "null"] },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "reading",
+              "comprehension",
+              "vocabulary",
+              "proper_names",
+              "notes",
+              "grammar",
+              "phonetics",
+              "exercises",
+              "writing",
+              "other"
+            ]
+          },
+          "pdfPages": { "type": "array", "items": { "type": "integer", "minimum": 1 } },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "sourceId",
+                "order",
+                "role",
+                "bookNo",
+                "parentSourceId",
+                "hanzi",
+                "pinyin",
+                "hanViet",
+                "meaningVi",
+                "wordType",
+                "speaker",
+                "verbatim",
+                "rows",
+                "choices",
+                "pdfPages",
+                "printedPages",
+                "locator",
+                "certainty",
+                "notes"
+              ],
+              "properties": {
+                "sourceId": { "type": "string", "minLength": 1 },
+                "order": { "type": "integer", "minimum": 1 },
+                "role": {
+                  "type": "string",
+                  "enum": [
+                    "main",
+                    "sub",
+                    "proper_name",
+                    "utterance",
+                    "narration",
+                    "heading",
+                    "example",
+                    "question",
+                    "subquestion",
+                    "table",
+                    "writing",
+                    "non_learning",
+                    "other"
+                  ]
+                },
+                "bookNo": { "type": ["string", "integer", "null"] },
+                "parentSourceId": { "type": ["string", "null"] },
+                "hanzi": { "type": ["string", "null"] },
+                "pinyin": { "type": ["string", "null"] },
+                "hanViet": { "type": ["string", "null"] },
+                "meaningVi": { "type": ["string", "null"] },
+                "wordType": { "type": ["string", "null"] },
+                "speaker": { "type": ["string", "null"] },
+                "verbatim": { "type": ["string", "null"] },
+                "rows": {
+                  "type": ["array", "null"],
+                  "items": { "type": "array", "items": { "type": ["string", "null"] } }
+                },
+                "choices": {
+                  "type": ["array", "null"],
+                  "items": { "type": "string" }
+                },
+                "pdfPages": { "type": "array", "items": { "type": "integer", "minimum": 1 } },
+                "printedPages": { "type": "array", "items": { "type": ["integer", "string"] } },
+                "locator": { "type": ["string", "null"] },
+                "certainty": { "type": "string", "enum": ["high", "medium", "uncertain"] },
+                "notes": { "type": "array", "items": { "type": "string" } }
+              }
+            }
+          }
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "required": ["mainVocab", "subVocab", "properNames"],
+      "properties": {
+        "mainVocab": { "type": "integer", "minimum": 0 },
+        "subVocab": { "type": "integer", "minimum": 0 },
+        "properNames": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "issues": { "type": "array", "items": { "type": "string" } },
+    "uninspectedPages": { "type": "array", "items": { "type": "integer", "minimum": 1 } }
+  }
+}

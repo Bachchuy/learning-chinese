@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "sf-mp3-inventory-2",
+  "type": "object",
+  "required": [
+    "schema",
+    "lesson",
+    "sourceFile",
+    "expectedSourceSha256",
+    "expectedContainerSeconds",
+    "status",
+    "listeningPerformed",
+    "coverageRanges",
+    "uninspectedRanges",
+    "segments",
+    "issues"
+  ],
+  "properties": {
+    "schema": { "const": "sf-mp3-inventory-2" },
+    "lesson": { "type": "string", "minLength": 1 },
+    "sourceFile": { "type": "string", "minLength": 1 },
+    "expectedSourceSha256": { "type": ["string", "null"] },
+    "expectedContainerSeconds": { "type": ["number", "null"], "minimum": 0 },
+    "status": { "type": "string", "enum": ["complete", "partial", "blocked"] },
+    "listeningPerformed": { "type": "boolean" },
+    "coverageRanges": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": { "type": "number", "minimum": 0 }
+      }
+    },
+    "uninspectedRanges": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": { "type": "number", "minimum": 0 }
+      }
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "sourceId",
+          "order",
+          "section",
+          "role",
+          "startSeconds",
+          "endSeconds",
+          "timestampStatus",
+          "verbatimHanzi",
+          "pinyinHeard",
+          "alternatives",
+          "speaker",
+          "repeatOf",
+          "certainty",
+          "notes"
+        ],
+        "properties": {
+          "sourceId": { "type": "string", "minLength": 1 },
+          "order": { "type": "integer", "minimum": 1 },
+          "section": { "type": "string" },
+          "role": {
+            "type": "string",
+            "enum": [
+              "heading",
+              "spoken_item",
+              "utterance",
+              "narration",
+              "exercise",
+              "repeat",
+              "silence",
+              "unintelligible",
+              "other"
+            ]
+          },
+          "startSeconds": { "type": ["number", "null"], "minimum": 0 },
+          "endSeconds": { "type": ["number", "null"], "minimum": 0 },
+          "timestampStatus": { "type": "string", "enum": ["exact", "approximate", "unavailable"] },
+          "verbatimHanzi": { "type": ["string", "null"] },
+          "pinyinHeard": { "type": ["string", "null"] },
+          "alternatives": { "type": "array", "items": { "type": "string" } },
+          "speaker": { "type": ["string", "null"] },
+          "repeatOf": { "type": ["string", "null"] },
+          "certainty": { "type": "string", "enum": ["high", "medium", "uncertain"] },
+          "notes": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "issues": { "type": "array", "items": { "type": "string" } }
+  }
+}

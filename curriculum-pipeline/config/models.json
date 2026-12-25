@@ -1,0 +1,109 @@
+{
+  "schema": "sfpipe-models-1",
+  "roles": {
+    "catalog_reader": [
+      {
+        "key": "qwen3vl8b",
+        "backend": "vllm",
+        "fallback_backend": "hf",
+        "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+        "dtype": "half",
+        "options": {
+          "tensor_parallel_size": 2,
+          "max_model_len": 12288,
+          "max_num_seqs": 2,
+          "gpu_memory_utilization": 0.88,
+          "limit_mm_per_prompt": {"image": 1},
+          "max_new_tokens": 8192
+        }
+      },
+      {
+        "key": "qwen25vl7b",
+        "backend": "vllm",
+        "fallback_backend": "hf",
+        "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+        "dtype": "half",
+        "options": {
+          "tensor_parallel_size": 2,
+          "max_model_len": 12288,
+          "max_num_seqs": 2,
+          "gpu_memory_utilization": 0.88,
+          "limit_mm_per_prompt": {"image": 1},
+          "max_new_tokens": 8192
+        }
+      },
+      {
+        "key": "qwen25vl32b_awq",
+        "backend": "vllm",
+        "fallback_backend": null,
+        "model_id": "Qwen/Qwen2.5-VL-32B-Instruct-AWQ",
+        "dtype": "half",
+        "options": {
+          "quantization": "awq",
+          "tensor_parallel_size": 2,
+          "max_model_len": 12288,
+          "max_num_seqs": 1,
+          "gpu_memory_utilization": 0.90,
+          "limit_mm_per_prompt": {"image": 1},
+          "max_new_tokens": 8192
+        }
+      }
+    ],
+    "crosscheck_reader": [
+      {
+        "key": "paddleocr_vl",
+        "backend": "hf",
+        "fallback_key": "qwen25vl7b_transcribe",
+        "model_id": "PaddlePaddle/PaddleOCR-VL",
+        "dtype": "half",
+        "options": {
+          "trust_remote_code": true,
+          "max_new_tokens": 4096
+        }
+      },
+      {
+        "key": "qwen25vl7b_transcribe",
+        "backend": "vllm",
+        "fallback_backend": "hf",
+        "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+        "dtype": "half",
+        "options": {
+          "tensor_parallel_size": 2,
+          "max_model_len": 12288,
+          "max_num_seqs": 2,
+          "gpu_memory_utilization": 0.88,
+          "limit_mm_per_prompt": {"image": 1},
+          "max_new_tokens": 8192
+        }
+      }
+    ],
+    "asr_primary": [
+      {
+        "key": "whisper_large_v3",
+        "backend": "faster_whisper",
+        "model_id": "large-v3",
+        "dtype": "float16",
+        "options": {
+          "language": "zh",
+          "word_timestamps": true,
+          "vad_filter": true,
+          "condition_on_previous_text": false,
+          "beam_size": 5
+        }
+      }
+    ],
+    "asr_secondary": [
+      {
+        "key": "paraformer_zh",
+        "backend": "funasr",
+        "model_id": "paraformer-zh",
+        "dtype": "float16",
+        "options": {
+          "vad_model": "fsmn-vad",
+          "punc_model": "ct-punc",
+          "sentence_timestamp": true
+        }
+      }
+    ]
+  }
+}

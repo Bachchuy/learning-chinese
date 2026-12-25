@@ -1,0 +1,26 @@
+{
+  "schema": "sfpipe-config-1",
+  "pdf": {
+    "dpi": 200,
+    "max_pixels": 1800000,
+    "min_pixels": 200704
+  },
+  "generation": {
+    "temperature": 0.0,
+    "retry_temperatures": [0.0, 0.2],
+    "max_retries": 2
+  },
+  "crosscheck": {
+    "fuzzy_threshold": 0.85
+  },
+  "asr": {
+    "cer_high_threshold": 0.10,
+    "min_silence_gap_seconds": 3.0
+  },
+  "execution": {
+    "gpu_strategy": "single",
+    "soft_deadline_hours": 5.5,
+    "max_gpu_hours": 6.0,
+    "max_session_hours": 8.0
+  }
+}

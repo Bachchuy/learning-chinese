@@ -1,0 +1,18 @@
+{
+  "id": "<USER>/hanyu-sfpipe-run",
+  "title": "hanyu-sfpipe-run",
+  "code_file": "run.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "<USER>/hanyu-source-first",
+    "<USER>/hanyu-sfpipe-code"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
