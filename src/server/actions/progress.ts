@@ -6,7 +6,7 @@ import { eq, and, inArray, sql, gte, desc } from "drizzle-orm";
 import { calculateStreak, type StreakResult } from "@/core/streak";
 
 import { getAuthenticatedUserId } from "@/server/auth/session";
-import { findReadableDeck } from "@/server/auth/deck-access";
+import { findReadableDeck, isValidUuid } from "@/server/auth/deck-access";
 import { startOfStudyDay } from "@/core/study-day";
 
 // Bộ nhớ đệm tổng số lượng từ vựng hệ thống
@@ -27,6 +27,17 @@ export async function getFsrsProgress(
   deckId?: string
 ): Promise<FsrsProgress> {
   try {
+    if (deckId && !isValidUuid(deckId)) {
+      return {
+        totalWords: 0,
+        learnedCount: 0,
+        masteredCount: 0,
+        dueCount: 0,
+        learningCount: 0,
+        percentLearned: 0,
+        percentMastered: 0,
+      };
+    }
     const userId = await getAuthenticatedUserId();
     if (deckId && !(await findReadableDeck(deckId, userId))) {
       return {

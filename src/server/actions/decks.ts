@@ -5,7 +5,7 @@ import { db } from "@/server/db";
 import { decks, deckCards, words } from "@/server/db/schema";
 import { eq, desc, and, inArray, sql } from "drizzle-orm";
 import { getAuthenticatedUserId } from "@/server/auth/session";
-import { findReadableDeck, ownedDeck } from "@/server/auth/deck-access";
+import { findReadableDeck, isValidUuid, ownedDeck } from "@/server/auth/deck-access";
 import { revalidatePath } from "next/cache";
 
 let cachedSystemDeckSummary: typeof decks.$inferSelect | null = null;
@@ -112,6 +112,9 @@ export async function deleteDeck(deckId: string) {
         if (!userId) {
             return { success: false, error: "Vui lòng đăng nhập để xóa bộ thẻ" };
         }
+        if (!isValidUuid(deckId)) {
+            return { success: false, error: "Bộ thẻ không tồn tại" };
+        }
         const deck = await db
             .select()
             .from(decks)
@@ -134,6 +137,7 @@ export async function deleteDeck(deckId: string) {
 
 export async function getDeckDetails(deckId: string) {
   try {
+    if (!isValidUuid(deckId)) return null;
     const userId = await getAuthenticatedUserId();
     const deck = await findReadableDeck(deckId, userId);
     if (!deck) return null;
@@ -175,6 +179,9 @@ export async function addWordToDeck(deckId: string, wordId: number) {
         const userId = await getAuthenticatedUserId();
         if(!userId){
             return {success:false,error:"Vui lòng đăng nhập để thêm từ vựng vào bộ thẻ"};
+        }
+        if(!isValidUuid(deckId)){
+            return {success:false,error:"Bộ thẻ không tồn tại"};
         }
         const targetDeck = await db
             .select()
@@ -224,6 +231,9 @@ export async function removeWordFromDeck(deckId: string, wordId: number) {
     const userId = await getAuthenticatedUserId();
     if (!userId) {
       return { success: false, error: "Vui lòng đăng nhập để xóa từ khỏi bộ thẻ." };
+    }
+    if (!isValidUuid(deckId)) {
+      return { success: false, error: "Bộ thẻ không tồn tại." };
     }
         const targetDeck = await db
       .select()
