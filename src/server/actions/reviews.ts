@@ -8,7 +8,7 @@ import { type Grade, type DbCardState } from "@/core/fsrs";
 import { buildReviewQueue } from "@/core/review-queue";
 
 import { getAuthenticatedUserId } from "@/server/auth/session";
-import { findReadableDeck } from "@/server/auth/deck-access";
+import { findReadableDeck, isValidUuid } from "@/server/auth/deck-access";
 import { startOfStudyDay } from "@/core/study-day";
 import { persistReview } from "@/server/services/review-write";
 
@@ -62,6 +62,9 @@ export async function getReviewQueueAction(
       targetDeckId = cachedSystemDeck.id;
       targetDeckName = cachedSystemDeck.name;
     } else {
+      if (!isValidUuid(targetDeckId)) {
+        return { success: false, error: "Không có quyền truy cập bộ thẻ", queue: [] };
+      }
       const customDeck = await findReadableDeck(targetDeckId, userId);
       if (!customDeck) return { success: false, error: "Không có quyền truy cập bộ thẻ", queue: [] };
       if (customDeck) {
@@ -193,8 +196,9 @@ export async function submitReviewGradeAction(params: {
         error: "Vui lòng đăng nhập để lưu điểm ôn tập",
       };
     }
-    if (!Number.isInteger(wordId) || wordId <= 0 || typeof requestId !== "string" || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(requestId)) return { success: false, error: "Yêu cầu không hợp lệ" };
+    if (!Number.isInteger(wordId) || wordId <= 0 || !isValidUuid(requestId)) return { success: false, error: "Yêu cầu không hợp lệ" };
     if (deckId) {
+      if (!isValidUuid(deckId)) return { success: false, error: "Không có quyền truy cập bộ thẻ" };
       const deck = await findReadableDeck(deckId, userId);
       if (!deck) return { success: false, error: "Không có quyền truy cập bộ thẻ" };
       const [membership] = await db.select({ id: deckCards.id }).from(deckCards).where(and(eq(deckCards.deckId, deckId), eq(deckCards.wordId, wordId))).limit(1);
