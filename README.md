@@ -39,11 +39,11 @@
 - Tạo bộ thẻ cá nhân: Người học tự tạo các chủ đề yêu thích (Đi du lịch, Mua sắm, Đồ ăn...).
 - Thêm từ nhanh: Tra từ điển và lưu thẳng vào bộ thẻ chỉ với 1 click.
 
-### 4. 📚 Học theo giáo trình
-- Lộ trình Hán ngữ, mục lục quyển 1 và bài học thử đầu tiên.
-- Bài khóa, phát âm, từ vựng và kiểm tra; có bản thu mẫu được ghi công.
-- MP3 giáo trình cá nhân có thể chọn trực tiếp từ thiết bị mà không tải lên máy chủ.
-- Nội dung bài học thử và tiến độ giáo trình còn đang phát triển.
+### 4. 📚 Học Theo Giáo Trình (Hán Ngữ 6 Quyển / 76 Bài)
+- Lộ trình **Hán Ngữ 6 quyển / 76 bài** (`src/core/curriculum/hanyu-data/`), hỗ trợ đồng bộ tiến độ `lesson_progress` theo tài khoản Supabase và lưu trữ cục bộ cho khách.
+- Bài khóa, karaoke theo câu/đoạn, từ mới, ngữ pháp, bài tập tương tác, cùng **Studio luyện nói & luyện viết**.
+- Nút **Lưu từ mới vào FSRS** cho phép xuất trực tiếp từ vựng từng bài sang bộ thẻ ôn tập FSRS.
+- MP3 giáo trình cá nhân có thể chọn trực tiếp từ thiết bị mà không tải lên máy chủ; có bản thu mẫu được ghi công.
 
 ### 5. 🎨 Trải Nghiệm Người Dùng Tinh Tế (Focused Studio UI)
 - **Chuẩn hóa chữ Hán:** Cỡ chữ Hán luôn từ 18px trở lên, chữ Flashcard 56px, hạn chế tối đa bết nét khi học.
@@ -58,10 +58,11 @@
 |---|---|---|
 | **Core Framework** | **Next.js 16 (App Router)** | React 19, Server Components, Turbopack |
 | **Styling** | **Tailwind CSS v4** | Theme *Focused Studio*, tối ưu responsive Mobile & Desktop |
-| **Database & ORM** | **Supabase (PostgreSQL) + Drizzle ORM** | Hệ thống 6 bảng quan hệ chặt chẽ, type-safe toàn diện |
+| **Database, Auth & ORM** | **Supabase (PostgreSQL + SSR Auth) + Drizzle ORM** | 7 bảng bật RLS (`users`, `words`, `decks`, `deck_cards`, `card_states`, `review_logs`, `lesson_progress`), thu hồi quyền Data API |
 | **Algorithm** | **`ts-fsrs`** | Thuật toán Spaced Repetition mã nguồn mở hàng đầu |
+| **Testing & Quality** | **Playwright + `tsx --test` + ESLint + Prettier** | 3 tầng kiểm thử: unit/contract (`tests/`), DB integration (`tests/database.integration.ts`), E2E Chromium (`e2e/`) |
 | **Icons & Audio** | **Lucide React + Web Speech API / MP3** | Icon, giọng đọc hệ điều hành và bản thu được cấp phép |
-| **Language** | **TypeScript 5** | Strict mode 100%, 0 warning, 0 error |
+| **Language** | **TypeScript 5** | Strict mode (`tsc --noEmit`) |
 
 ---
 
@@ -69,28 +70,47 @@
 
 ```text
 src/
-├── app/                          # Next.js App Router
-│   ├── page.tsx                  # Trang chủ & Thống kê tiến độ
-│   ├── layout.tsx                # AppShell khung điều hướng (Sidebar/BottomNav)
+├── proxy.ts                      # Next.js 16 proxy: refresh session Supabase SSR & guard dev preview
+├── app/                          # Next.js App Router (routes & composition)
+│   ├── page.tsx                  # Trang chủ Dashboard & Thống kê tiến độ
+│   ├── layout.tsx                # AppShell + CurriculumProgressProvider
+│   ├── account/page.tsx          # Đăng nhập / Đăng ký / Đăng xuất Supabase Auth
+│   ├── auth/confirm/route.ts     # Xác thực email OTP/token
 │   ├── dictionary/page.tsx       # Tra cứu từ điển & Khám phá từ vựng
-│   ├── decks/                    # Quản lý bộ thẻ hệ thống & cá nhân
-│   ├── review/                   # Không gian lật thẻ ôn tập FSRS
-│   └── api/dictionary/search/    # Route Handler tìm kiếm tối ưu index
+│   ├── decks/                    # Danh sách & chi tiết bộ thẻ (/decks, /decks/[id])
+│   ├── review/page.tsx           # Không gian lật thẻ ôn tập FSRS
+│   ├── practice/                 # Trung tâm luyện tập & 3 mini-game (sentence, fill-blank, listening)
+│   ├── learn/                    # Giáo trình Hán Ngữ 76 bài (/learn/hanyu/v/[volume]/[lesson]) & Studio
+│   └── api/                      # dictionary/search, handwriting/recognize, local-textbook-audio
 │
-├── core/                         # Pure Functions (Logic thuần túy)
-│   ├── search-normalize.ts       # Chuẩn hóa Pinyin, chữ Hán, tiếng Việt
+├── features/                     # Feature modules (hooks & UI theo luồng)
+│   ├── decks/                    # Overview, detail, system/user deck components
+│   ├── dictionary/               # Search hook, header, discover, master-detail
+│   ├── review/                   # Session hook, flashcard controls, states
+│   └── practice/                 # fill-blank/, listening/, sentence/
+│
+├── core/                         # Pure Functions & Domain Data (không DB, không React)
 │   ├── fsrs.ts                   # Cấu hình & wrapper thuật toán FSRS
-│   └── review-queue.ts           # Hàng đợi ôn tập thẻ mỗi ngày
+│   ├── review-queue.ts           # Hàng đợi ôn tập mỗi ngày
+│   ├── review-session.ts         # State machine phiên ôn tập
+│   ├── search-normalize.ts       # Chuẩn hóa Pinyin, chữ Hán, tiếng Việt
+│   ├── dictionary/search.ts      # Bộ lọc & xếp hạng tra từ
+│   ├── practice/                 # Logic thuần cho fill-blank, listening, sentence
+│   ├── grammar/                  # Kho ngữ pháp HSK 1 & matcher
+│   ├── streak.ts & study-day.ts  # Chuỗi ngày học theo múi giờ local
+│   └── curriculum/               # Hợp đồng, sync, vocab-export & dữ liệu Hán Ngữ 76 bài (hanyu-data/)
 │
-├── server/                       # Backend & Database
-│   ├── db/                       # Drizzle ORM schemas & PostgreSQL client
-│   │   ├── schema.ts             # 6 bảng: words, decks, cards, logs...
-│   │   ├── hsk1-data.ts          # Dữ liệu từ vựng HSK 1 chuẩn
-│   │   └── seed.ts               # Kịch bản nạp dữ liệu tự động
-│   └── actions/                  # Server Actions (Mutations an toàn)
+├── server/                       # Backend, Auth & Database
+│   ├── db/                       # schema.ts (7 bảng), index.ts, hsk1-data.ts, seed.ts, migrate.ts, health.ts
+│   ├── auth/                     # session.ts, deck-access.ts, deck-predicates.ts
+│   ├── services/review-write.ts  # Transaction ghi nhận review FSRS an toàn đồng thời
+│   └── actions/                  # curriculum.ts, decks.ts, practice.ts, progress.ts, reviews.ts
 │
-└── components/                   # UI Components dùng chung
-    └── AppShell.tsx              # Khung điều hướng responsive
+└── components/                   # UI Components dùng chung & curriculum/ (AdaptiveLessonRenderer, HanyuRoadmap...)
+
+e2e/                              # Playwright Chromium E2E specs (auth-hanyu-fsrs, dictionary, hanyu-lesson, practice, review, roadmap)
+tests/                            # Unit/contract tests (*.test.ts), DB integration (database.integration.ts) & browser checks
+curriculum-pipeline/              # Python pipeline trích xuất catalog PDF & inventory audio
 ```
 
 ---
@@ -130,22 +150,37 @@ Mở trình duyệt tại: **`http://localhost:3000`** để bắt đầu trải
 
 ---
 
-## Kiểm tra chất lượng và khôi phục hạ tầng
+## Kiểm tra chất lượng, Database & CI Workflow
 
-Cần cấu hình `DATABASE_URL`, `NEXT_PUBLIC_SUPABASE_URL` và `NEXT_PUBLIC_SUPABASE_ANON_KEY` trong `.env.local` trước khi chạy. Kiểm tra kết nối bằng `npm run db:health`; chạy `npm run lint`, `npm run typecheck`, `npm test` và `npm run build` để kiểm tra chất lượng.
+Cần cấu hình `DATABASE_URL`, `NEXT_PUBLIC_SUPABASE_URL` và `NEXT_PUBLIC_SUPABASE_ANON_KEY` trong `.env.local` (xem `.env.example`) trước khi chạy:
 
-## 🌿 Quy Trình Phát Triển (Git Flow & Standards)
+```bash
+# Kiểm tra kết nối DB, 7 bảng RLS & quyền Data API
+npm run db:health
 
-Dự án áp dụng chặt chẽ quy chuẩn phát triển phần mềm trong doanh nghiệp:
-- **`main`**: Nhánh Production chính thức, chỉ merge code đã kiểm thử hoàn tất.
-- **`develop`**: Nhánh Staging tích hợp chung của toàn bộ dự án.
-- **`feature/*`**: Các nhánh tính năng phát triển độc lập.
-- **Commit Message**: Tuân thủ nghiêm ngặt chuẩn [Conventional Commits](https://www.conventionalcommits.org/):
-  - `feat(...)`: Thêm tính năng mới
-  - `fix(...)`: Sửa lỗi
-  - `docs(...)`: Cập nhật tài liệu
-  - `style(...)`: Tinh chỉnh giao diện/CSS
-  - `refactor(...)`: Tối ưu cấu trúc mã nguồn
+# Cổng kiểm tra chất lượng chuẩn
+npm run lint
+npm run format:check
+npm run typecheck
+npm test
+npm run build
+
+# Kiểm thử E2E (Playwright Chromium trên 127.0.0.1:3107)
+npm run test:e2e
+
+# Kiểm thử DB integration cô lập (yêu cầu Supabase local Postgres cổng 55439)
+TEST_DATABASE_URL=postgresql://postgres:postgres@127.0.0.1:55439/postgres npm run test:integration
+```
+
+## 🌿 Quy Trình Phát Triển & CI (Git Flow & Standards)
+
+- **Nhánh phát triển & phát hành:** Công việc hiện tại triển khai trên `release/hanyu-76` và tích hợp về `main` thông qua Pull Request sau khi kiểm chứng đầy đủ.
+- **GitHub Actions (`.github/workflows/ci.yml`):** Tự động chạy 3 job độc lập:
+  - `quality`: `lint`, `format:check`, `typecheck`, `npm test`, `npm run build`.
+  - `e2e`: Khởi động Supabase local cô lập (`db:migrate` + `db:seed`), build và chạy `npm run test:e2e` (Chromium).
+  - `integration`: Khởi động Postgres local cô lập trên cổng `55439`, chạy `db:migrate`, `db:seed` và `npm run test:integration`.
+- **Commit Message**: Tuân thủ chuẩn [Conventional Commits](https://www.conventionalcommits.org/):
+  - `feat(...)`, `fix(...)`, `docs(...)`, `style(...)`, `refactor(...)`, `test(...)`, `ci(...)`, `chore(...)`.
 
 ---
 
