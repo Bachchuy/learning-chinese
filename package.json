@@ -13,6 +13,7 @@
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
     "test:integration": "tsx --test tests/database.integration.ts",
+    "test:e2e": "playwright test",
     "db:migrate": "tsx src/server/db/migrate.ts",
     "db:health": "tsx src/server/db/health.ts"
   },
@@ -32,6 +33,7 @@
     "ts-fsrs": "^5.4.2"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/turbopack": "^4",
     "@types/node": "20.19.43",
     "@types/react": "19.3.3",
