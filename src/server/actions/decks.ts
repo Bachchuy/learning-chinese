@@ -4,7 +4,7 @@
 import { db } from "@/server/db";
 import { decks, deckCards, words } from "@/server/db/schema";
 import { eq, desc, and, inArray, sql } from "drizzle-orm";
-import { getAuthenticatedUserId, requireUserId } from "@/server/auth/session";
+import { getAuthenticatedUserId } from "@/server/auth/session";
 import { findReadableDeck, ownedDeck } from "@/server/auth/deck-access";
 import { revalidatePath } from "next/cache";
 
@@ -71,7 +71,10 @@ export async function getUserDecks() {
 // Thêm một thẻ mới vào bộ thẻ
 export async function createDeck(name: string, description?: string) {
     try {
-        const userId = await requireUserId();
+        const userId = await getAuthenticatedUserId();
+        if (!userId) {
+            return { success: false, error: "Vui lòng đăng nhập để tạo bộ thẻ" };
+        }
         const trimmedName = name.trim();
         if ((description?.length ?? 0) > 500) return { success: false, error: "Mô tả quá dài" };
         if (trimmedName.length === 0) {
@@ -105,7 +108,10 @@ export async function createDeck(name: string, description?: string) {
 export async function deleteDeck(deckId: string) {
     try {
         // Không cho xóa bộ thẻ hệ thống
-        const userId = await requireUserId();
+        const userId = await getAuthenticatedUserId();
+        if (!userId) {
+            return { success: false, error: "Vui lòng đăng nhập để xóa bộ thẻ" };
+        }
         const deck = await db
             .select()
             .from(decks)
@@ -166,7 +172,10 @@ export async function getDeckDetails(deckId: string) {
 export async function addWordToDeck(deckId: string, wordId: number) {
     try{
         // Kiểm tra xem từ vựng đã có trong bộ thẻ chưa và có phải là bộ thẻ hệ thống không
-        const userId = await requireUserId();
+        const userId = await getAuthenticatedUserId();
+        if(!userId){
+            return {success:false,error:"Vui lòng đăng nhập để thêm từ vựng vào bộ thẻ"};
+        }
         const targetDeck = await db
             .select()
             .from(decks)
@@ -212,7 +221,10 @@ export async function addWordToDeck(deckId: string, wordId: number) {
 export async function removeWordFromDeck(deckId: string, wordId: number) {
   try {
     // 1. Kiểm tra bộ thẻ có phải là bộ hệ thống không
-    const userId = await requireUserId();
+    const userId = await getAuthenticatedUserId();
+    if (!userId) {
+      return { success: false, error: "Vui lòng đăng nhập để xóa từ khỏi bộ thẻ." };
+    }
         const targetDeck = await db
       .select()
       .from(decks)

@@ -28,7 +28,17 @@ export async function getFsrsProgress(
 ): Promise<FsrsProgress> {
   try {
     const userId = await getAuthenticatedUserId();
-    if (deckId && !(await findReadableDeck(deckId, userId))) throw new Error("Không có quyền truy cập bộ thẻ");
+    if (deckId && !(await findReadableDeck(deckId, userId))) {
+      return {
+        totalWords: 0,
+        learnedCount: 0,
+        masteredCount: 0,
+        dueCount: 0,
+        learningCount: 0,
+        percentLearned: 0,
+        percentMastered: 0,
+      };
+    }
     let targetWordIds: number[] = [];
     let totalWords = 0;
 

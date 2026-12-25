@@ -7,7 +7,7 @@ import { revalidatePath } from "next/cache";
 import { type Grade, type DbCardState } from "@/core/fsrs";
 import { buildReviewQueue } from "@/core/review-queue";
 
-import { requireUserId } from "@/server/auth/session";
+import { getAuthenticatedUserId } from "@/server/auth/session";
 import { findReadableDeck } from "@/server/auth/deck-access";
 import { startOfStudyDay } from "@/core/study-day";
 import { persistReview } from "@/server/services/review-write";
@@ -33,7 +33,15 @@ export async function getReviewQueueAction(
   options?: GetReviewQueueOptions
 ) {
   try {
-    const userId = await requireUserId();
+    const userId = await getAuthenticatedUserId();
+    if (!userId) {
+      return {
+        success: false,
+        requiresAuth: true,
+        error: "Vui lòng đăng nhập để tải hàng đợi ôn tập",
+        queue: [],
+      };
+    }
     // 1. Xác định bộ thẻ cần học (Nếu không truyền deckId thì lấy bộ HSK 1 hệ thống)
     let targetDeckId = deckId;
     let targetDeckName = "HSK 2.0 Cấp độ 1";
@@ -177,7 +185,14 @@ export async function submitReviewGradeAction(params: {
       return { success: false, error: "Điểm đánh giá không hợp lệ" };
     }
 
-    const userId = await requireUserId();
+    const userId = await getAuthenticatedUserId();
+    if (!userId) {
+      return {
+        success: false,
+        requiresAuth: true,
+        error: "Vui lòng đăng nhập để lưu điểm ôn tập",
+      };
+    }
     if (!Number.isInteger(wordId) || wordId <= 0 || typeof requestId !== "string" || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(requestId)) return { success: false, error: "Yêu cầu không hợp lệ" };
     if (deckId) {
       const deck = await findReadableDeck(deckId, userId);
