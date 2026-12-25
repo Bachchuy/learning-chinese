@@ -14,6 +14,8 @@
     "test": "tsx --test tests/*.test.ts",
     "test:integration": "tsx --test tests/database.integration.ts",
     "test:e2e": "playwright test",
+    "format:curriculum": "prettier --write \"src/core/curriculum/**/*.{ts,tsx}\" \"src/components/curriculum/**/*.{ts,tsx}\"",
+    "format:check": "prettier --check \"src/core/curriculum/**/*.{ts,tsx}\" \"src/components/curriculum/**/*.{ts,tsx}\"",
     "db:migrate": "tsx src/server/db/migrate.ts",
     "db:health": "tsx src/server/db/health.ts"
   },
@@ -42,6 +44,7 @@
     "drizzle-kit": "^0.31.11",
     "eslint": "^9",
     "eslint-config-next": "16.5.1",
+    "prettier": "^3.10.3",
     "tailwindcss": "^4",
     "tsx": "^4.23.15",
     "typescript": "5.9.3"
