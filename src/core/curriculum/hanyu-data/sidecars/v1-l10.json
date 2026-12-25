@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v1/l10",
+  "sourceSha256": "9a014b1928ec3702736195f3dc822b9c852d598643d81ea330ccba5a45b5f05c",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 59355,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 8435,
+      "endMs": 12060,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 13135,
+      "endMs": 15470,
+      "tokens": [
+        {
+          "text": "是",
+          "pinyin": "Shì",
+          "startMs": 13135,
+          "endMs": 13480
+        },
+        {
+          "text": "你",
+          "pinyin": "Nǐ",
+          "startMs": 14560,
+          "endMs": 14780
+        },
+        {
+          "text": "找",
+          "pinyin": "zhǎo",
+          "startMs": 14780,
+          "endMs": 14980
+        },
+        {
+          "text": "谁",
+          "pinyin": "shéi",
+          "startMs": 14980,
+          "endMs": 15260
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 16615,
+      "endMs": 20230,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 21345,
+      "endMs": 24430,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 25535,
+      "endMs": 26770,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 27665,
+      "endMs": 33350,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 34325,
+      "endMs": 37415,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 38375,
+      "endMs": 43645,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 45425,
+      "endMs": 47910,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 48945,
+      "endMs": 49600,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i11",
+      "startMs": 50965,
+      "endMs": 51820,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i12",
+      "startMs": 52785,
+      "endMs": 53610,
+      "tokens": []
+    }
+  ]
+}

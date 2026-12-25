@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v6/l17",
+  "sourceSha256": "08e27e2545ba6060506c15c8eebf6987ec1a4d9fe6f094bc4e1f6166f145432b",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 393685,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 9330,
+      "endMs": 29900,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 30960,
+      "endMs": 43215,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 44475,
+      "endMs": 67810,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 69025,
+      "endMs": 85615,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 87435,
+      "endMs": 105510,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 106605,
+      "endMs": 121365,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 122895,
+      "endMs": 137985,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 139175,
+      "endMs": 140605,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 141625,
+      "endMs": 155335,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 156925,
+      "endMs": 169335,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i11",
+      "startMs": 170925,
+      "endMs": 180535,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i12",
+      "startMs": 182085,
+      "endMs": 195530,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i13",
+      "startMs": 196755,
+      "endMs": 206140,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i14",
+      "startMs": 207145,
+      "endMs": 220235,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i15",
+      "startMs": 221385,
+      "endMs": 240345,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i16",
+      "startMs": 241685,
+      "endMs": 243725,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i17",
+      "startMs": 244895,
+      "endMs": 247910,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i18",
+      "startMs": 249365,
+      "endMs": 252425,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i19",
+      "startMs": 253255,
+      "endMs": 255505,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i20",
+      "startMs": 257035,
+      "endMs": 263390,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i21",
+      "startMs": 264645,
+      "endMs": 270320,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i22",
+      "startMs": 271485,
+      "endMs": 283710,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i23",
+      "startMs": 284985,
+      "endMs": 313150,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i24",
+      "startMs": 314595,
+      "endMs": 323500,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i25",
+      "startMs": 324625,
+      "endMs": 330480,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i26",
+      "startMs": 331165,
+      "endMs": 338975,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i27",
+      "startMs": 340085,
+      "endMs": 372415,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i28",
+      "startMs": 373245,
+      "endMs": 387605,
+      "tokens": []
+    },
+    {
+      "itemId": "b14-i01",
+      "startMs": 601095,
+      "endMs": 603375,
+      "tokens": []
+    },
+    {
+      "itemId": "b14-i03",
+      "startMs": 609165,
+      "endMs": 612115,
+      "tokens": []
+    },
+    {
+      "itemId": "b15-i07",
+      "startMs": 386175,
+      "endMs": 387595,
+      "tokens": []
+    }
+  ]
+}

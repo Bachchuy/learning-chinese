@@ -1,0 +1,120 @@
+name: Quality checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+        env:
+          DATABASE_URL: postgresql://placeholder:placeholder@127.0.0.1:5432/placeholder
+          NEXT_PUBLIC_SUPABASE_URL: https://placeholder.supabase.co
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: placeholder
+
+  e2e:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Start isolated Supabase
+        run: npx supabase start -x studio,edge-runtime,storage-api,realtime,logflare,vector
+      - name: Export local Supabase environment
+        run: |
+          STATUS_JSON="$(npx supabase status -o json)"
+          STATUS_JSON="$STATUS_JSON" node -e '
+            const fs = require("node:fs");
+            const raw = (process.env.STATUS_JSON || "").trim();
+            const start = raw.indexOf("{");
+            const end = raw.lastIndexOf("}");
+            if (start === -1 || end === -1 || end < start) {
+              console.error("Invalid JSON from supabase status -o json");
+              process.exit(1);
+            }
+            const data = JSON.parse(raw.slice(start, end + 1));
+            const key = String(
+              data.ANON_KEY ||
+              data.PUBLISHABLE_KEY ||
+              data.anon_key ||
+              data.publishable_key ||
+              (data.api && (data.api.anon_key || data.api.publishable_key)) ||
+              ""
+            ).trim();
+            if (!key || /[\r\n]/.test(key)) {
+              console.error("Missing or invalid ANON_KEY / PUBLISHABLE_KEY in supabase status output");
+              process.exit(1);
+            }
+            const envFile = process.env.GITHUB_ENV;
+            if (!envFile) {
+              console.error("GITHUB_ENV is not set");
+              process.exit(1);
+            }
+            fs.appendFileSync(
+              envFile,
+              [
+                "DATABASE_URL=postgresql://postgres:postgres@127.0.0.1:55439/postgres",
+                "NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:55441",
+                `NEXT_PUBLIC_SUPABASE_ANON_KEY=${key}`,
+              ].join("\n") + "\n"
+            );
+          '
+      - name: Migrate and seed isolated database
+        run: npm run db:migrate && npm run db:seed
+      - run: npm run build
+      - run: npm run test:e2e
+        env:
+          CI: "true"
+      - name: Upload Playwright report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
+      - name: Stop isolated Supabase
+        if: always()
+        run: npx supabase stop --no-backup
+
+  integration:
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Start isolated Supabase Postgres
+        run: npx supabase start -x studio,mailpit,edge-runtime,storage-api,realtime,logflare,vector
+      - name: Migrate and seed isolated database
+        run: npm run db:migrate && npm run db:seed
+        env:
+          DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:55439/postgres
+      - name: Run database integration tests
+        run: npm run test:integration
+        env:
+          DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:55439/postgres
+          TEST_DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:55439/postgres
+      - name: Stop isolated Supabase
+        if: always()
+        run: npx supabase stop --no-backup

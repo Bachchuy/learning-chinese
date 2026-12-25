@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v2/l26",
+  "sourceSha256": "3196a45cafebc19ca1feea45f8a10d492f510f75385321bf608cf047da6e68af",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 172485,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 15005,
+      "endMs": 17010,
+      "tokens": [
+        {
+          "text": "喂",
+          "pinyin": "Wèi",
+          "startMs": 15005,
+          "endMs": 15260
+        },
+        {
+          "text": "是",
+          "pinyin": "Shì",
+          "startMs": 15960,
+          "endMs": 16140
+        },
+        {
+          "text": "田",
+          "pinyin": "Tián",
+          "startMs": 16140,
+          "endMs": 16420
+        },
+        {
+          "text": "芳",
+          "pinyin": "Fāng",
+          "startMs": 16420,
+          "endMs": 16640
+        },
+        {
+          "text": "吗",
+          "pinyin": "ma",
+          "startMs": 16640,
+          "endMs": 16900
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 18125,
+      "endMs": 21540,
+      "tokens": [
+        {
+          "text": "田",
+          "pinyin": "Tián",
+          "startMs": 18125,
+          "endMs": 18400
+        },
+        {
+          "text": "芳",
+          "pinyin": "Fāng",
+          "startMs": 18400,
+          "endMs": 18680
+        },
+        {
+          "text": "不",
+          "pinyin": "bú",
+          "startMs": 18680,
+          "endMs": 18960
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "startMs": 18960,
+          "endMs": 19340
+        },
+        {
+          "text": "是",
+          "pinyin": "Shì",
+          "startMs": 20180,
+          "endMs": 20460
+        },
+        {
+          "text": "张",
+          "pinyin": "Zhāng",
+          "startMs": 20460,
+          "endMs": 20780
+        },
+        {
+          "text": "东",
+          "pinyin": "Dōng",
+          "startMs": 20780,
+          "endMs": 21060
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba",
+          "startMs": 21060,
+          "endMs": 21440
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 22935,
+      "endMs": 26930,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 28455,
+      "endMs": 38560,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 39825,
+      "endMs": 41675,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 43245,
+      "endMs": 47005,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 48165,
+      "endMs": 51425,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 52735,
+      "endMs": 57030,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 58735,
+      "endMs": 62130,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 63165,
+      "endMs": 64430,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 71275,
+      "endMs": 73570,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 74915,
+      "endMs": 77590,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 78485,
+      "endMs": 79390,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 80625,
+      "endMs": 86995,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 87895,
+      "endMs": 92230,
+      "tokens": [
+        {
+          "text": "啊",
+          "pinyin": "À",
+          "startMs": 87895,
+          "endMs": 88160
+        },
+        {
+          "text": "对",
+          "pinyin": "Duì",
+          "startMs": 89080,
+          "endMs": 89320
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "startMs": 89320,
+          "endMs": 89620
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "startMs": 90500,
+          "endMs": 90700
+        },
+        {
+          "text": "忘",
+          "pinyin": "wàng",
+          "startMs": 90700,
+          "endMs": 91000
+        },
+        {
+          "text": "开",
+          "pinyin": "kāi",
+          "startMs": 91000,
+          "endMs": 91420
+        },
+        {
+          "text": "机",
+          "pinyin": "jī",
+          "startMs": 91420,
+          "endMs": 91780
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "startMs": 91780,
+          "endMs": 92140
+        }
+      ]
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 93185,
+      "endMs": 97860,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 99595,
+      "endMs": 103305,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i08",
+      "startMs": 104475,
+      "endMs": 107440,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i09",
+      "startMs": 108695,
+      "endMs": 115410,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i10",
+      "startMs": 116545,
+      "endMs": 124310,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i11",
+      "startMs": 125945,
+      "endMs": 128100,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i13",
+      "startMs": 134175,
+      "endMs": 135425,
+      "tokens": [
+        {
+          "text": "几",
+          "pinyin": "Jǐ",
+          "startMs": 134315,
+          "endMs": 134555
+        },
+        {
+          "text": "比",
+          "pinyin": "bǐ",
+          "startMs": 134555,
+          "endMs": 134645
+        },
+        {
+          "text": "几",
+          "pinyin": "jǐ",
+          "startMs": 134835,
+          "endMs": 135385
+        }
+      ]
+    },
+    {
+      "itemId": "b02-i14",
+      "startMs": 136255,
+      "endMs": 137235,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i15",
+      "startMs": 137240,
+      "endMs": 142905,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i16",
+      "startMs": 143855,
+      "endMs": 151360,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i17",
+      "startMs": 152195,
+      "endMs": 157310,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i18",
+      "startMs": 158135,
+      "endMs": 165730,
+      "tokens": []
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v1/l11",
+  "sourceSha256": "b2138cd82dccdb9cdaf3b2b03cee81328bb3ab885aa2ae7bbf25e167fe8a3bc3",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 98705,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 15495,
+      "endMs": 20985,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 21975,
+      "endMs": 23860,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 24765,
+      "endMs": 26830,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 27615,
+      "endMs": 28235,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 36435,
+      "endMs": 38750,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 40025,
+      "endMs": 40550,
+      "tokens": [
+        {
+          "text": "是",
+          "pinyin": "Shì",
+          "startMs": 40100,
+          "endMs": 40420
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 42295,
+      "endMs": 44895,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 46085,
+      "endMs": 52080,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 58535,
+      "endMs": 67645,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i11",
+      "startMs": 74455,
+      "endMs": 76595,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i12",
+      "startMs": 77835,
+      "endMs": 78280,
+      "tokens": [
+        {
+          "text": "是",
+          "pinyin": "Shì",
+          "startMs": 77860,
+          "endMs": 78160
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i13",
+      "startMs": 78965,
+      "endMs": 81200,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i14",
+      "startMs": 82215,
+      "endMs": 85570,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i15",
+      "startMs": 86595,
+      "endMs": 87575,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i16",
+      "startMs": 88585,
+      "endMs": 89330,
+      "tokens": []
+    }
+  ]
+}

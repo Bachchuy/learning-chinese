@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v5/l11",
+  "sourceSha256": "a964d4e6cf3635b3ec38dbf72defd2753d5f42abf8a964820f2e360bcf749732",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 291175,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 10475,
+      "endMs": 15880,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 17335,
+      "endMs": 45670,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 47255,
+      "endMs": 67985,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 67990,
+      "endMs": 82865,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 84295,
+      "endMs": 111190,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 112455,
+      "endMs": 123795,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 125305,
+      "endMs": 166965,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 168355,
+      "endMs": 184720,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 185675,
+      "endMs": 237385,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 238415,
+      "endMs": 251505,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i11",
+      "startMs": 253555,
+      "endMs": 257980,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i12",
+      "startMs": 259065,
+      "endMs": 259530,
+      "tokens": [
+        {
+          "text": "去",
+          "pinyin": "Qù",
+          "startMs": 259065,
+          "endMs": 259360
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i13",
+      "startMs": 260435,
+      "endMs": 262605,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i14",
+      "startMs": 263875,
+      "endMs": 286065,
+      "tokens": []
+    },
+    {
+      "itemId": "b08-i03",
+      "startMs": 517015,
+      "endMs": 520295,
+      "tokens": []
+    }
+  ]
+}

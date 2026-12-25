@@ -1,0 +1,2148 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v1/l15",
+    "titleHanzi": "你们公司有多少职员",
+    "titleVi": "Công ty của ông có bao nhiêu nhân viên",
+    "pdfStart": 155,
+    "pdfEnd": 169,
+    "goals": [
+      "Hỏi và nói về số lượng thành viên trong gia đình",
+      "Hỏi và nói về nghề nghiệp",
+      "Hỏi và nói về quy mô công ty"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1: Gia đình bạn có mấy người?",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Mike và Mary đang xem ảnh",
+        "items": [
+          {
+            "page": 155,
+            "speaker": "麦克",
+            "hanzi": "你家有几口人？",
+            "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+            "meaning": "Nhà bạn có mấy người?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 155,
+            "speaker": "玛丽",
+            "hanzi": "我家有五口人，爸爸、妈妈、哥哥、姐姐和我。",
+            "pinyin": "Wǒ jiā yǒu wǔ kǒu rén, bàba, māmā, gēge, jiějie hé wǒ.",
+            "meaning": "Nhà tôi có năm người, bố, mẹ, anh trai, chị gái và tôi.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 155,
+            "speaker": "麦克",
+            "hanzi": "你有没有全家的照片？",
+            "pinyin": "Nǐ yǒu méiyǒu quán jiā de zhàopiàn?",
+            "meaning": "Bạn có ảnh cả nhà không?",
+            "id": "b01-i03"
+          },
+          {
+            "page": 155,
+            "speaker": "玛丽",
+            "hanzi": "有一张。你看，这是我们全家的照片。你有哥哥姐姐吗？",
+            "pinyin": "Yǒu yì zhāng. Nǐ kàn, zhè shì wǒmen quán jiā de zhàopiàn. Nǐ yǒu gēge jiějie ma?",
+            "meaning": "Có một tấm. Bạn xem, đây là ảnh cả nhà chúng tôi. Bạn có anh trai chị gái không?",
+            "id": "b01-i04"
+          },
+          {
+            "page": 156,
+            "speaker": "麦克",
+            "hanzi": "我没有哥哥，也没有姐姐，只有两个弟弟。",
+            "pinyin": "Wǒ méiyǒu gēge, yě méiyǒu jiějie, zhǐ yǒu liǎng ge dìdi.",
+            "meaning": "Tôi không có anh trai, cũng không có chị gái, chỉ có hai em trai.",
+            "id": "b01-i05"
+          },
+          {
+            "page": 156,
+            "speaker": "玛丽",
+            "hanzi": "你爸爸、妈妈做什么工作？",
+            "pinyin": "Nǐ bàba, māmā zuò shénme gōngzuò?",
+            "meaning": "Bố mẹ bạn làm công việc gì?",
+            "id": "b01-i06"
+          },
+          {
+            "page": 156,
+            "speaker": "麦克",
+            "hanzi": "我妈妈是大夫，在医院工作，爸爸是一家公司的经理。",
+            "pinyin": "Wǒ māmā shì dàifu, zài yīyuàn gōngzuò, bàba shì yì jiā gōngsī de jīnglǐ.",
+            "meaning": "Mẹ tôi là bác sĩ, làm việc ở bệnh viện, bố là giám đốc của một công ty.",
+            "id": "b01-i07"
+          },
+          {
+            "page": 156,
+            "speaker": "玛丽",
+            "hanzi": "我妈妈在商店工作，爸爸是律师。",
+            "pinyin": "Wǒ māmā zài shāngdiàn gōngzuò, bàba shì lǜshī.",
+            "meaning": "Mẹ tôi làm việc ở cửa hàng, bố là luật sư.",
+            "id": "b01-i08"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          155,
+          156
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2: Công ty các bạn có bao nhiêu nhân viên?",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Thầy giáo Vương đang nói chuyện với giám đốc Quan",
+        "items": [
+          {
+            "page": 156,
+            "speaker": "王老师",
+            "hanzi": "你们是一家什么公司？",
+            "pinyin": "Wáng lǎoshī: Nǐmen shì yì jiā shénme gōngsī?",
+            "meaning": "Các anh là công ty gì thế?",
+            "id": "b02-i01"
+          },
+          {
+            "page": 156,
+            "speaker": "关经理",
+            "hanzi": "是一家外贸公司。",
+            "pinyin": "Guān jīnglǐ: Shì yì jiā wàimào gōngsī.",
+            "meaning": "Là một công ty ngoại thương.",
+            "id": "b02-i02"
+          },
+          {
+            "page": 156,
+            "speaker": "王老师",
+            "hanzi": "是一家大公司吗？",
+            "pinyin": "Wáng lǎoshī: Shì yì jiā dà gōngsī ma?",
+            "meaning": "Có phải là công ty lớn không?",
+            "id": "b02-i03"
+          },
+          {
+            "page": 156,
+            "speaker": "关经理",
+            "hanzi": "不大，是一家比较小的公司。",
+            "pinyin": "Guān jīnglǐ: Bú dà, shì yì jiā bǐjiào xiǎo de gōngsī.",
+            "meaning": "Không lớn, là một công ty tương đối nhỏ.",
+            "id": "b02-i04"
+          },
+          {
+            "page": 157,
+            "speaker": "王老师",
+            "hanzi": "有多少职员？",
+            "pinyin": "Wáng lǎoshī: Yǒu duōshao zhíyuán?",
+            "meaning": "Có bao nhiêu nhân viên?",
+            "id": "b02-i05"
+          },
+          {
+            "page": 157,
+            "speaker": "关经理",
+            "hanzi": "大概有一百多个职员。",
+            "pinyin": "Guān jīnglǐ: Dàgài yǒu yì bǎi duō ge zhíyuán.",
+            "meaning": "Khoảng hơn một trăm nhân viên.",
+            "id": "b02-i06"
+          },
+          {
+            "page": 157,
+            "speaker": "王老师",
+            "hanzi": "都是中国职员吗？",
+            "pinyin": "Wáng lǎoshī: Dōu shì Zhōngguó zhíyuán ma?",
+            "meaning": "Đều là nhân viên Trung Quốc phải không?",
+            "id": "b02-i07"
+          },
+          {
+            "page": 157,
+            "speaker": "关经理",
+            "hanzi": "不都是中国职员，也有外国职员。",
+            "pinyin": "Guān jīnglǐ: Bù dōu shì Zhōngguó zhíyuán, yě yǒu wàiguó zhíyuán.",
+            "meaning": "Không phải đều là nhân viên Trung Quốc, cũng có nhân viên nước ngoài.",
+            "id": "b02-i08"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          156,
+          157
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 157,
+            "hanzi": "全",
+            "pinyin": "quán",
+            "hanViet": "toàn",
+            "wordType": "hình, phó từ",
+            "meaning": "toàn bộ, tất cả, hoàn toàn",
+            "id": "b03-i01"
+          },
+          {
+            "page": 157,
+            "hanzi": "照片",
+            "pinyin": "zhàopiàn",
+            "hanViet": "chiếu phiến",
+            "wordType": "danh từ",
+            "meaning": "ảnh",
+            "id": "b03-i02"
+          },
+          {
+            "page": 157,
+            "hanzi": "看",
+            "pinyin": "kàn",
+            "hanViet": "khán",
+            "wordType": "động từ",
+            "meaning": "nhìn, xem",
+            "id": "b03-i03"
+          },
+          {
+            "page": 157,
+            "hanzi": "姐姐",
+            "pinyin": "jiějie",
+            "hanViet": "tỉ tỉ",
+            "wordType": "danh từ",
+            "meaning": "chị gái",
+            "id": "b03-i04"
+          },
+          {
+            "page": 157,
+            "hanzi": "只",
+            "pinyin": "zhǐ",
+            "hanViet": "chỉ",
+            "wordType": "phó từ",
+            "meaning": "chỉ",
+            "id": "b03-i05"
+          },
+          {
+            "page": 157,
+            "hanzi": "做",
+            "pinyin": "zuò",
+            "hanViet": "tác",
+            "wordType": "động từ",
+            "meaning": "làm",
+            "id": "b03-i06"
+          },
+          {
+            "page": 157,
+            "hanzi": "大夫",
+            "pinyin": "dàifu",
+            "hanViet": "đại phu",
+            "wordType": "danh từ",
+            "meaning": "bác sĩ",
+            "id": "b03-i07"
+          },
+          {
+            "page": 157,
+            "hanzi": "医院",
+            "pinyin": "yīyuàn",
+            "hanViet": "y viện",
+            "wordType": "danh từ",
+            "meaning": "bệnh viện",
+            "id": "b03-i08"
+          },
+          {
+            "page": 157,
+            "hanzi": "公司",
+            "pinyin": "gōngsī",
+            "hanViet": "công ty",
+            "wordType": "danh từ",
+            "meaning": "công ty",
+            "id": "b03-i09"
+          },
+          {
+            "page": 157,
+            "hanzi": "商店",
+            "pinyin": "shāngdiàn",
+            "hanViet": "thương điếm",
+            "wordType": "danh từ",
+            "meaning": "cửa hàng",
+            "id": "b03-i10"
+          },
+          {
+            "page": 157,
+            "hanzi": "律师",
+            "pinyin": "lǜshī",
+            "hanViet": "luật sư",
+            "wordType": "danh từ",
+            "meaning": "luật sư",
+            "id": "b03-i11"
+          },
+          {
+            "page": 157,
+            "hanzi": "外贸",
+            "pinyin": "wàimào",
+            "hanViet": "ngoại mậu",
+            "wordType": "danh từ",
+            "meaning": "thương mại quốc tế",
+            "id": "b03-i12"
+          },
+          {
+            "page": 157,
+            "hanzi": "小",
+            "pinyin": "xiǎo",
+            "hanViet": "tiểu",
+            "wordType": "tính từ",
+            "meaning": "nhỏ",
+            "id": "b03-i13"
+          },
+          {
+            "page": 158,
+            "hanzi": "大概",
+            "pinyin": "dàgài",
+            "hanViet": "đại khái",
+            "wordType": "phó từ",
+            "meaning": "về, khoảng",
+            "id": "b03-i14"
+          },
+          {
+            "page": 158,
+            "hanzi": "多",
+            "pinyin": "duō",
+            "hanViet": "đa",
+            "wordType": "số từ",
+            "meaning": "hơn, lẻ (dùng sau chữ số)",
+            "id": "b03-i15"
+          },
+          {
+            "page": 158,
+            "hanzi": "外国",
+            "pinyin": "wàiguó",
+            "hanViet": "ngoại quốc",
+            "wordType": "danh từ",
+            "meaning": "nước ngoài",
+            "id": "b03-i16"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          157,
+          158
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích 1: \"二\" và \"两\"",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 158,
+            "title": "\"二\" 和 \"两\" 都表示 \"2\"，但用法不同。",
+            "explanation": "\"二\" và \"两\" đều có nghĩa là \"2\", nhưng chúng được sử dụng khác nhau. 两 (liǎng): 1. Kết hợp với lượng từ: 两个、两本、两件、两家; 2. Kết hợp với 千、万: 两千、两万. 二 (èr): 1. Dùng trong số đếm: 1、2、3 → 一、二、三, hoặc số thứ tự, tháng, tầng: 第2、2月、2楼 → 第二、二月、二楼; 2. Kết hợp với 十、百: 二十、二百.",
+            "id": "b04-i01"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          158
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích 2: 一百多个",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 158,
+            "title": "数词后边加上 \"多\"，表示比前边数词所表示的数目多。",
+            "explanation": "Khi \"多\" được thêm vào sau một chữ số, nó cho thấy con số này lớn hơn so với số ban đầu.",
+            "id": "b05-i01"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          158
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích 3: 不都是外国职员",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 158,
+            "title": "\"不都是\" 表示部分否定；而 \"都不是\" 表示全部否定。",
+            "explanation": "“不都是” thể hiện phủ định một phần; “都不是” diễn tả phủ định tất cả. Ví dụ: (三个日本人 + 四个美国人) → 他们不都是美国人。 / (三个日本人 + 四个中国人) → 他们都不是美国人。",
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          158
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp 1: Câu chữ \"有\"",
+        "sourceHeading": "语法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 159,
+            "title": "\"有\" 字句",
+            "explanation": "1. Biểu đạt sở hữu (S + 有 / 没有 + O; S + 有没有 + O？).\n2. Biểu đạt sự tồn tại (Nơi chốn + 有 + Người/Vật).",
+            "examples": [
+              {
+                "hanzi": "你 有 自行车 吗 ？",
+                "pinyin": "Nǐ yǒu zìxíngchē ma?",
+                "meaning": "Bạn có xe đạp không?",
+                "segments": [
+                  {
+                    "text": "你 ",
+                    "role": "other"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": " 自行车 ",
+                    "role": "other"
+                  },
+                  {
+                    "text": "吗",
+                    "role": "marker"
+                  },
+                  {
+                    "text": " ？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "有 。",
+                "pinyin": "Yǒu.",
+                "meaning": "Có.",
+                "segments": [
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": " 。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你 有 没有 姐姐 ？",
+                "pinyin": "Nǐ yǒu méiyǒu jiějie?",
+                "meaning": "Bạn có chị gái không?",
+                "segments": [
+                  {
+                    "text": "你 ",
+                    "role": "other"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": " ",
+                    "role": "other"
+                  },
+                  {
+                    "text": "没有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": " 姐姐 ？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "没有 。 （我 没有 姐姐 。）",
+                "pinyin": "Méiyǒu. (Wǒ méiyǒu jiějie.)",
+                "meaning": "Không có. (Tôi không có chị gái.)",
+                "segments": [
+                  {
+                    "text": "没有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": " 。 （我 ",
+                    "role": "other"
+                  },
+                  {
+                    "text": "没有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": " 姐姐 。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 你家有几口人？ B: 我家有五口人。",
+                "pinyin": "A: Nǐ jiā yǒu jǐ kǒu rén? B: Wǒ jiā yǒu wǔ kǒu rén.",
+                "meaning": "A: Nhà bạn có mấy người? B: Nhà tôi có năm người.",
+                "segments": [
+                  {
+                    "text": "我家",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "五口人",
+                    "role": "object"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 你们公司有多少职员？ B: 大概有一百多职员。",
+                "pinyin": "A: Nǐmen gōngsī yǒu duōshao zhíyuán? B: Dàgài yǒu yìbǎi duō zhíyuán.",
+                "meaning": "A: Công ty các ông có bao nhiêu nhân viên? B: Khoảng hơn một trăm nhân viên.",
+                "segments": [
+                  {
+                    "text": "你们公司",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一百多职员",
+                    "role": "object"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          159
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp 2: Cách đọc con số",
+        "sourceHeading": "语法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 159,
+            "title": "称数法",
+            "explanation": "Bảng số đếm từ 1 đến 100.",
+            "examples": [
+              {
+                "hanzi": "1 2 3 4 5 6 7 8 9 10",
+                "pinyin": "yī èr sān sì wǔ liù qī bā jiǔ shí",
+                "meaning": "1 đến 10",
+                "segments": [
+                  {
+                    "text": "1 2 3 4 5 6 7 8 9 10",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01",
+            "rows": [
+              [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "9",
+                "10"
+              ],
+              [
+                "11",
+                "12",
+                "13",
+                "14",
+                "15",
+                "16",
+                "17",
+                "18",
+                "19",
+                "20"
+              ],
+              [
+                "21",
+                "...",
+                "30"
+              ],
+              [
+                "...",
+                "99",
+                "100"
+              ],
+              [
+                "100",
+                "200",
+                "300",
+                "...",
+                "900"
+              ],
+              [
+                "100 × 10 = 1000",
+                "一千",
+                "yìqiān"
+              ],
+              [
+                "1000 × 10 = 1000",
+                "一万",
+                "yíwàn"
+              ],
+              [
+                "108",
+                "一百零八",
+                "yìbǎi líng bā"
+              ],
+              [
+                "110",
+                "一百一（十）",
+                "yìbǎi yī (shí)"
+              ],
+              [
+                "1018",
+                "一千零一十八",
+                "yìqiān líng yīshí bā"
+              ],
+              [
+                "1005",
+                "一千零五",
+                "yìqiān líng wǔ"
+              ],
+              [
+                "10000",
+                "一万",
+                "yíwàn"
+              ],
+              [
+                "10890",
+                "一万零八百九十",
+                "yíwàn líng bābǎi jiǔshí"
+              ]
+            ]
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          159,
+          160
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Hỏi số lượng: \"几\", \"多少\"",
+        "sourceHeading": "(三) 询问数量: “几” 和 “多少”",
+        "origin": "source",
+        "instructions": "询问者估计被问的数量在 1 - 10 之间时，用 “几”; 估计在 10 以上或难以估计时用 “多少”。例如：\nWhen the amount is estimated to be within 1 - 10, \"几\" is used; when it is more than 10, or cannot be estimated, \"多少\" is used.\nKhi số lượng được ước tính trong vòng từ 1 – 10, \"几\" được sử dụng; khi nó hơn 10, hoặc không thể ước tính, \"多少\" được sử dụng.",
+        "items": [
+          {
+            "page": 160,
+            "speaker": "A",
+            "hanzi": "你吃几个？",
+            "pinyin": "Nǐ chī jǐ gè?",
+            "meaning": "Cậu ăn mấy cái?",
+            "id": "b09-i01"
+          },
+          {
+            "page": 160,
+            "speaker": "B",
+            "hanzi": "我吃一个。",
+            "pinyin": "Wǒ chī yí gè.",
+            "meaning": "Tớ ăn một cái.",
+            "id": "b09-i02"
+          },
+          {
+            "page": 160,
+            "speaker": "A",
+            "hanzi": "你换多少？",
+            "pinyin": "Nǐ huàn duōshao?",
+            "meaning": "Anh đổi bao nhiêu?",
+            "id": "b09-i03"
+          },
+          {
+            "page": 160,
+            "speaker": "B",
+            "hanzi": "我换五百美元。",
+            "pinyin": "Wǒ huàn wǔbǎi měiyuán.",
+            "meaning": "Tôi đổi năm trăm đô la Mỹ.",
+            "id": "b09-i04"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          160
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Cụm từ số lượng: \"Số từ + lượng từ + danh từ\"",
+        "sourceHeading": "(四) 数量词组: “数 + 量 + 名” Numeral-classifier compound: “Numeral + classifier + noun”",
+        "origin": "source",
+        "instructions": "汉语里数量词作名词的定语，表达事物的数量。每种事物都有相应的计量单位（量词）。例如：\nNumeral-classifier compounds are used as attributives of the nouns to indicate the amount of things. Every thing has its corresponding unit of measurement (classifier) in Chinese, e. g.\nTrong tiếng Hán, số lượng từ làm định ngữ của danh từ, biểu đạt số lượng của sự vật. Mỗi sự vật đều có đơn vị đo lường tương ứng. Ví dụ:",
+        "items": [
+          {
+            "page": 161,
+            "title": "数 + 量 + 名",
+            "explanation": "Cụm từ số lượng làm định ngữ cho danh từ.",
+            "columns": [
+              "数",
+              "量",
+              "名"
+            ],
+            "rows": [
+              [
+                "一",
+                "位/个",
+                "老师",
+                "→",
+                "一位老师"
+              ],
+              [
+                "两",
+                "本",
+                "书",
+                "→",
+                "两本书"
+              ],
+              [
+                "三",
+                "辆",
+                "自行车",
+                "→",
+                "三辆自行车"
+              ],
+              [
+                "四",
+                "件",
+                "毛衣",
+                "→",
+                "四件毛衣"
+              ],
+              [
+                "五",
+                "口/个",
+                "人",
+                "→",
+                "五口人"
+              ],
+              [
+                "六",
+                "张",
+                "照片",
+                "→",
+                "六张照片"
+              ],
+              [
+                "七",
+                "支",
+                "笔",
+                "→",
+                "七支笔"
+              ],
+              [
+                "八",
+                "把",
+                "椅子",
+                "→",
+                "八把椅子"
+              ],
+              [
+                "九",
+                "个",
+                "数码相机",
+                "→",
+                "九个数码相机"
+              ],
+              [
+                "十",
+                "斤",
+                "苹果",
+                "→",
+                "十斤苹果"
+              ]
+            ],
+            "id": "b10-i01"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          161
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "tone",
+        "title": "Ngữ âm",
+        "sourceHeading": "五 语音 Yǔyīn Phonetics - Ngữ âm",
+        "origin": "source",
+        "items": [
+          {
+            "page": 162,
+            "title": "人称代词作定语一般不重读，中心语重读。",
+            "explanation": "Personal pronouns, when used as attributes, are not stressed. The center-words are stressed, e. g.\nĐại từ nhân xưng khi làm định ngữ, thường không đọc nhấn mạnh, trung tâm ngữ đọc nhấn mạnh. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "这是我'爸爸。",
+                "pinyin": "Zhè shì wǒ bàba.",
+                "meaning": "Đây là bố tôi.",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "爸爸",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "那是她'弟弟。",
+                "pinyin": "Nà shì tā dìdi.",
+                "meaning": "Kia là em trai cô ấy.",
+                "segments": [
+                  {
+                    "text": "那",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "她",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "弟弟",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b11-i01"
+          },
+          {
+            "page": 162,
+            "title": "数量词作定语时，数词 (除了 “一” 以外) 要重读，量词轻读。",
+            "explanation": "When a numeral-classifier compound is used as an attribute, the numeral is stressed (with the exception of “一”), and the classifier unstressed, e. g.\nTrong tiếng Hán, số lượng từ làm định ngữ của danh từ, biểu đạt số lượng của sự vật. Mỗi sự vật đều có đơn vị đo lường tương ứng. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "我有'两个妹妹。",
+                "pinyin": "Wǒ yǒu liǎng gè mèimei.",
+                "meaning": "Tôi có hai người em gái.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "两",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "个",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "妹妹",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我有'三个本子。",
+                "pinyin": "Wǒ yǒu sān gè běnzi.",
+                "meaning": "Tôi có ba cuốn vở.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "三",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "个",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "本子",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b11-i02"
+          },
+          {
+            "page": 162,
+            "title": "“一” 和量词作定语时不重读。",
+            "explanation": "“一” and its classifier are unstressed when used as attributives, e. g.\nSố lượng từ làm định ngữ, số từ (ngoại trừ “一” ra ) phải đọc nhấn mạnh, lượng từ đọc nhẹ. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "他有一个姐姐。",
+                "pinyin": "Tā yǒu yí gè jiějie.",
+                "meaning": "Anh ấy có một người chị gái.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "个",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "姐姐",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b11-i03"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          162
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Luyện tập: Ngữ âm",
+        "sourceHeading": "六 练习 Liànxí Exercises - Luyện tập",
+        "origin": "source",
+        "instructions": "1 语音 Phonetics Ngữ âm",
+        "items": [
+          {
+            "page": 162,
+            "prompt": "(1) 辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu",
+            "columns": [
+              "A",
+              "B"
+            ],
+            "rows": [
+              [
+                "yīyuàn",
+                "yìyuàn",
+                "jǐnglǐ",
+                "jǐnglì"
+              ],
+              [
+                "lǜshī",
+                "lìshǐ",
+                "gōngsī",
+                "gōngshì"
+              ]
+            ],
+            "id": "b12-i01"
+          },
+          {
+            "page": 162,
+            "prompt": "(2) 多音节连读 Multisyllabic liaison Đọc liền nhiều âm tiết",
+            "rows": [
+              [
+                "zhàoxiàngjī",
+                "jìsuànjī",
+                "shèxiàngjī",
+                "lùxiàngjī"
+              ],
+              [
+                "shōuyīnjī",
+                "diànshìjī",
+                "diànbīngxiāng",
+                "xǐyījī"
+              ]
+            ],
+            "id": "b12-i02"
+          },
+          {
+            "page": 163,
+            "prompt": "(3) 词组 Read out the following phrases Đọc các cụm từ sau",
+            "rows": [
+              [
+                "有没有词典",
+                "有没有车",
+                "有没有哥哥",
+                "有没有朋友"
+              ],
+              [
+                "有汉语词典",
+                "有车",
+                "有哥哥",
+                "有朋友"
+              ],
+              [
+                "没有词典",
+                "没有车",
+                "没有哥哥",
+                "没有朋友"
+              ],
+              [
+                "在医院工作",
+                "在大学学习",
+                "在银行换钱",
+                "在食堂吃饭"
+              ],
+              [
+                "几口人",
+                "几个哥哥",
+                "几本词典",
+                "几张地图"
+              ],
+              [
+                "多少(个)人",
+                "多少(张)地图",
+                "多少(辆)车",
+                "多少(本)书"
+              ],
+              [
+                "两本书",
+                "三辆车",
+                "四把椅子",
+                "五张照片"
+              ],
+              [
+                "二十本书",
+                "三十多辆车",
+                "五十多把椅子",
+                "一百多张照片"
+              ]
+            ],
+            "id": "b12-i03"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          162,
+          163
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises Bài tập thay thế",
+        "origin": "source",
+        "instructions": "补充生词 Supplementary words Từ bổ sung",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "画报 huàbào pictorial báo ảnh"
+          },
+          {
+            "id": "2",
+            "text": "世界 shìjiè world thế giới"
+          },
+          {
+            "id": "5",
+            "text": "数码相机 shùmǎ xiàngjī digital camera ảnh kỹ thuật số"
+          }
+        ],
+        "items": [
+          {
+            "page": 163,
+            "prompt": "Mẫu:\nA: 你有汉语词典吗？\nB: 有。（我有汉语词典。）\nTừ/cụm từ thay thế (lần lượt): 汉语书；中国地图；中文杂志；女朋友/男朋友；汉英词典；中文画报",
+            "columns": [
+              "汉语书",
+              "中国地图",
+              "中文杂志",
+              "女/男朋友",
+              "汉英词典",
+              "中文画报"
+            ],
+            "rows": [],
+            "id": "b13-i01",
+            "answer": [
+              "A: 你有汉语书吗？\nB: 有。",
+              "A: 你有中国地图吗？\nB: 有。",
+              "A: 你有中文杂志吗？\nB: 有。",
+              "A: 你有女朋友吗？\nB: 有。\nA: 你有男朋友吗？\nB: 有。",
+              "A: 你有汉英词典吗？\nB: 有。",
+              "A: 你有中文画报吗？\nB: 有。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 163,
+            "prompt": "Mẫu:\nA: 你有几本词典？\nB: 两本。（我有两本词典。）\nTừ/cụm từ thay thế (lần lượt): 个/数码相机；件/毛衣；支/笔；张/光盘；个/本子；本/杂志",
+            "columns": [
+              "个",
+              "数码相机",
+              "件",
+              "毛衣",
+              "支",
+              "笔",
+              "张",
+              "光盘",
+              "个",
+              "本子",
+              "本",
+              "杂志"
+            ],
+            "rows": [],
+            "id": "b13-i02",
+            "answer": [
+              "A: 你有几个数码相机？\nB: 两个。",
+              "A: 你有几件毛衣？\nB: 两件。",
+              "A: 你有几支笔？\nB: 两支。",
+              "A: 你有几张光盘？\nB: 两张。",
+              "A: 你有几个本子？\nB: 两个。",
+              "A: 你有几本杂志？\nB: 两本。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 164,
+            "prompt": "Mẫu:\nA: 你有没有中国地图？\nB: 没有。（我没有中国地图。）\nTừ/cụm từ thay thế (lần lượt): 数码相机；自行车；弟弟；妹妹；中文杂志；手机",
+            "columns": [
+              "数码相机",
+              "自行车",
+              "弟弟",
+              "妹妹",
+              "中文杂志",
+              "手机"
+            ],
+            "rows": [],
+            "id": "b13-i03",
+            "answer": [
+              "A: 你有没有数码相机？\nB: 没有。",
+              "A: 你有没有自行车？\nB: 没有。",
+              "A: 你有没有弟弟？\nB: 没有。",
+              "A: 你有没有妹妹？\nB: 没有。",
+              "A: 你有没有中文杂志？\nB: 没有。",
+              "A: 你有没有手机？\nB: 没有。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 164,
+            "prompt": "Mẫu:\nA: 你们班有多少（个）学生？\nB: 我们班有十八个学生。\nTừ/cụm từ thay thế (lần lượt): 十个/女同学；八个/男同学；二十张/桌子；十九把/椅子；十八本/词典；五十四本/汉语书",
+            "columns": [
+              "十个",
+              "女同学",
+              "八个",
+              "男同学",
+              "二十张",
+              "桌子",
+              "十九把",
+              "椅子",
+              "十八本",
+              "词典",
+              "五十四本",
+              "汉语书"
+            ],
+            "rows": [],
+            "id": "b13-i04",
+            "answer": [
+              "A: 你们班有多少个女同学？\nB: 我们班有十个女同学。",
+              "A: 你们班有多少个男同学？\nB: 我们班有八个男同学。",
+              "A: 你们班有多少张桌子？\nB: 我们班有二十张桌子。",
+              "A: 你们班有多少把椅子？\nB: 我们班有十九把椅子。",
+              "A: 你们班有多少本词典？\nB: 我们班有十八本词典。",
+              "A: 你们班有多少本汉语书？\nB: 我们班有五十四本汉语书。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b13-i05",
+            "page": 165,
+            "prompt": "(5) Mẫu:\nA: 你爸爸在哪儿工作？\nB: 我爸爸在公司工作。\nTừ/cụm từ thay thế: 医院；大学；银行；邮局；书店；商店",
+            "columns": [
+              "医院",
+              "大学",
+              "银行",
+              "邮局",
+              "书店",
+              "商店"
+            ]
+          },
+          {
+            "id": "b13-i06",
+            "page": 165,
+            "prompt": "(6) Mẫu:\nA: 你妈妈做什么工作？\nB: 我妈妈是大夫。\nTừ/cụm từ thay thế: 营业员；老师；律师；教授；经理；校长",
+            "columns": [
+              "营业员",
+              "老师",
+              "律师",
+              "教授",
+              "经理",
+              "校长"
+            ]
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          163,
+          164,
+          165
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Đọc và viết các số sau bằng chữ Hán",
+        "sourceHeading": "3 读下列数目并用汉字写出来 Read and write out the following numerals in Chinese",
+        "origin": "source",
+        "instructions": "Đọc và viết các số sau bằng chữ Hán",
+        "items": [
+          {
+            "page": 165,
+            "prompt": "32  45  67  99  100 / 166  208  423  911  1000 / 1109  6854  7891  9806  10000",
+            "id": "b14-i01",
+            "answer": [
+              "三十二",
+              "四十五",
+              "六十七",
+              "九十九",
+              "一百",
+              "一百六十六",
+              "二百零八",
+              "四百二十三",
+              "九百一十一",
+              "一千",
+              "一千一百零九",
+              "六千八百五十四",
+              "七千八百九十一",
+              "九千八百零六",
+              "一万"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          165
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Dùng chữ Hán điền số từ và lượng từ",
+        "sourceHeading": "4 用汉字填写数词和量词 Fill in the blanks with numerals and classifiers",
+        "origin": "source",
+        "instructions": "Dùng chữ Hán điền số từ và lượng từ",
+        "items": [
+          {
+            "page": 165,
+            "prompt": "例：8 ____学生 → 8 八个学生",
+            "id": "b15-i01"
+          },
+          {
+            "page": 165,
+            "prompt": "(1) 2 ________ 箱子",
+            "id": "b15-i02",
+            "answer": [
+              "两个"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 165,
+            "prompt": "(2) 7 ________ 书",
+            "id": "b15-i03",
+            "answer": [
+              "七本"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 165,
+            "prompt": "(3) 4 ________ 照片",
+            "id": "b15-i04",
+            "answer": [
+              "四张"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 165,
+            "prompt": "(4) 3 ________ 毛衣",
+            "id": "b15-i05",
+            "answer": [
+              "三件"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 165,
+            "prompt": "(5) 1 ________ 自行车",
+            "id": "b15-i06",
+            "answer": [
+              "一辆"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 165,
+            "prompt": "(6) 6 ________ 笔",
+            "id": "b15-i07",
+            "answer": [
+              "六支"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 165,
+            "prompt": "(7) 5 ________ 本子",
+            "id": "b15-i08",
+            "answer": [
+              "五个"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 165,
+            "prompt": "(8) 10 ________ 职员",
+            "id": "b15-i09",
+            "answer": [
+              "十个"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 165,
+            "prompt": "(9) 4 ________ 椅子",
+            "id": "b15-i10",
+            "answer": [
+              "四把"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 165,
+            "prompt": "(10) 2 ________ 啤酒",
+            "id": "b15-i11",
+            "answer": [
+              "两瓶"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          165
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "ĐẶt câu hỏi theo mẫu",
+        "sourceHeading": "5 按照例句提问 Ask questions after the models",
+        "origin": "source",
+        "instructions": "Đặt câu hỏi theo mẫu",
+        "items": [
+          {
+            "page": 166,
+            "prompt": "例：A: 你家有几口人？ B: 我家有六口人。 A: 你们班有多少（个）学生？ B: 我们班有十八个学生。",
+            "id": "b16-i01"
+          },
+          {
+            "page": 166,
+            "prompt": "(1) A: _______________? B: 我有四本中文书。",
+            "id": "b16-i02",
+            "answer": [
+              "你有几本中文书"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 166,
+            "prompt": "(2) A: _______________? B: 他有三个中国朋友。",
+            "id": "b16-i03",
+            "answer": [
+              "他有几个中国朋友"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 166,
+            "prompt": "(3) A: _______________? B: 他家有四口人。",
+            "id": "b16-i04",
+            "answer": [
+              "他家有几口人"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 166,
+            "prompt": "(4) A: _______________? B: 这个公司有20多个职员。",
+            "id": "b16-i05",
+            "answer": [
+              "这个公司有多少个职员"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 166,
+            "prompt": "(5) A: _______________? B: 我有一本《英汉词典》。",
+            "id": "b16-i06",
+            "answer": [
+              "你有几本《英汉词典》"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 166,
+            "prompt": "例：A: 你有没有《汉英词典》？ B: 我没有《汉英词典》。",
+            "id": "b16-i07"
+          },
+          {
+            "page": 166,
+            "prompt": "(1) A: _______________? B: 我没有《英汉词典》。",
+            "id": "b16-i08",
+            "answer": [
+              "你有没有《英汉词典》"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 166,
+            "prompt": "(2) A: _______________? B: 这个大学有八千多个留学生。",
+            "id": "b16-i09",
+            "answer": [
+              "这个大学有没有留学生"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 166,
+            "prompt": "(3) A: _______________? B: 他有中文杂志。",
+            "id": "b16-i10",
+            "answer": [
+              "他有没有中文杂志"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(4) A: _______________? B: 我们班没有美国学生。",
+            "id": "b16-i11",
+            "answer": [
+              "你们班有没有美国学生"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(5) A: _______________? B: 她没有世界地图。",
+            "id": "b16-i12",
+            "answer": [
+              "她有没有世界地图"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          166,
+          167
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Sắp xếp thành câu",
+        "sourceHeading": "6 组句 Construct sentences",
+        "origin": "source",
+        "instructions": "Sắp xếp thành câu",
+        "items": [
+          {
+            "page": 167,
+            "prompt": "例：有 你 吗 汉语 词典 → 你有汉语词典吗？",
+            "id": "b17-i01"
+          },
+          {
+            "page": 167,
+            "prompt": "(1) 没有 他 哥哥 妹妹 和",
+            "id": "b17-i02",
+            "answer": [
+              "他没有哥哥和妹妹。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(2) 几个 有 你 中国朋友",
+            "id": "b17-i03",
+            "answer": [
+              "你有几个中国朋友？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(3) 你们 有 学生 多少 班",
+            "id": "b17-i04",
+            "answer": [
+              "你们班有多少学生？"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(4) 我 有 没 自行车",
+            "id": "b17-i05",
+            "answer": [
+              "我没有自行车。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(5) 你 有 没 中国地图 有",
+            "id": "b17-i06",
+            "answer": [
+              "你有没有中国地图？"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          167
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Trả lời câu hỏi theo tình huống thực tế",
+        "sourceHeading": "7 根据实际情况回答下列问题 Answer the questions according to actual situations",
+        "origin": "source",
+        "instructions": "Trả lời câu hỏi theo tình huống thực tế",
+        "items": [
+          {
+            "page": 167,
+            "prompt": "(1) 你家有几口人？",
+            "id": "b18-i01",
+            "answer": [
+              "我家有四口人。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(2) 你爸爸在哪儿工作？你妈妈呢？",
+            "id": "b18-i02",
+            "answer": [
+              "我爸爸在公司工作，我妈妈在学校工作。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 168,
+            "prompt": "(3) 你有没有哥哥/姐姐/弟弟/妹妹？",
+            "id": "b18-i03",
+            "answer": [
+              "我有一个妹妹，没有哥哥、姐姐和弟弟。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 168,
+            "prompt": "(4) 他们在哪儿工作/学习？",
+            "id": "b18-i04",
+            "answer": [
+              "她在中学学习。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 168,
+            "prompt": "(5) 你有词典吗？",
+            "id": "b18-i05",
+            "answer": [
+              "有，我有词典。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 168,
+            "prompt": "(6) 你有什么词典？",
+            "id": "b18-i06",
+            "answer": [
+              "我有汉英词典。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 168,
+            "prompt": "(7) 你有几本词典？",
+            "id": "b18-i07",
+            "answer": [
+              "我有两本词典。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 168,
+            "prompt": "(8) 你有没有中国朋友？",
+            "id": "b18-i08",
+            "answer": [
+              "有，我有两个中国朋友。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 168,
+            "prompt": "(9) 你们班有多少学生？",
+            "id": "b18-i09",
+            "answer": [
+              "我们班有二十个学生。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 168,
+            "prompt": "(10) 你们班有几个男同学？几个女同学？",
+            "id": "b18-i10",
+            "answer": [
+              "我们班有十二个男同学，八个女同学。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          167,
+          168
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "paragraph",
+        "title": "Diễn đạt thành đoạn",
+        "sourceHeading": "8 成段表达 Express yourself",
+        "origin": "source",
+        "instructions": "Diễn đạt thành đoạn",
+        "items": [
+          {
+            "page": 168,
+            "hanzi": "我叫山本。我家有四口人，爸爸、妈妈、姐姐和我。爸爸是一家医院的大夫，他每天工作都很忙。妈妈不工作，在家做家务。姐姐是一家银行的职员。工作也很忙。我是北京语言大学的留学生，我学习汉语。姐姐有一个男朋友，姐姐说她的男朋友很好，我很高兴。我还没有男朋友，但我有很多朋友，有日本朋友，也有外国朋友。",
+            "id": "b19-i01"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          168
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词 Supplementary words",
+        "origin": "source",
+        "items": [
+          {
+            "page": 168,
+            "hanzi": "家务",
+            "pinyin": "jiāwù",
+            "meaning": "việc nhà",
+            "id": "b20-i01",
+            "hanViet": "gia vụ"
+          },
+          {
+            "page": 168,
+            "hanzi": "高兴",
+            "pinyin": "gāoxìng",
+            "meaning": "hạnh phúc",
+            "id": "b20-i02",
+            "hanViet": "cao hưng"
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          168
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "9 写汉字 Learn to write",
+        "origin": "source",
+        "instructions": "Tập viết chữ Hán",
+        "items": [
+          {
+            "page": 169,
+            "hanzi": "只",
+            "id": "b21-i01"
+          },
+          {
+            "page": 169,
+            "hanzi": "夫",
+            "id": "b21-i02"
+          },
+          {
+            "page": 169,
+            "hanzi": "片",
+            "id": "b21-i03"
+          },
+          {
+            "page": 169,
+            "hanzi": "外",
+            "id": "b21-i04"
+          },
+          {
+            "page": 169,
+            "hanzi": "司",
+            "id": "b21-i05"
+          },
+          {
+            "page": 169,
+            "hanzi": "全",
+            "id": "b21-i06"
+          },
+          {
+            "page": 169,
+            "hanzi": "医",
+            "id": "b21-i07"
+          },
+          {
+            "page": 169,
+            "hanzi": "院",
+            "id": "b21-i08"
+          },
+          {
+            "page": 169,
+            "hanzi": "姐",
+            "id": "b21-i09"
+          },
+          {
+            "page": 169,
+            "hanzi": "哥",
+            "id": "b21-i10"
+          },
+          {
+            "page": 169,
+            "hanzi": "弟",
+            "id": "b21-i11"
+          },
+          {
+            "page": 169,
+            "hanzi": "都",
+            "id": "b21-i12"
+          },
+          {
+            "page": 169,
+            "hanzi": "理",
+            "id": "b21-i13"
+          }
+        ],
+        "id": "b21",
+        "pages": [
+          169
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 155,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 156,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 157,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 158,
+        "blockIds": [
+          "b03",
+          "b04",
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 159,
+        "blockIds": [
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 160,
+        "blockIds": [
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 161,
+        "blockIds": [
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 162,
+        "blockIds": [
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 163,
+        "blockIds": [
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 164,
+        "blockIds": [
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 165,
+        "blockIds": [
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 166,
+        "blockIds": [
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 167,
+        "blockIds": [
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 168,
+        "blockIds": [
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 169,
+        "blockIds": [
+          "b21"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v1/l15",
+    "sourceSha256": "befc891383835b47d51aeee64b49535a260ea9670ac0f56feb77294fa648512c",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 116995,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 18065,
+        "endMs": 19960,
+        "tokens": [
+          {
+            "text": "你",
+            "pinyin": "Nǐ",
+            "startMs": 18065,
+            "endMs": 18290
+          },
+          {
+            "text": "家",
+            "pinyin": "jiā",
+            "startMs": 18290,
+            "endMs": 18570
+          },
+          {
+            "text": "有",
+            "pinyin": "yǒu",
+            "startMs": 18570,
+            "endMs": 18850
+          },
+          {
+            "text": "几",
+            "pinyin": "jǐ",
+            "startMs": 18850,
+            "endMs": 19190
+          },
+          {
+            "text": "口",
+            "pinyin": "kǒu",
+            "startMs": 19190,
+            "endMs": 19490
+          },
+          {
+            "text": "人",
+            "pinyin": "rén",
+            "startMs": 19490,
+            "endMs": 19790
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 21055,
+        "endMs": 29450,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 30915,
+        "endMs": 33665,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 34905,
+        "endMs": 43575,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 44545,
+        "endMs": 51530,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 52645,
+        "endMs": 56280,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 57395,
+        "endMs": 66380,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 67715,
+        "endMs": 73110,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 81785,
+        "endMs": 84510,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 85385,
+        "endMs": 87490,
+        "tokens": [
+          {
+            "text": "是",
+            "pinyin": "Guān",
+            "startMs": 85385,
+            "endMs": 85670
+          },
+          {
+            "text": "一",
+            "pinyin": "jīnglǐ",
+            "startMs": 85670,
+            "endMs": 85910
+          },
+          {
+            "text": "家",
+            "pinyin": "Shì",
+            "startMs": 85910,
+            "endMs": 86190
+          },
+          {
+            "text": "外",
+            "pinyin": "yì",
+            "startMs": 86190,
+            "endMs": 86610
+          },
+          {
+            "text": "贸",
+            "pinyin": "jiā",
+            "startMs": 86610,
+            "endMs": 86790
+          },
+          {
+            "text": "公",
+            "pinyin": "wàimào",
+            "startMs": 86790,
+            "endMs": 87110
+          },
+          {
+            "text": "司",
+            "pinyin": "gōngsī",
+            "startMs": 87110,
+            "endMs": 87390
+          }
+        ]
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 88675,
+        "endMs": 90685,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 91755,
+        "endMs": 95335,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 96525,
+        "endMs": 98190,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 99155,
+        "endMs": 101965,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 103055,
+        "endMs": 105520,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 106565,
+        "endMs": 110980,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b15-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b16-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b16-i07": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b17-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

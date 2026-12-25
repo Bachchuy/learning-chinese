@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v3/l10",
+  "sourceSha256": "1cf734ce55c9e140abd4d53c0c50c1adc51e4307edeba29e5287250b57414bdb",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 203105,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 16655,
+      "endMs": 21800,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 22965,
+      "endMs": 26465,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 27045,
+      "endMs": 45695,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 46735,
+      "endMs": 48185,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 48965,
+      "endMs": 51000,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 51835,
+      "endMs": 57445,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 58295,
+      "endMs": 58670,
+      "tokens": [
+        {
+          "text": "对",
+          "pinyin": "Duì",
+          "startMs": 58295,
+          "endMs": 58530
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 60035,
+      "endMs": 64265,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 65455,
+      "endMs": 67515,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 68785,
+      "endMs": 77340,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i11",
+      "startMs": 78585,
+      "endMs": 82860,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i12",
+      "startMs": 83715,
+      "endMs": 85095,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i13",
+      "startMs": 85882,
+      "endMs": 86851,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i14",
+      "startMs": 87625,
+      "endMs": 88500,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 95965,
+      "endMs": 97660,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 99115,
+      "endMs": 103500,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 104685,
+      "endMs": 109255,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 110105,
+      "endMs": 170855,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 172345,
+      "endMs": 174720,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 176255,
+      "endMs": 195920,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 196745,
+      "endMs": 197695,
+      "tokens": []
+    }
+  ]
+}

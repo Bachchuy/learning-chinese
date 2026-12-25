@@ -1,0 +1,1460 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v1/l7",
+    "titleHanzi": "第七课 你吃什么",
+    "titleVi": "Bài 7 Bạn ăn gì",
+    "pdfStart": 74,
+    "pdfEnd": 80,
+    "goals": [
+      "Hỏi và nói về món ăn, thức uống",
+      "Học từ vựng liên quan đến đồ ăn, thức uống",
+      "Cách biến điệu của chữ 一"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "instructions": "In a classroom / Trong phòng học",
+        "items": [
+          {
+            "page": 74,
+            "speaker": "麦克",
+            "hanzi": "中午 你去哪儿吃饭？",
+            "pinyin": "Zhōngwǔ nǐ qù nǎr chī fàn?",
+            "meaning": "Buổi trưa bạn đi đâu ăn cơm?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 74,
+            "speaker": "玛丽",
+            "hanzi": "我去食堂。",
+            "pinyin": "Wǒ qù shítáng.",
+            "meaning": "Tôi đi nhà ăn.",
+            "id": "b01-i02"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          74
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "instructions": "In a dining hall / Trong nhà ăn",
+        "items": [
+          {
+            "page": 74,
+            "speaker": "麦克",
+            "hanzi": "你吃什么？",
+            "pinyin": "Nǐ chī shénme?",
+            "meaning": "Bạn ăn gì?",
+            "id": "b02-i01"
+          },
+          {
+            "page": 74,
+            "speaker": "玛丽",
+            "hanzi": "我吃馒头。",
+            "pinyin": "Wǒ chī mántou.",
+            "meaning": "Tôi ăn bánh bao chay.",
+            "id": "b02-i02"
+          },
+          {
+            "page": 74,
+            "speaker": "麦克",
+            "hanzi": "你要几个？",
+            "pinyin": "Nǐ yào jǐ ge?",
+            "meaning": "Bạn muốn mấy cái?",
+            "id": "b02-i03"
+          },
+          {
+            "page": 75,
+            "speaker": "玛丽",
+            "hanzi": "一个。你吃吗？",
+            "pinyin": "Yí ge. Nǐ chī ma?",
+            "meaning": "Một cái. Bạn ăn không?",
+            "id": "b02-i04"
+          },
+          {
+            "page": 75,
+            "speaker": "麦克",
+            "hanzi": "不吃，我吃米饭。你喝什么？",
+            "pinyin": "Bù chī, wǒ chī mǐfàn. Nǐ hē shénme?",
+            "meaning": "Không ăn, tôi ăn cơm. Bạn uống gì?",
+            "id": "b02-i05"
+          },
+          {
+            "page": 75,
+            "speaker": "玛丽",
+            "hanzi": "我要一碗鸡蛋汤。你喝吗？",
+            "pinyin": "Wǒ yào yì wǎn jīdàn tāng. Nǐ hē ma?",
+            "meaning": "Tôi lấy một bát canh trứng gà. Bạn uống không?",
+            "id": "b02-i06"
+          },
+          {
+            "page": 75,
+            "speaker": "麦克",
+            "hanzi": "不喝，我喝啤酒。",
+            "pinyin": "Bù hē, wǒ hē píjiǔ.",
+            "meaning": "Không uống, tôi uống bia.",
+            "id": "b02-i07"
+          },
+          {
+            "page": 75,
+            "speaker": "玛丽",
+            "hanzi": "这些是什么？",
+            "pinyin": "Zhèxiē shì shénme?",
+            "meaning": "Những cái này là gì?",
+            "id": "b02-i08"
+          },
+          {
+            "page": 75,
+            "speaker": "麦克",
+            "hanzi": "这是饺子，这是包子，那是面条。",
+            "pinyin": "Zhè shì jiǎozi, zhè shì bāozi, nà shì miàntiáo.",
+            "meaning": "Đây là sủi cảo, đây là bánh bao, kia là mì sợi.",
+            "id": "b02-i09"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          74,
+          75
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí",
+        "origin": "source",
+        "items": [
+          {
+            "page": 75,
+            "hanzi": "中午",
+            "pinyin": "zhōngwǔ",
+            "hanViet": "trung ngọ",
+            "wordType": "danh từ",
+            "meaning": "buổi trưa",
+            "id": "b03-i01"
+          },
+          {
+            "page": 75,
+            "hanzi": "吃",
+            "pinyin": "chī",
+            "hanViet": "ngật",
+            "wordType": "động từ",
+            "meaning": "ăn",
+            "id": "b03-i02"
+          },
+          {
+            "page": 75,
+            "hanzi": "饭",
+            "pinyin": "fàn",
+            "hanViet": "phạn",
+            "wordType": "danh từ",
+            "meaning": "cơm, bữa ăn",
+            "id": "b03-i03"
+          },
+          {
+            "page": 75,
+            "hanzi": "食堂",
+            "pinyin": "shítáng",
+            "hanViet": "thực đường",
+            "wordType": "danh từ",
+            "meaning": "nhà ăn",
+            "id": "b03-i04"
+          },
+          {
+            "page": 75,
+            "hanzi": "馒头",
+            "pinyin": "mántou",
+            "hanViet": "màn đầu",
+            "wordType": "danh từ",
+            "meaning": "bánh bao chay",
+            "id": "b03-i05"
+          },
+          {
+            "page": 75,
+            "hanzi": "米饭",
+            "pinyin": "mǐfàn",
+            "hanViet": "mễ phản",
+            "wordType": "danh từ",
+            "meaning": "cơm",
+            "id": "b03-i06"
+          },
+          {
+            "page": 75,
+            "hanzi": "米",
+            "pinyin": "mǐ",
+            "hanViet": "mễ",
+            "wordType": "danh từ",
+            "meaning": "gạo",
+            "id": "b03-i07"
+          },
+          {
+            "page": 75,
+            "hanzi": "要",
+            "pinyin": "yào",
+            "hanViet": "yếu",
+            "wordType": "động từ",
+            "meaning": "muốn, cần",
+            "id": "b03-i08"
+          },
+          {
+            "page": 75,
+            "hanzi": "个",
+            "pinyin": "gè",
+            "hanViet": "cá",
+            "wordType": "lượng từ",
+            "meaning": "cái (lượng từ chung)",
+            "id": "b03-i09"
+          },
+          {
+            "page": 76,
+            "hanzi": "碗",
+            "pinyin": "wǎn",
+            "hanViet": "uyển",
+            "wordType": "danh từ",
+            "meaning": "bát, cái bát",
+            "id": "b03-i10"
+          },
+          {
+            "page": 76,
+            "hanzi": "鸡蛋",
+            "pinyin": "jīdàn",
+            "hanViet": "kê đản",
+            "wordType": "danh từ",
+            "meaning": "trứng",
+            "id": "b03-i11"
+          },
+          {
+            "page": 76,
+            "hanzi": "鸡",
+            "pinyin": "jī",
+            "hanViet": "kê",
+            "wordType": "danh từ",
+            "meaning": "gà",
+            "id": "b03-i12"
+          },
+          {
+            "page": 76,
+            "hanzi": "蛋",
+            "pinyin": "dàn",
+            "hanViet": "đản",
+            "wordType": "danh từ",
+            "meaning": "trứng",
+            "id": "b03-i13"
+          },
+          {
+            "page": 76,
+            "hanzi": "汤",
+            "pinyin": "tāng",
+            "hanViet": "thang",
+            "wordType": "danh từ",
+            "meaning": "canh",
+            "id": "b03-i14"
+          },
+          {
+            "page": 76,
+            "hanzi": "啤酒",
+            "pinyin": "píjiǔ",
+            "hanViet": "tì tửu",
+            "wordType": "danh từ",
+            "meaning": "bia",
+            "id": "b03-i15"
+          },
+          {
+            "page": 76,
+            "hanzi": "酒",
+            "pinyin": "jiǔ",
+            "hanViet": "tửu",
+            "wordType": "danh từ",
+            "meaning": "rượu",
+            "id": "b03-i16"
+          },
+          {
+            "page": 76,
+            "hanzi": "这些",
+            "pinyin": "zhèxiē",
+            "hanViet": "giá tá",
+            "wordType": "đại từ",
+            "meaning": "những... này",
+            "id": "b03-i17"
+          },
+          {
+            "page": 76,
+            "hanzi": "些",
+            "pinyin": "xiē",
+            "hanViet": "tá",
+            "wordType": "lượng từ",
+            "meaning": "vài, những",
+            "id": "b03-i18"
+          },
+          {
+            "id": "b03-i23",
+            "hanzi": "一些",
+            "pinyin": "yìxiē",
+            "hanViet": "nhất tá",
+            "wordType": "Từ phụ · 数量",
+            "meaning": "một số",
+            "answerSource": "none",
+            "page": 76
+          },
+          {
+            "page": 76,
+            "hanzi": "那些",
+            "pinyin": "nàxiē",
+            "hanViet": "ná tá",
+            "wordType": "đại từ",
+            "meaning": "những... kia",
+            "id": "b03-i19"
+          },
+          {
+            "page": 76,
+            "hanzi": "饺子",
+            "pinyin": "jiǎozi",
+            "hanViet": "giảo tử",
+            "wordType": "danh từ",
+            "meaning": "há cảo, bánh chẻo",
+            "id": "b03-i20"
+          },
+          {
+            "page": 76,
+            "hanzi": "包子",
+            "pinyin": "bāozi",
+            "hanViet": "bao tử",
+            "wordType": "danh từ",
+            "meaning": "bánh bao",
+            "id": "b03-i21"
+          },
+          {
+            "page": 76,
+            "hanzi": "面条",
+            "pinyin": "miàntiáor",
+            "hanViet": "miến điều",
+            "wordType": "danh từ",
+            "meaning": "mì sợi",
+            "id": "b03-i22"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          75,
+          76
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Tên riêng",
+        "sourceHeading": "专名 Zhuǎnmíng",
+        "origin": "source",
+        "items": [
+          {
+            "page": 76,
+            "hanzi": "玛丽",
+            "pinyin": "Mǎlì",
+            "hanViet": "Mã Lệ",
+            "wordType": "danh từ",
+            "meaning": "Mary",
+            "id": "b04-i01"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          76
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "note",
+        "title": "Biến điệu của “一”",
+        "sourceHeading": "注释 Zhùshì",
+        "origin": "source",
+        "items": [
+          {
+            "page": 76,
+            "title": "“一” 的变调",
+            "explanation": "Thanh điệu gốc của số từ “一” là thanh một, khi nó đọc riêng rẽ, đếm số hoặc đọc số hiệu thì đọc giữ nguyên thanh điệu. Thanh điệu của “一” được đọc thay đổi dựa vào âm tiết đi liền sau “一”. Khi thanh điệu của âm tiết theo sau là các thanh 1, thanh 2, thanh 3 thì “一” đọc thành thanh 4. Khi âm tiết sau “一” là thanh 4 thì “一” đọc thành thanh 2.",
+            "id": "b05-i01",
+            "rows": [
+              [
+                "yìbān",
+                "yì yuán",
+                "yì běn",
+                "yí gè"
+              ],
+              [
+                "yìshí",
+                "yì nián",
+                "yì diǎn",
+                "yí jiàn"
+              ]
+            ]
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          76,
+          77
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm",
+        "sourceHeading": "练习 Liànxí",
+        "origin": "source",
+        "instructions": "1. 语音 Phonetics Ngữ âm (1) 辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu",
+        "items": [
+          {
+            "page": 77,
+            "prompt": "tóu shǒu bí yǎn kǒu",
+            "answerSource": "none",
+            "id": "b06-i01"
+          },
+          {
+            "page": 77,
+            "prompt": "jī yā niú yáng gǒu",
+            "answerSource": "none",
+            "id": "b06-i02"
+          },
+          {
+            "page": 77,
+            "prompt": "fàn cài guǒ chá nǎi",
+            "answerSource": "none",
+            "id": "b06-i03"
+          },
+          {
+            "page": 77,
+            "prompt": "ròu dàn táng yān jiǔ",
+            "answerSource": "none",
+            "id": "b06-i04"
+          },
+          {
+            "page": 77,
+            "prompt": "mántou nánshòu bāozi páozi",
+            "answerSource": "none",
+            "id": "b06-i05"
+          },
+          {
+            "page": 77,
+            "prompt": "jīdàn qīxiàn shūbāo shū bào",
+            "answerSource": "none",
+            "id": "b06-i06"
+          },
+          {
+            "page": 77,
+            "prompt": "dǎ chē dà chē nǎli nàli",
+            "answerSource": "none",
+            "id": "b06-i07"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          77
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm",
+        "sourceHeading": "练习 Liànxí",
+        "origin": "source",
+        "instructions": "(2) 多音节连读 Multisyllabic liaison Đọc liền nhiều âm tiết",
+        "items": [
+          {
+            "page": 77,
+            "prompt": "chī mántou chī miànbāo chī mǐfàn chī jiǎozi chī bāozi",
+            "answerSource": "none",
+            "id": "b07-i01"
+          },
+          {
+            "page": 77,
+            "prompt": "hē kāfēi hē niúnǎi hē píjiǔ hē chá hē suānnǎi",
+            "answerSource": "none",
+            "id": "b07-i02"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          77
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "tone",
+        "title": "Ngữ âm",
+        "sourceHeading": "练习 Liànxí",
+        "origin": "source",
+        "instructions": "(3) “一”的变调 Modulations of “一” Biến điệu của “一”",
+        "items": [
+          {
+            "page": 77,
+            "prompt": "yì fēng yì tiān yì zhāng yì shuāng",
+            "answerSource": "none",
+            "id": "b08-i01"
+          },
+          {
+            "page": 77,
+            "prompt": "yì céng yì huí yì jié yì nián",
+            "answerSource": "none",
+            "id": "b08-i02"
+          },
+          {
+            "page": 77,
+            "prompt": "yì běn yì bǐ yì kǒu yì diǎn",
+            "answerSource": "none",
+            "id": "b08-i03"
+          },
+          {
+            "page": 77,
+            "prompt": "yí ge yí kè yí jiàn yí piàn",
+            "answerSource": "none",
+            "id": "b08-i04"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          77
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "tone",
+        "title": "Ngữ âm",
+        "sourceHeading": "练习 Liànxí",
+        "origin": "source",
+        "instructions": "(4) “不”的变调 Modulations of “不” Biến điệu của “不”",
+        "items": [
+          {
+            "page": 77,
+            "prompt": "bù chī bù hē bù shuō bù duō bù suān",
+            "answerSource": "none",
+            "id": "b09-i01"
+          },
+          {
+            "page": 77,
+            "prompt": "bù lái bù xíng bù tóng bù néng bù tián",
+            "answerSource": "none",
+            "id": "b09-i02"
+          },
+          {
+            "id": "b09-i03",
+            "page": 78,
+            "prompt": "bù mǎi bù lěng bù dǎ bù hǎo bù xiǎo",
+            "answerSource": "none"
+          },
+          {
+            "id": "b09-i04",
+            "page": 78,
+            "prompt": "bú mài bú qù bú pà bú zuò bú è",
+            "answerSource": "none"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          77,
+          78
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Thanh nhẹ",
+        "sourceHeading": "(5) 轻声",
+        "origin": "source",
+        "instructions": "The neutral tone Thanh nhẹ",
+        "items": [
+          {
+            "page": 78,
+            "hanzi": "dāozi chāzi sháozi kuàizi jiǎnzi qiánzi",
+            "pinyin": "dāozi chāzi sháozi kuàizi jiǎnzi qiánzi",
+            "id": "b10-i01"
+          },
+          {
+            "page": 78,
+            "hanzi": "wūzi zhuōzi yǐzi guìzi xiāngzi hézi",
+            "pinyin": "wūzi zhuōzi yǐzi guìzi xiāngzi hézi",
+            "id": "b10-i02"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          78
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Phối hợp thanh điệu",
+        "sourceHeading": "(6) 声调搭配",
+        "origin": "source",
+        "instructions": "Collocations of tones Phối hợp thanh điệu",
+        "items": [
+          {
+            "page": 78,
+            "hanzi": "fángjiān míngtiān niánqīng guójiā",
+            "pinyin": "fángjiān míngtiān niánqīng guójiā",
+            "id": "b11-i01"
+          },
+          {
+            "page": 78,
+            "hanzi": "míngnián huídá tóngxué liúxué",
+            "pinyin": "míngnián huídá tóngxué liúxué",
+            "id": "b11-i02"
+          },
+          {
+            "page": 78,
+            "hanzi": "niúnǎi píjiǔ yóuyǒng ménkǒu",
+            "pinyin": "niúnǎi píjiǔ yóuyǒng ménkǒu",
+            "id": "b11-i03"
+          },
+          {
+            "page": 78,
+            "hanzi": "yóupiào bú yào cídài xíguàn",
+            "pinyin": "yóupiào bú yào cídài xíguàn",
+            "id": "b11-i04"
+          },
+          {
+            "page": 78,
+            "hanzi": "biéde péngyou juéde máfan",
+            "pinyin": "biéde péngyou juéde máfan",
+            "id": "b11-i05"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          78
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Nhận biết chữ Hán và đọc",
+        "sourceHeading": "2 认读",
+        "origin": "source",
+        "instructions": "Read and learn Nhận biết chữ Hán và đọc",
+        "items": [
+          {
+            "page": 78,
+            "hanzi": "吃馒头 吃包子 吃米饭 吃面条 吃饺子",
+            "pinyin": "chī mántou, chī bāozi, chī mǐfàn, chī miàntiáo, chī jiǎozi",
+            "id": "b12-i01",
+            "meaning": "ăn bánh màn thầu, ăn bánh bao, ăn cơm, ăn mì sợi, ăn sủi cảo"
+          },
+          {
+            "page": 78,
+            "hanzi": "喝什么 喝汤 喝茶 喝啤酒 喝鸡蛋汤",
+            "pinyin": "hē shénme, hē tāng, hē chá, hē píjiǔ, hē jīdàntāng",
+            "id": "b12-i02",
+            "meaning": "uống gì, uống canh, uống trà, uống bia, uống canh trứng gà"
+          },
+          {
+            "page": 78,
+            "hanzi": "什么汤 什么书 什么人 什么酒 什么名字",
+            "pinyin": "shénme tāng, shénme shū, shénme rén, shénme jiǔ, shénme míngzi",
+            "id": "b12-i03",
+            "meaning": "canh gì, sách gì, người nào, rượu gì, tên gì"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          78
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Trả lời những câu hỏi sau",
+        "sourceHeading": "3 回答问题",
+        "origin": "source",
+        "instructions": "Answer the following questions Trả lời những câu hỏi sau:",
+        "items": [
+          {
+            "page": 78,
+            "prompt": "(1) Nǐ qù nǎr chī fàn?",
+            "answerSource": "model-suggested",
+            "id": "b13-i01",
+            "answer": [
+              "Wǒ qù shítáng chī fàn."
+            ]
+          },
+          {
+            "page": 78,
+            "prompt": "(2) Nǐ chī shénme?",
+            "answerSource": "model-suggested",
+            "id": "b13-i02",
+            "answer": [
+              "Wǒ chī mántou."
+            ]
+          },
+          {
+            "page": 78,
+            "prompt": "(3) Nǐ chī jǐ ge mántou?",
+            "answerSource": "model-suggested",
+            "id": "b13-i03",
+            "answer": [
+              "Wǒ chī liǎng ge mántou."
+            ]
+          },
+          {
+            "page": 78,
+            "prompt": "(4) Nǐ hē shénme?",
+            "answerSource": "model-suggested",
+            "id": "b13-i04",
+            "answer": [
+              "Wǒ hē chá."
+            ]
+          },
+          {
+            "page": 78,
+            "prompt": "(5) Nǐ hē shénme tāng?",
+            "answerSource": "model-suggested",
+            "id": "b13-i05",
+            "answer": [
+              "Wǒ hē jīdàntāng."
+            ]
+          },
+          {
+            "page": 78,
+            "prompt": "(6) Nǐ yào shénme píjiǔ?",
+            "answerSource": "model-suggested",
+            "id": "b13-i06",
+            "answer": [
+              "Wǒ yào Yānjīng píjiǔ."
+            ]
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          78
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại sau đây",
+        "sourceHeading": "4 完成会话",
+        "origin": "source",
+        "instructions": "Complete the following dialogues Hoàn thành hội thoại sau đây:",
+        "items": [
+          {
+            "page": 78,
+            "speaker": "A",
+            "prompt": "A: ________?\nB: Wǒ qù shítáng chī fàn.",
+            "answerSource": "model-suggested",
+            "id": "b14-i01",
+            "answer": [
+              "Nǐ qù nǎr chī fàn"
+            ]
+          },
+          {
+            "page": 78,
+            "speaker": "B",
+            "hanzi": "Wǒ qù shítáng chī fàn.",
+            "pinyin": "Wǒ qù shítáng chī fàn.",
+            "answerSource": "open-ended",
+            "id": "b14-i02"
+          },
+          {
+            "page": 79,
+            "speaker": "A",
+            "prompt": "A: ________?\nB: Zhè shì mántou.",
+            "answerSource": "model-suggested",
+            "id": "b14-i03",
+            "answer": [
+              "Zhè shì shénme"
+            ]
+          },
+          {
+            "page": 79,
+            "speaker": "B",
+            "hanzi": "Zhè shì mántou.",
+            "pinyin": "Zhè shì mántou.",
+            "answerSource": "open-ended",
+            "id": "b14-i04"
+          },
+          {
+            "page": 79,
+            "speaker": "A",
+            "prompt": "A: ________?\nB: Nà shì bāozi.",
+            "answerSource": "model-suggested",
+            "id": "b14-i05",
+            "answer": [
+              "Nà shì shénme"
+            ]
+          },
+          {
+            "page": 79,
+            "speaker": "B",
+            "hanzi": "Nà shì bāozi.",
+            "pinyin": "Nà shì bāozi.",
+            "answerSource": "open-ended",
+            "id": "b14-i06"
+          },
+          {
+            "page": 79,
+            "speaker": "A",
+            "prompt": "A: ________?\nB: Nàxiē shì jiǎozi.",
+            "answerSource": "model-suggested",
+            "id": "b14-i07",
+            "answer": [
+              "Nàxiē shì shénme"
+            ]
+          },
+          {
+            "page": 79,
+            "speaker": "B",
+            "hanzi": "Nàxiē shì jiǎozi.",
+            "pinyin": "Nàxiē shì jiǎozi.",
+            "answerSource": "open-ended",
+            "id": "b14-i08"
+          },
+          {
+            "page": 79,
+            "speaker": "A",
+            "prompt": "A: ________?\nB: Wǒ chī mántou.",
+            "answerSource": "model-suggested",
+            "id": "b14-i09",
+            "answer": [
+              "Nǐ chī shénme"
+            ]
+          },
+          {
+            "page": 79,
+            "speaker": "B",
+            "hanzi": "Wǒ chī mántou.",
+            "pinyin": "Wǒ chī mántou.",
+            "answerSource": "open-ended",
+            "id": "b14-i10"
+          },
+          {
+            "page": 79,
+            "speaker": "A",
+            "prompt": "A: ________?\nB: Wǒ chī yí ge. Nǐ chī ma?",
+            "answerSource": "model-suggested",
+            "id": "b14-i11",
+            "answer": [
+              "Nǐ chī jǐ ge mántou"
+            ]
+          },
+          {
+            "page": 79,
+            "speaker": "B",
+            "hanzi": "Wǒ chī yí ge. Nǐ chī ma?",
+            "pinyin": "Wǒ chī yí ge. Nǐ chī ma?",
+            "answerSource": "open-ended",
+            "id": "b14-i12"
+          },
+          {
+            "page": 79,
+            "speaker": "A",
+            "hanzi": "______, wǒ chī ______. Nǐ hē tāng ma?",
+            "pinyin": "______, wǒ chī ______. Nǐ hē tāng ma?",
+            "prompt": "B: Nǐ chī ma?\nA: ________, wǒ chī ________. Nǐ hē tāng ma?\nB: Hē. Wǒ yào yí ge jīdàntāng. Nǐ hē shénme?",
+            "answerSource": "model-suggested",
+            "id": "b14-i13",
+            "answer": [
+              "Chī",
+              "liǎng ge"
+            ]
+          },
+          {
+            "page": 79,
+            "speaker": "B",
+            "hanzi": "Hē. Wǒ yào yí ge jīdàntāng. Nǐ hē shénme?",
+            "pinyin": "Hē. Wǒ yào yí ge jīdàntāng. Nǐ hē shénme?",
+            "answerSource": "open-ended",
+            "id": "b14-i14"
+          },
+          {
+            "page": 79,
+            "speaker": "A",
+            "hanzi": "Wǒ bù hē ______. Wǒ hē ______.",
+            "pinyin": "Wǒ bù hē ______. Wǒ hē ______.",
+            "answerSource": "model-suggested",
+            "id": "b14-i15",
+            "prompt": "B: Nǐ hē shénme?\nA: Wǒ bù hē ______. Wǒ hē ______.",
+            "answer": [
+              "tāng",
+              "chá"
+            ]
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          78,
+          79
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Nhìn tranh - hỏi và trả lời (Đây là gì?)",
+        "sourceHeading": "5 看图问答",
+        "origin": "source",
+        "instructions": "What's this Nhìn tranh - hỏi và trả lời (Đây là gì?)",
+        "items": [
+          {
+            "page": 79,
+            "speaker": "A",
+            "hanzi": "这是什么？",
+            "pinyin": "Zhè shì shénme?",
+            "meaning": "Đây là gì?",
+            "id": "b15-i01"
+          },
+          {
+            "page": 79,
+            "speaker": "B",
+            "hanzi": "这是_________。",
+            "pinyin": "Zhè shì _________.",
+            "meaning": "Đây là...",
+            "id": "b15-i02"
+          },
+          {
+            "page": 79,
+            "hanzi": "筷子",
+            "pinyin": "kuàizi",
+            "meaning": "đũa (chopstick)",
+            "id": "b15-i03",
+            "prompt": "Tranh 1 (theo thứ tự trái sang phải, trên xuống dưới): 这是什么？",
+            "answer": [
+              "这是筷子。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 79,
+            "hanzi": "碗",
+            "pinyin": "wǎn",
+            "meaning": "bát (bowl)",
+            "id": "b15-i04",
+            "prompt": "Tranh 2 (theo thứ tự trái sang phải, trên xuống dưới): 这是什么？",
+            "answer": [
+              "这是碗。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 79,
+            "hanzi": "书",
+            "pinyin": "shū",
+            "meaning": "sách (book)",
+            "id": "b15-i05",
+            "prompt": "Tranh 3 (theo thứ tự trái sang phải, trên xuống dưới): 这是什么？",
+            "answer": [
+              "这是书。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 79,
+            "hanzi": "词典",
+            "pinyin": "cídiǎn",
+            "meaning": "từ điển (dictionary)",
+            "id": "b15-i06",
+            "prompt": "Tranh 4 (theo thứ tự trái sang phải, trên xuống dưới): 这是什么？",
+            "answer": [
+              "这是词典。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 79,
+            "hanzi": "电脑",
+            "pinyin": "diànnǎo",
+            "meaning": "máy tính (computer)",
+            "id": "b15-i07",
+            "prompt": "Tranh 5 (theo thứ tự trái sang phải, trên xuống dưới): 这是什么？",
+            "answer": [
+              "这是电脑。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 79,
+            "hanzi": "伞",
+            "pinyin": "sǎn",
+            "meaning": "ô, dù (umbrella)",
+            "id": "b15-i08",
+            "prompt": "Tranh 6 (theo thứ tự trái sang phải, trên xuống dưới): 这是什么？",
+            "answer": [
+              "这是伞。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 79,
+            "hanzi": "汽车",
+            "pinyin": "qìchē",
+            "meaning": "ô tô (car)",
+            "id": "b15-i09",
+            "prompt": "Tranh 7 (theo thứ tự trái sang phải, trên xuống dưới): 这是什么？",
+            "answer": [
+              "这是汽车。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 79,
+            "hanzi": "电视",
+            "pinyin": "diànshì",
+            "meaning": "ti vi (TV)",
+            "id": "b15-i10",
+            "prompt": "Tranh 8 (theo thứ tự trái sang phải, trên xuống dưới): 这是什么？",
+            "answer": [
+              "这是电视。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 79,
+            "hanzi": "录音机",
+            "pinyin": "lùyīnjī",
+            "meaning": "máy ghi âm (recorder)",
+            "id": "b15-i11",
+            "prompt": "Tranh 9 (theo thứ tự trái sang phải, trên xuống dưới): 这是什么？",
+            "answer": [
+              "这是录音机。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 79,
+            "hanzi": "手机",
+            "pinyin": "shǒujī",
+            "meaning": "điện thoại di động (mobile phone)",
+            "id": "b15-i12",
+            "prompt": "Tranh 10 (theo thứ tự trái sang phải, trên xuống dưới): 这是什么？",
+            "answer": [
+              "这是手机。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          79
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Diễn đạt thành đoạn",
+        "sourceHeading": "6 成段表达",
+        "origin": "source",
+        "instructions": "Express yourself Diễn đạt thành đoạn",
+        "items": [
+          {
+            "page": 80,
+            "hanzi": "中午我去食堂吃饭。这是馒头，这是包子，那是面条，这些是饺子。我吃馒头，喝鸡蛋汤。麦克不吃馒头，不喝鸡蛋汤，他吃米饭，喝啤酒。",
+            "pinyin": "Zhōngwǔ wǒ qù shítáng chī fàn. Zhè shì mántou, zhè shì bāozi, nà shì miàntiáo, zhèxiē shì jiǎozi. Wǒ chī mántou, hē jīdàntāng. Màikè bù chī mántou, bù hē jīdàntāng, tā chī mǐfàn, hē píjiǔ.",
+            "meaning": "Buổi trưa tôi đi nhà ăn cơm. Đây là bánh bao chay, đây là bánh bao, kia là mì sợi, đây là sủi cảo. Tôi ăn bánh bao chay, uống canh trứng gà. Mặc Khắc không ăn bánh bao chay, không uống canh trứng gà, anh ấy ăn cơm, uống bia.",
+            "id": "b16-i01"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          80
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "7 写汉字",
+        "origin": "source",
+        "instructions": "Learn to write Tập viết chữ Hán",
+        "items": [
+          {
+            "page": 80,
+            "hanzi": "个",
+            "id": "b17-i01"
+          },
+          {
+            "page": 80,
+            "hanzi": "午",
+            "id": "b17-i02"
+          },
+          {
+            "page": 80,
+            "hanzi": "子",
+            "id": "b17-i03"
+          },
+          {
+            "page": 80,
+            "hanzi": "米",
+            "id": "b17-i04"
+          },
+          {
+            "page": 80,
+            "hanzi": "头",
+            "id": "b17-i05"
+          },
+          {
+            "page": 80,
+            "hanzi": "要",
+            "id": "b17-i06"
+          },
+          {
+            "page": 80,
+            "hanzi": "吃",
+            "id": "b17-i07"
+          },
+          {
+            "page": 80,
+            "hanzi": "饭",
+            "id": "b17-i08"
+          },
+          {
+            "page": 80,
+            "hanzi": "些",
+            "id": "b17-i09"
+          },
+          {
+            "page": 80,
+            "hanzi": "包",
+            "id": "b17-i10"
+          },
+          {
+            "page": 80,
+            "hanzi": "面",
+            "id": "b17-i11"
+          },
+          {
+            "page": 80,
+            "hanzi": "条",
+            "id": "b17-i12"
+          },
+          {
+            "page": 80,
+            "hanzi": "喝",
+            "id": "b17-i13"
+          },
+          {
+            "page": 80,
+            "hanzi": "酒",
+            "id": "b17-i14"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          80
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 74,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 75,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 76,
+        "blockIds": [
+          "b03",
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 77,
+        "blockIds": [
+          "b05",
+          "b06",
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 78,
+        "blockIds": [
+          "b09",
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 79,
+        "blockIds": [
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 80,
+        "blockIds": [
+          "b16",
+          "b17"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v1/l7",
+    "sourceSha256": "e2990690752db632fe83db58b812be6b2c117a96dcc0fcf529cfd56701915c75",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 53425,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 9875,
+        "endMs": 12660,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 13775,
+        "endMs": 15260,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 16045,
+        "endMs": 17400,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 18225,
+        "endMs": 19580,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 20265,
+        "endMs": 21550,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 22305,
+        "endMs": 24470,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 25335,
+        "endMs": 29635,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 30435,
+        "endMs": 34185,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 34905,
+        "endMs": 37750,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 38515,
+        "endMs": 40160,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 40655,
+        "endMs": 46960,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b14-i02": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b14-i04": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b14-i06": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b14-i08": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b14-i10": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b14-i12": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b14-i14": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b15-i01": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b15-i03"
+    },
+    "b15-i02": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b15-i03"
+    },
+    "b15-i03": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p09-b15-i03-02.png",
+          "label": "Tranh 1",
+          "width": 152,
+          "height": 114,
+          "role": "question"
+        }
+      ]
+    },
+    "b15-i04": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p09-b15-i04-03.png",
+          "label": "Tranh 2",
+          "width": 153,
+          "height": 114,
+          "role": "question"
+        }
+      ]
+    },
+    "b15-i05": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p09-b15-i05-04.png",
+          "label": "Tranh 3",
+          "width": 153,
+          "height": 114,
+          "role": "question"
+        }
+      ]
+    },
+    "b15-i06": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p09-b15-i06-05.png",
+          "label": "Tranh 4",
+          "width": 152,
+          "height": 114,
+          "role": "question"
+        }
+      ]
+    },
+    "b15-i07": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p09-b15-i07-06.png",
+          "label": "Tranh 5",
+          "width": 152,
+          "height": 114,
+          "role": "question"
+        }
+      ]
+    },
+    "b15-i08": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p09-b15-i08-07.png",
+          "label": "Tranh 6",
+          "width": 152,
+          "height": 129,
+          "role": "question"
+        }
+      ]
+    },
+    "b15-i09": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p09-b15-i09-08.png",
+          "label": "Tranh 7",
+          "width": 153,
+          "height": 129,
+          "role": "question"
+        }
+      ]
+    },
+    "b15-i10": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p09-b15-i10-09.png",
+          "label": "Tranh 8",
+          "width": 153,
+          "height": 129,
+          "role": "question"
+        }
+      ]
+    },
+    "b15-i11": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p09-b15-i11-10.png",
+          "label": "Tranh 9",
+          "width": 152,
+          "height": 129,
+          "role": "question"
+        }
+      ]
+    },
+    "b15-i12": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p09-b15-i12-11.png",
+          "label": "Tranh 10",
+          "width": 152,
+          "height": 129,
+          "role": "question"
+        }
+      ]
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

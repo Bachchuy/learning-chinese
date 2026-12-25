@@ -1,0 +1,2290 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v5/l13",
+    "titleHanzi": "第十三课 百姓话题",
+    "titleVi": "Bài 13: Chủ đề về người dân",
+    "pdfStart": 172,
+    "pdfEnd": 186,
+    "goals": [
+      "Hiểu nội dung bài đọc về cuộc sống và tâm tư của những người lao động xa quê.",
+      "Mở rộng vốn từ vựng liên quan đến công việc, cuộc sống gia đình và xã hội.",
+      "Nắm vững các cấu trúc ngữ pháp liên quan đến diễn đạt ý chí, thói quen và các cụm từ cố định."
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Bài đọc",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "instructions": "Đọc bài khóa",
+        "items": [
+          {
+            "page": 172,
+            "hanzi": "本报从今天起开办《百姓话题》专栏，让老百姓来讲述自己的故事，反映老百姓的生活，欢迎大家积极投稿。",
+            "pinyin": "Běn bào cóng jīntiān qǐ kāibàn «bǎixìng huàtí» zhuānlán, ràng lǎobǎixìng lái jiǎngshù zìjǐ de gùshì, fǎnyìng lǎobǎixìng de shēnghuó, huānyíng dàjiā jījí tóugǎo.",
+            "meaning": "Từ hôm nay, báo chúng tôi mở chuyên mục \"Chủ đề người dân\", để người dân kể những câu chuyện của chính mình, phản ánh cuộc sống của người dân, hoan nghênh mọi người tích cực gửi bài.",
+            "id": "b01-i01"
+          },
+          {
+            "page": 172,
+            "hanzi": "姓名：高明",
+            "pinyin": "Xìngmíng: Gāomíng",
+            "meaning": "Họ tên: Cao Minh",
+            "id": "b01-i02"
+          },
+          {
+            "page": 172,
+            "hanzi": "性别：男",
+            "pinyin": "Xìngbié: Nán",
+            "meaning": "Giới tính: Nam",
+            "id": "b01-i03"
+          },
+          {
+            "page": 172,
+            "hanzi": "职业：外地打工青年",
+            "pinyin": "Zhíyè: Wàidì dǎgōng qīngnián",
+            "meaning": "Nghề nghiệp: Thanh niên đi làm thuê ở tỉnh ngoài",
+            "id": "b01-i04"
+          },
+          {
+            "page": 172,
+            "hanzi": "出来快一年了，特别想家，想爸爸妈妈。我在家是老大，下面还有一个弟弟、一个妹妹。我们家生活挺好的，以种地为主，兼搞一些副业。家里有电视机、洗衣机。我高中毕业就出来了。在家千日好，出门一时难。出来总没有在家好。要自己照顾自己，要自己洗衣服，还要学习怎么跟周围的人打交道。总之，挺难的。不过我想，这对我也是个锻炼，一个人总不能靠父母过一辈子，总得自立。想到这儿，心情就好一点儿。",
+            "pinyin": "Chūlái kuài yī nián le, tèbié xiǎngjiā, xiǎng bàba māma. Wǒ zài jiā shì lǎodà, xiàmiàn hái yǒu yīgè dìdi, yīgè mèimei. Wǒmen jiā shēnghuó tǐng hǎo de, yǐ zhòngdì wéi zhǔ, jiān gǎo yīxiē fùyè. Jiālǐ yǒu diànshìjī, xǐyījī. Wǒ gāozhōng bìyè jiù chūlái le. Zài jiā qiānrì hǎo, chūmén yīshí nán. Chūlái zǒng méiyǒu zài jiā hǎo. Yào zìjǐ zhàogù zìjǐ, yào zìjǐ xǐ yīfu, hái yào xuéxí zěnme gēn zhōuwéi de rén dǎjiāodào. Zǒngzhī, tǐng nán de. Bùguò wǒ xiǎng, zhè duì wǒ yě shì gè duànliàn, yīgè rén zǒng bùnéng kào fùmǔ guò yībèizi, zǒng děi zìlì. Xiǎng dào zhèr, xīnqíng jiù hǎo yīdiǎnr.",
+            "meaning": "Ra ngoài làm việc cũng gần một năm rồi, rất nhớ nhà, nhớ bố mẹ. Ở nhà tôi là con cả, dưới còn có một em trai, một em gái. Cuộc sống gia đình tôi khá tốt, chủ yếu là làm ruộng, kiêm thêm một số nghề phụ. Trong nhà có tivi, máy giặt. Tôi tốt nghiệp cấp 3 là ra ngoài làm luôn. Ở nhà ngàn ngày tốt, ra ngoài khó một lúc. Ra ngoài bao giờ cũng không bằng ở nhà. Phải tự chăm sóc bản thân, tự giặt quần áo, lại còn phải học cách giao thiệp với những người xung quanh. Tóm lại là khá khó khăn. Nhưng tôi nghĩ, đây cũng là một sự rèn luyện đối với tôi, con người không thể cứ dựa vào cha mẹ cả đời, luôn phải tự lập. Nghĩ đến đây, tâm trạng cũng khá hơn một chút.",
+            "id": "b01-i05"
+          },
+          {
+            "page": 172,
+            "hanzi": "姓名：李文",
+            "pinyin": "Xìngmíng: Lǐwén",
+            "meaning": "Họ tên: Lý Văn",
+            "id": "b01-i06"
+          },
+          {
+            "page": 172,
+            "hanzi": "性别：男",
+            "pinyin": "Xìngbié: Nán",
+            "meaning": "Giới tính: Nam",
+            "id": "b01-i07"
+          },
+          {
+            "page": 172,
+            "hanzi": "职业：电视台编辑",
+            "pinyin": "Zhíyè: Diànshìtái biānjí",
+            "meaning": "Nghề nghiệp: Biên tập viên đài truyền hình",
+            "id": "b01-i08"
+          },
+          {
+            "page": 173,
+            "hanzi": "单亲家庭的日子不好过。离婚后，儿子跟了我，我很高兴。但一个男人抚养一个孩子，家务事就够我为难的，想出去玩玩，哪怕是看一场电影都不行。一下班就得赶快往家里跑，特别怕孩子出事。休息日给儿子复习功课，自己的能力不够，给儿子请了个家教。孩子今年考初中，晚上连电视我都不敢看，怕影响儿子学习。好在孩子还算听话，功课也不错。我自己的事三年内不考虑，等孩子大点儿，懂事了再说。",
+            "pinyin": "Dānqīn jiātíng de rìzi bù hǎoguò. Líhūn hòu, érzi gēnle wǒ, wǒ hěn gāoxìng. Dàn yīgè nánrén fǔyǎng yīgè háizi, jiāwùshì jiù gòu wǒ wéinán de, xiǎng chūqù wánwán, nǎpà shì kàn yī chǎng diànyǐng dōu bùxíng. Yī xiàbān jiù děi gǎnkuài wǎng jiālǐ pǎo, tèbié pà háizi chūshì. Xiūxirì gěi érzi fùxí gōngkè, zìjǐ de nénglì bùgòu, gěi érzi qǐngle gè jiājiào. Háizi jīnnián kǎo chūzhōng, wǎnshàng lián diànshì wǒ dōu bùgǎn kàn, pà yǐngxiǎng érzi xuéxí. Hǎozài háizi hái suàn tīnghuà, gōngkè yě bùcuò. Wǒ zìjǐ de shì sān nián nèi bù kǎolǜ, děng háizi dà diǎnr, dǒngshì le zài shuō.",
+            "meaning": "Cuộc sống gia đình đơn thân không dễ dàng gì. Sau khi ly hôn, con trai ở với tôi, tôi rất vui. Nhưng một người đàn ông nuôi con, việc nhà thôi cũng đủ làm tôi khó xử, muốn đi chơi, dù chỉ là xem một bộ phim cũng không được. Tan làm là phải vội vã chạy về nhà, đặc biệt sợ con có chuyện gì. Ngày nghỉ dạy con ôn tập bài vở, năng lực bản thân không đủ, tôi thuê cho con một gia sư. Năm nay con thi vào cấp 2, buổi tối tôi thậm chí không dám xem tivi, sợ ảnh hưởng đến việc học của con. May là con khá nghe lời, bài vở cũng không tệ. Việc riêng của bản thân tôi sẽ không cân nhắc trong vòng ba năm tới, chờ con lớn thêm chút nữa, biết điều hơn rồi hãy tính.",
+            "id": "b01-i09"
+          },
+          {
+            "page": 173,
+            "hanzi": "姓名：克风",
+            "pinyin": "Xìngmíng: Kèfēng",
+            "meaning": "Họ tên: Khắc Phong",
+            "id": "b01-i10"
+          },
+          {
+            "page": 173,
+            "hanzi": "性别：男",
+            "pinyin": "Xìngbié: Nán",
+            "meaning": "Giới tính: Nam",
+            "id": "b01-i11"
+          },
+          {
+            "page": 173,
+            "hanzi": "职业：歌手",
+            "pinyin": "Zhíyè: Gēshǒu",
+            "meaning": "Nghề nghiệp: Ca sĩ",
+            "id": "b01-i12"
+          },
+          {
+            "page": 173,
+            "hanzi": "最初来北京是想考中央戏剧学院，没有考上，就留在北京当了歌手。一留就是四年。家中只有母亲一人，春节前又摔伤了。我一岁多父亲就去世了，母亲一个人把我们姐弟三人抚养大。我想把母亲接到北京来，可我们歌手的工作、生活都不安定，母亲知道了反而更伤心；回到母亲身边去吧，我现在一没有成就，二没有钱，实在没脸回去见同学朋友。同事们都说我是不孝之子，我知道我不是不孝，其实心里挺苦的。",
+            "pinyin": "Zuìchū lái Běijīng shì xiǎng kǎo Zhōngyāng Xìjù Xuéyuàn, méiyǒu kǎo shàng, jiù liú zài Běijīng dāngle gēshǒu. Yī liú jiù shì sì nián. Jiāzhōng zhǐyǒu mǔqīn yīrén, chūnjié qián yòu shuāishāng le. Wǒ yī suì duō fùqīn jiù qùshì le, mǔqīn yīgè rén bǎ wǒmen jiědì sān rén fǔyǎng dà. Wǒ xiǎng bǎ mǔqīn jiē dào Běijīng lái, kě wǒmen gēshǒu de gōngzuò, shēnghuó dōu bù āndìng, mǔqīn zhīdào le fǎn'ér gèng shāngxīn; huídào mǔqīn shēnbiān qù ba, wǒ xiànzài yī méiyǒu chéngjiù, èr méiyǒu qián, shízài méiliǎn huíqù jiàn tóngxué péngyǒu. Tóngshìmen dōu shuō wǒ shì bùxiào zhī zǐ, wǒ zhīdào wǒ bùshì bùxiào, qíshí xīnlǐ tǐng kǔ de.",
+            "meaning": "Ban đầu đến Bắc Kinh là muốn thi vào Học viện Hí kịch Trung ương, thi không đỗ, nên ở lại Bắc Kinh làm ca sĩ. Ở lại là bốn năm. Trong nhà chỉ có mình mẹ, trước Tết lại bị ngã. Tôi hơn một tuổi thì cha qua đời, mẹ một mình nuôi ba chị em tôi khôn lớn. Tôi muốn đón mẹ lên Bắc Kinh, nhưng công việc và cuộc sống của ca sĩ chúng tôi không ổn định, mẹ biết được ngược lại còn đau lòng hơn; quay về bên mẹ đi, hiện giờ tôi thứ nhất không có thành tựu, thứ hai không có tiền, thực sự không còn mặt mũi nào trở về gặp bạn học, bạn bè. Đồng nghiệp đều nói tôi là đứa con bất hiếu, tôi biết tôi không phải bất hiếu, thực ra trong lòng rất khổ sở.",
+            "id": "b01-i13"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          172,
+          173
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "comprehension",
+        "title": "Trả lời câu hỏi",
+        "sourceHeading": "回答课文问题",
+        "origin": "source",
+        "instructions": "Trả lời các câu hỏi sau theo nội dung bài đọc",
+        "items": [
+          {
+            "page": 173,
+            "prompt": "(1) 打工青年高明为什么觉得自己“挺难的”？",
+            "answer": [
+              "因为他要自己照顾自己，自己洗衣服，还要学习怎么跟周围的人打交道。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b02-i01"
+          },
+          {
+            "page": 173,
+            "prompt": "(2) 电视台编辑李文的日子过得怎么样？他现在为什么不想解决自己的个人问题？",
+            "answer": [
+              "他的生活很忙碌，为了照顾儿子，不得不放弃休息和娱乐。因为他想等孩子大点儿，懂事了再考虑自己的事。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b02-i02"
+          },
+          {
+            "page": 173,
+            "prompt": "(3) 歌手克风为什么不把母亲接到自己身边？他是不孝吗？",
+            "answer": [
+              "因为他的工作和生活都不安定，怕母亲知道后反而更伤心。他不是不孝，心里其实挺苦的。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b02-i03"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          173
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "二 生词 Shēngcí",
+        "origin": "source",
+        "items": [
+          {
+            "page": 174,
+            "hanzi": "百姓",
+            "pinyin": "bǎixìng",
+            "hanViet": "bách tính",
+            "wordType": "danh từ",
+            "meaning": "dân chúng",
+            "id": "b03-i01"
+          },
+          {
+            "page": 174,
+            "hanzi": "老百姓",
+            "pinyin": "lǎobǎixìng",
+            "hanViet": "lão bách tính",
+            "wordType": "danh từ",
+            "meaning": "nhân dân, quần chúng",
+            "id": "b03-i02"
+          },
+          {
+            "page": 174,
+            "hanzi": "本",
+            "pinyin": "běn",
+            "hanViet": "bản",
+            "wordType": "đại từ",
+            "meaning": "chúng tôi",
+            "id": "b03-i03"
+          },
+          {
+            "page": 174,
+            "hanzi": "起",
+            "pinyin": "qǐ",
+            "hanViet": "khởi",
+            "wordType": "động từ",
+            "meaning": "từ, bởi",
+            "id": "b03-i04"
+          },
+          {
+            "page": 174,
+            "hanzi": "开办",
+            "pinyin": "kāibàn",
+            "hanViet": "khai ban",
+            "wordType": "động từ",
+            "meaning": "mở / mở ra",
+            "id": "b03-i05"
+          },
+          {
+            "page": 174,
+            "hanzi": "专栏",
+            "pinyin": "zhuānlán",
+            "hanViet": "chuyên lan",
+            "wordType": "danh từ",
+            "meaning": "cột chuyên mục, trang riêng",
+            "id": "b03-i06"
+          },
+          {
+            "page": 174,
+            "hanzi": "讲述",
+            "pinyin": "jiǎngshù",
+            "hanViet": "giảng thuật",
+            "wordType": "động từ",
+            "meaning": "kể, trình bày",
+            "id": "b03-i07"
+          },
+          {
+            "page": 174,
+            "hanzi": "反映",
+            "pinyin": "fǎnyìng",
+            "hanViet": "phản ánh",
+            "wordType": "động từ",
+            "meaning": "phản hồi, phản ánh",
+            "id": "b03-i08"
+          },
+          {
+            "page": 174,
+            "hanzi": "投稿",
+            "pinyin": "tóugǎo",
+            "hanViet": "đầu cảo",
+            "wordType": "động từ",
+            "meaning": "gửi bài",
+            "id": "b03-i09"
+          },
+          {
+            "page": 174,
+            "hanzi": "姓名",
+            "pinyin": "xìngmíng",
+            "hanViet": "tính danh",
+            "wordType": "danh từ",
+            "meaning": "họ tên",
+            "id": "b03-i10"
+          },
+          {
+            "page": 174,
+            "hanzi": "性别",
+            "pinyin": "xìngbié",
+            "hanViet": "tính biệt",
+            "wordType": "danh từ",
+            "meaning": "giới tính",
+            "id": "b03-i11"
+          },
+          {
+            "page": 174,
+            "hanzi": "职业",
+            "pinyin": "zhíyè",
+            "hanViet": "chức nghiệp",
+            "wordType": "danh từ",
+            "meaning": "nghề nghiệp",
+            "id": "b03-i12"
+          },
+          {
+            "page": 174,
+            "hanzi": "老大",
+            "pinyin": "lǎodà",
+            "hanViet": "lão đại",
+            "wordType": "danh từ",
+            "meaning": "anh cả, chị cả, con cả",
+            "id": "b03-i13"
+          },
+          {
+            "page": 174,
+            "hanzi": "种地",
+            "pinyin": "zhòngdì",
+            "hanViet": "chủng địa",
+            "wordType": "động từ",
+            "meaning": "làm ruộng",
+            "id": "b03-i14"
+          },
+          {
+            "page": 174,
+            "hanzi": "地",
+            "pinyin": "dì",
+            "hanViet": "địa",
+            "wordType": "danh từ",
+            "meaning": "ruộng đất",
+            "id": "b03-i15"
+          },
+          {
+            "page": 174,
+            "hanzi": "以……为主",
+            "pinyin": "yǐ...wéi zhǔ",
+            "hanViet": "dĩ...vi chủ",
+            "wordType": "cụm động từ",
+            "meaning": "coi... là chính",
+            "id": "b03-i16"
+          },
+          {
+            "page": 174,
+            "hanzi": "兼",
+            "pinyin": "jiān",
+            "hanViet": "kiêm",
+            "wordType": "động từ",
+            "meaning": "kiêm, làm thêm",
+            "id": "b03-i17"
+          },
+          {
+            "page": 174,
+            "hanzi": "副业",
+            "pinyin": "fùyè",
+            "hanViet": "phụ nghiệp",
+            "wordType": "danh từ",
+            "meaning": "nghề phụ",
+            "id": "b03-i18"
+          },
+          {
+            "page": 174,
+            "hanzi": "高中",
+            "pinyin": "gāozhōng",
+            "hanViet": "cao trung",
+            "wordType": "danh từ",
+            "meaning": "trường cấp 3, trung học phổ thông",
+            "id": "b03-i19"
+          },
+          {
+            "page": 174,
+            "hanzi": "一时",
+            "pinyin": "yìshí",
+            "hanViet": "nhất thời",
+            "wordType": "danh từ",
+            "meaning": "thỉnh thoảng, đôi khi",
+            "id": "b03-i20"
+          },
+          {
+            "page": 174,
+            "hanzi": "照顾",
+            "pinyin": "zhàogù",
+            "hanViet": "chiếu cố",
+            "wordType": "động từ",
+            "meaning": "chăm sóc",
+            "id": "b03-i21"
+          },
+          {
+            "page": 174,
+            "hanzi": "总之",
+            "pinyin": "zǒngzhī",
+            "hanViet": "tổng chi",
+            "wordType": "liên từ",
+            "meaning": "tóm lại",
+            "id": "b03-i22"
+          },
+          {
+            "page": 175,
+            "hanzi": "一辈子",
+            "pinyin": "yíbèizi",
+            "hanViet": "nhất bối tử",
+            "wordType": "danh từ",
+            "meaning": "cả đời, suốt đời",
+            "id": "b03-i23"
+          },
+          {
+            "page": 175,
+            "hanzi": "总得",
+            "pinyin": "zǒngděi",
+            "hanViet": "tổng đắc",
+            "wordType": "phó từ",
+            "meaning": "cần phải, dù sao cũng phải",
+            "id": "b03-i24"
+          },
+          {
+            "page": 175,
+            "hanzi": "自立",
+            "pinyin": "zìlì",
+            "hanViet": "tự lập",
+            "wordType": "động từ",
+            "meaning": "tự lập thân",
+            "id": "b03-i25"
+          },
+          {
+            "page": 175,
+            "hanzi": "编辑",
+            "pinyin": "biānjí",
+            "hanViet": "biên tập",
+            "wordType": "danh từ/động từ",
+            "meaning": "biên tập",
+            "id": "b03-i26"
+          },
+          {
+            "page": 175,
+            "hanzi": "单亲",
+            "pinyin": "dānqīn",
+            "hanViet": "đơn thân",
+            "wordType": "tính từ",
+            "meaning": "chỉ có bố hoặc mẹ, đơn thân",
+            "id": "b03-i27"
+          },
+          {
+            "page": 175,
+            "hanzi": "为难",
+            "pinyin": "wéinán",
+            "hanViet": "vi nan",
+            "wordType": "động từ",
+            "meaning": "khó xử, làm khó",
+            "id": "b03-i28"
+          },
+          {
+            "page": 175,
+            "hanzi": "家务",
+            "pinyin": "jiāwù",
+            "hanViet": "gia vụ",
+            "wordType": "danh từ",
+            "meaning": "việc nhà",
+            "id": "b03-i29"
+          },
+          {
+            "page": 175,
+            "hanzi": "哪怕",
+            "pinyin": "nǎpà",
+            "hanViet": "ná phạ",
+            "wordType": "liên từ",
+            "meaning": "dù cho, dẫu vậy",
+            "id": "b03-i30"
+          },
+          {
+            "page": 175,
+            "hanzi": "出事",
+            "pinyin": "chū shì",
+            "hanViet": "xuất sự",
+            "wordType": "động từ",
+            "meaning": "xảy chuyện",
+            "id": "b03-i31"
+          },
+          {
+            "page": 175,
+            "hanzi": "家教",
+            "pinyin": "jiājiào",
+            "hanViet": "gia giáo",
+            "wordType": "danh từ",
+            "meaning": "gia sư",
+            "id": "b03-i32"
+          },
+          {
+            "page": 175,
+            "hanzi": "初中",
+            "pinyin": "chūzhōng",
+            "hanViet": "sơ trung",
+            "wordType": "danh từ",
+            "meaning": "trung học cơ sở",
+            "id": "b03-i33"
+          },
+          {
+            "page": 175,
+            "hanzi": "好在",
+            "pinyin": "hǎozài",
+            "hanViet": "hảo tại",
+            "wordType": "phó từ",
+            "meaning": "may mà",
+            "id": "b03-i34"
+          },
+          {
+            "page": 175,
+            "hanzi": "听话",
+            "pinyin": "tīnghuà",
+            "hanViet": "thính thoại",
+            "wordType": "tính từ",
+            "meaning": "vâng lời",
+            "id": "b03-i35"
+          },
+          {
+            "page": 175,
+            "hanzi": "内",
+            "pinyin": "nèi",
+            "hanViet": "nội",
+            "wordType": "danh từ",
+            "meaning": "trong, ở trong",
+            "id": "b03-i36"
+          },
+          {
+            "page": 175,
+            "hanzi": "懂事",
+            "pinyin": "dǒngshì",
+            "hanViet": "đổng sự",
+            "wordType": "tính từ",
+            "meaning": "biết điều",
+            "id": "b03-i37"
+          },
+          {
+            "page": 175,
+            "hanzi": "歌手",
+            "pinyin": "gēshǒu",
+            "hanViet": "ca thủ",
+            "wordType": "danh từ",
+            "meaning": "ca sĩ",
+            "id": "b03-i38"
+          },
+          {
+            "page": 175,
+            "hanzi": "最初",
+            "pinyin": "zuìchū",
+            "hanViet": "tối sơ",
+            "wordType": "danh từ",
+            "meaning": "ban đầu",
+            "id": "b03-i39"
+          },
+          {
+            "page": 175,
+            "hanzi": "中央",
+            "pinyin": "zhōngyāng",
+            "hanViet": "trung ương",
+            "wordType": "danh từ",
+            "meaning": "trung ương",
+            "id": "b03-i40"
+          },
+          {
+            "page": 175,
+            "hanzi": "去世",
+            "pinyin": "qùshì",
+            "hanViet": "khứ thế",
+            "wordType": "động từ",
+            "meaning": "tạ thế, mất",
+            "id": "b03-i41"
+          },
+          {
+            "page": 175,
+            "hanzi": "安定",
+            "pinyin": "āndìng",
+            "hanViet": "an định",
+            "wordType": "tính từ/động từ",
+            "meaning": "ổn định",
+            "id": "b03-i42"
+          },
+          {
+            "page": 175,
+            "hanzi": "反而",
+            "pinyin": "fǎn'ér",
+            "hanViet": "phản nhi",
+            "wordType": "phó từ",
+            "meaning": "ngược lại, lại càng",
+            "id": "b03-i43"
+          },
+          {
+            "page": 175,
+            "hanzi": "伤心",
+            "pinyin": "shāngxīn",
+            "hanViet": "thương tâm",
+            "wordType": "tính từ",
+            "meaning": "thương xót, đau lòng",
+            "id": "b03-i44"
+          },
+          {
+            "page": 175,
+            "hanzi": "身边",
+            "pinyin": "shēnbiān",
+            "hanViet": "thân biên",
+            "wordType": "danh từ",
+            "meaning": "bên cạnh, bên mình",
+            "id": "b03-i45"
+          },
+          {
+            "page": 175,
+            "hanzi": "成就",
+            "pinyin": "chéngjiù",
+            "hanViet": "thành tựu",
+            "wordType": "danh từ",
+            "meaning": "thành tựu",
+            "id": "b03-i46"
+          },
+          {
+            "page": 175,
+            "hanzi": "没脸",
+            "pinyin": "méi liǎn",
+            "hanViet": "một kiểm",
+            "wordType": "động từ",
+            "meaning": "mất mặt",
+            "id": "b03-i47"
+          },
+          {
+            "page": 176,
+            "hanzi": "同事",
+            "pinyin": "tóngshì",
+            "hanViet": "đồng sự",
+            "wordType": "danh từ",
+            "meaning": "bạn cùng làm, đồng nghiệp",
+            "id": "b03-i48"
+          },
+          {
+            "page": 176,
+            "hanzi": "孝",
+            "pinyin": "xiào",
+            "hanViet": "hiếu",
+            "wordType": "tính từ",
+            "meaning": "hiếu để",
+            "id": "b03-i49"
+          },
+          {
+            "page": 176,
+            "hanzi": "之",
+            "pinyin": "zhī",
+            "hanViet": "chi",
+            "wordType": "trợ từ",
+            "meaning": "trợ từ",
+            "id": "b03-i50"
+          },
+          {
+            "page": 176,
+            "hanzi": "子",
+            "pinyin": "zǐ",
+            "hanViet": "tử",
+            "wordType": "danh từ",
+            "meaning": "con trai",
+            "id": "b03-i51"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          174,
+          175,
+          176
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "三 注释 Zhùshì",
+        "origin": "source",
+        "items": [
+          {
+            "page": 176,
+            "title": "老大",
+            "explanation": "老大 (lǎodà): con cả. 老二 (lǎo'èr): con thứ hai. 老三 (lǎosān): con thứ ba.",
+            "examples": [
+              {
+                "hanzi": "我在家是老大。",
+                "pinyin": "Wǒ zài jiā shì lǎodà.",
+                "meaning": "Ở nhà tôi là con cả.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "在家",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "老大",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i01"
+          },
+          {
+            "page": 176,
+            "title": "以……为主",
+            "explanation": "Cấu trúc '以 A 为主' có nghĩa là coi A làm chính/chủ yếu. Ví dụ: '以种地为主' có nghĩa là 'chủ yếu là làm ruộng'.",
+            "examples": [
+              {
+                "hanzi": "我们家生活挺好的，以种地为主。",
+                "pinyin": "Wǒmen jiā shēnghuó tǐng hǎo de, yǐ zhòngdì wéi zhǔ.",
+                "meaning": "Cuộc sống gia đình tôi khá tốt, chủ yếu là làm ruộng.",
+                "segments": []
+              }
+            ],
+            "id": "b04-i02"
+          },
+          {
+            "page": 176,
+            "title": "在家千日好，出门一时难",
+            "explanation": "Đây là một câu ngạn ngữ có nghĩa: 'Ở nhà ngàn ngày tốt, ra ngoài khó một lúc'. Biểu thị cuộc sống ở bên ngoài luôn khó khăn hơn khi ở nhà.",
+            "examples": [],
+            "id": "b04-i03"
+          },
+          {
+            "page": 176,
+            "title": "我自己的事三年内不考虑",
+            "explanation": "Cụm '自己的事' ở đây mang nghĩa là 'việc hôn nhân/tái hôn'.",
+            "examples": [],
+            "id": "b04-i04"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          176
+        ]
+      },
+      {
+        "kind": "wordUsage",
+        "format": "word-usage",
+        "title": "Cách dùng từ",
+        "sourceHeading": "四 词语用法 Cíyǔ yòngfǎ",
+        "origin": "source",
+        "instructions": "Cách dùng từ",
+        "items": [
+          {
+            "page": 177,
+            "title": "总之",
+            "hanzi": "总之",
+            "pinyin": "zǒngzhī",
+            "meaning": "tóm lại",
+            "explanation": "Dùng để tóm tắt những gì đã nói ở trên.",
+            "examples": [
+              {
+                "hanzi": "要自己照顾自己，要自己洗衣服，还要学习怎么跟周围的人打交道。总之，挺难的。",
+                "pinyin": "Yào zìjǐ zhàogù zìjǐ, yào zìjǐ xǐ yīfu, hái yào xuéxí zěnme gēn zhōuwéi de rén dǎjiāodào. Zǒngzhī, tǐng nán de.",
+                "meaning": "Phải tự chăm sóc bản thân, phải tự giặt quần áo, còn phải học cách đối nhân xử thế với mọi người xung quanh. Tóm lại, khá là khó.",
+                "segments": [
+                  {
+                    "text": "要自己照顾自己",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "要自己洗衣服",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "还要学习怎么跟周围的人打交道",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  },
+                  {
+                    "text": "总之",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "挺难的",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          },
+          {
+            "page": 177,
+            "title": "总得",
+            "hanzi": "总得",
+            "pinyin": "zǒngděi",
+            "meaning": "phải, cần phải",
+            "explanation": "Biểu thị sự tất yếu, nhất định phải như thế.",
+            "examples": [
+              {
+                "hanzi": "一个人长大以后，总得独立生活，不能总生活在父母身边。",
+                "pinyin": "Yī gè rén zhǎngdà yǐhòu, zǒngděi dúlì shēnghuó, bùnéng zǒng shēnghuó zài fùmǔ shēnbiān.",
+                "meaning": "Một người sau khi lớn lên, phải sống tự lập, không thể lúc nào cũng sống bên cạnh bố mẹ.",
+                "segments": [
+                  {
+                    "text": "一个人长大以后",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "总得",
+                    "role": "other"
+                  },
+                  {
+                    "text": "独立生活",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不能总生活在父母身边",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i02"
+          },
+          {
+            "page": 177,
+            "title": "够",
+            "hanzi": "够",
+            "pinyin": "gòu",
+            "meaning": "đủ, đủ để",
+            "explanation": "Đóng vai trò phó từ, biểu thị mức độ cao. Thường dùng trước tính từ. Cuối câu thường thêm '的', '了' hoặc '的了'.",
+            "examples": [
+              {
+                "hanzi": "家务事就够我为难的，想出去玩玩，哪怕看一场电影都不行。",
+                "pinyin": "Jiāwùshì jiù gòu wǒ wéinán de, xiǎng chūqù wánwan, nǎpà kàn yī chǎng diànyǐng dōu bùxíng.",
+                "meaning": "Việc nhà đã đủ làm tôi khó xử, muốn ra ngoài chơi chút, ngay cả xem một bộ phim cũng không được.",
+                "segments": [
+                  {
+                    "text": "家务事就够我为难的",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "想出去玩玩",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "哪怕看一场电影都不行",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i03"
+          },
+          {
+            "page": 178,
+            "title": "够 (tiếp theo)",
+            "hanzi": "够",
+            "pinyin": "gòu",
+            "meaning": "đủ",
+            "explanation": "Biểu thị đạt đến tiêu chuẩn nhất định. Dùng trước tính từ. Chỉ dùng với tính từ mang nghĩa tích cực.",
+            "examples": [
+              {
+                "hanzi": "你看这条裤子够不够长？",
+                "pinyin": "Nǐ kàn zhè tiáo kùzi gòu bù gòu cháng?",
+                "meaning": "Bạn xem chiếc quần này có đủ dài không?",
+                "segments": [
+                  {
+                    "text": "你看",
+                    "role": "other"
+                  },
+                  {
+                    "text": "这条裤子",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "够不够",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "长",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i04"
+          },
+          {
+            "page": 178,
+            "title": "够 (động từ)",
+            "hanzi": "够",
+            "pinyin": "gòu",
+            "meaning": "vươn tới, với tới",
+            "explanation": "Dùng tay hoặc dụng cụ vươn tới nơi khó tới để lấy đồ.",
+            "examples": [
+              {
+                "hanzi": "要站在椅子上，不然够不着。",
+                "pinyin": "Yào zhàn zài yǐzi shàng, bùrán gòu bùzháo.",
+                "meaning": "Phải đứng trên ghế, nếu không sẽ không với tới.",
+                "segments": [
+                  {
+                    "text": "要站在椅子上",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不然",
+                    "role": "other"
+                  },
+                  {
+                    "text": "够不着",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i05"
+          },
+          {
+            "page": 179,
+            "title": "哪怕",
+            "hanzi": "哪怕",
+            "pinyin": "nǎpà",
+            "meaning": "cho dù, dẫu cho",
+            "explanation": "Biểu thị giả thiết một tình huống, thường đi kèm với '也', '都', '还'.",
+            "examples": [
+              {
+                "hanzi": "别说一百块钱，哪怕一千块钱我也要买。",
+                "pinyin": "Bié shuō yībǎi kuài qián, nǎpà yīqiān kuài qián wǒ yě yào mǎi.",
+                "meaning": "Đừng nói là một trăm đồng, cho dù là một ngàn đồng tôi cũng muốn mua.",
+                "segments": [
+                  {
+                    "text": "别说一百块钱",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "哪怕一千块钱",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我也要买",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i06"
+          },
+          {
+            "page": 179,
+            "title": "敢",
+            "hanzi": "敢",
+            "pinyin": "gǎn",
+            "meaning": "dám",
+            "explanation": "Dùng trước động từ, biểu thị sự dũng cảm hoặc phủ định (不敢, 没敢).",
+            "examples": [
+              {
+                "hanzi": "晚上连电视我都不敢看，怕影响孩子学习。",
+                "pinyin": "Wǎnshàng lián diànshì wǒ dōu bù gǎn kàn, pà yǐngxiǎng háizi xuéxí.",
+                "meaning": "Buổi tối ngay cả tivi tôi cũng không dám xem, sợ ảnh hưởng con cái học tập.",
+                "segments": [
+                  {
+                    "text": "晚上",
+                    "role": "other"
+                  },
+                  {
+                    "text": "连电视我都",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不敢",
+                    "role": "other"
+                  },
+                  {
+                    "text": "看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "怕影响孩子学习",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i07"
+          },
+          {
+            "page": 180,
+            "title": "好在",
+            "hanzi": "好在",
+            "pinyin": "hǎozài",
+            "meaning": "may là, may mà",
+            "explanation": "Chỉ điều kiện hoặc tình hình có lợi.",
+            "examples": [
+              {
+                "hanzi": "最近我特别忙，没有时间照顾家，好在孩子还听话。",
+                "pinyin": "Zuìjìn wǒ tèbié máng, méiyǒu shíjiān zhàogù jiā, hǎozài háizi hái tīnghuà.",
+                "meaning": "Gần đây tôi rất bận, không có thời gian chăm sóc gia đình, may là con cái vẫn ngoan ngoãn.",
+                "segments": [
+                  {
+                    "text": "最近我特别忙",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "没有时间照顾家",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "好在",
+                    "role": "other"
+                  },
+                  {
+                    "text": "孩子还听话",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i08"
+          },
+          {
+            "page": 180,
+            "title": "为难",
+            "hanzi": "为难",
+            "pinyin": "wéinán",
+            "meaning": "khó xử",
+            "explanation": "Cảm thấy khó khăn trong tình huống nào đó.",
+            "examples": [
+              {
+                "hanzi": "他向我借钱，让我感到很为难，因为这个月的钱也不够用。",
+                "pinyin": "Tā xiàng wǒ jiè qián, ràng wǒ gǎndào hěn wéinán, yīnwèi zhège yuè de qián yě bùgòu yòng.",
+                "meaning": "Anh ấy hỏi mượn tiền tôi, làm tôi thấy rất khó xử, vì tiền tháng này cũng không đủ dùng.",
+                "segments": [
+                  {
+                    "text": "他向我借钱",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "让我感到很为难",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "因为这个月的钱也不够用",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i09"
+          },
+          {
+            "page": 180,
+            "title": "反而",
+            "hanzi": "反而",
+            "pinyin": "fǎn'ér",
+            "meaning": "trái lại",
+            "explanation": "Dùng khi tình huống xảy ra trái ngược với dự đoán hoặc những gì đã nói.",
+            "examples": [
+              {
+                "hanzi": "春天到了，反而下起雪来了。",
+                "pinyin": "Chūntiān dào le, fǎn'ér xià qǐ xuě lái le.",
+                "meaning": "Mùa xuân đã đến, trái lại còn đổ tuyết.",
+                "segments": [
+                  {
+                    "text": "春天到了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "反而",
+                    "role": "other"
+                  },
+                  {
+                    "text": "下起雪来了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i10"
+          },
+          {
+            "page": 180,
+            "title": "一……就是……",
+            "hanzi": "一……就是……",
+            "pinyin": "yī......jiùshì......",
+            "meaning": "hễ mà... thì...",
+            "explanation": "Biểu thị một động tác khi bắt đầu thì kéo dài rất lâu.",
+            "examples": [
+              {
+                "hanzi": "他晚上看书，一看就是几个小时。",
+                "pinyin": "Tā wǎnshàng kànshū, yī kàn jiùshì jǐ gè xiǎoshí.",
+                "meaning": "Buổi tối anh ấy đọc sách, hễ đọc là mất mấy tiếng đồng hồ.",
+                "segments": [
+                  {
+                    "text": "他晚上看书",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "一",
+                    "role": "other"
+                  },
+                  {
+                    "text": "看",
+                    "role": "other"
+                  },
+                  {
+                    "text": "就是",
+                    "role": "other"
+                  },
+                  {
+                    "text": "几个小时",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i11"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          177,
+          178,
+          179,
+          180,
+          181
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "other",
+        "title": "Luyện âm",
+        "sourceHeading": "五 练习 Liànxí",
+        "origin": "source",
+        "instructions": "Luyện âm",
+        "items": [
+          {
+            "page": 181,
+            "prompt": "辨音辨调 (Phân biệt âm, thanh điệu)",
+            "rows": [
+              [
+                "同事 tóngshì",
+                "同时 tóngshí"
+              ],
+              [
+                "不孝 bú xiào",
+                "不小 bù xiǎo"
+              ],
+              [
+                "话题 huàtí",
+                "滑梯 huátī"
+              ],
+              [
+                "出事 chū shì",
+                "厨师 chúshī"
+              ],
+              [
+                "自立 zìlì",
+                "资历 zīlì"
+              ],
+              [
+                "一时 yìshí",
+                "于是 yúshì"
+              ]
+            ],
+            "id": "b06-i01"
+          },
+          {
+            "page": 181,
+            "prompt": "朗读 (Đọc thành tiếng)",
+            "rows": [
+              [
+                "一口吃不成个胖子。",
+                "Yī kǒu chī bu chéng ge pàngzi."
+              ],
+              [
+                "失败是成功之母。",
+                "Shībài shì chénggōng zhī mǔ."
+              ],
+              [
+                "青出于蓝而胜于蓝。",
+                "Qīng chū yú lán ér shèng yú lán."
+              ],
+              [
+                "人无远虑，必有近忧。",
+                "Rén wú yuǎnlǜ, bì yǒu jìnyōu."
+              ]
+            ],
+            "id": "b06-i02"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          181
+        ]
+      },
+      {
+        "id": "b16",
+        "kind": "exercises",
+        "format": "other",
+        "title": "Đọc cụm từ",
+        "sourceHeading": "2 词语 Read out the following phrases",
+        "pages": [
+          181
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b16-i01",
+            "page": 181,
+            "hanzi": "从今天起  从明年起  从下个星期起\n以种地为主  以学习为主  以工作为主\n当了歌手  当了翻译  当了老师\n影响学习  影响休息  受影响\n抚养孩子  抚养大  抚养成人\n生活很苦  工作很苦  中药很苦"
+          }
+        ],
+        "instructions": "Đọc các cụm từ sau"
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "选词填空",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống",
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "为主"
+          },
+          {
+            "id": "w2",
+            "text": "好在"
+          },
+          {
+            "id": "w3",
+            "text": "讲述"
+          },
+          {
+            "id": "w4",
+            "text": "照顾"
+          },
+          {
+            "id": "w5",
+            "text": "为难"
+          },
+          {
+            "id": "w6",
+            "text": "一时"
+          },
+          {
+            "id": "w7",
+            "text": "反映"
+          },
+          {
+            "id": "w8",
+            "text": "伤心"
+          },
+          {
+            "id": "w9",
+            "text": "安定"
+          },
+          {
+            "id": "w10",
+            "text": "最初"
+          },
+          {
+            "id": "w11",
+            "text": "够"
+          },
+          {
+            "id": "w12",
+            "text": "哪怕"
+          }
+        ],
+        "items": [
+          {
+            "page": 182,
+            "prompt": "(1) 这个电影________了一个农村教师的故事。",
+            "answer": [
+              "讲述"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b07-i01"
+          },
+          {
+            "page": 182,
+            "prompt": "(2) 这个故事________了改革开放以后中国农村的变化。",
+            "answer": [
+              "反映"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b07-i02"
+          },
+          {
+            "page": 182,
+            "prompt": "(3) 学生当然应该以学习________。",
+            "answer": [
+              "为主"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b07-i03"
+          },
+          {
+            "page": 182,
+            "prompt": "(4) 他是我初中时的同学，不过我________想不起来他的名字了。",
+            "answer": [
+              "一时"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b07-i04"
+          },
+          {
+            "page": 182,
+            "prompt": "(5) 我来留学以后，妹妹负责________我的小狗。",
+            "answer": [
+              "照顾"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b07-i05"
+          },
+          {
+            "page": 182,
+            "prompt": "(6) 我每天都觉得时间不________用。",
+            "answer": [
+              "够"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b07-i06"
+          },
+          {
+            "page": 182,
+            "prompt": "(7) 这件事让她感到很________。",
+            "answer": [
+              "为难"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b07-i07"
+          },
+          {
+            "page": 182,
+            "prompt": "(8) ________生活再困难，爸爸也从来没有在困难面前低过头。",
+            "answer": [
+              "哪怕"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b07-i08"
+          },
+          {
+            "page": 182,
+            "prompt": "(9) 刚来时我各方面都不习惯，________我有几个好朋友，他们给了我很多帮助。",
+            "answer": [
+              "好在"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b07-i09"
+          },
+          {
+            "page": 182,
+            "prompt": "(10) ________我想去美国留学，后来才决定来中国的。",
+            "answer": [
+              "最初"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b07-i10"
+          },
+          {
+            "page": 182,
+            "prompt": "(11) 她喜欢当教师，她认为教师的工作比较________。",
+            "answer": [
+              "安定"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b07-i11"
+          },
+          {
+            "page": 182,
+            "prompt": "(12) 看她哭得这么________，我不知道怎么办好。",
+            "answer": [
+              "伤心"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b07-i12"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          182
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "B",
+        "origin": "source",
+        "items": [
+          {
+            "page": 182,
+            "prompt": "(1) 雨不但没有停，________下得更大了。",
+            "options": [
+              {
+                "id": "1",
+                "text": "但是"
+              },
+              {
+                "id": "2",
+                "text": "反而"
+              }
+            ],
+            "answer": [
+              "反而"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i01"
+          },
+          {
+            "page": 182,
+            "prompt": "(2) 雨没有停，________比刚才小多了。",
+            "options": [
+              {
+                "id": "1",
+                "text": "但是"
+              },
+              {
+                "id": "2",
+                "text": "反而"
+              }
+            ],
+            "answer": [
+              "但是"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i02"
+          },
+          {
+            "page": 182,
+            "prompt": "(3) ________再苦再累也要坚持下去。",
+            "options": [
+              {
+                "id": "1",
+                "text": "尽管"
+              },
+              {
+                "id": "2",
+                "text": "哪怕"
+              }
+            ],
+            "answer": [
+              "哪怕"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i03"
+          },
+          {
+            "page": 182,
+            "prompt": "(4) ________很苦很累，但是大家的心情都很愉快。",
+            "options": [
+              {
+                "id": "1",
+                "text": "尽管"
+              },
+              {
+                "id": "2",
+                "text": "哪怕"
+              }
+            ],
+            "answer": [
+              "尽管"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i04"
+          },
+          {
+            "page": 182,
+            "prompt": "(5) ________情况下，我星期六、星期日都在家。",
+            "options": [
+              {
+                "id": "1",
+                "text": "普通"
+              },
+              {
+                "id": "2",
+                "text": "一般"
+              }
+            ],
+            "answer": [
+              "一般"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i05"
+          },
+          {
+            "page": 182,
+            "prompt": "(6) 这个电影讲的是一个________人的故事。",
+            "options": [
+              {
+                "id": "1",
+                "text": "普通"
+              },
+              {
+                "id": "2",
+                "text": "一般"
+              }
+            ],
+            "answer": [
+              "普通"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b08-i06"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          182
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Hoàn thành câu",
+        "sourceHeading": "完成句子",
+        "origin": "source",
+        "instructions": "Hoàn thành các câu sau",
+        "items": [
+          {
+            "page": 183,
+            "prompt": "(1) 一个人在国外留学，要自己照顾自己，自己做饭吃，自己洗衣服，________。(总之)",
+            "answerSource": "model-suggested",
+            "id": "b09-i01",
+            "answer": [
+              "总之，什么事都得靠自己"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "(2) 他喝了很多酒，不能让他再开车了，________。(怕)",
+            "answerSource": "model-suggested",
+            "id": "b09-i02",
+            "answer": [
+              "怕他出事故"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "(3) 朋友想跟我借钱，可是我这个月的钱也不够用了，________。(为难)",
+            "answerSource": "model-suggested",
+            "id": "b09-i03",
+            "answer": [
+              "我觉得很为难"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "(4) 昨天晚上几乎一夜没睡，我真想找个地方睡一会儿，________。(哪怕……也……)",
+            "answerSource": "model-suggested",
+            "id": "b09-i04",
+            "answer": [
+              "哪怕只睡十分钟也好"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "(5) 妈妈总为我个人的事着急，可我想继续读书，________。(再说)",
+            "answerSource": "model-suggested",
+            "id": "b09-i05",
+            "answer": [
+              "再说我现在还不想结婚"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "(6) 这些名胜古迹我都去过，你是北京人________。(反而)",
+            "answerSource": "model-suggested",
+            "id": "b09-i06",
+            "answer": [
+              "反而没去过"
+            ]
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          183
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành bài hội thoại",
+        "sourceHeading": "完成会话",
+        "origin": "source",
+        "instructions": "Hoàn thành các đoạn hội thoại sau",
+        "items": [
+          {
+            "page": 183,
+            "prompt": "(1) A: 明天我们去爬山吧。\nB: 我不想去，星期一要考试，________。(总得)",
+            "answerSource": "model-suggested",
+            "id": "b10-i01",
+            "answer": [
+              "总得准备准备吧"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "(2) A: 你去机场送她吗？\nB: 应该送送她，可是我们明天________。(为难)",
+            "answerSource": "model-suggested",
+            "id": "b10-i02",
+            "answer": [
+              "还有考试，真让人为难"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "(3) A: 你这本书先借给我看看吧，________。(哪怕)\nB: 好吧，你拿去看吧。",
+            "answerSource": "model-suggested",
+            "id": "b10-i03",
+            "answer": [
+              "哪怕只借我一天也行"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "(4) A: 你不打算结婚了？\nB: 我还想继续读书，________。(再说)",
+            "answerSource": "model-suggested",
+            "id": "b10-i04",
+            "answer": [
+              "再说现在结婚还太早"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "(5) A: 她哭得那么伤心，快去安慰安慰她吧。\nB: 不用，过一会儿就好了，你一安慰，她________。(反而)",
+            "answerSource": "model-suggested",
+            "id": "b10-i05",
+            "answer": [
+              "反而会哭得更厉害"
+            ]
+          },
+          {
+            "page": 184,
+            "prompt": "(6) A: 北京的天气真怪，春天了，________。(反而)\nB: 每年春天都是这样，总要冷几天。",
+            "answerSource": "model-suggested",
+            "id": "b10-i06",
+            "answer": [
+              "天气反而更冷了"
+            ]
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          183,
+          184
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "ordering",
+        "title": "Liên kết câu thành đoạn văn",
+        "sourceHeading": "连句成段",
+        "origin": "source",
+        "instructions": "Liên kết các câu sau thành đoạn văn",
+        "items": [
+          {
+            "page": 184,
+            "prompt": "(1) A. 还说动物中鸟类的语言和人类的语言几乎一样多，虽然它们发出的只是不同的声音，还不能算作语言\nB. 报上说，世界上人类的语言有两千七百多种\nC. 报告中说，像人类那样，一种鸟类也爱学习别的鸟类的语言\nD. 动物学家通过考察，写出了一份有趣的鸟类语言的报告",
+            "options": [
+              {
+                "id": "A",
+                "text": "还说动物中鸟类的语言和人类的语言几乎一样多，虽然它们发出的只是不同的声音，还不能算作语言"
+              },
+              {
+                "id": "B",
+                "text": "报上说，世界上人类的语言有两千七百多种"
+              },
+              {
+                "id": "C",
+                "text": "报告中说，像人类那样，一种鸟类也爱学习别的鸟类的语言"
+              },
+              {
+                "id": "D",
+                "text": "动物学家通过考察，写出了一份有趣的鸟类语言的报告"
+              }
+            ],
+            "answer": [
+              "B",
+              "D",
+              "C",
+              "A"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 194,
+            "id": "b11-i01"
+          },
+          {
+            "page": 184,
+            "prompt": "(2) A. 因此，维护大气圈的良好状态已成为各国人民的共同要求\nB. 大气中的二氧化碳逐渐增加，地球表面散热作用越来越弱\nC. 科学家指出，目前，由于人类大量燃烧煤、石油、天然气\nD. 如果这样下去，地球上的气温可能会越来越高，严重影响人类的生存",
+            "options": [
+              {
+                "id": "A",
+                "text": "因此，维护大气圈的良好状态已成为各国人民的共同要求"
+              },
+              {
+                "id": "B",
+                "text": "大气中的二氧化碳逐渐增加，地球表面散热作用越来越弱"
+              },
+              {
+                "id": "C",
+                "text": "科学家指出，目前，由于人类大量燃烧煤、石油、天然气"
+              },
+              {
+                "id": "D",
+                "text": "如果这样下去，地球上的气温可能会越来越高，严重影响人类的生存"
+              }
+            ],
+            "answer": [
+              "C",
+              "B",
+              "D",
+              "A"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 194,
+            "id": "b11-i02"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          184
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 184,
+            "prompt": "(1) 哪怕今天怎么再忙，我都要把这本书看完。",
+            "answer": [
+              "哪怕今天再忙，我都要把这本书看完。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 194,
+            "id": "b12-i01"
+          },
+          {
+            "page": 184,
+            "prompt": "(2) 我们都喜欢看这个电影，他反而不喜欢。",
+            "answer": [
+              "我们都喜欢看这个电影，他却不喜欢。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 194,
+            "id": "b12-i02"
+          },
+          {
+            "page": 185,
+            "prompt": "(3) 日本同学说日语很容易学，我反而觉得很难学。",
+            "answerSource": "source-key",
+            "id": "b12-i03",
+            "answer": [
+              "日本同学说，日语很容易学，但是我觉得很难学。"
+            ],
+            "answerPage": 194
+          },
+          {
+            "page": 185,
+            "prompt": "(4) 现在春天了，天气不但不暖和，反而不冷。",
+            "answerSource": "source-key",
+            "id": "b12-i04",
+            "answer": [
+              "现在春天了，天气不但不暖和，反而很冷。"
+            ],
+            "answerPage": 194
+          },
+          {
+            "page": 185,
+            "prompt": "(5) 她没来过中国，反而想来中国。",
+            "answerSource": "source-key",
+            "id": "b12-i05",
+            "answer": [
+              "她没来过中国，很想来中国。"
+            ],
+            "answerPage": 194
+          },
+          {
+            "page": 185,
+            "prompt": "(6) 她考试不太好，觉得很没脸了。",
+            "answerSource": "source-key",
+            "id": "b12-i06",
+            "answer": [
+              "她考试不太好，觉得很没脸。",
+              "她考试不太好，觉得很丢人。"
+            ],
+            "answerPage": 194
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          184,
+          185
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "open-writing",
+        "title": "Biểu đạt theo tình huống",
+        "sourceHeading": "情景表达",
+        "origin": "source",
+        "instructions": "Biểu đạt theo tình huống",
+        "items": [
+          {
+            "page": 185,
+            "prompt": "A. 什么情况下说？\n(1) 你出国留学已经快一年了，什么时候让你觉得“挺难的”？什么时候“心情会好一点儿”？\n(2) 说说曾经让你感到“为难”的事。\n(3) 什么情况下你会觉得“伤心”？\n(4) 你有没有“心里挺苦”的时候？是什么时候？",
+            "id": "b13-i01",
+            "answer": [
+              "（1）刚到国外、听不懂课时觉得挺难的；收到家人的来信时心情会好一点儿。（2）两个朋友同时请我帮忙而我只能帮一个时，我感到很为难。（3）听到好朋友要离开的消息时，我会觉得伤心。（4）遇到困难又很想家时，我会觉得心里挺苦。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 185,
+            "prompt": "B. 下列情况怎么表达？\n(1) 离开家一年了，总觉得在外边没有在家好，怎么说？ (在家千日好，出门一时难)\n(2) 同学们都考上了大学，而自己没有考上，心情很不好。怎么说？ (实在没脸见同学朋友)\n(3) 谈了多年的女朋友吹了，心里很难受，怎么说？ (心里挺苦的)",
+            "id": "b13-i02",
+            "answer": [
+              "（1）在家千日好，出门一时难，我真想家啊。（2）大家都考上了大学，只有我没考上，我实在没脸见同学朋友。（3）女朋友和我分手了，我心里挺苦的。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          185
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "综合填空",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống",
+        "items": [
+          {
+            "page": 186,
+            "prompt": "徐霞客(Xú Xiákè)是中国古代有名①________旅行家、地理学家。②________从小就热爱大自然，特别爱读地理和探险游记一类的书，不少章节他都能背下③________。\n十九岁那年，徐霞客想外出游历考察，实现他从小立下的志愿，走遍中国的山山水水，考察大自然。但他又担心母亲年纪太大，无人照顾，心中有点儿犹豫，也④________为难。母亲看出了他的心思，就⑤________他说：“人常说，猪舍养不出千里马，花盆种不下万年松。好男儿志在四方。孩子，别管我，你走吧！”\n在母亲的支持下，他从太湖出发，翻过了五⑥________大山。每到一个地方都把自己看到的记录下来，后来写⑦________了《徐霞客游记》。这部书既是优秀的散文集，⑧________是重要的地理著作，在中国科学文化史上占有十分重要的地位。",
+            "answerSource": "source-key",
+            "id": "b14-i01",
+            "answer": [
+              "的",
+              "他",
+              "来",
+              "感到",
+              "对",
+              "座",
+              "出/成",
+              "又"
+            ],
+            "answerPage": 194
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          186
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 186,
+            "hanzi": "地理",
+            "pinyin": "dìlǐ",
+            "hanViet": "địa lý",
+            "meaning": "địa lý",
+            "id": "b15-i01"
+          },
+          {
+            "page": 186,
+            "hanzi": "探险",
+            "pinyin": "tànxiǎn",
+            "hanViet": "thám hiểm",
+            "meaning": "thám hiểm",
+            "id": "b15-i02"
+          },
+          {
+            "page": 186,
+            "hanzi": "游记",
+            "pinyin": "yóujì",
+            "hanViet": "du ký",
+            "meaning": "du ký (ghi chép về chuyến đi)",
+            "id": "b15-i03"
+          },
+          {
+            "page": 186,
+            "hanzi": "游历",
+            "pinyin": "yóulì",
+            "hanViet": "du lịch",
+            "meaning": "du ngoạn",
+            "id": "b15-i04"
+          },
+          {
+            "page": 186,
+            "hanzi": "志",
+            "pinyin": "zhì",
+            "hanViet": "chí",
+            "meaning": "chí hướng, ý chí",
+            "id": "b15-i05"
+          },
+          {
+            "page": 186,
+            "hanzi": "四方",
+            "pinyin": "sìfāng",
+            "hanViet": "tứ phương",
+            "meaning": "bốn phương",
+            "id": "b15-i06"
+          },
+          {
+            "page": 186,
+            "hanzi": "翻山",
+            "pinyin": "fān shān",
+            "hanViet": "phiên sơn",
+            "meaning": "trèo đèo, vượt núi",
+            "id": "b15-i07"
+          },
+          {
+            "page": 186,
+            "hanzi": "地位",
+            "pinyin": "dìwèi",
+            "hanViet": "địa vị",
+            "meaning": "địa vị",
+            "id": "b15-i08"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          186
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 172,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 173,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 174,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 175,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 176,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 177,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 178,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 179,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 180,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 181,
+        "blockIds": [
+          "b05",
+          "b06",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 182,
+        "blockIds": [
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 183,
+        "blockIds": [
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 184,
+        "blockIds": [
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 185,
+        "blockIds": [
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 186,
+        "blockIds": [
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v5/l13",
+    "sourceSha256": "a25bf2afd75b22898353ce42f3f43b71d980ff8d6cf40f38ac027b594072de57",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 243855,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 9925,
+        "endMs": 23830,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 25475,
+        "endMs": 27365,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 28125,
+        "endMs": 29845,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 30835,
+        "endMs": 34055,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 36005,
+        "endMs": 100655,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 102445,
+        "endMs": 104215,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 104965,
+        "endMs": 106855,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 107885,
+        "endMs": 110880,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 111745,
+        "endMs": 165055,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 165915,
+        "endMs": 168005,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 168845,
+        "endMs": 170795,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i12",
+        "startMs": 171645,
+        "endMs": 173560,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i13",
+        "startMs": 175025,
+        "endMs": 238595,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {},
+  "notes": {},
+  "approvals": {
+    "b11-i02": {
+      "itemId": "b11-i02",
+      "mode": "ordering",
+      "sourcePage": 194,
+      "expected": [
+        [
+          "C"
+        ],
+        [
+          "B"
+        ],
+        [
+          "D"
+        ],
+        [
+          "A"
+        ]
+      ],
+      "fingerprint": "[\"b11\",\"ordering\",\"b11-i02\",184,\"(2) A. 因此，维护大气圈的良好状态已成为各国人民的共同要求\\nB. 大气中的二氧化碳逐渐增加，地球表面散热作用越来越弱\\nC. 科学家指出，目前，由于人类大量燃烧煤、石油、天然气\\nD. 如果这样下去，地球上的气温可能会越来越高，严重影响人类的生存\",null,[{\"id\":\"A\",\"text\":\"因此，维护大气圈的良好状态已成为各国人民的共同要求\"},{\"id\":\"B\",\"text\":\"大气中的二氧化碳逐渐增加，地球表面散热作用越来越弱\"},{\"id\":\"C\",\"text\":\"科学家指出，目前，由于人类大量燃烧煤、石油、天然气\"},{\"id\":\"D\",\"text\":\"如果这样下去，地球上的气温可能会越来越高，严重影响人类的生存\"}],null,[\"C\",\"B\",\"D\",\"A\"],\"source-key\",194]"
+    },
+    "b14-i01": {
+      "itemId": "b14-i01",
+      "mode": "slots",
+      "sourcePage": 194,
+      "expected": [
+        [
+          "的"
+        ],
+        [
+          "他"
+        ],
+        [
+          "来"
+        ],
+        [
+          "感到"
+        ],
+        [
+          "对"
+        ],
+        [
+          "座"
+        ],
+        [
+          "出",
+          "成"
+        ],
+        [
+          "又"
+        ]
+      ],
+      "fingerprint": "[\"b14\",\"cloze\",\"b14-i01\",186,\"徐霞客(Xú Xiákè)是中国古代有名①________旅行家、地理学家。②________从小就热爱大自然，特别爱读地理和探险游记一类的书，不少章节他都能背下③________。\\n十九岁那年，徐霞客想外出游历考察，实现他从小立下的志愿，走遍中国的山山水水，考察大自然。但他又担心母亲年纪太大，无人照顾，心中有点儿犹豫，也④________为难。母亲看出了他的心思，就⑤________他说：“人常说，猪舍养不出千里马，花盆种不下万年松。好男儿志在四方。孩子，别管我，你走吧！”\\n在母亲的支持下，他从太湖出发，翻过了五⑥________大山。每到一个地方都把自己看到的记录下来，后来写⑦________了《徐霞客游记》。这部书既是优秀的散文集，⑧________是重要的地理著作，在中国科学文化史上占有十分重要的地位。\",null,null,null,[\"的\",\"他\",\"来\",\"感到\",\"对\",\"座\",\"出/成\",\"又\"],\"source-key\",194]"
+    }
+  }
+}

@@ -1,0 +1,1962 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v5/l12",
+    "titleHanzi": "第十二课 好人难当",
+    "titleVi": "Bài 12: Làm người ngay đâu dễ",
+    "pdfStart": 159,
+    "pdfEnd": 171,
+    "goals": [
+      "Nắm vững các từ mới về chủ đề tình huống giao tiếp.",
+      "Hiểu và vận dụng cấu trúc liên quan đến tình huống khó xử.",
+      "Luyện đọc hiểu qua bài văn về các tình huống 'làm người tốt'."
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Bài đọc",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "instructions": "Đọc bài khóa",
+        "items": [
+          {
+            "page": 159,
+            "hanzi": "忽然发现好人难当，尽管你是诚心诚意的，有时也难免吃力不讨好。",
+            "pinyin": "Hūrán fāxiàn hǎorén nándāng, jǐnguǎn nǐ shì chéngxīn chéngyì de, yǒushí yě nánmiǎn chīlì bù tǎohǎo.",
+            "meaning": "Đột nhiên phát hiện ra làm người tốt thật khó, mặc dù bạn hết lòng hết dạ, đôi khi cũng khó tránh khỏi làm việc vất vả mà không được đền đáp.",
+            "id": "b01-i01"
+          },
+          {
+            "page": 159,
+            "hanzi": "下班骑自行车回家，看到一个小男孩拿着一盒冰淇淋跑过马路，不小心摔倒了，冰淇淋飞出好远。小男孩趴在地上大哭，我连忙下车把他扶起来。这时从路旁的楼里跑出来一个女人，抱着孩子左看右看，一副心疼的样子，我想是孩子的妈妈，就安慰她说，小孩子摔一跤没关系。她双眼一瞪，对我吼道：“你骑车也不小心一点儿，这次没摔伤算你走运！”又指着地上的冰淇淋说：“赔了冰淇淋你可以走了！”",
+            "pinyin": "Xiàbān qí zìxíngchē huíjiā, kàndào yīgè xiǎo nánhái názhe yī hé bīngqílín pǎoguò mǎlù, bù xiǎoxīn shuāidǎo le, bīngqílín fēichū hǎo yuǎn. Xiǎonánhái pā zài dìshàng dàkū, wǒ liánmáng xiàchē bǎ tā fú qǐlái. Zhè shí cóng lùpáng de lóu lǐ pǎo chūlái yīgè nǚrén, bàozhe háizi zuǒkàn yòukàn, yī fù xīnténg de yàngzi, wǒ xiǎng shì háizi de māma, jiù ānwèi tā shuō, xiǎoháizi shuāi yī jiāo méiguānxì. Tā shuāngyǎn yī dèng, duì wǒ hǒu dào: “Nǐ qíchē yě bù xiǎoxīn yīdiǎnr, zhè cì méi shuāishāng suàn nǐ zǒuyùn!” Yòu zhǐzhe dìshàng de bīngqílín shuō: “Péile bīngqílín nǐ kěyǐ zǒu le!”",
+            "meaning": "Tan làm đạp xe về nhà, thấy một cậu bé cầm hộp kem chạy qua đường, không cẩn thận bị ngã, hộp kem bay ra xa. Cậu bé nằm trên đất khóc to, tôi vội vàng xuống xe đỡ nó dậy. Lúc này từ tòa nhà ven đường chạy ra một người phụ nữ, ôm lấy đứa trẻ xem đi xem lại, dáng vẻ rất xót xa, tôi nghĩ là mẹ đứa trẻ, liền an ủi cô ấy rằng trẻ con ngã một chút không sao đâu. Cô ấy trợn mắt, quát tôi: 'Anh đi xe cũng không cẩn thận chút nào, lần này không ngã bị thương là anh may mắn đấy!' Rồi chỉ vào hộp kem dưới đất nói: 'Đền hộp kem đi rồi anh có thể đi!'",
+            "id": "b01-i02"
+          },
+          {
+            "page": 160,
+            "hanzi": "上午还是晴天，中午却阴得厉害，好像要下雨。见邻居家的被子还在院子里晒着，心想，他们是双职工，恐怕不能回来收，就把被子抱进自己的单身宿舍里，免得被雨淋湿。",
+            "pinyin": "Shàngwǔ háishì qíngtiān, zhōngwǔ què yīn de lìhai, hǎoxiàng yào xiàyǔ. Jiàn línjū jiā de bèizi hái zài yuànzi lǐ shàizhe, xīnxiǎng, tāmen shì shuāngzhígōng, kǒngpà bùnéng huílái shōu, jiù bǎ bèizi bào jìn zìjǐ de dānshēn sùshè lǐ, miǎnde bèi yǔ línshī.",
+            "meaning": "Buổi sáng trời vẫn nắng, trưa lại âm u dữ dội, hình như muốn mưa. Thấy chăn của nhà hàng xóm vẫn phơi ở sân, nghĩ thầm, họ là công chức cả hai vợ chồng, e là không về kịp để thu, liền ôm chăn vào ký túc xá độc thân của mình, tránh bị mưa ướt.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 160,
+            "hanzi": "下午突然接到通知，要我陪领导去外地检查工作。第五天回到宿舍，才想起邻居家的被子。连忙去还，邻居却说，以为被小偷偷走了，就又买了一套新的。我只好向人家一遍又一遍地道歉。朋友们知道了，都说我是个“马大哈”。",
+            "pinyin": "Xiàwǔ túrán jiēdào tōngzhī, yào wǒ péi lǐngdǎo qù wàidì jiǎnchá gōngzuò. Dì wǔ tiān huí dào sùshè, cái xiǎngqǐ línjū jiā de bèizi. Liánmáng qù huán, línjū què shuō, yǐwéi bèi xiǎotōu tōu zǒu le, jiù yòu mǎi le yī tào xīn de. Wǒ zhǐhǎo xiàng rénjiā yībiàn yòu yībiàn de dàoqiàn. Péngyǒumen zhīdào le, dōu shuō wǒ shì gè “mǎdàhā”.",
+            "meaning": "Buổi chiều đột nhiên nhận thông báo, bảo tôi đi cùng lãnh đạo ra ngoài tỉnh kiểm tra công việc. Ngày thứ 5 về đến ký túc, mới nhớ ra chăn nhà hàng xóm. Vội vàng đi trả, hàng xóm lại nói, tưởng bị trộm mất rồi, nên đã mua một bộ mới. Tôi đành phải xin lỗi họ hết lần này đến lần khác. Bạn bè biết chuyện, đều nói tôi là kẻ 'đãng trí'.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 160,
+            "hanzi": "去逛公园，看见林荫道上一对青年男女手拉着手在散步，叫人好不羡慕。忽然发现姑娘的裙子后边拉链没拉上，很不好看。该不该告诉她？我犹豫着。游人越来越多，我替那姑娘着急，心一横就上前说",
+            "pinyin": "Qù guàng gōngyuán, kànjiàn línyīndào shàng yī duì qīngnián nánnǚ shǒu lāzhe shǒu zài sànbù, jiào rén hǎobù xiànmù. Hūrán fāxiàn gūniang de qúnzi hòubiān lāliàn méi lā shàng, hěn bù hǎokàn. Gāi bù gāi gàosù tā? Wǒ yóuyùzhe. Yóurén yuè lái yuè duō, wǒ tì nà gūniang zháojí, xīn yī héng jiù shàngqián shuō",
+            "meaning": "Đi dạo công viên, thấy trên đường rợp bóng cây một đôi nam nữ thanh niên tay nắm tay dạo bước, khiến người ta thật ngưỡng mộ. Đột nhiên phát hiện khóa váy phía sau của cô gái chưa kéo lên, rất không đẹp. Có nên bảo cô ấy không? Tôi đang do dự. Khách tham quan ngày càng nhiều, tôi lo lắng thay cho cô gái ấy, liền quyết tâm bước lên nói",
+            "id": "b01-i05"
+          },
+          {
+            "page": 161,
+            "hanzi": "了，那男的却把眼一瞪：“这么大的公园，这么多的风景你不看，却看人家姑娘的拉链，你无聊不无聊！”",
+            "pinyin": "le, nà nán de què bǎ yǎn yī dèng: “Zhème dà de gōngyuán, zhème duō de fēngjǐng nǐ bù kàn, què kàn rénjiā gūniang de lāliàn, nǐ wúliáo bù wúliáo!”",
+            "meaning": "rồi, gã đàn ông kia lại trợn mắt: 'Công viên lớn thế này, bao nhiêu cảnh đẹp anh không xem, lại đi nhìn khóa váy của người ta, anh có rảnh rỗi quá không!'",
+            "id": "b01-i06"
+          },
+          {
+            "page": 161,
+            "hanzi": "去修自行车时，一位漂亮的姑娘推着车过来打气，看她打了半天也打不进去，就说：“我来帮你打吧。”她连声道谢，说：“现在像你这样的好人真是不多了。”我听了十分得意，手中的气筒压得更加起劲，还想再和她多聊几句，不料，“嘭”的一声 —— 把车胎打爆了……",
+            "pinyin": "Qù xiū zìxíngchē shí, yī wèi piàoliang de gūniang tuīzhe chē guòlái dǎqì, kàn tā dǎ le bàntiān yě dǎ bù jìnqù, jiù shuō: “Wǒ lái bāng nǐ dǎ ba.” Tā liánshēng dàoxiè, shuō: “Xiànzài xiàng nǐ zhèyàng de hǎorén zhēnshi bù duō le.” Wǒ tīng le shífēn déyì, shǒuzhōng de qìtǒng yā de gèngjiā qǐjìn, hái xiǎng zài hé tā duō liáo jǐ jù, bùliào, “pēng” de yīshēng —— bǎ chētāi dǎbào le……",
+            "meaning": "Khi đi sửa xe đạp, một cô gái xinh đẹp đẩy xe lại bơm hơi, thấy cô ấy bơm nửa ngày cũng không vào, liền nói: 'Để tôi giúp cô bơm nhé.' Cô ấy liên tục cảm ơn, nói: 'Bây giờ người tốt như anh thật không nhiều nữa.' Tôi nghe xong rất đắc ý, cái bơm trong tay ấn mạnh hơn, còn muốn trò chuyện thêm với cô ấy vài câu, không ngờ, 'bùm' một tiếng —— làm nổ lốp xe...",
+            "id": "b01-i07"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          159,
+          160,
+          161
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "comprehension",
+        "title": "Trả lời câu hỏi",
+        "sourceHeading": "回答课文问题",
+        "origin": "source",
+        "instructions": "Trả lời các câu hỏi sau theo nội dung bài đọc",
+        "items": [
+          {
+            "page": 161,
+            "prompt": "(1) 那个孩子的妈妈为什么对他吼？",
+            "answerSource": "model-suggested",
+            "id": "b02-i01",
+            "answer": [
+              "她误以为作者骑车撞倒了她的孩子，还要求作者赔冰淇淋。"
+            ]
+          },
+          {
+            "page": 161,
+            "prompt": "(2) 朋友们为什么说他是“马大哈”？",
+            "answerSource": "model-suggested",
+            "id": "b02-i02",
+            "answer": [
+              "因为作者帮邻居收了被子，却因出差忘了及时归还，害得邻居以为被子被偷，又买了一套。"
+            ]
+          },
+          {
+            "page": 161,
+            "prompt": "(3) 在公园里他为什么被误解？",
+            "answerSource": "model-suggested",
+            "id": "b02-i03",
+            "answer": [
+              "他好心提醒姑娘裙子的拉链没拉上，姑娘的男朋友却误以为他故意看姑娘的拉链。"
+            ]
+          },
+          {
+            "page": 161,
+            "prompt": "(4) 他是怎么把姑娘的自行车胎打爆的？",
+            "answerSource": "model-suggested",
+            "id": "b02-i04",
+            "answer": [
+              "他帮姑娘给自行车打气，受到称赞后十分得意，越打越起劲，结果把车胎打爆了。"
+            ]
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          161
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí",
+        "origin": "source",
+        "items": [
+          {
+            "page": 161,
+            "hanzi": "尽管",
+            "pinyin": "jǐnguǎn",
+            "hanViet": "tận quản",
+            "wordType": "liên từ",
+            "meaning": "mặc dù, dù rằng",
+            "id": "b03-i01"
+          },
+          {
+            "page": 161,
+            "hanzi": "诚心诚意",
+            "pinyin": "chéngxīn chéngyì",
+            "hanViet": "thành tâm thành ý",
+            "wordType": "tính từ",
+            "meaning": "thực lòng chân thành",
+            "id": "b03-i02"
+          },
+          {
+            "page": 162,
+            "hanzi": "难免",
+            "pinyin": "nánmiǎn",
+            "hanViet": "nan miễn",
+            "wordType": "tính từ",
+            "meaning": "khó tránh",
+            "id": "b03-i03"
+          },
+          {
+            "page": 162,
+            "hanzi": "吃力不讨好",
+            "pinyin": "chīlì bù tǎohǎo",
+            "hanViet": "ngật lực bất thảo hảo",
+            "wordType": "thành ngữ",
+            "meaning": "nhọc lòng mà chẳng nên công cán gì",
+            "id": "b03-i04"
+          },
+          {
+            "page": 162,
+            "hanzi": "吃力",
+            "pinyin": "chīlì",
+            "hanViet": "ngật lực",
+            "wordType": "tính từ",
+            "meaning": "vất vả, khó nhọc",
+            "id": "b03-i05"
+          },
+          {
+            "page": 162,
+            "hanzi": "讨好",
+            "pinyin": "tǎohǎo",
+            "hanViet": "thảo hảo",
+            "wordType": "động từ",
+            "meaning": "nịnh bợ, làm vui lòng",
+            "id": "b03-i06"
+          },
+          {
+            "page": 162,
+            "hanzi": "趴",
+            "pinyin": "pā",
+            "hanViet": "bát",
+            "wordType": "động từ",
+            "meaning": "nằm sấp, bò xoài",
+            "id": "b03-i07"
+          },
+          {
+            "page": 162,
+            "hanzi": "心疼",
+            "pinyin": "xīnténg",
+            "hanViet": "tâm đông",
+            "wordType": "động từ",
+            "meaning": "đau lòng, xót",
+            "id": "b03-i08"
+          },
+          {
+            "page": 162,
+            "hanzi": "安慰",
+            "pinyin": "ānwèi",
+            "hanViet": "an ủi",
+            "wordType": "động từ, danh từ",
+            "meaning": "an ủi",
+            "id": "b03-i09"
+          },
+          {
+            "page": 162,
+            "hanzi": "双",
+            "pinyin": "shuāng",
+            "hanViet": "song",
+            "wordType": "lượng từ",
+            "meaning": "cặp, đôi",
+            "id": "b03-i10"
+          },
+          {
+            "page": 162,
+            "hanzi": "瞪",
+            "pinyin": "dèng",
+            "hanViet": "trừng",
+            "wordType": "động từ",
+            "meaning": "trừng mắt",
+            "id": "b03-i11"
+          },
+          {
+            "page": 162,
+            "hanzi": "吼",
+            "pinyin": "hǒu",
+            "hanViet": "hống",
+            "wordType": "động từ",
+            "meaning": "gào, rống, thét",
+            "id": "b03-i12"
+          },
+          {
+            "page": 162,
+            "hanzi": "道",
+            "pinyin": "dào",
+            "hanViet": "đạo",
+            "wordType": "động từ",
+            "meaning": "nói, thưa",
+            "id": "b03-i13"
+          },
+          {
+            "page": 162,
+            "hanzi": "走运",
+            "pinyin": "zǒuyùn",
+            "hanViet": "tẩu vận",
+            "wordType": "động từ",
+            "meaning": "gặp may",
+            "id": "b03-i14"
+          },
+          {
+            "page": 162,
+            "hanzi": "指",
+            "pinyin": "zhǐ",
+            "hanViet": "chỉ",
+            "wordType": "động từ",
+            "meaning": "chỉ",
+            "id": "b03-i15"
+          },
+          {
+            "page": 162,
+            "hanzi": "赔",
+            "pinyin": "péi",
+            "hanViet": "bồi",
+            "wordType": "động từ",
+            "meaning": "đền",
+            "id": "b03-i16"
+          },
+          {
+            "page": 162,
+            "hanzi": "晴",
+            "pinyin": "qíng",
+            "hanViet": "thanh",
+            "wordType": "tính từ",
+            "meaning": "nắng, trong lành",
+            "id": "b03-i17"
+          },
+          {
+            "page": 162,
+            "hanzi": "阴",
+            "pinyin": "yīn",
+            "hanViet": "âm",
+            "wordType": "tính từ",
+            "meaning": "u ám, mây mù",
+            "id": "b03-i18"
+          },
+          {
+            "page": 162,
+            "hanzi": "被子",
+            "pinyin": "bèizi",
+            "hanViet": "bị tử",
+            "wordType": "danh từ",
+            "meaning": "cái chăn",
+            "id": "b03-i19"
+          },
+          {
+            "page": 162,
+            "hanzi": "双职工",
+            "pinyin": "shuāngzhígōng",
+            "hanViet": "song chức công",
+            "wordType": "danh từ",
+            "meaning": "vợ chồng công chức",
+            "id": "b03-i20"
+          },
+          {
+            "page": 162,
+            "hanzi": "收",
+            "pinyin": "shōu",
+            "hanViet": "thu",
+            "wordType": "động từ",
+            "meaning": "thu, nhận",
+            "id": "b03-i21"
+          },
+          {
+            "page": 162,
+            "hanzi": "单身",
+            "pinyin": "dānshēn",
+            "hanViet": "đơn thân",
+            "wordType": "danh từ",
+            "meaning": "độc thân",
+            "id": "b03-i22"
+          },
+          {
+            "page": 162,
+            "hanzi": "免得",
+            "pinyin": "miǎnde",
+            "hanViet": "miễn đắc",
+            "wordType": "liên từ",
+            "meaning": "tránh để, khỏi phải",
+            "id": "b03-i23"
+          },
+          {
+            "page": 162,
+            "hanzi": "以为",
+            "pinyin": "yǐwéi",
+            "hanViet": "dĩ vi",
+            "wordType": "động từ",
+            "meaning": "nghĩ là, tưởng là",
+            "id": "b03-i24"
+          },
+          {
+            "page": 162,
+            "hanzi": "道歉",
+            "pinyin": "dàoqiàn",
+            "hanViet": "đạo khiêm",
+            "wordType": "động từ",
+            "meaning": "xin lỗi",
+            "id": "b03-i25"
+          },
+          {
+            "page": 163,
+            "hanzi": "马大哈",
+            "pinyin": "mǎdàhā",
+            "hanViet": "mã đại cáp",
+            "wordType": "danh từ",
+            "meaning": "người đãng trí",
+            "id": "b03-i26"
+          },
+          {
+            "page": 163,
+            "hanzi": "逛",
+            "pinyin": "guàng",
+            "hanViet": "cuống",
+            "wordType": "động từ",
+            "meaning": "dạo chơi",
+            "id": "b03-i27"
+          },
+          {
+            "page": 163,
+            "hanzi": "林荫道",
+            "pinyin": "línyīndào",
+            "hanViet": "lâm ấm đạo",
+            "wordType": "danh từ",
+            "meaning": "đường rợp bóng cây",
+            "id": "b03-i28"
+          },
+          {
+            "page": 163,
+            "hanzi": "好不",
+            "pinyin": "hǎobù",
+            "hanViet": "hảo bất",
+            "wordType": "phó từ",
+            "meaning": "rất, vô cùng",
+            "id": "b03-i29"
+          },
+          {
+            "page": 163,
+            "hanzi": "拉链",
+            "pinyin": "lāliàn",
+            "hanViet": "lạp liên",
+            "wordType": "danh từ",
+            "meaning": "khóa kéo",
+            "id": "b03-i30"
+          },
+          {
+            "page": 163,
+            "hanzi": "横",
+            "pinyin": "héng",
+            "hanViet": "hoành",
+            "wordType": "động từ",
+            "meaning": "quyết tâm, liều",
+            "id": "b03-i31"
+          },
+          {
+            "page": 163,
+            "hanzi": "推",
+            "pinyin": "tuī",
+            "hanViet": "suy",
+            "wordType": "động từ",
+            "meaning": "đẩy",
+            "id": "b03-i32"
+          },
+          {
+            "page": 163,
+            "hanzi": "打气",
+            "pinyin": "dǎqì",
+            "hanViet": "đả khí",
+            "wordType": "động từ",
+            "meaning": "bơm hơi",
+            "id": "b03-i33"
+          },
+          {
+            "page": 163,
+            "hanzi": "连声",
+            "pinyin": "liánshēng",
+            "hanViet": "liên thanh",
+            "wordType": "phó từ",
+            "meaning": "luôn miệng",
+            "id": "b03-i34"
+          },
+          {
+            "page": 163,
+            "hanzi": "道谢",
+            "pinyin": "dàoxiè",
+            "hanViet": "đạo tạ",
+            "wordType": "động từ",
+            "meaning": "cảm ơn",
+            "id": "b03-i35"
+          },
+          {
+            "page": 163,
+            "hanzi": "得意",
+            "pinyin": "déyì",
+            "hanViet": "đắc ý",
+            "wordType": "tính từ",
+            "meaning": "đắc ý",
+            "id": "b03-i36"
+          },
+          {
+            "page": 163,
+            "hanzi": "气筒",
+            "pinyin": "qìtǒng",
+            "hanViet": "khí đồng",
+            "wordType": "danh từ",
+            "meaning": "cái bơm",
+            "id": "b03-i37"
+          },
+          {
+            "page": 163,
+            "hanzi": "压",
+            "pinyin": "yā",
+            "hanViet": "áp",
+            "wordType": "động từ",
+            "meaning": "ấn",
+            "id": "b03-i38"
+          },
+          {
+            "page": 163,
+            "hanzi": "更加",
+            "pinyin": "gèngjiā",
+            "hanViet": "cánh gia",
+            "wordType": "phó từ",
+            "meaning": "càng, thêm",
+            "id": "b03-i39"
+          },
+          {
+            "page": 163,
+            "hanzi": "起劲",
+            "pinyin": "qǐjìn",
+            "hanViet": "khởi kình",
+            "wordType": "tính từ",
+            "meaning": "hăng hái",
+            "id": "b03-i40"
+          },
+          {
+            "page": 163,
+            "hanzi": "嘭",
+            "pinyin": "pēng",
+            "hanViet": "bành",
+            "wordType": "tượng thanh",
+            "meaning": "bụp",
+            "id": "b03-i41"
+          },
+          {
+            "page": 163,
+            "hanzi": "车胎",
+            "pinyin": "chētāi",
+            "hanViet": "xa thai",
+            "wordType": "danh từ",
+            "meaning": "lốp xe",
+            "id": "b03-i42"
+          },
+          {
+            "page": 163,
+            "hanzi": "爆",
+            "pinyin": "bào",
+            "hanViet": "bạo",
+            "wordType": "động từ",
+            "meaning": "nổ",
+            "id": "b03-i43"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          161,
+          162,
+          163
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì",
+        "origin": "source",
+        "items": [
+          {
+            "page": 163,
+            "title": "吃力不讨好",
+            "explanation": "Vì sự việc nào đó mà bỏ ra nhiều thời gian và tâm trí nhưng lại không được đánh giá cao.",
+            "id": "b04-i01"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          163
+        ]
+      },
+      {
+        "kind": "other",
+        "format": "note",
+        "title": "Ghi chú từ vựng (tiếp theo)",
+        "sourceHeading": "(二) 心一横",
+        "origin": "source",
+        "instructions": "Giải thích ngữ pháp/từ vựng",
+        "items": [
+          {
+            "page": 164,
+            "hanzi": "心一横",
+            "pinyin": "xīn yī hèng",
+            "meaning": "Hạ quyết tâm, bất chấp tất cả.",
+            "explanation": "Biểu thị sự hạ quyết tâm, không màng đến hậu quả.",
+            "id": "b05-i01"
+          },
+          {
+            "page": 164,
+            "hanzi": "好不羡慕",
+            "pinyin": "hǎo bù xiànmù",
+            "meaning": "Rất ngưỡng mộ.",
+            "explanation": "Cấu trúc \"好不 + tính từ\" mang nghĩa khẳng định tương đương với \"rất + tính từ\" (rất...). Thường dùng với tính từ hai âm tiết.",
+            "id": "b05-i02"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          164
+        ]
+      },
+      {
+        "kind": "wordUsage",
+        "format": "word-usage",
+        "title": "Cách dùng từ",
+        "sourceHeading": "四 词语用法 Cíyǔ yòngfǎ",
+        "origin": "source",
+        "items": [
+          {
+            "page": 164,
+            "title": "尽管",
+            "hanzi": "尽管",
+            "pinyin": "jǐnguǎn",
+            "meaning": "Dù rằng, mặc dù; cứ tự nhiên/thoải mái",
+            "explanation": "Dùng để biểu thị sự nhượng bộ (mặc dù) hoặc biểu thị không có hạn chế, có thể thoải mái làm gì đó.",
+            "examples": [
+              {
+                "hanzi": "尽管他最近身体不太好，但是仍坚持工作。",
+                "pinyin": "Jǐnguǎn tā zuìjìn shēntǐ bù tài hǎo, dànshì réng jiānchí gōngzuò.",
+                "meaning": "Mặc dù gần đây sức khỏe anh ấy không tốt lắm, nhưng vẫn kiên trì làm việc.",
+                "segments": [
+                  {
+                    "text": "尽管",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "最近",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "身体",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不太好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "但是",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "仍",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "坚持",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "工作",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你们有问题尽管问老师。",
+                "pinyin": "Nǐmen yǒu wèntí jǐnguǎn wèn lǎoshī.",
+                "meaning": "Các bạn có vấn đề gì cứ thoải mái hỏi thầy giáo.",
+                "segments": [
+                  {
+                    "text": "你们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "问题",
+                    "role": "object"
+                  },
+                  {
+                    "text": "尽管",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "问",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "老师",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          },
+          {
+            "page": 164,
+            "title": "难免",
+            "hanzi": "难免",
+            "pinyin": "nánmiǎn",
+            "meaning": "Khó tránh",
+            "explanation": "Biểu thị tình huống khó tránh khỏi, thường đặt trước động từ và đi kèm với \"要\" hoặc \"会\".",
+            "examples": [
+              {
+                "hanzi": "做事不认真就难免要出问题。",
+                "pinyin": "Zuòshì bù rènzhēn jiù nánmiǎn yào chū wèntí.",
+                "meaning": "Làm việc không nghiêm túc thì khó tránh khỏi việc xảy ra vấn đề.",
+                "segments": [
+                  {
+                    "text": "做事",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "认真",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "就",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "难免",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "要",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "出",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "问题",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i02"
+          },
+          {
+            "page": 165,
+            "title": "恐怕",
+            "hanzi": "恐怕",
+            "pinyin": "kǒngpà",
+            "meaning": "Sợ rằng, e là, có lẽ",
+            "explanation": "Dùng để đánh giá tình hình, biểu thị sự lo lắng của người nói. Đóng vai trò như trạng từ.",
+            "examples": [
+              {
+                "hanzi": "我们快走吧，恐怕要下雨。",
+                "pinyin": "Wǒmen kuài zǒu ba, kǒngpà yào xiàyǔ.",
+                "meaning": "Chúng ta đi nhanh thôi, sợ là sắp mưa rồi.",
+                "segments": [
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "快",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "走",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "恐怕",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "要",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "下雨",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i03"
+          },
+          {
+            "page": 165,
+            "title": "免得",
+            "hanzi": "免得",
+            "pinyin": "miǎnde",
+            "meaning": "Tránh, nhằm tránh",
+            "explanation": "Dùng ở vế câu thứ hai để chỉ ra rằng với hành động ở vế trước, có thể tránh được điều không mong muốn.",
+            "examples": [
+              {
+                "hanzi": "骑车上街一定要小心，免得发生事故。",
+                "pinyin": "Qíchē shàngjiē yīdìng yào xiǎoxīn, miǎnde fāshēng shìgù.",
+                "meaning": "Đi xe đạp ra đường nhất định phải cẩn thận, tránh xảy ra tai nạn.",
+                "segments": [
+                  {
+                    "text": "骑车",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上街",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一定",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "要",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "小心",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "免得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "发生",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "事故",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i04"
+          },
+          {
+            "page": 165,
+            "title": "以为",
+            "hanzi": "以为",
+            "pinyin": "yǐwéi",
+            "meaning": "Cho rằng, tưởng rằng",
+            "explanation": "Dùng sau khi người nói nhận ra phán đoán của mình không phù hợp với thực tế.",
+            "examples": [
+              {
+                "hanzi": "你没有回国呀，我以为你回国了呢。",
+                "pinyin": "Nǐ méiyǒu huíguó ya, wǒ yǐwéi nǐ huíguó le ne.",
+                "meaning": "Bạn chưa về nước à, tôi cứ tưởng bạn về nước rồi chứ.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "没有",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "回国",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "呀",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "以为",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "回国",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i05"
+          },
+          {
+            "page": 165,
+            "title": "来",
+            "hanzi": "来",
+            "pinyin": "lái",
+            "meaning": "Lấy, làm (để thay thế cho một động từ cụ thể)",
+            "explanation": "Dùng trước một động từ khác để biểu thị sắp làm việc gì đó.",
+            "examples": [
+              {
+                "hanzi": "我来帮你拿。",
+                "pinyin": "Wǒ lái bāng nǐ ná.",
+                "meaning": "Để tôi giúp bạn cầm (lấy) nhé.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "来",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "帮",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "object"
+                  },
+                  {
+                    "text": "拿",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i06"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          164,
+          165
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Phát âm và thanh điệu",
+        "sourceHeading": "五 练习 Liànxí",
+        "origin": "source",
+        "instructions": "Phân biệt âm, thanh điệu",
+        "items": [
+          {
+            "page": 166,
+            "prompt": "Đọc các từ sau:",
+            "columns": [
+              "Từ 1",
+              "Phiên âm 1",
+              "Từ 2",
+              "Phiên âm 2"
+            ],
+            "rows": [
+              [
+                "诚心",
+                "chéngxīn",
+                "称心",
+                "chènxīn"
+              ],
+              [
+                "难免",
+                "nánmiǎn",
+                "南边",
+                "nánbian"
+              ],
+              [
+                "吃力",
+                "chīlì",
+                "视力",
+                "shìlì"
+              ],
+              [
+                "单身",
+                "dānshēn",
+                "担心",
+                "dānxīn"
+              ],
+              [
+                "以为",
+                "yǐwéi",
+                "意味",
+                "yìwèi"
+              ],
+              [
+                "安慰",
+                "ānwèi",
+                "安危",
+                "ānwēi"
+              ],
+              [
+                "得意",
+                "déyì",
+                "特意",
+                "tèyì"
+              ]
+            ],
+            "id": "b07-i01"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          166
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Đọc hiểu tục ngữ",
+        "sourceHeading": "五 练习 Liànxí",
+        "origin": "source",
+        "instructions": "Đọc to các câu tục ngữ sau",
+        "items": [
+          {
+            "page": 166,
+            "hanzi": "有理走遍天下，无理寸步难行。",
+            "pinyin": "Yǒu lǐ zǒu biàn tiān xià, Wú lǐ cùn bù nán xíng.",
+            "id": "b08-i01"
+          },
+          {
+            "page": 166,
+            "hanzi": "真金不怕火炼。",
+            "pinyin": "Zhēn jīn bú pà huǒ liàn.",
+            "id": "b08-i02"
+          },
+          {
+            "page": 166,
+            "hanzi": "有志者事竟成。",
+            "pinyin": "Yǒu zhì zhě shì jìng chéng.",
+            "id": "b08-i03"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          166
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Đọc cụm từ",
+        "sourceHeading": "五 练习 Liànxí",
+        "origin": "source",
+        "items": [
+          {
+            "page": 166,
+            "hanzi": "别摔着  别碰着  别扎着  拉上拉链  拉开拉链  拉上窗帘  诚心诚意  真心真意  一心一意",
+            "id": "b09-i01"
+          },
+          {
+            "page": 167,
+            "hanzi": "去逛公园  去逛商店  去逛书店  好不羡慕  好不得意  好不高兴  十分得意  十分满意  十分满足  打不进去气  踢不进去球  看不进去书",
+            "id": "b09-i02"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          166,
+          167
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền từ vào chỗ trống",
+        "sourceHeading": "3 选词填空",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "羡慕"
+          },
+          {
+            "id": "w2",
+            "text": "免得"
+          },
+          {
+            "id": "w3",
+            "text": "走运"
+          },
+          {
+            "id": "w4",
+            "text": "难免"
+          },
+          {
+            "id": "w5",
+            "text": "吃力"
+          },
+          {
+            "id": "w6",
+            "text": "以为"
+          },
+          {
+            "id": "w7",
+            "text": "诚心诚意"
+          },
+          {
+            "id": "w8",
+            "text": "安慰"
+          }
+        ],
+        "items": [
+          {
+            "page": 167,
+            "prompt": "(1) 她是________想帮助你，你不要辜负（gūfù）了她的好心。",
+            "id": "b10-i01",
+            "answer": [
+              "诚心诚意"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(2) 刚到一个新环境，________有点儿不习惯。过一段时间就好了。",
+            "id": "b10-i02",
+            "answer": [
+              "难免"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(3) 她学习上有点儿________。",
+            "id": "b10-i03",
+            "answer": [
+              "吃力"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(4) 你要去不了就快给他打个电话，________他等你。",
+            "id": "b10-i04",
+            "answer": [
+              "免得"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(5) 不要________你不懂的别人也不懂。",
+            "id": "b10-i05",
+            "answer": [
+              "以为"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(6) 我感到难过的时候，她总来________我。",
+            "id": "b10-i06",
+            "answer": [
+              "安慰"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(7) 我真________他，这么年轻就取得这么大的成绩。",
+            "id": "b10-i07",
+            "answer": [
+              "羡慕"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(8) 这场球他们队不太________，有几个该进的球都没有踢进去。",
+            "id": "b10-i08",
+            "answer": [
+              "走运"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          167
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Hoàn thành câu",
+        "sourceHeading": "4 完成句子",
+        "origin": "source",
+        "items": [
+          {
+            "page": 167,
+            "prompt": "(1) 学习汉语真不容易，尽管很努力，__________。（难免）",
+            "id": "b11-i01",
+            "answer": [
+              "也难免会犯错误"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(2) __________，但是她仍然坚持了下来。（尽管）",
+            "id": "b11-i02",
+            "answer": [
+              "尽管遇到了很多困难"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(3) 外边很冷，出门一定要多穿点儿，__________。（免得）",
+            "id": "b11-i03",
+            "answer": [
+              "免得感冒"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(4) 你看天阴得多厉害，__________。（恐怕）",
+            "id": "b11-i04",
+            "answer": [
+              "恐怕要下雨了"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(5) __________，原来她也是老师。（以为）",
+            "id": "b11-i05",
+            "answer": [
+              "我以为她是学生"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 167,
+            "prompt": "(6) __________，没想到你回来得这么早。（以为）",
+            "id": "b11-i06",
+            "answer": [
+              "我以为你晚上才回来"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          167
+        ]
+      },
+      {
+        "id": "b17",
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành bài hội thoại",
+        "sourceHeading": "5 完成会话 Complete the following dialogues",
+        "pages": [
+          167,
+          168
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b17-i01",
+            "page": 167,
+            "prompt": "(1) A: 有的句子我听得懂，但是说不出来。\nB: ________。（难免）",
+            "answer": [
+              "初学外语，这都是难免的"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b17-i02",
+            "page": 168,
+            "prompt": "(2) A: 你听天气预报了没有，今天有雨吗？\nB: 有雨，你带上雨伞吧，________。（免得）",
+            "answer": [
+              "免得被雨淋湿"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b17-i03",
+            "page": 168,
+            "prompt": "(3) A: 我不是中国人，不知道这个地方。\nB: 对不起，________。（以为）",
+            "answer": [
+              "我以为你是中国人呢"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b17-i04",
+            "page": 168,
+            "prompt": "(4) A: 今天下午的会你能参加吗？\nB: ________。（恐怕）",
+            "answer": [
+              "恐怕不能参加了，我下午还有课"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b17-i05",
+            "page": 168,
+            "prompt": "(5) A: 他年龄大了，学习外语有点儿吃力。\nB: ________。（尽管）",
+            "answer": [
+              "尽管有点儿吃力，他还是坚持学习"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b17-i06",
+            "page": 168,
+            "prompt": "(6) A: 这个箱子太重了，我提不动。\nB: 我________。（来）",
+            "answer": [
+              "我来帮你提吧"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "instructions": "Hoàn thành các đoạn hội thoại sau"
+      },
+      {
+        "kind": "exercises",
+        "format": "ordering",
+        "title": "Liên kết câu thành đoạn văn",
+        "sourceHeading": "6 连句成段 Link the following sentences into paragraphs",
+        "origin": "source",
+        "instructions": "Liên kết các câu sau thành đoạn văn",
+        "items": [
+          {
+            "id": "b12-i02",
+            "page": 168,
+            "prompt": "(1) A. 雷锋（Léi Fēng）能够成为中国人心中的英雄，主要是因为他有助人为乐的品质\nB. 雷锋告诉了我们人生的全部意义：自己活着是为了让别人生活得更美好\nC. 你问我，我是一个外国老板，为什么我的桌子上会摆着一个雷锋的雕像（diāoxiàng：statue）\nD. 我想，你如果知道雷锋是谁，你如果看过这本书，你就会明白，为什么雷锋能受到中国人的称赞，为什么我这个老外也要向雷锋学习\nE. 你就会找到问题的答案，说不定你也会对书中的主人公雷锋这个人产生兴趣",
+            "options": [
+              {
+                "id": "A",
+                "text": "雷锋（Léi Fēng）能够成为中国人心中的英雄，主要是因为他有助人为乐的品质"
+              },
+              {
+                "id": "B",
+                "text": "雷锋告诉了我们人生的全部意义：自己活着是为了让别人生活得更美好"
+              },
+              {
+                "id": "C",
+                "text": "你问我，我是一个外国老板，为什么我的桌子上会摆着一个雷锋的雕像（diāoxiàng：statue）"
+              },
+              {
+                "id": "D",
+                "text": "我想，你如果知道雷锋是谁，你如果看过这本书，你就会明白，为什么雷锋能受到中国人的称赞，为什么我这个老外也要向雷锋学习"
+              },
+              {
+                "id": "E",
+                "text": "你就会找到问题的答案，说不定你也会对书中的主人公雷锋这个人产生兴趣"
+              }
+            ],
+            "answer": [
+              "C",
+              "D",
+              "E",
+              "A",
+              "B"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 193
+          },
+          {
+            "page": 168,
+            "prompt": "(2) A. 站在地上望它，它像一个大盖子\nB. 很好地保护着我们的地球，使我们人类能够在这里生存\nC. 大气层是贴近地球表面的一层空气\nD. 它不仅把地球装饰得这么美丽，而且还是一道天然的保护层\nE. 飞到别的星球上看它，它像盖住地球的一层轻纱",
+            "options": [
+              {
+                "id": "A",
+                "text": "站在地上望它，它像一个大盖子"
+              },
+              {
+                "id": "B",
+                "text": "很好地保护着我们的地球，使我们人类能够在这里生存"
+              },
+              {
+                "id": "C",
+                "text": "大气层是贴近地球表面的一层空气"
+              },
+              {
+                "id": "D",
+                "text": "它不仅把地球装饰得这么美丽，而且还是一道天然的保护层"
+              },
+              {
+                "id": "E",
+                "text": "飞到别的星球上看它，它像盖住地球的一层轻纱"
+              }
+            ],
+            "answer": [
+              "C",
+              "A",
+              "E",
+              "D",
+              "B"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 193,
+            "id": "b12-i01"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          168,
+          169
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "7 改错句 Correct the sentences",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 169,
+            "prompt": "(1) 他得意他的汉语说得很好。",
+            "answer": [
+              "他的汉语说得很好，他很得意。",
+              "他感到得意的是自己的汉语说得不错。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 193,
+            "id": "b13-i01"
+          },
+          {
+            "page": 169,
+            "prompt": "(2) 我要赶快交作业及时，免得老师批评。",
+            "answer": [
+              "我要赶快交作业，免得老师批评。",
+              "我要按时交作业，免得老师批评。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 193,
+            "id": "b13-i02"
+          },
+          {
+            "page": 169,
+            "prompt": "(3) 纪念碑前的鲜花表示人们对烈士人的羡慕。",
+            "answer": [
+              "纪念碑前的鲜花表示人们对烈士们的悼念。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 193,
+            "id": "b13-i03"
+          },
+          {
+            "page": 169,
+            "prompt": "(4) 我很吃力地考试，但是成绩不太好。",
+            "answer": [
+              "尽管我很努力，但是考试的成绩不太好。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 193,
+            "id": "b13-i04"
+          },
+          {
+            "page": 169,
+            "prompt": "(5) 你再告诉他，难免他忘了。",
+            "answer": [
+              "你再提醒他一声，免得他忘了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 193,
+            "id": "b13-i05"
+          },
+          {
+            "page": 169,
+            "prompt": "(6) 因为我碰了他，赶快道歉他说：“对不起。”",
+            "answer": [
+              "我碰了他一下，连忙说了声：“对不起。”"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 193,
+            "id": "b13-i06"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          169
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Biểu đạt theo tình huống",
+        "sourceHeading": "8 情景表达 Language and context",
+        "origin": "source",
+        "instructions": "Biểu đạt theo tình huống",
+        "items": [
+          {
+            "page": 169,
+            "prompt": "A. 下列句子什么时候说？\n(1) 这真是吃力不讨好。\n(2) 我连忙向她道歉。\n(3) 你真是个“马大哈”。",
+            "id": "b14-i01",
+            "answer": [
+              "（1）好心帮助别人却受到责备时。（2）发现自己给别人造成麻烦，赶紧赔礼时。（3）朋友因为粗心忘了重要的事情时。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 169,
+            "prompt": "B. 遇到下列情况怎么说？\n(1) 丈夫要出门，妻子要他带上雨伞，怎么说？ （免得）\n(2) 有人问你，玛丽今天回来不回来，你认为她可能回不来，怎么说？ （恐怕）\n(3) 你想今天是星期三，实际上是星期四，怎么说？ （以为）",
+            "id": "b14-i02",
+            "answer": [
+              "（1）带上雨伞吧，免得被雨淋湿。（2）我想玛丽今天恐怕回不来了。（3）我还以为今天是星期三呢，原来是星期四。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          169,
+          170
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "9 综合填空 Fill in the blanks",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống",
+        "wordBank": [],
+        "items": [
+          {
+            "page": 170,
+            "prompt": "春天的故事\n听到门响，知道丈夫回来①_______。\n“晚上车顺利吧？”\n没有回答，想是有话要说，我便抬起头来。\n“挺顺利的。”丈夫说。目光却望②_______窗外。\n“车上有一个女孩儿，好像没来过这边儿，问方村还有几站，我告诉了她，一起下车后，见她犹犹豫豫地四处张望，我很想问她去哪儿，为她指路或送她一段。可是还是走开了。怕她把我③_______坏人，搞得不愉快。”\n说完了，丈夫那表情好像做错了什么事似的，没再说话。\n窗外，雨还在轻轻地下着，风吹了进来。今年的春天有些特别，代替往年那漫天黄风的是几场不大不小的春雨。虽然人们有点儿抱怨，但那树枝却诚心诚意地绿了起来。不知不觉中，我的心里突然有一股不是痛苦，不是甜蜜，不是感伤，不是欣喜的滋味。\n几天前，也是这样一个下雨的晚上，从朋友家出④_______，到车站坐车回家。在风雨中我拉紧了衣领，来回走着，着急地等着车，心想，车来之前一定会被淋成个落汤鸡。忽听身旁一个很低却很清晰的男声说：“站到这个伞下来吧。”我忽然收住了脚，“哦，不！”我本能地回答那黑暗中的声音，却没再动。陌生男人转过脸对着马路，过了几秒钟又说：“站过来吧！雨下⑤_______这么大！”\n不知是这声音里的命令意味，还是那高大的个子在沉默中显示的魅力，⑥_______我产生了想冒险的冲动，于是迈了一步站到了他的伞下。听得到自己心里咚咚直跳，装作很镇静地抬头看看那伞。那伞已",
+            "id": "b15-i01",
+            "answer": [
+              "了",
+              "着",
+              "当/当成",
+              "来",
+              "得",
+              "使"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 194
+          },
+          {
+            "page": 171,
+            "prompt": "经破了，雨水滴到陌生男人的肩上，那张脸仍镇静地面对马路。车很快就来了，我这才松了一口气，轻声地道了谢，⑦_______头也不回地跳上车，感受到的仍是背后的目光。\n窗外仍然是细细的雨声。\n这时我也开始胡思乱想⑧_______来，那小女孩儿是否被淋湿了？她是否顺利地找到了要去的地方？不知那低声男子是否还记得，那天在车站他的好意换来的是我的一脸警惕？不知他后来是否肯在黑夜中与淋湿的路人共享一些温暖？真愿大家都能多一些爱心，少一些戒心，多一些信任，少一些怀疑。\n有了这场春雨，今年的春天会更美，我想。",
+            "id": "b15-i02",
+            "answer": [
+              "就",
+              "起"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 194
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          170,
+          171
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词 Supplementary words",
+        "origin": "source",
+        "items": [
+          {
+            "page": 171,
+            "hanzi": "漫天",
+            "pinyin": "màntiān",
+            "hanViet": "mạn thiên",
+            "meaning": "khắp bầu trời, ngập trời",
+            "id": "b16-i01"
+          },
+          {
+            "page": 171,
+            "hanzi": "抱怨",
+            "pinyin": "bàoyuàn",
+            "hanViet": "bao oán",
+            "meaning": "oán trách, phàn nàn",
+            "id": "b16-i02"
+          },
+          {
+            "page": 171,
+            "hanzi": "清晰",
+            "pinyin": "qīngxī",
+            "hanViet": "thanh tích",
+            "meaning": "rõ ràng, rõ nét",
+            "id": "b16-i03"
+          },
+          {
+            "page": 171,
+            "hanzi": "甜蜜",
+            "pinyin": "tiánmì",
+            "hanViet": "điểm mật",
+            "meaning": "ngọt ngào",
+            "id": "b16-i04"
+          },
+          {
+            "page": 171,
+            "hanzi": "感伤",
+            "pinyin": "gǎnshāng",
+            "hanViet": "cảm thương",
+            "meaning": "cảm thương, buồn bã",
+            "id": "b16-i05"
+          },
+          {
+            "page": 171,
+            "hanzi": "欣喜",
+            "pinyin": "xīnxǐ",
+            "hanViet": "hân hỉ",
+            "meaning": "vui mừng, hân hoan",
+            "id": "b16-i06"
+          },
+          {
+            "page": 171,
+            "hanzi": "沉默",
+            "pinyin": "chénmò",
+            "hanViet": "trầm mặc",
+            "meaning": "trầm mặc, im lặng",
+            "id": "b16-i07"
+          },
+          {
+            "page": 171,
+            "hanzi": "魅力",
+            "pinyin": "mèilì",
+            "hanViet": "mị lực",
+            "meaning": "sức quyến rũ, mị lực",
+            "id": "b16-i08"
+          },
+          {
+            "page": 171,
+            "hanzi": "冒险",
+            "pinyin": "màoxiǎn",
+            "hanViet": "mạo hiểm",
+            "meaning": "mạo hiểm",
+            "id": "b16-i09"
+          },
+          {
+            "page": 171,
+            "hanzi": "冲动",
+            "pinyin": "chōngdòng",
+            "hanViet": "xung động",
+            "meaning": "kích động, bốc đồng",
+            "id": "b16-i10"
+          },
+          {
+            "page": 171,
+            "hanzi": "镇静",
+            "pinyin": "zhènjìng",
+            "hanViet": "trấn tĩnh",
+            "meaning": "trấn tĩnh, bình tĩnh",
+            "id": "b16-i11"
+          },
+          {
+            "page": 171,
+            "hanzi": "胡思乱想",
+            "pinyin": "hú sī luàn xiǎng",
+            "hanViet": "hồ tư loạn tưởng",
+            "meaning": "suy nghĩ lung tung, nghĩ ngợi vẩn vơ",
+            "id": "b16-i12"
+          },
+          {
+            "page": 171,
+            "hanzi": "戒心",
+            "pinyin": "jièxīn",
+            "hanViet": "giới tâm",
+            "meaning": "lòng đề phòng, cảnh giác",
+            "id": "b16-i13"
+          },
+          {
+            "page": 171,
+            "hanzi": "信任",
+            "pinyin": "xìnrèn",
+            "hanViet": "tín nhiệm",
+            "meaning": "tín nhiệm, tin tưởng",
+            "id": "b16-i14"
+          },
+          {
+            "page": 171,
+            "hanzi": "怀疑",
+            "pinyin": "huáiyí",
+            "hanViet": "hoài nghi",
+            "meaning": "hoài nghi, nghi ngờ",
+            "id": "b16-i15"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          171
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 159,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 160,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 161,
+        "blockIds": [
+          "b01",
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 162,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 163,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 164,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 165,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 166,
+        "blockIds": [
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 167,
+        "blockIds": [
+          "b09",
+          "b10",
+          "b11",
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 168,
+        "blockIds": [
+          "b17",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 169,
+        "blockIds": [
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 170,
+        "blockIds": [
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 171,
+        "blockIds": [
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v5/l12",
+    "sourceSha256": "ab140749301b40175bbabcc9226299e1030346a33568e63d2ba58e4511e689ca",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 245655,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 8445,
+        "endMs": 18600,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 20215,
+        "endMs": 83085,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 84877,
+        "endMs": 111391,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 112285,
+        "endMs": 146365,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 148835,
+        "endMs": 181285,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 181290,
+        "endMs": 196465,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 198955,
+        "endMs": 240165,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b07-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b08-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b08-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b08-i03": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b09-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b09-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {
+    "b12-i02": {
+      "itemId": "b12-i02",
+      "mode": "ordering",
+      "sourcePage": 193,
+      "expected": [
+        [
+          "C"
+        ],
+        [
+          "D"
+        ],
+        [
+          "E"
+        ],
+        [
+          "A"
+        ],
+        [
+          "B"
+        ]
+      ],
+      "fingerprint": "[\"b12\",\"ordering\",\"b12-i02\",168,\"(1) A. 雷锋（Léi Fēng）能够成为中国人心中的英雄，主要是因为他有助人为乐的品质\\nB. 雷锋告诉了我们人生的全部意义：自己活着是为了让别人生活得更美好\\nC. 你问我，我是一个外国老板，为什么我的桌子上会摆着一个雷锋的雕像（diāoxiàng：statue）\\nD. 我想，你如果知道雷锋是谁，你如果看过这本书，你就会明白，为什么雷锋能受到中国人的称赞，为什么我这个老外也要向雷锋学习\\nE. 你就会找到问题的答案，说不定你也会对书中的主人公雷锋这个人产生兴趣\",null,[{\"id\":\"A\",\"text\":\"雷锋（Léi Fēng）能够成为中国人心中的英雄，主要是因为他有助人为乐的品质\"},{\"id\":\"B\",\"text\":\"雷锋告诉了我们人生的全部意义：自己活着是为了让别人生活得更美好\"},{\"id\":\"C\",\"text\":\"你问我，我是一个外国老板，为什么我的桌子上会摆着一个雷锋的雕像（diāoxiàng：statue）\"},{\"id\":\"D\",\"text\":\"我想，你如果知道雷锋是谁，你如果看过这本书，你就会明白，为什么雷锋能受到中国人的称赞，为什么我这个老外也要向雷锋学习\"},{\"id\":\"E\",\"text\":\"你就会找到问题的答案，说不定你也会对书中的主人公雷锋这个人产生兴趣\"}],null,[\"C\",\"D\",\"E\",\"A\",\"B\"],\"source-key\",193]"
+    },
+    "b12-i01": {
+      "itemId": "b12-i01",
+      "mode": "ordering",
+      "sourcePage": 193,
+      "expected": [
+        [
+          "C"
+        ],
+        [
+          "A"
+        ],
+        [
+          "E"
+        ],
+        [
+          "D"
+        ],
+        [
+          "B"
+        ]
+      ],
+      "fingerprint": "[\"b12\",\"ordering\",\"b12-i01\",168,\"(2) A. 站在地上望它，它像一个大盖子\\nB. 很好地保护着我们的地球，使我们人类能够在这里生存\\nC. 大气层是贴近地球表面的一层空气\\nD. 它不仅把地球装饰得这么美丽，而且还是一道天然的保护层\\nE. 飞到别的星球上看它，它像盖住地球的一层轻纱\",null,[{\"id\":\"A\",\"text\":\"站在地上望它，它像一个大盖子\"},{\"id\":\"B\",\"text\":\"很好地保护着我们的地球，使我们人类能够在这里生存\"},{\"id\":\"C\",\"text\":\"大气层是贴近地球表面的一层空气\"},{\"id\":\"D\",\"text\":\"它不仅把地球装饰得这么美丽，而且还是一道天然的保护层\"},{\"id\":\"E\",\"text\":\"飞到别的星球上看它，它像盖住地球的一层轻纱\"}],null,[\"C\",\"A\",\"E\",\"D\",\"B\"],\"source-key\",193]"
+    }
+  }
+}

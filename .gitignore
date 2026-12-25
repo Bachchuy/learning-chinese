@@ -11,7 +11,8 @@
 !.yarn/versions
 
 # testing
-/coverage
+/test-results/
+/playwright-report/
 
 # next.js
 /.next/
@@ -36,6 +37,39 @@ yarn-error.log*
 # vercel
 .vercel
 
-# typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# AI Agents & Skills
+.agents/
+skills/
+.cursor/
+.repomix/
+repomix-output*
+*.xml
+
+
+# Local release artifacts (may contain absolute private media paths)
+/.release/
+
+# Private development workspace (retained locally, not published)
+/.ai/
+/docs/
+/document/
+/AGENTS.md
+/AI_MENTOR_GUIDE.md
+/PROJECT_ARCHITECTURE.md
+/ROADMAP.md
+/.claude/
+/.codex/
+/.gemini/
+/.windsurf/
+/.opencode/
+/.vscode/
+/.idea/
+/_private-curriculum/
+/.mcp.json
+/CLAUDE.md
+/GEMINI.md
+/.envrc
+*.key

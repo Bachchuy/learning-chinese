@@ -1,0 +1,1648 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v1/l8",
+    "titleHanzi": "第八课 苹果一斤多少钱",
+    "titleVi": "Bài 8: Một cân táo bao nhiêu tiền",
+    "pdfStart": 81,
+    "pdfEnd": 87,
+    "goals": [
+      "Hỏi giá cả và mua bán trái cây",
+      "Sử dụng lượng từ và số đếm trong giao dịch"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "instructions": "A đang mua trái cây...",
+        "items": [
+          {
+            "page": 81,
+            "speaker": "A",
+            "hanzi": "你买什么？",
+            "pinyin": "Nǐ mǎi shénme?",
+            "meaning": "Bạn mua gì?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 81,
+            "speaker": "B",
+            "hanzi": "我买水果。苹果一斤多少钱？",
+            "pinyin": "Wǒ mǎi shuǐguǒ. Píngguǒ yì jīn duōshao qián?",
+            "meaning": "Tôi mua hoa quả. Táo một cân bao nhiêu tiền?",
+            "id": "b01-i02"
+          },
+          {
+            "page": 81,
+            "speaker": "A",
+            "hanzi": "三块。",
+            "pinyin": "Sān kuài.",
+            "meaning": "Ba đồng.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 81,
+            "speaker": "B",
+            "hanzi": "三块？太贵了。两块五吧。",
+            "pinyin": "Sān kuài? Tài guì le. Liǎng kuài wǔ ba.",
+            "meaning": "Ba đồng? Đắt quá. Hai đồng rưỡi đi.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 81,
+            "speaker": "A",
+            "hanzi": "你要几斤？",
+            "pinyin": "Nǐ yào jǐ jīn?",
+            "meaning": "Bạn mua mấy cân?",
+            "id": "b01-i05"
+          },
+          {
+            "page": 81,
+            "speaker": "B",
+            "hanzi": "我买五斤。",
+            "pinyin": "Wǒ mǎi wǔ jīn.",
+            "meaning": "Tôi mua năm cân.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 82,
+            "speaker": "A",
+            "hanzi": "还要别的吗？",
+            "pinyin": "Hái yào bié de ma?",
+            "meaning": "Còn cần gì nữa không?",
+            "id": "b01-i07"
+          },
+          {
+            "page": 82,
+            "speaker": "B",
+            "hanzi": "橘子怎么卖？",
+            "pinyin": "Júzi zěnme mài?",
+            "meaning": "Quýt bán thế nào?",
+            "id": "b01-i08"
+          },
+          {
+            "page": 82,
+            "speaker": "A",
+            "hanzi": "两块。",
+            "pinyin": "Liǎng kuài.",
+            "meaning": "Hai đồng.",
+            "id": "b01-i09"
+          },
+          {
+            "page": 82,
+            "speaker": "B",
+            "hanzi": "要两斤。一共多少钱？",
+            "pinyin": "Yào liǎng jīn. Yígòng duōshao qián?",
+            "meaning": "Lấy hai cân. Tổng cộng bao nhiêu tiền?",
+            "id": "b01-i10"
+          },
+          {
+            "page": 82,
+            "speaker": "A",
+            "hanzi": "一共十六块五（毛）。你给十六块吧。",
+            "pinyin": "Yígòng shíliù kuài wǔ (máo). Nǐ gěi shíliù kuài ba.",
+            "meaning": "Tổng cộng mười sáu đồng rưỡi. Bạn đưa mười sáu đồng đi.",
+            "id": "b01-i11"
+          },
+          {
+            "page": 82,
+            "speaker": "B",
+            "hanzi": "给你钱。",
+            "pinyin": "Gěi nǐ qián.",
+            "meaning": "Gửi tiền cho bạn.",
+            "id": "b01-i12"
+          },
+          {
+            "page": 82,
+            "speaker": "A",
+            "hanzi": "这是五十，找您三十四块。",
+            "pinyin": "Zhè shì wǔshí, zhǎo nín sānshísì kuài.",
+            "meaning": "Đây là năm mươi, thối lại anh/chị ba mươi tư đồng.",
+            "id": "b01-i13"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          81,
+          82
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí New Words - Từ mới",
+        "origin": "source",
+        "items": [
+          {
+            "page": 82,
+            "hanzi": "买",
+            "pinyin": "mǎi",
+            "wordType": "động từ",
+            "meaning": "mua",
+            "id": "b02-i01",
+            "hanViet": "mãi"
+          },
+          {
+            "page": 82,
+            "hanzi": "水果",
+            "pinyin": "shuǐguǒ",
+            "wordType": "danh từ",
+            "meaning": "hoa quả",
+            "id": "b02-i02",
+            "hanViet": "thủy quả"
+          },
+          {
+            "page": 82,
+            "hanzi": "苹果",
+            "pinyin": "píngguǒ",
+            "wordType": "danh từ",
+            "meaning": "táo",
+            "id": "b02-i03",
+            "hanViet": "bình quả"
+          },
+          {
+            "page": 82,
+            "hanzi": "斤",
+            "pinyin": "jīn",
+            "wordType": "lượng từ",
+            "meaning": "cân (0,5kg)",
+            "id": "b02-i04",
+            "hanViet": "cân"
+          },
+          {
+            "page": 82,
+            "hanzi": "公斤",
+            "pinyin": "gōngjīn",
+            "wordType": "lượng từ",
+            "meaning": "kg, kilôgam",
+            "id": "b02-i05",
+            "hanViet": "công cân"
+          },
+          {
+            "page": 82,
+            "hanzi": "贵",
+            "pinyin": "guì",
+            "wordType": "tính từ",
+            "meaning": "đắt",
+            "id": "b02-i06",
+            "hanViet": "quý"
+          },
+          {
+            "page": 82,
+            "hanzi": "了",
+            "pinyin": "le",
+            "wordType": "trợ từ",
+            "meaning": "trợ từ",
+            "id": "b02-i07",
+            "hanViet": "liễu"
+          },
+          {
+            "page": 82,
+            "hanzi": "吧",
+            "pinyin": "ba",
+            "wordType": "trợ từ",
+            "meaning": "nhé, đi, thôi (trợ từ ngữ khí biểu thị ngữ khí yêu cầu, thương lượng)",
+            "id": "b02-i08",
+            "hanViet": "ba"
+          },
+          {
+            "page": 83,
+            "hanzi": "多少",
+            "pinyin": "duōshao",
+            "wordType": "đại từ",
+            "meaning": "bao nhiêu",
+            "id": "b02-i09",
+            "hanViet": "đa thiểu"
+          },
+          {
+            "page": 83,
+            "hanzi": "多",
+            "pinyin": "duō",
+            "wordType": "tính từ",
+            "meaning": "nhiều",
+            "id": "b02-i10",
+            "hanViet": "đa"
+          },
+          {
+            "page": 83,
+            "hanzi": "少",
+            "pinyin": "shǎo",
+            "wordType": "tính từ",
+            "meaning": "ít",
+            "id": "b02-i11",
+            "hanViet": "thiểu"
+          },
+          {
+            "page": 83,
+            "hanzi": "块",
+            "pinyin": "kuài",
+            "wordType": "lượng từ",
+            "meaning": "đồng (tệ)",
+            "id": "b02-i12",
+            "hanViet": "khối"
+          },
+          {
+            "page": 83,
+            "hanzi": "元",
+            "pinyin": "yuán",
+            "wordType": "lượng từ",
+            "meaning": "nguyên, đồng",
+            "id": "b02-i13",
+            "hanViet": "nguyên"
+          },
+          {
+            "page": 83,
+            "hanzi": "角",
+            "pinyin": "jiǎo",
+            "wordType": "lượng từ",
+            "meaning": "hào (bằng 1/10 của 1 đồng)",
+            "id": "b02-i14",
+            "hanViet": "giác"
+          },
+          {
+            "page": 83,
+            "hanzi": "毛",
+            "pinyin": "máo",
+            "wordType": "lượng từ",
+            "meaning": "hào",
+            "id": "b02-i15",
+            "hanViet": "mao"
+          },
+          {
+            "page": 83,
+            "hanzi": "分",
+            "pinyin": "fēn",
+            "wordType": "lượng từ",
+            "meaning": "xu",
+            "id": "b02-i16",
+            "hanViet": "phân"
+          },
+          {
+            "page": 83,
+            "hanzi": "还",
+            "pinyin": "hái",
+            "wordType": "phó từ",
+            "meaning": "còn, vẫn còn",
+            "id": "b02-i17",
+            "hanViet": "hoàn"
+          },
+          {
+            "page": 83,
+            "hanzi": "别的",
+            "pinyin": "biéde",
+            "wordType": "đại từ",
+            "meaning": "khác, cái khác",
+            "id": "b02-i18",
+            "hanViet": "biệt đích"
+          },
+          {
+            "page": 83,
+            "hanzi": "橘子",
+            "pinyin": "júzi",
+            "wordType": "danh từ",
+            "meaning": "quýt",
+            "id": "b02-i19",
+            "hanViet": "quất tử"
+          },
+          {
+            "page": 83,
+            "hanzi": "怎么",
+            "pinyin": "zěnme",
+            "wordType": "đại từ",
+            "meaning": "thế nào",
+            "id": "b02-i20",
+            "hanViet": "chẩm ma"
+          },
+          {
+            "page": 83,
+            "hanzi": "卖",
+            "pinyin": "mài",
+            "wordType": "động từ",
+            "meaning": "bán",
+            "id": "b02-i21",
+            "hanViet": "mại"
+          },
+          {
+            "page": 83,
+            "hanzi": "两",
+            "pinyin": "liǎng",
+            "wordType": "số từ",
+            "meaning": "hai",
+            "id": "b02-i22",
+            "hanViet": "lưỡng"
+          },
+          {
+            "page": 83,
+            "hanzi": "一共",
+            "pinyin": "yígòng",
+            "wordType": "phó từ",
+            "meaning": "tổng cộng",
+            "id": "b02-i23",
+            "hanViet": "nhất cộng"
+          },
+          {
+            "page": 83,
+            "hanzi": "给",
+            "pinyin": "gěi",
+            "wordType": "động từ",
+            "meaning": "đưa, cho",
+            "id": "b02-i24",
+            "hanViet": "cấp"
+          },
+          {
+            "page": 83,
+            "hanzi": "找",
+            "pinyin": "zhǎo",
+            "wordType": "động từ",
+            "meaning": "tìm, thối lại",
+            "id": "b02-i25",
+            "hanViet": "trảo"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          82,
+          83
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Chú thích",
+        "sourceHeading": "三 注释 Zhùshì Notes - Chú thích",
+        "origin": "source",
+        "items": [
+          {
+            "page": 83,
+            "title": "Trợ từ ngữ khí 吧",
+            "explanation": "Trợ từ ngữ khí \"吧\" biểu thị ngữ khí yêu cầu, thương lượng.",
+            "examples": [
+              {
+                "hanzi": "太贵了，三块五吧。",
+                "pinyin": "Tài guì le, sān kuài wǔ ba.",
+                "meaning": "Đắt quá, ba đồng rưỡi đi.",
+                "segments": [
+                  {
+                    "text": "太",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "贵",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "三",
+                    "role": "other"
+                  },
+                  {
+                    "text": "块",
+                    "role": "other"
+                  },
+                  {
+                    "text": "五",
+                    "role": "other"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你给二十二块吧。",
+                "pinyin": "Nǐ gěi èrshí'èr kuài ba.",
+                "meaning": "Bạn đưa hai mươi hai đồng đi.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "给",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "二十二",
+                    "role": "other"
+                  },
+                  {
+                    "text": "块",
+                    "role": "other"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b03-i01"
+          },
+          {
+            "page": 84,
+            "title": "Số từ \"两\" + lượng từ",
+            "explanation": "Trước lượng từ dùng “两”, không dùng “二”. Ví dụ: 两个馒头, 两个人, 两国 (không nói: *二个馒头, *二个人, *二国).",
+            "examples": [
+              {
+                "hanzi": "两个馒头",
+                "pinyin": "liǎng ge mántou",
+                "meaning": "hai cái bánh màn thầu",
+                "segments": [
+                  {
+                    "text": "两",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "个",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "馒头",
+                    "role": "object"
+                  }
+                ]
+              },
+              {
+                "hanzi": "两个人",
+                "pinyin": "liǎng ge rén",
+                "meaning": "hai người",
+                "segments": [
+                  {
+                    "text": "两",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "个",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "人",
+                    "role": "object"
+                  }
+                ]
+              },
+              {
+                "hanzi": "两国",
+                "pinyin": "liǎng guó",
+                "meaning": "hai nước",
+                "segments": [
+                  {
+                    "text": "两",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "国",
+                    "role": "object"
+                  }
+                ]
+              }
+            ],
+            "id": "b03-i02",
+            "constraints": [
+              "Không nói: *二个馒头, *二个人, *二国"
+            ]
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          83,
+          84
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "stress",
+        "title": "词重音 (2) Word stress (2) Trọng âm từ",
+        "sourceHeading": "四 语音 Yǔyīn Phonetics - Ngữ âm",
+        "origin": "source",
+        "instructions": "Những từ đa âm tiết có ba âm tiết trở lên, trọng âm rơi vào âm tiết cuối cùng.",
+        "items": [
+          {
+            "page": 84,
+            "hanzi": "túshūguǎn liúxuéshēng fēijīchǎng huǒchēzhàn",
+            "pinyin": "túshūguǎn liúxuéshēng fēijīchǎng huǒchēzhàn",
+            "meaning": "thư viện, lưu học sinh, sân bay, ga xe lửa",
+            "id": "b04-i01",
+            "explanation": "Trong từ có từ ba âm tiết trở lên, trọng âm phần lớn rơi vào âm tiết cuối cùng."
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          84
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Luyện tập ngữ âm",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "items": [
+          {
+            "page": 84,
+            "prompt": "1. 辨音辨调 Pronunciations and tones - Phân biệt âm, thanh điệu",
+            "rows": [
+              [
+                "shū",
+                "běn",
+                "zhǐ",
+                "bǐ",
+                "dāo"
+              ],
+              [
+                "zhuō",
+                "yǐ",
+                "chá",
+                "bēi",
+                "bāo"
+              ],
+              [
+                "huà",
+                "xìn",
+                "zì",
+                "bào",
+                "xīn"
+              ],
+              [
+                "xié",
+                "wà",
+                "yī",
+                "mào",
+                "biǎo"
+              ],
+              [
+                "dānxīn",
+                "tán xīn",
+                "chítáng",
+                "shítáng"
+              ],
+              [
+                "tóuděng",
+                "tóu téng",
+                "dòngcí",
+                "tóngshì"
+              ]
+            ],
+            "id": "b05-i01"
+          },
+          {
+            "page": 84,
+            "prompt": "2. 声调搭配 Collocations of and tones - Phối hợp thanh điệu",
+            "rows": [
+              [
+                "Běijīng",
+                "měi tiān",
+                "hǎochī",
+                "wǎncān"
+              ],
+              [
+                "yǐqián",
+                "yǔyán",
+                "kěnéng",
+                "lǚxíng"
+              ],
+              [
+                "fǔdǎo",
+                "xǐzǎo",
+                "kǒuyǔ",
+                "kěyǐ"
+              ],
+              [
+                "cǎisè",
+                "hǎokàn",
+                "zěnyàng",
+                "wǔfàn"
+              ],
+              [
+                "mǔqin",
+                "xǐhuan",
+                "jiějie",
+                "yǎnjing"
+              ]
+            ],
+            "id": "b05-i02"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          84,
+          85
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Vần cuốn lưỡi",
+        "sourceHeading": "(3) 儿化韵 The retroflex syllables",
+        "origin": "source",
+        "items": [
+          {
+            "page": 85,
+            "hanzi": "xiǎoháir",
+            "pinyin": "xiǎoháir",
+            "id": "b06-i01"
+          },
+          {
+            "page": 85,
+            "hanzi": "hǎowánr",
+            "pinyin": "hǎowánr",
+            "id": "b06-i02"
+          },
+          {
+            "page": 85,
+            "hanzi": "méi shìr",
+            "pinyin": "méi shìr",
+            "id": "b06-i03"
+          },
+          {
+            "page": 85,
+            "hanzi": "liáotiānr",
+            "pinyin": "liáotiānr",
+            "id": "b06-i04"
+          },
+          {
+            "page": 85,
+            "hanzi": "yìdiǎnr",
+            "pinyin": "yìdiǎnr",
+            "id": "b06-i05"
+          },
+          {
+            "page": 85,
+            "hanzi": "yíxiàr",
+            "pinyin": "yíxiàr",
+            "id": "b06-i06"
+          },
+          {
+            "page": 85,
+            "hanzi": "yíhuìr",
+            "pinyin": "yíhuìr",
+            "id": "b06-i07"
+          },
+          {
+            "page": 85,
+            "hanzi": "yíkuàir",
+            "pinyin": "yíkuàir",
+            "id": "b06-i08"
+          },
+          {
+            "page": 85,
+            "hanzi": "yǒudiǎnr",
+            "pinyin": "yǒudiǎnr",
+            "id": "b06-i09"
+          },
+          {
+            "page": 85,
+            "hanzi": "chàng gēr",
+            "pinyin": "chàng gēr",
+            "id": "b06-i10"
+          },
+          {
+            "page": 85,
+            "hanzi": "yǎnjìngr",
+            "pinyin": "yǎnjìngr",
+            "id": "b06-i11"
+          },
+          {
+            "page": 85,
+            "hanzi": "míngpáir",
+            "pinyin": "míngpáir",
+            "id": "b06-i12"
+          },
+          {
+            "page": 85,
+            "hanzi": "qù nǎr",
+            "pinyin": "qù nǎr",
+            "id": "b06-i13"
+          },
+          {
+            "page": 85,
+            "hanzi": "qù nàr",
+            "pinyin": "qù nàr",
+            "id": "b06-i14"
+          },
+          {
+            "page": 85,
+            "hanzi": "zài nǎr",
+            "pinyin": "zài nǎr",
+            "id": "b06-i15"
+          },
+          {
+            "page": 85,
+            "hanzi": "zài zhèr",
+            "pinyin": "zài zhèr",
+            "id": "b06-i16"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          85
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Thanh nhẹ",
+        "sourceHeading": "(4) 轻声 The neutral tones",
+        "origin": "source",
+        "items": [
+          {
+            "page": 85,
+            "hanzi": "gāo de",
+            "pinyin": "gāo de",
+            "id": "b07-i01"
+          },
+          {
+            "page": 85,
+            "hanzi": "dī de",
+            "pinyin": "dī de",
+            "id": "b07-i02"
+          },
+          {
+            "page": 85,
+            "hanzi": "nán de",
+            "pinyin": "nán de",
+            "id": "b07-i03"
+          },
+          {
+            "page": 85,
+            "hanzi": "nǚ de",
+            "pinyin": "nǚ de",
+            "id": "b07-i04"
+          },
+          {
+            "page": 85,
+            "hanzi": "bái de",
+            "pinyin": "bái de",
+            "id": "b07-i05"
+          },
+          {
+            "page": 85,
+            "hanzi": "hóng de",
+            "pinyin": "hóng de",
+            "id": "b07-i06"
+          },
+          {
+            "page": 85,
+            "hanzi": "lǜ de",
+            "pinyin": "lǜ de",
+            "id": "b07-i07"
+          },
+          {
+            "page": 85,
+            "hanzi": "rènao",
+            "pinyin": "rènao",
+            "id": "b07-i08"
+          },
+          {
+            "page": 85,
+            "hanzi": "yuèliang",
+            "pinyin": "yuèliang",
+            "id": "b07-i09"
+          },
+          {
+            "page": 85,
+            "hanzi": "běnzi",
+            "pinyin": "běnzi",
+            "id": "b07-i10"
+          },
+          {
+            "page": 85,
+            "hanzi": "jiǎozi",
+            "pinyin": "jiǎozi",
+            "id": "b07-i11"
+          },
+          {
+            "page": 85,
+            "hanzi": "zhuōzi",
+            "pinyin": "zhuōzi",
+            "id": "b07-i12"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          85
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Đọc liền nhiều âm tiết",
+        "sourceHeading": "(5) 多音节连读 Multisyllabic liaison",
+        "origin": "source",
+        "items": [
+          {
+            "page": 85,
+            "hanzi": "liúxuéshēng",
+            "pinyin": "liúxuéshēng",
+            "id": "b08-i01"
+          },
+          {
+            "page": 85,
+            "hanzi": "túshūguǎn",
+            "pinyin": "túshūguǎn",
+            "id": "b08-i02"
+          },
+          {
+            "page": 85,
+            "hanzi": "fēijīchǎng",
+            "pinyin": "fēijīchǎng",
+            "id": "b08-i03"
+          },
+          {
+            "page": 85,
+            "hanzi": "huǒchēzhàn",
+            "pinyin": "huǒchēzhàn",
+            "id": "b08-i04"
+          },
+          {
+            "page": 85,
+            "hanzi": "chūzūchē",
+            "pinyin": "chūzūchē",
+            "id": "b08-i05"
+          },
+          {
+            "page": 85,
+            "hanzi": "dàshǐguǎn",
+            "pinyin": "dàshǐguǎn",
+            "id": "b08-i06"
+          },
+          {
+            "page": 85,
+            "hanzi": "zúqiúchǎng",
+            "pinyin": "zúqiúchǎng",
+            "id": "b08-i07"
+          },
+          {
+            "page": 85,
+            "hanzi": "diànyǐngyuàn",
+            "pinyin": "diànyǐngyuàn",
+            "id": "b08-i08"
+          },
+          {
+            "page": 85,
+            "hanzi": "yùndònghuì",
+            "pinyin": "yùndònghuì",
+            "id": "b08-i09"
+          },
+          {
+            "page": 85,
+            "hanzi": "tàijíquán",
+            "pinyin": "tàijíquán",
+            "id": "b08-i10"
+          },
+          {
+            "page": 85,
+            "hanzi": "huàzhuāngpǐn",
+            "pinyin": "huàzhuāngpǐn",
+            "id": "b08-i11"
+          },
+          {
+            "page": 85,
+            "hanzi": "xiǎochīdiàn",
+            "pinyin": "xiǎochīdiàn",
+            "id": "b08-i12"
+          },
+          {
+            "page": 85,
+            "hanzi": "tài guì le",
+            "pinyin": "tài guì le",
+            "id": "b08-i13"
+          },
+          {
+            "page": 85,
+            "hanzi": "tài suān le",
+            "pinyin": "tài suān le",
+            "id": "b08-i14"
+          },
+          {
+            "page": 85,
+            "hanzi": "tài là le",
+            "pinyin": "tài là le",
+            "id": "b08-i15"
+          },
+          {
+            "page": 85,
+            "hanzi": "tài tián le",
+            "pinyin": "tài tián le",
+            "id": "b08-i16"
+          },
+          {
+            "page": 85,
+            "hanzi": "tài xián le",
+            "pinyin": "tài xián le",
+            "id": "b08-i17"
+          },
+          {
+            "page": 85,
+            "hanzi": "tài yóu le",
+            "pinyin": "tài yóu le",
+            "id": "b08-i18"
+          },
+          {
+            "page": 85,
+            "hanzi": "tài pàng le",
+            "pinyin": "tài pàng le",
+            "id": "b08-i19"
+          },
+          {
+            "page": 85,
+            "hanzi": "tài yuǎn le",
+            "pinyin": "tài yuǎn le",
+            "id": "b08-i20"
+          },
+          {
+            "page": 85,
+            "hanzi": "tài lèi le",
+            "pinyin": "tài lèi le",
+            "id": "b08-i21"
+          },
+          {
+            "page": 85,
+            "hanzi": "tài kùn le",
+            "pinyin": "tài kùn le",
+            "id": "b08-i22"
+          },
+          {
+            "page": 85,
+            "hanzi": "tài lěng le",
+            "pinyin": "tài lěng le",
+            "id": "b08-i23"
+          },
+          {
+            "page": 85,
+            "hanzi": "tài rè le",
+            "pinyin": "tài rè le",
+            "id": "b08-i24"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          85
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Nhận biết chữ Hán và đọc",
+        "sourceHeading": "2 认读 Read and learn",
+        "origin": "source",
+        "items": [
+          {
+            "page": 85,
+            "hanzi": "买苹果",
+            "pinyin": "mǎi píngguǒ",
+            "id": "b09-i01",
+            "meaning": "mua táo"
+          },
+          {
+            "page": 85,
+            "hanzi": "买馒头",
+            "pinyin": "mǎi mántou",
+            "id": "b09-i02",
+            "meaning": "mua bánh màn thầu"
+          },
+          {
+            "page": 85,
+            "hanzi": "买饺子",
+            "pinyin": "mǎi jiǎozi",
+            "id": "b09-i03",
+            "meaning": "mua sủi cảo"
+          },
+          {
+            "page": 85,
+            "hanzi": "买米饭",
+            "pinyin": "mǎi mǐfàn",
+            "id": "b09-i04",
+            "meaning": "mua cơm"
+          },
+          {
+            "page": 85,
+            "hanzi": "买包子",
+            "pinyin": "mǎi bāozi",
+            "id": "b09-i05",
+            "meaning": "mua bánh bao"
+          },
+          {
+            "page": 85,
+            "hanzi": "多少钱",
+            "pinyin": "duōshao qián",
+            "id": "b09-i06",
+            "meaning": "bao nhiêu tiền"
+          },
+          {
+            "page": 85,
+            "hanzi": "多少斤",
+            "pinyin": "duōshao jīn",
+            "id": "b09-i07",
+            "meaning": "bao nhiêu cân"
+          },
+          {
+            "page": 85,
+            "hanzi": "多少人",
+            "pinyin": "duōshao rén",
+            "id": "b09-i08",
+            "meaning": "bao nhiêu người"
+          },
+          {
+            "page": 85,
+            "hanzi": "多少学生",
+            "pinyin": "duōshao xuésheng",
+            "id": "b09-i09",
+            "meaning": "bao nhiêu học sinh"
+          },
+          {
+            "page": 85,
+            "hanzi": "多少老师",
+            "pinyin": "duōshao lǎoshī",
+            "id": "b09-i10",
+            "meaning": "bao nhiêu giáo viên"
+          },
+          {
+            "page": 85,
+            "hanzi": "还买吗",
+            "pinyin": "hái mǎi ma",
+            "id": "b09-i11",
+            "meaning": "còn mua không"
+          },
+          {
+            "page": 85,
+            "hanzi": "还要吗",
+            "pinyin": "hái yào ma",
+            "id": "b09-i12",
+            "meaning": "còn cần không"
+          },
+          {
+            "page": 85,
+            "hanzi": "还去吗",
+            "pinyin": "hái qù ma",
+            "id": "b09-i13",
+            "meaning": "còn đi không"
+          },
+          {
+            "page": 85,
+            "hanzi": "还吃吗",
+            "pinyin": "hái chī ma",
+            "id": "b09-i14",
+            "meaning": "còn ăn không"
+          },
+          {
+            "page": 85,
+            "hanzi": "还喝吗",
+            "pinyin": "hái hē ma",
+            "id": "b09-i15",
+            "meaning": "còn uống không"
+          },
+          {
+            "page": 85,
+            "hanzi": "还买",
+            "pinyin": "hái mǎi",
+            "id": "b09-i16",
+            "meaning": "vẫn mua"
+          },
+          {
+            "page": 85,
+            "hanzi": "还要",
+            "pinyin": "hái yào",
+            "id": "b09-i17",
+            "meaning": "vẫn cần"
+          },
+          {
+            "page": 85,
+            "hanzi": "还去",
+            "pinyin": "hái qù",
+            "id": "b09-i18",
+            "meaning": "vẫn đi"
+          },
+          {
+            "page": 85,
+            "hanzi": "还吃",
+            "pinyin": "hái chī",
+            "id": "b09-i19",
+            "meaning": "vẫn ăn"
+          },
+          {
+            "page": 85,
+            "hanzi": "还喝",
+            "pinyin": "hái hē",
+            "id": "b09-i20",
+            "meaning": "vẫn uống"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          85
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "3 完成会话 Complete the following dialogues",
+        "origin": "source",
+        "items": [
+          {
+            "page": 86,
+            "prompt": "A: Nǐ mǎi shénme?\nB: ________.\nA: Nǐ mǎi duōshao?\nB: ________.\nA: Hái yào biéde ma?\nB: ________. ________?\nA: Yígòng ________.",
+            "id": "b10-i01",
+            "answer": [
+              "Wǒ mǎi píngguǒ",
+              "Wǒ mǎi liǎng jīn",
+              "Bú yào",
+              "Yígòng duōshao qián",
+              "liù kuài qián"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 86,
+            "prompt": "A: ________?\nB: Wǒ mǎi júzi. Yì jīn duōshao qián?\nA: ________.\nB: Wǒ mǎi wǔ jīn. Yígòng duōshao qián?\nA: ________. ________?\nB: Bú yào. Xièxie!",
+            "id": "b10-i02",
+            "answer": [
+              "Nǐ mǎi shénme",
+              "Yì jīn sān kuài qián",
+              "Yígòng shíwǔ kuài qián",
+              "Hái yào biéde ma"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          86
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ vựng bổ sung",
+        "sourceHeading": "Từ vựng",
+        "origin": "source",
+        "items": [
+          {
+            "page": 86,
+            "hanzi": "香蕉",
+            "pinyin": "xiāngjiāo",
+            "meaning": "quả chuối",
+            "collocations": [
+              "banana"
+            ],
+            "id": "b11-i01",
+            "hanViet": "hương tiêu"
+          },
+          {
+            "page": 86,
+            "hanzi": "葡萄",
+            "pinyin": "pútao",
+            "meaning": "nho",
+            "collocations": [
+              "grape"
+            ],
+            "id": "b11-i02",
+            "hanViet": "bồ đào"
+          },
+          {
+            "page": 86,
+            "hanzi": "西瓜",
+            "pinyin": "xīguā",
+            "meaning": "dưa hấu",
+            "collocations": [
+              "watermelon"
+            ],
+            "id": "b11-i03",
+            "hanViet": "tây qua"
+          },
+          {
+            "page": 86,
+            "hanzi": "梨",
+            "pinyin": "lí",
+            "meaning": "quả lê",
+            "collocations": [
+              "pear"
+            ],
+            "id": "b11-i04",
+            "hanViet": "lê"
+          },
+          {
+            "page": 86,
+            "hanzi": "桃",
+            "pinyin": "táo",
+            "meaning": "quả đào",
+            "collocations": [
+              "peach"
+            ],
+            "id": "b11-i05",
+            "hanViet": "đào"
+          },
+          {
+            "page": 86,
+            "hanzi": "草莓",
+            "pinyin": "cǎoméi",
+            "meaning": "quả dâu tây",
+            "collocations": [
+              "strawberry"
+            ],
+            "id": "b11-i06",
+            "hanViet": "thảo môi"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          86
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "4 写汉字 Learn to write",
+        "origin": "source",
+        "items": [
+          {
+            "page": 87,
+            "hanzi": "元",
+            "id": "b12-i01"
+          },
+          {
+            "page": 87,
+            "hanzi": "毛",
+            "id": "b12-i02"
+          },
+          {
+            "page": 87,
+            "hanzi": "分",
+            "id": "b12-i03"
+          },
+          {
+            "page": 87,
+            "hanzi": "斤",
+            "id": "b12-i04"
+          },
+          {
+            "page": 87,
+            "hanzi": "多",
+            "id": "b12-i05"
+          },
+          {
+            "page": 87,
+            "hanzi": "少",
+            "id": "b12-i06"
+          },
+          {
+            "page": 87,
+            "hanzi": "还",
+            "id": "b12-i07"
+          },
+          {
+            "page": 87,
+            "hanzi": "买",
+            "id": "b12-i08"
+          },
+          {
+            "page": 87,
+            "hanzi": "卖",
+            "id": "b12-i09"
+          },
+          {
+            "page": 87,
+            "hanzi": "吧",
+            "id": "b12-i10"
+          },
+          {
+            "page": 87,
+            "hanzi": "两",
+            "id": "b12-i11"
+          },
+          {
+            "page": 87,
+            "hanzi": "别",
+            "id": "b12-i12"
+          },
+          {
+            "page": 87,
+            "hanzi": "给",
+            "id": "b12-i13"
+          },
+          {
+            "page": 87,
+            "hanzi": "找",
+            "id": "b12-i14"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          87
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 81,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 82,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 83,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 84,
+        "blockIds": [
+          "b03",
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 85,
+        "blockIds": [
+          "b05",
+          "b06",
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 86,
+        "blockIds": [
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 87,
+        "blockIds": [
+          "b12"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v1/l8",
+    "sourceSha256": "b250177e2f1c0fd503195f0561158e766ba22cae29e6311f0dffc05290916564",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 58525,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 10445,
+        "endMs": 11620,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 12595,
+        "endMs": 18240,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 19065,
+        "endMs": 19850,
+        "tokens": [
+          {
+            "text": "三",
+            "pinyin": "Sān",
+            "startMs": 19065,
+            "endMs": 19360
+          },
+          {
+            "text": "块",
+            "pinyin": "kuài",
+            "startMs": 19360,
+            "endMs": 19740
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 20695,
+        "endMs": 25190,
+        "tokens": [
+          {
+            "text": "三",
+            "pinyin": "Sān",
+            "startMs": 20695,
+            "endMs": 21040
+          },
+          {
+            "text": "块",
+            "pinyin": "kuài",
+            "startMs": 21040,
+            "endMs": 21440
+          },
+          {
+            "text": "太",
+            "pinyin": "Tài",
+            "startMs": 22220,
+            "endMs": 22640
+          },
+          {
+            "text": "贵",
+            "pinyin": "guì",
+            "startMs": 22640,
+            "endMs": 22940
+          },
+          {
+            "text": "了",
+            "pinyin": "le",
+            "startMs": 22940,
+            "endMs": 23180
+          },
+          {
+            "text": "两",
+            "pinyin": "Liǎng",
+            "startMs": 24060,
+            "endMs": 24280
+          },
+          {
+            "text": "块",
+            "pinyin": "kuài",
+            "startMs": 24280,
+            "endMs": 24640
+          },
+          {
+            "text": "五",
+            "pinyin": "wǔ",
+            "startMs": 24640,
+            "endMs": 24900
+          },
+          {
+            "text": "吧",
+            "pinyin": "ba",
+            "startMs": 24900,
+            "endMs": 25120
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 26025,
+        "endMs": 27330,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 28145,
+        "endMs": 29645,
+        "tokens": [
+          {
+            "text": "我",
+            "pinyin": "Wǒ",
+            "startMs": 28145,
+            "endMs": 28400
+          },
+          {
+            "text": "买",
+            "pinyin": "mǎi",
+            "startMs": 28400,
+            "endMs": 28760
+          },
+          {
+            "text": "五",
+            "pinyin": "wǔ",
+            "startMs": 28760,
+            "endMs": 29200
+          },
+          {
+            "text": "斤",
+            "pinyin": "jīn",
+            "startMs": 29200,
+            "endMs": 29500
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 30305,
+        "endMs": 31855,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 32625,
+        "endMs": 34455,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 35385,
+        "endMs": 36190,
+        "tokens": [
+          {
+            "text": "两",
+            "pinyin": "Liǎng",
+            "startMs": 35385,
+            "endMs": 35660
+          },
+          {
+            "text": "块",
+            "pinyin": "kuài",
+            "startMs": 35660,
+            "endMs": 36080
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 36935,
+        "endMs": 40820,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 41315,
+        "endMs": 45895,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i12",
+        "startMs": 46545,
+        "endMs": 47440,
+        "tokens": [
+          {
+            "text": "给",
+            "pinyin": "Gěi",
+            "startMs": 46545,
+            "endMs": 46740
+          },
+          {
+            "text": "你",
+            "pinyin": "nǐ",
+            "startMs": 46740,
+            "endMs": 46940
+          },
+          {
+            "text": "钱",
+            "pinyin": "qián",
+            "startMs": 46940,
+            "endMs": 47280
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i13",
+        "startMs": 48035,
+        "endMs": 51660,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b05-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b05-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

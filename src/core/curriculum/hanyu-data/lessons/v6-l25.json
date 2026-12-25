@@ -1,0 +1,3349 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v6/l25",
+    "titleHanzi": "第二十五课 你喜欢什么颜色",
+    "titleVi": "Bài 25: Bạn thích màu gì",
+    "pdfStart": 176,
+    "pdfEnd": 192,
+    "goals": [
+      "Tìm hiểu về ý nghĩa của các màu sắc và tác động của chúng đối với tâm lý, cảm xúc con người.",
+      "Mở rộng vốn từ vựng liên quan đến màu sắc, tính cách, cảm xúc và các hiện tượng xã hội.",
+      "Luyện tập các bài tập đọc hiểu và ngữ pháp liên quan."
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Bài khóa",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "items": [
+          {
+            "page": 176,
+            "hanzi": "你喜欢什么颜色？",
+            "pinyin": "Nǐ xǐhuān shénme yánsè?",
+            "meaning": "Bạn thích màu gì?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 176,
+            "hanzi": "黄色、橘黄色还是红色？",
+            "pinyin": "Huángsè, júhuángsè háishì hóngsè?",
+            "meaning": "Màu vàng, màu cam hay màu đỏ?",
+            "id": "b01-i02"
+          },
+          {
+            "page": 176,
+            "hanzi": "要是你喜欢这些颜色，你可能是个活跃分子，是个乐观主义者。",
+            "pinyin": "Yào shì nǐ xǐhuān zhèxiē yánsè, nǐ kěnéng shì gè huóyuè fēnzǐ, shì gè lèguān zhǔyìzhě.",
+            "meaning": "Nếu bạn thích những màu này, bạn có thể là một người năng nổ, là một người theo chủ nghĩa lạc quan.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 176,
+            "hanzi": "你热爱生活，充满热情，适合当领导。",
+            "pinyin": "Nǐ rè'ài shēnghuó, chōngmǎn rèqíng, shìhé dāng lǐngdǎo.",
+            "meaning": "Bạn yêu cuộc sống, tràn đầy nhiệt huyết, thích hợp làm lãnh đạo.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 176,
+            "hanzi": "要是喜欢灰色或者蓝色呢？",
+            "pinyin": "Yàoshi xǐhuan huīsè huòzhě lánsè ne?",
+            "meaning": "Còn nếu thích màu xám hoặc màu xanh lam thì sao?",
+            "id": "b01-i05"
+          },
+          {
+            "page": 176,
+            "hanzi": "你也许具有沉静的性格，喜欢独处，比较害羞，不善交往，心甘情愿地让别人来领导自己，而不是去领导别人，你还可能是个悲观主义者。",
+            "pinyin": "Nǐ yěxǔ jùyǒu chénjìng de xìnggé, xǐhuān dúchǔ, bǐjiào hàixiū, bú shàn jiāowǎng, xīngānqíngyuàn de ràng biérén lái lǐngdǎo zìjǐ, ér bú shì qù lǐngdǎo biérén, nǐ hái kěnéng shì gè bēiguān zhǔyì zhě.",
+            "meaning": "Bạn có lẽ có tính cách trầm tĩnh, thích ở một mình, khá rụt rè, không giỏi giao tiếp, tự nguyện để người khác lãnh đạo mình chứ không phải đi lãnh đạo người khác, bạn còn có thể là một người theo chủ nghĩa bi quan.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 176,
+            "hanzi": "总之，对某种颜色的好恶可以看出一个人的性格。",
+            "pinyin": "Zǒngzhī, duì mǒuzhǒng yánsè de hàowù kěyǐ kàn chū yí gè rén de xìnggé.",
+            "meaning": "Nói tóm lại, thái độ thích hay ghét đối với một màu nào đó có thể nhìn ra tính cách của một người.",
+            "id": "b01-i07"
+          },
+          {
+            "page": 176,
+            "hanzi": "信不信由你，反正心理学家是这么说的。",
+            "pinyin": "Xìn bú xìn yóu nǐ, fǎnzhèng xīnlǐxuéjiā shì zhème shuō de.",
+            "meaning": "Tin hay không tùy bạn, dù sao các nhà tâm lý học đã nói như vậy.",
+            "id": "b01-i08"
+          },
+          {
+            "page": 176,
+            "hanzi": "心理学家不但研究颜色对人的影响，而且还认真研究了一个人喜欢某种颜色意味着什么。",
+            "pinyin": "Xīnlǐxuéjiā búdàn yánjiū yánsè duì rén de yǐngxiǎng, érqiě hái rènzhēn yánjiū le yí gè rén xǐhuān mǒuzhǒng yánsè yìwèizhe shénme.",
+            "meaning": "Các nhà tâm lý học không những nghiên cứu ảnh hưởng của màu sắc đối với con người, mà còn nghiên cứu nghiêm túc việc một người thích một màu nào đó có ý nghĩa gì.",
+            "id": "b01-i09"
+          },
+          {
+            "page": 176,
+            "hanzi": "他们还说，如果出生时，一睁眼正好看见咖啡色的东西，也许你就对咖啡色比较偏爱。",
+            "pinyin": "Tāmen hái shuō, rúguǒ chūshēng shí, yì zhēng yǎn zhènghǎo kànjiàn kāfēisè de dōngxi, yěxǔ nǐ jiù duì kāfēisè bǐjiào piān'ài.",
+            "meaning": "Họ còn nói, nếu lúc sinh ra, vừa mở mắt ra là nhìn thấy đồ vật màu nâu, có lẽ bạn sẽ có cảm tình hơn với màu nâu.",
+            "id": "b01-i10"
+          },
+          {
+            "page": 176,
+            "hanzi": "心理学家的这些观点是否正确还需要进一步研究和证明。",
+            "pinyin": "Xīnlǐxuéjiā de zhèxiē guāndiǎn shìfǒu zhèngquè hái xūyào jìnyíbù yánjiū hé zhèngmíng.",
+            "meaning": "Những quan điểm này của các nhà tâm lý học có chính xác hay không vẫn cần phải nghiên cứu và chứng minh thêm.",
+            "id": "b01-i11"
+          },
+          {
+            "page": 176,
+            "hanzi": "但是，不同的颜色确实让人产生不同的感觉。",
+            "pinyin": "Dànshì, bùtóng de yánsè quèshí ràng rén chǎnshēng bùtóng de gǎnjué.",
+            "meaning": "Tuy nhiên, các màu sắc khác nhau quả thực khiến con người sinh ra những cảm giác khác nhau.",
+            "id": "b01-i12"
+          },
+          {
+            "page": 176,
+            "hanzi": "红色使人感到热烈，白色叫人觉得纯洁，黑色沉重，绿色宁静，黄色使你心情舒适，蓝色让人感到清凉。",
+            "pinyin": "Hóngsè shǐ rén gǎndào rèliè, báisè jiào rén juéde chúnjié, hēisè chénzhòng, lǜsè níngjìng, huángsè shǐ nǐ xīnqíng shūshì, lán sè ràng rén gǎndào qīngliáng.",
+            "meaning": "Màu đỏ khiến người ta cảm thấy náo nhiệt, màu trắng bảo người ta thấy thuần khiết, màu đen nặng nề, màu xanh lục yên tĩnh, màu vàng khiến tâm trạng bạn thoải mái, màu xanh lam khiến người ta cảm thấy mát mẻ.",
+            "id": "b01-i13"
+          },
+          {
+            "page": 176,
+            "hanzi": "颜色还会影响人们的情绪。",
+            "pinyin": "Yánsè hái huì yǐngxiǎng rénmen de qíngxù.",
+            "meaning": "Màu sắc còn ảnh hưởng đến cảm xúc của con người.",
+            "id": "b01-i14"
+          },
+          {
+            "page": 176,
+            "hanzi": "房间的颜色对病人情绪的影响就很明显。",
+            "pinyin": "Fángjiān de yánsè duì bìngrén qíngxù de yǐngxiǎng jiù hěn míngxiǎn.",
+            "meaning": "Màu sắc của phòng bệnh ảnh hưởng rất rõ rệt đối với cảm xúc của bệnh nhân.",
+            "id": "b01-i15"
+          },
+          {
+            "page": 176,
+            "hanzi": "黄色墙壁的房间比起深绿色的来，会让多数病人感到兴奋，感到放松；淡蓝色对发高烧的病人有好的作用，而红色会增加病人的食欲。",
+            "pinyin": "Huángsè qiángbì de fángjiān bǐ qǐ shēnlǜsè de lái, huì ràng duōshù bìngrén gǎndào xīngfèn, gǎndào fàngsōng; dàn lán sè duì fā gāoshāo de bìngrén yǒu hǎo de zuòyòng, ér hóngsè huì zēngjiā bìngrén de shíyù.",
+            "meaning": "Phòng có tường màu vàng so với màu xanh đậm sẽ khiến đa số bệnh nhân cảm thấy hưng phấn, cảm thấy thả lỏng; màu xanh nhạt có tác dụng tốt đối với bệnh nhân sốt cao, còn màu đỏ sẽ làm tăng sự thèm ăn của bệnh nhân.",
+            "id": "b01-i16"
+          },
+          {
+            "page": 177,
+            "hanzi": "在冬天，要是你穿上一件红大衣，就会带给人们一种温暖和愉快的感觉，而黑色则容易使人感到沉闷和压抑。",
+            "pinyin": "Zài dōngtiān, yào shì nǐ chuān shàng yí jiàn hóng dàyī, jiù huì dài gěi rénmen yì zhǒng wēnnuǎn hé yúkuài de gǎnjué, ér hēisè zé róngyì shǐ rén gǎndào chénmèn hé yāyì.",
+            "meaning": "Vào mùa đông, nếu bạn mặc một chiếc áo khoác đỏ, sẽ mang lại cho mọi người cảm giác ấm áp và vui vẻ, còn màu đen lại dễ khiến người ta cảm thấy u ám và áp lực.",
+            "id": "b01-i17"
+          },
+          {
+            "page": 177,
+            "hanzi": "据说某地有一座钢铁大桥，因为漆成了黑的，想自杀的人往往选择从这座桥上往下跳。",
+            "pinyin": "Jùshuō mǒu dì yǒu yí zuò gāngtiě dàqiáo, yīnwèi qī chéng le hēi de, xiǎng zìshā de rén wǎngwǎng xuǎnzé cóng zhè zuò qiáo shàng wǎng xià tiào.",
+            "meaning": "Nghe nói ở một nơi nọ có một cây cầu sắt lớn, vì được sơn màu đen, những người muốn tự sát thường chọn nhảy xuống từ cây cầu này.",
+            "id": "b01-i18"
+          },
+          {
+            "page": 177,
+            "hanzi": "后来，人们发现了这个秘密，又把这座桥漆成了浅蓝色的，结果，选择在这儿自杀的人就少多了。",
+            "pinyin": "Hòulái, rénmen fāxiàn le zhè gè mìmì, yòu bǎ zhè zuò qiáo qī chéng le qiǎnlánsè de, jiéguǒ, xuǎnzé zài zhèr zìshā de rén jiù shǎo duō le.",
+            "meaning": "Sau đó, mọi người phát hiện ra bí mật này, lại sơn cây cầu này thành màu xanh nhạt, kết quả là người chọn tự sát ở đây đã ít đi nhiều.",
+            "id": "b01-i19"
+          },
+          {
+            "page": 177,
+            "hanzi": "明亮的色调不仅使人感到愉快，而且也使人情绪活跃。",
+            "pinyin": "Míngliàng de sèdiào bùjǐn shǐ rén gǎndào yúkuài, érqiě yě shǐ rén qíngxù huóyuè.",
+            "meaning": "Gam màu sáng không những khiến người ta cảm thấy vui vẻ, mà còn khiến cảm xúc con người sôi nổi.",
+            "id": "b01-i20"
+          },
+          {
+            "page": 177,
+            "hanzi": "工厂为了提高生产效率，让工人们努力工作，同时又不至于感到太疲劳，往往把机器漆成橘黄色而不是黑色或深绿色。",
+            "pinyin": "Gōngchǎng wèile tígāo shēngchǎn xiàolǜ, ràng gōngrénmen nǔlì gōngzuò, tóngshí yòu bú zhìyú gǎndào tài píláo, wǎngwǎng bǎ jīqì qī chéng júhuángsè ér bú shì hēisè huò shēnlǜsè.",
+            "meaning": "Các nhà máy để nâng cao hiệu suất sản xuất, để công nhân nỗ lực làm việc mà đồng thời không đến mức cảm thấy quá mệt mỏi, thường sơn máy móc thành màu cam chứ không phải màu đen hoặc xanh đậm.",
+            "id": "b01-i21"
+          },
+          {
+            "page": 177,
+            "hanzi": "这样，工人们会把活干得又快又好，事故也能大大减少。",
+            "pinyin": "Zhèyàng, gōngrénmen huì bǎ huó gàn de yòu kuài yòu hǎo, shìgù yě néng dàdà jiǎnshǎo.",
+            "meaning": "Như vậy, công nhân sẽ làm việc vừa nhanh vừa tốt, tai nạn cũng có thể giảm đi đáng kể.",
+            "id": "b01-i22"
+          },
+          {
+            "page": 177,
+            "hanzi": "和谐的色彩任何人都会感到舒服，因此，用颜色要注意协调。",
+            "pinyin": "Héxié de sècǎi rènhé rén dōu huì gǎndào shūfu, yīncǐ, yòng yánsè yào zhùyì xiétiáo.",
+            "meaning": "Màu sắc hài hòa thì bất kỳ ai cũng cảm thấy thoải mái, do đó, sử dụng màu sắc cần chú ý sự phối hợp hài hòa.",
+            "id": "b01-i23"
+          },
+          {
+            "page": 177,
+            "hanzi": "例如：橘黄、草绿和黄色等配在一起比较协调，给人一种快乐、温暖、舒适的感觉。",
+            "pinyin": "Lìrú: júhuáng, cǎolǜ hé huángsè děng pèi zài yì qǐ bǐjiào xiétiáo, gěi rén yì zhǒng kuàilè, wēnnuǎn, shūshì de gǎnjué.",
+            "meaning": "Ví dụ: cam, xanh cỏ và vàng phối với nhau khá hài hòa, mang lại cho người ta cảm giác vui vẻ, ấm áp, thoải mái.",
+            "id": "b01-i24"
+          },
+          {
+            "page": 177,
+            "hanzi": "而蓝色、粉色、紫色等配在一起，则给人一种安静、凉爽的感觉。",
+            "pinyin": "Ér lán sè, fěnsè, zǐsè děng pèi zài yì qǐ, zé gěi rén yì zhǒng ānjìng, liángshuǎng de gǎnjué.",
+            "meaning": "Còn xanh lam, hồng, tím phối với nhau, lại mang lại cho người ta cảm giác yên tĩnh, mát mẻ.",
+            "id": "b01-i25"
+          },
+          {
+            "page": 177,
+            "hanzi": "如果我们能在生活中更好地利用颜色对人所产生的好影响，用和谐的色彩来美化我们的环境和生活，无疑是十分有益的。",
+            "pinyin": "Rúguǒ wǒmen néng zài shēnghuó zhōng gèng hǎo de lìyòng yánsè duì rén suǒ chǎnshēng de hǎo yǐngxiǎng, yòng héxié de sècǎi lái měihuà wǒmen de huánjìng hé shēnghuó, wúyí shì shífēn yǒuyì de.",
+            "meaning": "Nếu chúng ta có thể trong cuộc sống tận dụng tốt hơn những ảnh hưởng tốt mà màu sắc tạo ra đối với con người, dùng màu sắc hài hòa để làm đẹp môi trường và cuộc sống của chúng ta, thì không nghi ngờ gì là vô cùng có ích.",
+            "id": "b01-i26"
+          },
+          {
+            "page": 177,
+            "hanzi": "颜色不但影响人的情绪，也对语言产生影响。",
+            "pinyin": "Yánsè búdàn yǐngxiǎng rén de qíngxù, yě duì yǔyán chǎnshēng yǐngxiǎng.",
+            "meaning": "Màu sắc không những ảnh hưởng đến cảm xúc của con người, mà còn ảnh hưởng đến ngôn ngữ.",
+            "id": "b01-i27"
+          },
+          {
+            "page": 177,
+            "hanzi": "汉语和其他语言一样，用很多颜色词来表达另外的意思。",
+            "pinyin": "Hànyǔ hé qítā yǔyán yíyàng, yòng hěn duō yánsè cí lái biǎodá lìngwài de yìsi.",
+            "meaning": "Tiếng Trung cũng giống như các ngôn ngữ khác, dùng rất nhiều từ chỉ màu sắc để biểu đạt ý nghĩa khác.",
+            "id": "b01-i28"
+          },
+          {
+            "page": 177,
+            "hanzi": "红色在中国被认为是吉祥和喜庆的颜色。",
+            "pinyin": "Hóngsè zài Zhōngguó bèi rènwéi shì jíxiáng hé xǐqìng de yánsè.",
+            "meaning": "Màu đỏ ở Trung Quốc được coi là màu sắc cát tường và vui mừng.",
+            "id": "b01-i29"
+          },
+          {
+            "page": 177,
+            "hanzi": "因此，中国人在喜庆的日子里，要挂红灯，贴红双喜字，点红蜡烛。",
+            "pinyin": "Yīncǐ, Zhōngguó rén zài xǐqìng de rìzi lǐ, yào guà hóng dēng, tiē hóng shuāngxǐzì, diǎn hóng làzhú.",
+            "meaning": "Cho nên, người Trung Quốc vào những ngày vui mừng, phải treo đèn đỏ, dán chữ song hỉ đỏ, thắp nến đỏ.",
+            "id": "b01-i30"
+          },
+          {
+            "page": 177,
+            "hanzi": "一个人运气好，受欢迎，汉语叫“走红”。",
+            "pinyin": "Yí gè rén yùnqì hǎo, shòu huānyíng, Hànyǔ jiào “zǒuhóng”.",
+            "meaning": "Một người vận khí tốt, được đón nhận, tiếng Trung gọi là \"tẩu hồng\" (gặp thời, nổi tiếng).",
+            "id": "b01-i31"
+          },
+          {
+            "page": 177,
+            "hanzi": "说一个演员“很红”，那意思就是说他（她）很受欢迎。",
+            "pinyin": "Shuō yí gè yǎnyuán “hěn hóng”, nà yìsi jiù shì shuō tā (tā) hěn shòu huānyíng.",
+            "meaning": "Nói một diễn viên \"rất đỏ\", ý đó chính là nói anh ấy (cô ấy) rất được đón nhận.",
+            "id": "b01-i32"
+          },
+          {
+            "page": 177,
+            "hanzi": "要说一个人是“红人”，说明他很受领导重视。",
+            "pinyin": "Yào shuō yí gè rén shì “hóngrén”, shuōmíng tā hěn shòu lǐngdǎo zhòngshì.",
+            "meaning": "Muốn nói một người là \"hồng nhân\" (người cận thần được sủng ái), chứng tỏ anh ta rất được lãnh đạo coi trọng.",
+            "id": "b01-i33"
+          },
+          {
+            "page": 177,
+            "hanzi": "不过，汉语把忌妒别人叫“红眼”或“眼红”，甚至干脆说忌妒人的人是“得了红眼病”。",
+            "pinyin": "Búguò, Hànyǔ bǎ jìdù biérén jiào “hóngyǎn” huò “yǎnhóng”, shènzhì gāncuì shuō jìdù rén de rén shì “dé le hóngyǎnbìng”.",
+            "meaning": "Tuy nhiên, tiếng Trung gọi việc ghen tị người khác là \"mắt đỏ\" hoặc \"đỏ mắt\", thậm chí nói thẳng người ghen tị với người khác là \"mắc bệnh đau mắt đỏ\".",
+            "id": "b01-i34"
+          },
+          {
+            "page": 177,
+            "hanzi": "而英语则把忌妒别人叫做“绿眼睛（green-eyed）”。",
+            "pinyin": "Ér yīngyǔ zé bǎ jìdù biérén jiào zuò “lǜ yǎnjīng (green-eyed)”.",
+            "meaning": "Còn tiếng Anh lại gọi việc ghen tị người khác là \"mắt xanh (green-eyed)\".",
+            "id": "b01-i35"
+          },
+          {
+            "page": 177,
+            "hanzi": "黄色有尊贵的意思，你看中国皇帝的衣服都是黄色的。",
+            "pinyin": "Huángsè yǒu zūnguì de yìsi, nǐ kàn Zhōngguó huángdì de yīfu dōu shì huángsè de.",
+            "meaning": "Màu vàng có ý nghĩa tôn quý, bạn xem quần áo của hoàng đế Trung Quốc đều là màu vàng.",
+            "id": "b01-i36"
+          },
+          {
+            "page": 177,
+            "hanzi": "但是，如果说哪本书是“黄色的”，肯定要不得。",
+            "pinyin": "Dànshì, rúguǒ shuō nǎ běn shū shì “huángsè de”, kěndìng yàobùdé.",
+            "meaning": "Nhưng, nếu nói cuốn sách nào là \"màu vàng\" (sách đồi trụy), chắc chắn là không được.",
+            "id": "b01-i37"
+          },
+          {
+            "page": 177,
+            "hanzi": "至于黄色电影，更会受到批评或被禁止。",
+            "pinyin": "Zhìyú huángsè diànyǐng, gèng huì shòudào pīpíng huò bèi jìnzhǐ.",
+            "meaning": "Còn như phim vàng (phim đen), càng sẽ bị phê bình hoặc cấm.",
+            "id": "b01-i38"
+          },
+          {
+            "page": 177,
+            "hanzi": "而英语则把这类电影说成“蓝色电影（blue films）”。",
+            "pinyin": "Ér yīngyǔ zé bǎ zhè lèi diànyǐng shuō chéng “lán sè diànyǐng (blue films)”.",
+            "meaning": "Còn tiếng Anh lại gọi loại phim này là \"phim xanh (blue films)\".",
+            "id": "b01-i39"
+          },
+          {
+            "page": 177,
+            "hanzi": "汉语用“黑”字组成的词语好像都不太好。",
+            "pinyin": "Hànyǔ yòng “hēi” zì zǔchéng de cíyǔ hǎoxiàng dōu bú tài hǎo.",
+            "meaning": "Các từ ngữ do chữ \"hắc\" (đen) cấu thành trong tiếng Trung hình như đều không tốt lắm.",
+            "id": "b01-i40"
+          },
+          {
+            "page": 177,
+            "hanzi": "像“黑心”、“黑社会”、“黑手”、“黑市”等，都与丑恶和犯罪连在一起。",
+            "pinyin": "Xiàng “hēixīn”, “hēishèhuì”, “hēishǒu”, “hēishì” děng, dōu yǔ chǒuè hé fànzuì lián zài yì qǐ.",
+            "meaning": "Giống như \"lòng dạ đen tối\", \"xã hội đen\", \"bàn tay đen\", \"chợ đen\" v.v., đều gắn liền với sự xấu xa và tội ác.",
+            "id": "b01-i41"
+          },
+          {
+            "page": 178,
+            "hanzi": "要说一个人“心太黑”，那大家肯定都不喜欢他。",
+            "pinyin": "Yào shuō yí gè rén “xīn tài hēi”, nà dàjiā kěndìng dōu bù xǐhuān tā.",
+            "meaning": "Muốn nói một người \"lòng dạ quá đen tối\", thì mọi người chắc chắn đều không thích anh ta.",
+            "id": "b01-i42"
+          },
+          {
+            "page": 178,
+            "hanzi": "要说哪家商店或饭店是“黑店”，你可千万离它远一点儿。",
+            "pinyin": "Yào shuō nǎ jiā shāngdiàn huò fàndiàn shì “hēidiàn”, nǐ kě qiānwàn lí tā yuǎn yìdiǎnr.",
+            "meaning": "Muốn nói cửa hàng hay quán ăn nào là \"quán ăn trá hình/quán đen\", bạn nhất định phải tránh xa nó một chút.",
+            "id": "b01-i43"
+          },
+          {
+            "page": 178,
+            "hanzi": "至于很多外国人喜欢喝的“黑茶（black tea）”，汉语偏偏不叫“黑茶”而叫“红茶”。",
+            "pinyin": "Zhìyú hěn duō wàiguó rén xǐhuān hē de “hēichá (black tea)”, Hànyǔ piānpiān bú jiào “hēichá” ér jiào “hóngchá”.",
+            "meaning": "Còn như \"trà đen (black tea)\" mà rất nhiều người nước ngoài thích uống, tiếng Trung lại không gọi là \"hắc trà\" mà gọi là \"hồng trà\".",
+            "id": "b01-i44"
+          },
+          {
+            "page": 178,
+            "hanzi": "绿色是让人喜欢的颜色。",
+            "pinyin": "Lǜsè shì ràng rén xǐhuān de yánsè.",
+            "meaning": "Màu xanh lục là màu sắc khiến người ta thích.",
+            "id": "b01-i45"
+          },
+          {
+            "page": 178,
+            "hanzi": "现在，市场上出现了不少“绿色食品”，“绿色食品”当然不一定都是绿颜色的，而是说它没有受到污染，对健康有好处。",
+            "pinyin": "Xiànzài, shìchǎng shàng chūxiàn le bùshǎo “lǜsè shípǐn”, “lǜsè shípǐn” dāngrán bú yídìng dōu shì lǜ yánsè de, ér shì shuō tā méiyǒu shòudào wūrǎn, duì jiànkāng yǒu hǎochù.",
+            "meaning": "Hiện nay, trên thị trường xuất hiện không ít \"thực phẩm xanh\", \"thực phẩm xanh\" tất nhiên không nhất thiết đều có màu xanh lục, mà là nói nó không bị ô nhiễm, có lợi cho sức khỏe.",
+            "id": "b01-i46"
+          },
+          {
+            "page": 178,
+            "hanzi": "中国有个口号叫“绿化祖国”，要是这么大个国家到处是一片绿色，一定会像花园一样美丽。",
+            "pinyin": "Zhōngguó yǒu gè kǒuhào jiào “lǜhuà zǔguó”, yàoshi zhème dà gè guójiā dàochù shì yí piàn lǜsè, yídìng huì xiàng huāyuán yíyàng měilì.",
+            "meaning": "Trung Quốc có một khẩu hiệu là \"xanh hóa Tổ quốc\", nếu một đất nước rộng lớn thế này khắp nơi là một màu xanh, nhất định sẽ xinh đẹp giống như vườn hoa.",
+            "id": "b01-i47"
+          },
+          {
+            "page": 178,
+            "hanzi": "有趣的是，中国男人都不愿意“戴绿帽子”，为什么呢？",
+            "pinyin": "Yǒuqù de shì, Zhōngguó nánrén dōu bú yuànyì “dài lǜ màozi”, wèishénme ne?",
+            "meaning": "Điều thú vị là, đàn ông Trung Quốc đều không muốn \"đội mũ xanh\" (bị vợ ngoại tình), tại sao vậy?",
+            "id": "b01-i48"
+          },
+          {
+            "page": 178,
+            "hanzi": "原来中国人把妻子有外遇叫做“戴绿帽子”。",
+            "pinyin": "Yuánlái Zhōngguó rén bǎ qīzi yǒu wàiyù jiào zuò “dài lǜ màozi”.",
+            "meaning": "Hóa ra người Trung Quốc gọi việc vợ có ngoại tình là \"đội mũ xanh\".",
+            "id": "b01-i49"
+          },
+          {
+            "page": 178,
+            "hanzi": "如果你看过京剧，可能会对京剧的脸谱产生兴趣。",
+            "pinyin": "Rúguǒ nǐ kàn guò jīngjù, kěnéng huì duì jīngjù de liǎnpǔ chǎnshēng xìngqù.",
+            "meaning": "Nếu bạn từng xem Kinh kịch, có lẽ sẽ sinh ra hứng thú với mặt nạ Kinh kịch.",
+            "id": "b01-i50"
+          },
+          {
+            "page": 178,
+            "hanzi": "这些脸谱就是用不同的颜色来表现不同的人物性格。",
+            "pinyin": "Zhèxiē liǎnpǔ jiù shì yòng bùtóng de yánsè lái biǎoxiàn bùtóng de rénwù xìnggé.",
+            "meaning": "Những mặt nạ này chính là dùng các màu sắc khác nhau để thể hiện tính cách nhân vật khác nhau.",
+            "id": "b01-i51"
+          },
+          {
+            "page": 178,
+            "hanzi": "红脸象征忠诚，黑脸象征正直，黄脸表示忠厚，蓝脸表示勇敢。",
+            "pinyin": "Hóng liǎn xiàngzhēng zhōngchéng, hēi liǎn xiàngzhēng zhèngzhí, huáng liǎn biǎoshì zhōnghòu, lán liǎn biǎoshì yǒnggǎn.",
+            "meaning": "Mặt đỏ tượng trưng cho sự trung thành, mặt đen tượng trưng cho sự chính trực, mặt vàng biểu thị sự trung hậu, mặt xanh biểu thị sự dũng cảm.",
+            "id": "b01-i52"
+          },
+          {
+            "page": 178,
+            "hanzi": "要是舞台上出来一个白脸，连孩子都会说“坏蛋出来了”。",
+            "pinyin": "Yào shì wǔtái shàng chūlái yí gè bái liǎn, lián háizi dōu huì shuō “huàidàn chūlái le”.",
+            "meaning": "Nếu trên sân khấu xuất hiện một mặt trắng, ngay cả trẻ con cũng sẽ nói \"kẻ xấu ra rồi\".",
+            "id": "b01-i53"
+          },
+          {
+            "page": 178,
+            "hanzi": "可见，从这些有意思的颜色词语里，还可以了解一些文化知识。",
+            "pinyin": "Kějiàn, cóng zhèxiē yǒuyìsi de yánsè cíyǔ lǐ, hái kěyǐ liǎojiě yìxiē wénhuà zhīshì.",
+            "meaning": "Có thể thấy, từ những từ ngữ chỉ màu sắc thú vị này, còn có thể hiểu thêm một số kiến thức văn hóa.",
+            "id": "b01-i54"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          176,
+          177,
+          178
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "paragraph",
+        "title": "Trả lời câu hỏi bài khóa",
+        "sourceHeading": "回答课文问题 Answer the questions according to the text",
+        "origin": "source",
+        "items": [
+          {
+            "page": 178,
+            "prompt": "(1) 你同意“对颜色的好恶反映一个人性格”的观点吗？",
+            "id": "b02-i01",
+            "answer": [
+              "例如，我不完全同意。颜色偏好可能受文化、经历和环境影响，不能只凭喜欢的颜色判断一个人的性格。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 178,
+            "prompt": "(2) 一般人对不同颜色会有什么样的感觉？",
+            "id": "b02-i02",
+            "answer": [
+              "按照课文，红色让人感到热烈，白色纯洁，黑色沉重，绿色宁静，黄色舒适，蓝色清凉。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 178,
+            "prompt": "(3) 不同的颜色怎样影响人的情绪？",
+            "id": "b02-i03",
+            "answer": [
+              "课文认为明亮的颜色让人心情愉快、情绪活跃，协调的颜色使人舒服，而一些深色可能令人感到沉闷。实际影响因人和情境而异。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 178,
+            "prompt": "(4) 在汉语里，几种主要的颜色词除了本义以外，还表达什么意思？",
+            "id": "b02-i04",
+            "answer": [
+              "红色可表示喜庆、受欢迎，也有眼红表示忌妒；黄色可表示尊贵，也可指不健康的内容；黑色常出现在表示非法或不良事物的词语里；绿色可表示环保健康，戴绿帽子则有特殊含义。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 178,
+            "prompt": "(5) 在你的母语里，颜色词表达的意思与汉语有什么不同？",
+            "id": "b02-i05",
+            "answer": [
+              "例如，在越南语中，红色也常表示喜庆，绿色也常与自然、环保有关；但汉语的“红人”在越南语里不一定直接用颜色词表达，需要根据语境翻译。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          178
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí",
+        "origin": "source",
+        "items": [
+          {
+            "page": 178,
+            "hanzi": "橘黄",
+            "pinyin": "júhuáng",
+            "hanViet": "quất hoàng",
+            "wordType": "形",
+            "meaning": "màu da cam",
+            "id": "b03-i01"
+          },
+          {
+            "page": 179,
+            "hanzi": "活跃",
+            "pinyin": "huóyuè",
+            "hanViet": "hoạt điệu",
+            "wordType": "动、形",
+            "meaning": "hoạt bát; sôi nổi",
+            "id": "b03-i02"
+          },
+          {
+            "page": 179,
+            "hanzi": "分子",
+            "pinyin": "fènzǐ",
+            "hanViet": "phần tử",
+            "wordType": "名",
+            "meaning": "phần tử, thành phần",
+            "id": "b03-i03"
+          },
+          {
+            "page": 179,
+            "hanzi": "乐观",
+            "pinyin": "lèguān",
+            "hanViet": "lạc quan",
+            "wordType": "形",
+            "meaning": "lạc quan",
+            "id": "b03-i04"
+          },
+          {
+            "page": 179,
+            "hanzi": "主义",
+            "pinyin": "zhǔyì",
+            "hanViet": "chủ nghĩa",
+            "wordType": "名",
+            "meaning": "chủ nghĩa",
+            "id": "b03-i05"
+          },
+          {
+            "page": 179,
+            "hanzi": "者",
+            "pinyin": "zhě",
+            "hanViet": "giả",
+            "wordType": "尾",
+            "meaning": "nhà, giả",
+            "id": "b03-i06"
+          },
+          {
+            "page": 179,
+            "hanzi": "灰色",
+            "pinyin": "huīsè",
+            "hanViet": "khôi sắc",
+            "wordType": "名",
+            "meaning": "màu xám",
+            "id": "b03-i07"
+          },
+          {
+            "page": 179,
+            "hanzi": "具有",
+            "pinyin": "jùyǒu",
+            "hanViet": "cụ hữu",
+            "wordType": "动",
+            "meaning": "có",
+            "id": "b03-i08"
+          },
+          {
+            "page": 179,
+            "hanzi": "沉静",
+            "pinyin": "chénjìng",
+            "hanViet": "trầm tĩnh",
+            "wordType": "形",
+            "meaning": "trầm tĩnh",
+            "id": "b03-i09"
+          },
+          {
+            "page": 179,
+            "hanzi": "独处",
+            "pinyin": "dúchǔ",
+            "hanViet": "độc xử",
+            "wordType": "动",
+            "meaning": "đơn độc; ở một mình",
+            "id": "b03-i10"
+          },
+          {
+            "page": 179,
+            "hanzi": "害羞",
+            "pinyin": "hàixiū",
+            "hanViet": "hại tu",
+            "wordType": "形",
+            "meaning": "xấu hổ, e thẹn",
+            "id": "b03-i11"
+          },
+          {
+            "page": 179,
+            "hanzi": "不善",
+            "pinyin": "búshàn",
+            "hanViet": "bất thiện",
+            "wordType": "动",
+            "meaning": "không biết, không khéo",
+            "id": "b03-i12"
+          },
+          {
+            "page": 179,
+            "hanzi": "交往",
+            "pinyin": "jiāowǎng",
+            "hanViet": "giao vãng",
+            "wordType": "动",
+            "meaning": "qua lại liên hệ",
+            "id": "b03-i13"
+          },
+          {
+            "page": 179,
+            "hanzi": "心甘情愿",
+            "pinyin": "xīn gān qíng yuàn",
+            "hanViet": "tâm can tình nguyện",
+            "wordType": "",
+            "meaning": "cam lòng, cam tâm tình nguyện",
+            "id": "b03-i14"
+          },
+          {
+            "page": 179,
+            "hanzi": "悲观",
+            "pinyin": "bēiguān",
+            "hanViet": "bi quan",
+            "wordType": "形",
+            "meaning": "bi quan",
+            "id": "b03-i15"
+          },
+          {
+            "page": 179,
+            "hanzi": "某",
+            "pinyin": "mǒu",
+            "hanViet": "mỗ",
+            "wordType": "代",
+            "meaning": "nào đó",
+            "id": "b03-i16"
+          },
+          {
+            "page": 179,
+            "hanzi": "好恶",
+            "pinyin": "hàowù",
+            "hanViet": "hảo ố",
+            "wordType": "名",
+            "meaning": "yêu và ghét",
+            "id": "b03-i17"
+          },
+          {
+            "page": 179,
+            "hanzi": "反正",
+            "pinyin": "fǎnzhèng",
+            "hanViet": "phản chính",
+            "wordType": "副",
+            "meaning": "đằng nào",
+            "id": "b03-i18"
+          },
+          {
+            "page": 179,
+            "hanzi": "意味着",
+            "pinyin": "yìwèizhe",
+            "hanViet": "ý vị trước",
+            "wordType": "动",
+            "meaning": "có nghĩa là",
+            "id": "b03-i19"
+          },
+          {
+            "page": 179,
+            "hanzi": "睁眼",
+            "pinyin": "zhēng yǎn",
+            "hanViet": "tranh nhãn",
+            "wordType": "动",
+            "meaning": "mở to mắt",
+            "id": "b03-i20"
+          },
+          {
+            "page": 179,
+            "hanzi": "偏爱",
+            "pinyin": "piān'ài",
+            "hanViet": "thiên ái",
+            "wordType": "动",
+            "meaning": "thiên vị (chỉ yêu, chỉ quý)",
+            "id": "b03-i21"
+          },
+          {
+            "page": 179,
+            "hanzi": "不同",
+            "pinyin": "bùtóng",
+            "hanViet": "bất đồng",
+            "wordType": "形",
+            "meaning": "khác nhau",
+            "id": "b03-i22"
+          },
+          {
+            "page": 179,
+            "hanzi": "清凉",
+            "pinyin": "qīngliáng",
+            "hanViet": "thanh lương",
+            "wordType": "形",
+            "meaning": "mát mẻ",
+            "id": "b03-i23"
+          },
+          {
+            "page": 179,
+            "hanzi": "使",
+            "pinyin": "shǐ",
+            "hanViet": "sứ",
+            "wordType": "介",
+            "meaning": "khiến cho",
+            "id": "b03-i24"
+          },
+          {
+            "page": 179,
+            "hanzi": "宁静",
+            "pinyin": "níngjìng",
+            "hanViet": "ninh tĩnh",
+            "wordType": "形",
+            "meaning": "yên tĩnh",
+            "id": "b03-i25"
+          },
+          {
+            "page": 180,
+            "hanzi": "舒适",
+            "pinyin": "shūshì",
+            "hanViet": "thủ thích",
+            "wordType": "形",
+            "meaning": "thoải mái",
+            "id": "b03-i26"
+          },
+          {
+            "page": 180,
+            "hanzi": "进一步",
+            "pinyin": "jìnyíbù",
+            "hanViet": "tiến nhất bộ",
+            "wordType": "",
+            "meaning": "tiến một bước",
+            "id": "b03-i27"
+          },
+          {
+            "page": 180,
+            "hanzi": "墙壁",
+            "pinyin": "qiángbì",
+            "hanViet": "tường bích",
+            "wordType": "名",
+            "meaning": "bức tường",
+            "id": "b03-i28"
+          },
+          {
+            "page": 180,
+            "hanzi": "多数",
+            "pinyin": "duōshù",
+            "hanViet": "đa số",
+            "wordType": "名",
+            "meaning": "đa số",
+            "id": "b03-i29"
+          },
+          {
+            "page": 180,
+            "hanzi": "放松",
+            "pinyin": "fàngsōng",
+            "hanViet": "phóng tùng",
+            "wordType": "动",
+            "meaning": "buông lơi, nới lỏng",
+            "id": "b03-i30"
+          },
+          {
+            "page": 180,
+            "hanzi": "淡",
+            "pinyin": "dàn",
+            "hanViet": "đạm",
+            "wordType": "形",
+            "meaning": "nhạt, loãng",
+            "id": "b03-i31"
+          },
+          {
+            "page": 180,
+            "hanzi": "高烧",
+            "pinyin": "gāoshāo",
+            "hanViet": "cao thiêu",
+            "wordType": "名",
+            "meaning": "sốt cao",
+            "id": "b03-i32"
+          },
+          {
+            "page": 180,
+            "hanzi": "食欲",
+            "pinyin": "shíyù",
+            "hanViet": "thực dục",
+            "wordType": "名",
+            "meaning": "thèm ăn, nhu cầu ăn",
+            "id": "b03-i33"
+          },
+          {
+            "page": 180,
+            "hanzi": "沉闷",
+            "pinyin": "chénmèn",
+            "hanViet": "trầm muộn",
+            "wordType": "形",
+            "meaning": "ủ ê",
+            "id": "b03-i34"
+          },
+          {
+            "page": 180,
+            "hanzi": "压抑",
+            "pinyin": "yāyì",
+            "hanViet": "áp bức",
+            "wordType": "形",
+            "meaning": "kiềm chế, kìm nén",
+            "id": "b03-i35"
+          },
+          {
+            "page": 180,
+            "hanzi": "据说",
+            "pinyin": "jùshuō",
+            "hanViet": "cụ thuyết",
+            "wordType": "动",
+            "meaning": "nghe người khác nói; nghe nói",
+            "id": "b03-i36"
+          },
+          {
+            "page": 180,
+            "hanzi": "钢铁",
+            "pinyin": "gāngtiě",
+            "hanViet": "cường thiết",
+            "wordType": "名",
+            "meaning": "gang thép",
+            "id": "b03-i37"
+          },
+          {
+            "page": 180,
+            "hanzi": "桥",
+            "pinyin": "qiáo",
+            "hanViet": "kiều",
+            "wordType": "名",
+            "meaning": "cầu",
+            "id": "b03-i38"
+          },
+          {
+            "page": 180,
+            "hanzi": "漆",
+            "pinyin": "qī",
+            "hanViet": "tất",
+            "wordType": "动、名",
+            "meaning": "sơn",
+            "id": "b03-i39"
+          },
+          {
+            "page": 180,
+            "hanzi": "自杀",
+            "pinyin": "zìshā",
+            "hanViet": "tự sát",
+            "wordType": "动",
+            "meaning": "tự sát",
+            "id": "b03-i40"
+          },
+          {
+            "page": 180,
+            "hanzi": "明亮",
+            "pinyin": "míngliàng",
+            "hanViet": "minh lượng",
+            "wordType": "形",
+            "meaning": "sáng sủa",
+            "id": "b03-i41"
+          },
+          {
+            "page": 180,
+            "hanzi": "色调",
+            "pinyin": "sèdiào",
+            "hanViet": "sắc điệu",
+            "wordType": "名",
+            "meaning": "gam màu",
+            "id": "b03-i42"
+          },
+          {
+            "page": 180,
+            "hanzi": "工厂",
+            "pinyin": "gōngchǎng",
+            "hanViet": "công xưởng",
+            "wordType": "名",
+            "meaning": "nhà máy",
+            "id": "b03-i43"
+          },
+          {
+            "page": 180,
+            "hanzi": "生产",
+            "pinyin": "shēngchǎn",
+            "hanViet": "sinh sản",
+            "wordType": "动、名",
+            "meaning": "sản xuất",
+            "id": "b03-i44"
+          },
+          {
+            "page": 180,
+            "hanzi": "效率",
+            "pinyin": "xiàolǜ",
+            "hanViet": "hiệu suất",
+            "wordType": "名",
+            "meaning": "hiệu suất",
+            "id": "b03-i45"
+          },
+          {
+            "page": 180,
+            "hanzi": "不至于",
+            "pinyin": "bú zhìyú",
+            "hanViet": "bất trí vu",
+            "wordType": "",
+            "meaning": "không đến nỗi",
+            "id": "b03-i46"
+          },
+          {
+            "page": 180,
+            "hanzi": "疲劳",
+            "pinyin": "píláo",
+            "hanViet": "bì lao",
+            "wordType": "形",
+            "meaning": "mệt mỏi, kiệt sức",
+            "id": "b03-i47"
+          },
+          {
+            "page": 180,
+            "hanzi": "机器",
+            "pinyin": "jīqì",
+            "hanViet": "cơ khí",
+            "wordType": "名",
+            "meaning": "cơ khí, máy móc",
+            "id": "b03-i48"
+          },
+          {
+            "page": 180,
+            "hanzi": "大大",
+            "pinyin": "dàdà",
+            "hanViet": "đại đại",
+            "wordType": "副",
+            "meaning": "to lớn, nhiều",
+            "id": "b03-i49"
+          },
+          {
+            "page": 180,
+            "hanzi": "减少",
+            "pinyin": "jiǎnshǎo",
+            "hanViet": "giảm thiểu",
+            "wordType": "动",
+            "meaning": "giảm, bớt",
+            "id": "b03-i50"
+          },
+          {
+            "page": 180,
+            "hanzi": "和谐",
+            "pinyin": "héxié",
+            "hanViet": "hòa hài",
+            "wordType": "形",
+            "meaning": "hài hòa",
+            "id": "b03-i51"
+          },
+          {
+            "page": 180,
+            "hanzi": "色彩",
+            "pinyin": "sècǎi",
+            "hanViet": "sắc thái",
+            "wordType": "名",
+            "meaning": "sắc thái, màu sắc",
+            "id": "b03-i52"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          178,
+          179,
+          180
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ vựng",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 181,
+            "hanzi": "协调",
+            "pinyin": "xiétiáo",
+            "hanViet": "hiệp điều",
+            "wordType": "động từ",
+            "meaning": "nhịp nhàng, cân bằng, phối hợp",
+            "id": "b04-i01"
+          },
+          {
+            "page": 181,
+            "hanzi": "配",
+            "pinyin": "pèi",
+            "hanViet": "phối",
+            "wordType": "động từ",
+            "meaning": "phối hợp",
+            "id": "b04-i02"
+          },
+          {
+            "page": 181,
+            "hanzi": "紫色",
+            "pinyin": "zǐsè",
+            "hanViet": "tử sắc",
+            "wordType": "danh từ",
+            "meaning": "màu tím",
+            "id": "b04-i03"
+          },
+          {
+            "page": 181,
+            "hanzi": "凉爽",
+            "pinyin": "liángshuǎng",
+            "hanViet": "lương sảng",
+            "wordType": "tính từ",
+            "meaning": "mát mẻ",
+            "id": "b04-i04"
+          },
+          {
+            "page": 181,
+            "hanzi": "美化",
+            "pinyin": "měihuà",
+            "hanViet": "mỹ hóa",
+            "wordType": "động từ",
+            "meaning": "làm cho đẹp hơn, tô điểm",
+            "id": "b04-i05"
+          },
+          {
+            "page": 181,
+            "hanzi": "无疑",
+            "pinyin": "wúyí",
+            "hanViet": "vô nghi",
+            "wordType": "động từ",
+            "meaning": "không nghi ngờ",
+            "id": "b04-i06"
+          },
+          {
+            "page": 181,
+            "hanzi": "有益",
+            "pinyin": "yǒuyì",
+            "hanViet": "hữu ích",
+            "wordType": "tính từ",
+            "meaning": "có lợi, có ích",
+            "id": "b04-i07"
+          },
+          {
+            "page": 181,
+            "hanzi": "另外",
+            "pinyin": "lìngwài",
+            "hanViet": "lánh ngoại",
+            "wordType": "đại từ, phó từ",
+            "meaning": "ngoài, khác",
+            "id": "b04-i08"
+          },
+          {
+            "page": 181,
+            "hanzi": "喜庆",
+            "pinyin": "xǐqìng",
+            "hanViet": "hỉ khánh",
+            "wordType": "tính từ",
+            "meaning": "chúc mừng",
+            "id": "b04-i09"
+          },
+          {
+            "page": 181,
+            "hanzi": "蜡烛",
+            "pinyin": "làzhú",
+            "hanViet": "lạp chúc",
+            "wordType": "danh từ",
+            "meaning": "nến, cây nến",
+            "id": "b04-i10"
+          },
+          {
+            "page": 181,
+            "hanzi": "走红",
+            "pinyin": "zǒuhóng",
+            "hanViet": "tẩu hồng",
+            "wordType": "động từ",
+            "meaning": "đang nổi, gặp may",
+            "id": "b04-i11"
+          },
+          {
+            "page": 181,
+            "hanzi": "干脆",
+            "pinyin": "gāncuì",
+            "hanViet": "can xuệ",
+            "wordType": "tính từ, phó từ",
+            "meaning": "dứt khoát",
+            "id": "b04-i12"
+          },
+          {
+            "page": 181,
+            "hanzi": "红眼病",
+            "pinyin": "hóngyǎnbìng",
+            "hanViet": "hồng nhãn bệnh",
+            "wordType": "danh từ",
+            "meaning": "(bệnh đau mắt đỏ), bệnh hay ghen",
+            "id": "b04-i13"
+          },
+          {
+            "page": 181,
+            "hanzi": "尊贵",
+            "pinyin": "zūnguì",
+            "hanViet": "tôn quý",
+            "wordType": "tính từ",
+            "meaning": "tôn quý",
+            "id": "b04-i14"
+          },
+          {
+            "page": 181,
+            "hanzi": "皇帝",
+            "pinyin": "huángdì",
+            "hanViet": "hoàng đế",
+            "wordType": "danh từ",
+            "meaning": "hoàng đế",
+            "id": "b04-i15"
+          },
+          {
+            "page": 181,
+            "hanzi": "禁止",
+            "pinyin": "jìnzhǐ",
+            "hanViet": "cấm chỉ",
+            "wordType": "động từ",
+            "meaning": "cấm",
+            "id": "b04-i16"
+          },
+          {
+            "page": 181,
+            "hanzi": "类",
+            "pinyin": "lèi",
+            "hanViet": "loại",
+            "wordType": "lượng từ",
+            "meaning": "loại, chủng loại",
+            "id": "b04-i17"
+          },
+          {
+            "page": 181,
+            "hanzi": "组成",
+            "pinyin": "zǔchéng",
+            "hanViet": "tổ thành",
+            "wordType": "động từ",
+            "meaning": "tổ chức thành, kết hợp thành",
+            "id": "b04-i18"
+          },
+          {
+            "page": 181,
+            "hanzi": "黑心",
+            "pinyin": "hēixīn",
+            "hanViet": "hắc tâm",
+            "wordType": "danh từ",
+            "meaning": "lòng dạ đen tối",
+            "id": "b04-i19"
+          },
+          {
+            "page": 181,
+            "hanzi": "黑社会",
+            "pinyin": "hēishèhuì",
+            "hanViet": "hắc xã hội",
+            "wordType": "danh từ",
+            "meaning": "xã hội đen",
+            "id": "b04-i20"
+          },
+          {
+            "page": 181,
+            "hanzi": "黑手",
+            "pinyin": "hēishǒu",
+            "hanViet": "hắc thủ",
+            "wordType": "danh từ",
+            "meaning": "sát thủ",
+            "id": "b04-i21"
+          },
+          {
+            "page": 181,
+            "hanzi": "黑市",
+            "pinyin": "hēishì",
+            "hanViet": "hắc thị",
+            "wordType": "danh từ",
+            "meaning": "chợ đen",
+            "id": "b04-i22"
+          },
+          {
+            "page": 181,
+            "hanzi": "丑恶",
+            "pinyin": "chǒu'è",
+            "hanViet": "sửu ác",
+            "wordType": "tính từ",
+            "meaning": "xấu xí, độc ác",
+            "id": "b04-i23"
+          },
+          {
+            "page": 181,
+            "hanzi": "犯罪",
+            "pinyin": "fànzuì",
+            "hanViet": "phạm tội",
+            "wordType": "danh từ",
+            "meaning": "phạm tội",
+            "id": "b04-i24"
+          },
+          {
+            "page": 181,
+            "hanzi": "连",
+            "pinyin": "lián",
+            "hanViet": "liên",
+            "wordType": "động từ",
+            "meaning": "gắn liền",
+            "id": "b04-i25"
+          },
+          {
+            "page": 181,
+            "hanzi": "市场",
+            "pinyin": "shìchǎng",
+            "hanViet": "thị trường",
+            "wordType": "danh từ",
+            "meaning": "chợ",
+            "id": "b04-i26"
+          },
+          {
+            "page": 182,
+            "hanzi": "偏偏",
+            "pinyin": "piānpiān",
+            "hanViet": "thiên thiên",
+            "wordType": "phó từ",
+            "meaning": "lại cứ",
+            "id": "b04-i27"
+          },
+          {
+            "page": 182,
+            "hanzi": "出现",
+            "pinyin": "chūxiàn",
+            "hanViet": "xuất hiện",
+            "wordType": "động từ",
+            "meaning": "xuất hiện",
+            "id": "b04-i28"
+          },
+          {
+            "page": 182,
+            "hanzi": "花园",
+            "pinyin": "huāyuán",
+            "hanViet": "hoa viên",
+            "wordType": "danh từ",
+            "meaning": "vườn hoa",
+            "id": "b04-i29"
+          },
+          {
+            "page": 182,
+            "hanzi": "口号",
+            "pinyin": "kǒuhào",
+            "hanViet": "khẩu hiệu",
+            "wordType": "danh từ",
+            "meaning": "khẩu hiệu",
+            "id": "b04-i30"
+          },
+          {
+            "page": 182,
+            "hanzi": "绿化",
+            "pinyin": "lǜhuà",
+            "hanViet": "lục hóa",
+            "wordType": "động từ",
+            "meaning": "xanh hóa, lục hóa",
+            "id": "b04-i31"
+          },
+          {
+            "page": 182,
+            "hanzi": "食品",
+            "pinyin": "shípǐn",
+            "hanViet": "thực phẩm",
+            "wordType": "danh từ",
+            "meaning": "thực phẩm",
+            "id": "b04-i32"
+          },
+          {
+            "page": 182,
+            "hanzi": "污染",
+            "pinyin": "wūrǎn",
+            "hanViet": "ô nhiễm",
+            "wordType": "động từ",
+            "meaning": "ô nhiễm",
+            "id": "b04-i33"
+          },
+          {
+            "page": 182,
+            "hanzi": "帽子",
+            "pinyin": "màozi",
+            "hanViet": "mạo tử",
+            "wordType": "danh từ",
+            "meaning": "cái mũ",
+            "id": "b04-i34"
+          },
+          {
+            "page": 182,
+            "hanzi": "外遇",
+            "pinyin": "wàiyù",
+            "hanViet": "ngoại ngộ",
+            "wordType": "danh từ",
+            "meaning": "ngoại tình, bồ",
+            "id": "b04-i35"
+          },
+          {
+            "page": 182,
+            "hanzi": "象征",
+            "pinyin": "xiàngzhēng",
+            "hanViet": "tượng trưng",
+            "wordType": "động từ, danh từ",
+            "meaning": "tượng trưng",
+            "id": "b04-i36"
+          },
+          {
+            "page": 182,
+            "hanzi": "忠诚",
+            "pinyin": "zhōngchéng",
+            "hanViet": "trung thành",
+            "wordType": "tính từ",
+            "meaning": "trung thành",
+            "id": "b04-i37"
+          },
+          {
+            "page": 182,
+            "hanzi": "忠厚",
+            "pinyin": "zhōnghòu",
+            "hanViet": "trung hậu",
+            "wordType": "tính từ",
+            "meaning": "trung hậu",
+            "id": "b04-i38"
+          },
+          {
+            "page": 182,
+            "hanzi": "正直",
+            "pinyin": "zhèngzhí",
+            "hanViet": "chính trực",
+            "wordType": "tính từ",
+            "meaning": "chính trực",
+            "id": "b04-i39"
+          },
+          {
+            "page": 182,
+            "hanzi": "勇敢",
+            "pinyin": "yǒnggǎn",
+            "hanViet": "dũng cảm",
+            "wordType": "tính từ",
+            "meaning": "dũng cảm",
+            "id": "b04-i40"
+          },
+          {
+            "page": 182,
+            "hanzi": "坏蛋",
+            "pinyin": "huàidàn",
+            "hanViet": "hoại đản",
+            "wordType": "danh từ",
+            "meaning": "tồi tệ, đồ tồi",
+            "id": "b04-i41"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          181,
+          182
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 182,
+            "title": "如果说哪本书是“黄色的”，肯定要不得。",
+            "explanation": "If a book is said to be \"yellow\", it is surely unreadable.",
+            "id": "b05-i01"
+          },
+          {
+            "page": 182,
+            "title": "“得/不得”用在动词后边作可能补语，表示主客观条件是否允许某种动作发生或完成。",
+            "explanation": "“得/不得” are used after verbs to function as complements of potentiality to indicate that the condition allows/does not allow an act to take place or complete, e. g.\n“得/不得” dùng sau động từ làm bổ ngữ khả năng, biểu thị điều kiện chủ quan hoặc khách quan là không cho phép phát sinh hoặc hoàn thành một động tác nào đó.\n例如：要得/不得，去得/不得，吃得/不得，舍得/不得等。",
+            "id": "b05-i02"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          182
+        ]
+      },
+      {
+        "kind": "wordUsage",
+        "format": "word-usage",
+        "title": "Sử dụng từ ngữ",
+        "sourceHeading": "词语用法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 183,
+            "title": "证明",
+            "explanation": "(A) (名) 证明书或证明信 certificate, testimonial (Danh từ) giấy chứng nhận hoặc giấy xác nhận.\n(1) 请给我开个延长签证的证明。\n(2) 你说你是这个学校的学生，有什么证明吗？\n(B) (动) 用可靠的材料来表明或判定人或事物的真实性，可带名词、动词和小句宾语，可带“了”和“过”。\nAs a verb, \"证明\" means \"to prove to be true with reliable materials\". It may take a noun, a verb or a clause as its object and may be followed by \"了\" or \"过\".\n(Động từ) Dựa vào tư liệu để nói hoặc phán đoán tính chân thật của sự vật. Có thể mang tân ngữ là danh từ, động từ, cụm chủ vị. Có thể mang \"了\" hoặc \"过\".\n(3) 心理学家的这些观点是否正确还需要进一步研究和证明。\n(4) 因为没有护照，所以证明不了他是哪国人。\n(5) 我带着学生证呢，完全可以证明我是留学生。\n(6) 到底有没有外星人，还需要进一步证明。",
+            "id": "b06-i01"
+          },
+          {
+            "page": 183,
+            "title": "干脆",
+            "explanation": "(A) 直接，爽快。作谓语、状语和补语，不能重叠。\n\"干脆\" means direct or clear-cut. It is used as a predicate, an adverbial or complement.\nTrực tiếp thẳng thắn: làm bổ ngữ, trạng ngữ và vị ngữ. Không thể lặp lại.\n(1) 这人办事很干脆，行就是行，不行就是不行，只要他答应你的事，一定给你办到。\n(2) 我问他去不去，他回答得很干脆：去！\n(B) 索性 simply; just; altogether; Dứt khoát; làm... ngay (cho xong)\n(3) 汉语把忌妒别人叫“红眼”或“眼红”，甚至干脆说忌妒人的人是“得了红眼病”。\n(4) 那儿离这儿不远，我们别坐车了，干脆骑车去吧。\n(5) 我们别去食堂了，干脆自己做饭吃吧。",
+            "id": "b06-i02"
+          },
+          {
+            "page": 184,
+            "title": "象征",
+            "explanation": "A. (名) 用来表示某种特殊意义的具体事物，多用作“是”、“作为”的宾语。\nAs a noun, \"象征\" refers to something which is used to represent something else. It is often used as an object of \"是\" and \"作为\".\nDùng để biểu thị một vật cụ thể mang ý nghĩa đặc biệt. Phần lớn làm tân ngữ của “是” và “作为”.\n(1) 红色在中国被认为是吉祥和喜庆的颜色。也是革命的象征。\n(2) 长城是中国古老历史和文化的象征。\n(3) 我们常把鸽子作为和平的象征。\nB. (动) 用具体事物表示某种特殊意义，可带名词、小句作宾语。可带“着”，不能带补语，不能重叠。\nAs a verb, \"象征\" means to represent or to be a symbol of something significant. It takes a noun or a clause as its object, and can be followed by “着”. But it cannot take any complement and cannot be reduplicated.\n(Động từ) Dùng sự vật cụ thể biểu thị ý nghĩa đặc biệt nào đó. Có thể mang tân ngữ là danh từ, cụm chủ vị. Có thể mang “着”, không thể mang bổ ngữ, không thể lặp lại.\n(4) 两国领导人一起种下了一棵松树，象征着两国的友好关系像松树一样永远常青。\n(5) 红色象征喜庆，绿色象征和平。",
+            "id": "b06-i03"
+          },
+          {
+            "page": 184,
+            "title": "无疑",
+            "explanation": "没有疑问，作定语、谓语和状语，不能重叠。\n\"无疑\" means unquestionable. It is used as an attribute, predicate or adverbial. It cannot be reduplicated.\nKhông có nghi ngờ gì; Làm định ngữ, vị ngữ và trạng ngữ. Không thể lặp lại.\n(1) 用和谐的色彩来美化我们的环境和生活，无疑是十分有益的。\n(2) 中国需要了解世界，这是肯定无疑的。\n(3) 一个安定的社会环境才能保证经济的不断发展，这是无疑的。\n(4) 同一件事情不同的人无疑会有不同的看法。",
+            "id": "b06-i04"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          183,
+          184
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp (tiếp theo)",
+        "sourceHeading": "五 偏 (偏偏)",
+        "origin": "source",
+        "instructions": "Insistently; persistently. Lại, cứ",
+        "items": [
+          {
+            "page": 185,
+            "title": "偏 (偏偏)",
+            "explanation": "表示故意跟外来要求或客观情况相反，比“却”、“反”等语气更强烈。常与“要”、“不”合用。",
+            "examples": [
+              {
+                "hanzi": "很多外国人喜欢喝的“黑茶”，汉语偏偏不叫“黑茶”而叫“红茶”。",
+                "pinyin": "Hěn duō wàiguó rén xǐhuan hē de \"hēichá\", Hànyǔ piānpiān bù jiào \"hēichá\" ér jiào \"hóngchá\".",
+                "meaning": "Loại 'hắc trà' mà rất nhiều người nước ngoài thích uống, tiếng Trung lại không gọi là 'hắc trà' mà gọi là 'hồng trà'.",
+                "segments": [
+                  {
+                    "text": "很多外国人喜欢喝的",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "“黑茶”",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "偏偏",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "叫",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "“黑茶”",
+                    "role": "object"
+                  },
+                  {
+                    "text": "而",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "叫",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "“红茶”",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "爸爸不叫妹妹做什么，她偏做什么。",
+                "pinyin": "Bàba bù jiào mèimei zuò shénme, tā piān zuò shénme.",
+                "meaning": "Bố bảo em gái đừng làm gì, nó cứ làm cái đó.",
+                "segments": [
+                  {
+                    "text": "爸爸",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "叫",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "妹妹",
+                    "role": "object"
+                  },
+                  {
+                    "text": "做什么",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "偏",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "做什么",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "放寒假了，我们都想去温暖的南方旅行，他偏要去最冷的哈尔滨。",
+                "pinyin": "Fàng hánjià le, wǒmen dōu xiǎng qù wēnnuǎn de nánfāng lǚxíng, tā piān yào qù zuì lěng de Hā'ěrbīn.",
+                "meaning": "Nghỉ đông rồi, chúng tôi đều muốn đi du lịch miền Nam ấm áp, anh ấy cứ khăng khăng muốn đi Cáp Nhĩ Tân lạnh nhất.",
+                "segments": [
+                  {
+                    "text": "放寒假了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "去温暖的南方旅行",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "偏",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "去最冷的哈尔滨",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          },
+          {
+            "page": 185,
+            "title": "偏 (偏偏) - Ý nghĩa 2",
+            "explanation": "“偏偏”还表示事实跟主观愿望正好相反。",
+            "examples": [
+              {
+                "hanzi": "正要准备出发时，他偏偏病了。",
+                "pinyin": "Zhèng yào zhǔnbèi chūfā shí, tā piānpiān bìng le.",
+                "meaning": "Lúc chuẩn bị xuất phát thì anh ấy lại lăn ra ốm.",
+                "segments": [
+                  {
+                    "text": "正要准备出发时",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "偏偏",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "病了",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这雨早不下晚不下，我们要出门了偏偏下起来了。",
+                "pinyin": "Zhè yǔ zǎo bú xià wǎn bú xià, wǒmen yào chūmén le piānpiān xià qǐ lái le.",
+                "meaning": "Trận mưa này sớm không mưa muộn không mưa, chúng tôi sắp ra cửa thì lại đổ mưa.",
+                "segments": [
+                  {
+                    "text": "这雨",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "早不下晚不下",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我们要出门了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "偏偏",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "下起来了",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i02"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          185
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp",
+        "sourceHeading": "六 反正",
+        "origin": "source",
+        "instructions": "Indicating the same result despite different circumstances. Đằng nào cũng...",
+        "items": [
+          {
+            "page": 185,
+            "title": "反正",
+            "explanation": "强调在任何情况下都不会改变态度、决心、结论、结果等，上下文常有“无论”、“不管”，或表示正反两种情况的词语。",
+            "examples": [
+              {
+                "hanzi": "信不信由你，反正心理学家是这么说的。",
+                "pinyin": "Xìn bù xìn yóu nǐ, fǎnzhèng xīnlǐxuéjiā shì zhème shuō de.",
+                "meaning": "Tin hay không tùy bạn, đằng nào nhà tâm lý học cũng nói thế.",
+                "segments": [
+                  {
+                    "text": "信不信由你",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "反正",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "心理学家",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "这么说的",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "不管你们去不去，反正我去。",
+                "pinyin": "Bùguǎn nǐmen qù bù qù, fǎnzhèng wǒ qù.",
+                "meaning": "Bất kể các bạn đi hay không, đằng nào tôi cũng đi.",
+                "segments": [
+                  {
+                    "text": "不管你们去不去",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "反正",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "不管你信不信，反正我信。",
+                "pinyin": "Bùguǎn nǐ xìn bù xìn, fǎnzhèng wǒ xìn.",
+                "meaning": "Bất kể bạn tin hay không, đằng nào tôi cũng tin.",
+                "segments": [
+                  {
+                    "text": "不管你信不信",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "反正",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "信",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "贵也好，便宜也好，反正我不要。",
+                "pinyin": "Guì yě hǎo, piányi yě hǎo, fǎnzhèng wǒ bú yào.",
+                "meaning": "Đắt cũng được, rẻ cũng được, đằng nào tôi cũng không cần.",
+                "segments": [
+                  {
+                    "text": "贵也好",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "便宜也好",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "反正",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "无论天下不下雨，反正比赛已经完了。",
+                "pinyin": "Wúlùn tiān xià bú xià yǔ, fǎnzhèng bǐsài yǐjīng wán le.",
+                "meaning": "Dù trời mưa hay không, đằng nào trận đấu cũng đã kết thúc rồi.",
+                "segments": [
+                  {
+                    "text": "无论天下不下雨",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "反正",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "比赛",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "已经",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "完了",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01"
+          },
+          {
+            "page": 186,
+            "title": "反正 - Ý nghĩa 2",
+            "explanation": "指明情况或原因，多用在动词、形容词或主语前边。It also used to indicate a fact or a reason and is often placed before verbs, adjectives or subjects.",
+            "examples": [
+              {
+                "hanzi": "反正你要去邮局，就帮我把这封信寄了吧。",
+                "pinyin": "Fǎnzhèng nǐ yào qù yóujú, jiù bāng wǒ bǎ zhè fēng xìn jì le ba.",
+                "meaning": "Đằng nào bạn cũng đến bưu điện, tiện thể giúp tôi gửi bức thư này nhé.",
+                "segments": [
+                  {
+                    "text": "反正",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "你要去邮局",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "帮",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "object"
+                  },
+                  {
+                    "text": "把这封信寄了吧",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "没有车就走着去吧，反正也不远。",
+                "pinyin": "Méiyǒu chē jiù zǒu zhe qù ba, fǎnzhèng yě bù yuǎn.",
+                "meaning": "Không có xe thì đi bộ đi, đằng nào cũng không xa.",
+                "segments": [
+                  {
+                    "text": "没有车",
+                    "role": "other"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "走着去吧",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "反正",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "也不远",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "今天晚上我们多玩一会儿，反正明天没有课。",
+                "pinyin": "Jīntiān wǎnshang wǒmen duō wán yíhuìr, fǎnzhèng míngtiān méiyǒu kè.",
+                "meaning": "Tối nay chúng ta chơi thêm lúc nữa đi, đằng nào ngày mai cũng không có tiết.",
+                "segments": [
+                  {
+                    "text": "今天晚上",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "多玩一会儿",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "反正",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "明天",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "没有课",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这本书你要看就拿去吧，反正我也不用。",
+                "pinyin": "Zhè běn shū nǐ yào kàn jiù ná qù ba, fǎnzhèng wǒ yě bú yòng.",
+                "meaning": "Cuốn sách này anh muốn đọc thì cứ cầm đi, đằng nào tôi cũng không dùng đến.",
+                "segments": [
+                  {
+                    "text": "这本书",
+                    "role": "object"
+                  },
+                  {
+                    "text": "你要看",
+                    "role": "other"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "拿去吧",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "反正",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "我也不用",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i02"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          185,
+          186
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Luyện âm",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "Phonetics Exercises Ngữ âm",
+        "items": [
+          {
+            "page": 186,
+            "prompt": "1 语音 Phonetics Exercises Ngữ âm - (1) 辨音辨调 Pronunciations and tones",
+            "columns": [
+              "Column 1",
+              "Column 2"
+            ],
+            "rows": [
+              [
+                "证明 zhèngmíng",
+                "争鸣 zhēngmíng"
+              ],
+              [
+                "舒适 shūshì",
+                "属实 shǔshí"
+              ],
+              [
+                "美化 měihuà",
+                "梅花 méihuā"
+              ],
+              [
+                "有益 yǒuyì",
+                "优异 yōuyì"
+              ],
+              [
+                "禁止 jìnzhǐ",
+                "尽职 jìnzhí"
+              ],
+              [
+                "绿化 lǜhuà",
+                "礼花 lǐhuā"
+              ]
+            ],
+            "id": "b09-i01"
+          },
+          {
+            "page": 186,
+            "prompt": "1 语音 Phonetics Exercises Ngữ âm - (2) 朗读 Read out the following sayings",
+            "rows": [
+              [
+                "天下乌鸦一般黑。",
+                "Tiān xià wū yā yì bān hēi."
+              ],
+              [
+                "红花还要绿叶扶。",
+                "Hóng huā hái yào lǜ yè fú."
+              ],
+              [
+                "不管黑猫白猫，",
+                "Bù guǎn hēi māo bái māo,"
+              ],
+              [
+                "能捉老鼠就是好猫。",
+                "néng zhuō lǎo shǔ jiù shì hǎo māo."
+              ]
+            ],
+            "id": "b09-i02"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          186
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ vựng",
+        "sourceHeading": "2 词语 Read out the following phrases",
+        "origin": "source",
+        "instructions": "Đọc thành tiếng",
+        "items": [
+          {
+            "page": 186,
+            "hanzi": "活跃分子",
+            "pinyin": "huóyuè fènzǐ",
+            "meaning": "phần tử tích cực",
+            "id": "b10-i01"
+          },
+          {
+            "page": 186,
+            "hanzi": "积极分子",
+            "pinyin": "jījí fènzǐ",
+            "meaning": "phần tử tích cực",
+            "id": "b10-i02"
+          },
+          {
+            "page": 186,
+            "hanzi": "知识分子",
+            "pinyin": "zhīshì fènzǐ",
+            "meaning": "trí thức",
+            "id": "b10-i03"
+          },
+          {
+            "page": 187,
+            "hanzi": "乐观主义",
+            "pinyin": "lèguān zhǔyì",
+            "meaning": "chủ nghĩa lạc quan",
+            "id": "b10-i04"
+          },
+          {
+            "page": 187,
+            "hanzi": "悲观主义",
+            "pinyin": "bēiguān zhǔyì",
+            "meaning": "chủ nghĩa bi quan",
+            "id": "b10-i05"
+          },
+          {
+            "page": 187,
+            "hanzi": "爱国主义",
+            "pinyin": "àiguó zhǔyì",
+            "meaning": "chủ nghĩa yêu nước",
+            "id": "b10-i06"
+          },
+          {
+            "page": 187,
+            "hanzi": "热爱生活",
+            "pinyin": "rè'ài shēnghuó",
+            "meaning": "yêu đời, yêu cuộc sống",
+            "id": "b10-i07"
+          },
+          {
+            "page": 187,
+            "hanzi": "充满热情",
+            "pinyin": "chōngmǎn rèqíng",
+            "meaning": "tràn đầy nhiệt tình",
+            "id": "b10-i08"
+          },
+          {
+            "page": 187,
+            "hanzi": "心甘情愿",
+            "pinyin": "xīngān qíngyuàn",
+            "meaning": "tình nguyện, hoàn toàn tự nguyện",
+            "id": "b10-i09"
+          },
+          {
+            "page": 187,
+            "hanzi": "红色热烈",
+            "pinyin": "hóngsè rèliè",
+            "meaning": "màu đỏ nồng nhiệt",
+            "id": "b10-i10"
+          },
+          {
+            "page": 187,
+            "hanzi": "白色纯洁",
+            "pinyin": "báisè chúnjié",
+            "meaning": "màu trắng tinh khiết",
+            "id": "b10-i11"
+          },
+          {
+            "page": 187,
+            "hanzi": "黑色沉重",
+            "pinyin": "hēisè chénzhòng",
+            "meaning": "màu đen nặng nề",
+            "id": "b10-i12"
+          },
+          {
+            "page": 187,
+            "hanzi": "绿色宁静",
+            "pinyin": "lǜsè níngjìng",
+            "meaning": "màu xanh tĩnh lặng",
+            "id": "b10-i13"
+          },
+          {
+            "page": 187,
+            "hanzi": "黄色舒适",
+            "pinyin": "huángsè shūshì",
+            "meaning": "màu vàng thoải mái",
+            "id": "b10-i14"
+          },
+          {
+            "page": 187,
+            "hanzi": "蓝色清凉",
+            "pinyin": "lánsè qīngliáng",
+            "meaning": "màu xanh mát mẻ",
+            "id": "b10-i15"
+          },
+          {
+            "page": 187,
+            "hanzi": "影响情绪",
+            "pinyin": "yǐngxiǎng qíngxù",
+            "meaning": "ảnh hưởng tâm trạng",
+            "id": "b10-i16"
+          },
+          {
+            "page": 187,
+            "hanzi": "影响学习",
+            "pinyin": "yǐngxiǎng xuéxí",
+            "meaning": "ảnh hưởng học tập",
+            "id": "b10-i17"
+          },
+          {
+            "page": 187,
+            "hanzi": "受到影响",
+            "pinyin": "shòudào yǐngxiǎng",
+            "meaning": "bị ảnh hưởng",
+            "id": "b10-i18"
+          },
+          {
+            "page": 187,
+            "hanzi": "绿化祖国",
+            "pinyin": "lǜhuà zǔguó",
+            "meaning": "trồng cây xanh hóa Tổ quốc",
+            "id": "b10-i19"
+          },
+          {
+            "page": 187,
+            "hanzi": "美化校园",
+            "pinyin": "měihuà xiàoyuán",
+            "meaning": "làm đẹp khuôn viên trường",
+            "id": "b10-i20"
+          },
+          {
+            "page": 187,
+            "hanzi": "美化环境",
+            "pinyin": "měihuà huánjìng",
+            "meaning": "làm đẹp môi trường",
+            "id": "b10-i21"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          186,
+          187
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền vào chỗ trống",
+        "sourceHeading": "3 选词填空 Choose from the following words to fill in the blanks",
+        "origin": "source",
+        "instructions": "Chọn từ điền vào chỗ trống",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "证明"
+          },
+          {
+            "id": "2",
+            "text": "沉重"
+          },
+          {
+            "id": "3",
+            "text": "犯罪"
+          },
+          {
+            "id": "4",
+            "text": "独处"
+          },
+          {
+            "id": "5",
+            "text": "好恶"
+          },
+          {
+            "id": "6",
+            "text": "活跃"
+          },
+          {
+            "id": "7",
+            "text": "重视"
+          },
+          {
+            "id": "8",
+            "text": "禁止"
+          },
+          {
+            "id": "9",
+            "text": "乐观"
+          },
+          {
+            "id": "10",
+            "text": "和谐"
+          }
+        ],
+        "items": [
+          {
+            "page": 187,
+            "prompt": "(1) 人的一生，苦难多于快乐，与其悲观地生活，不如______地对待。",
+            "answerSource": "model-suggested",
+            "id": "b11-i01",
+            "answer": [
+              "乐观"
+            ]
+          },
+          {
+            "page": 187,
+            "prompt": "(2) 她喜欢______，但是并不害羞，也善于交往，有很多朋友。",
+            "answerSource": "model-suggested",
+            "id": "b11-i02",
+            "answer": [
+              "独处"
+            ]
+          },
+          {
+            "page": 187,
+            "prompt": "(3) 对于颜色就像对服装一样，每个人都有自己的______。",
+            "answerSource": "model-suggested",
+            "id": "b11-i03",
+            "answer": [
+              "好恶"
+            ]
+          },
+          {
+            "page": 187,
+            "prompt": "(4) 他是我们学校的______分子，跳舞、唱歌、画画、照相都行。让他组织这个晚会，一定没问题。",
+            "answerSource": "model-suggested",
+            "id": "b11-i04",
+            "answer": [
+              "活跃"
+            ]
+          },
+          {
+            "page": 187,
+            "prompt": "(5) 听到他去世的消息，大家心情都很______。",
+            "answerSource": "model-suggested",
+            "id": "b11-i05",
+            "answer": [
+              "沉重"
+            ]
+          },
+          {
+            "page": 187,
+            "prompt": "(6) 这种理论是否正确，还需要通过实践进一步______。",
+            "answerSource": "model-suggested",
+            "id": "b11-i06",
+            "answer": [
+              "证明"
+            ]
+          },
+          {
+            "page": 187,
+            "prompt": "(7) 这个房间布置得很好，色彩搭配得非常______。",
+            "answerSource": "model-suggested",
+            "id": "b11-i07",
+            "answer": [
+              "和谐"
+            ]
+          },
+          {
+            "page": 187,
+            "prompt": "(8) 现在中国的许多公共场所都______吸烟。",
+            "answerSource": "model-suggested",
+            "id": "b11-i08",
+            "answer": [
+              "禁止"
+            ]
+          },
+          {
+            "page": 187,
+            "prompt": "(9) 青少年______是个世界性问题。",
+            "answerSource": "model-suggested",
+            "id": "b11-i09",
+            "answer": [
+              "犯罪"
+            ]
+          },
+          {
+            "page": 187,
+            "prompt": "(10) 环境问题应该引起世界各国的______。",
+            "answerSource": "model-suggested",
+            "id": "b11-i10",
+            "answer": [
+              "重视"
+            ]
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          187
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Hoàn thành câu",
+        "sourceHeading": "4 完成句子 Complete the following sentences",
+        "origin": "source",
+        "instructions": "Hoàn thành câu",
+        "items": [
+          {
+            "page": 187,
+            "prompt": "(1) 买不买由你，________________________。（反正）",
+            "answerSource": "model-suggested",
+            "id": "b12-i01",
+            "answer": [
+              "反正我不买"
+            ]
+          },
+          {
+            "page": 188,
+            "prompt": "(2) 你要想当翻译，________________________。（进一步）",
+            "answerSource": "model-suggested",
+            "id": "b12-i02",
+            "answer": [
+              "就得进一步提高自己的汉语水平"
+            ]
+          },
+          {
+            "page": 188,
+            "prompt": "(3) 我说不出他什么地方吸引我，________________________。（反正）",
+            "answerSource": "model-suggested",
+            "id": "b12-i03",
+            "answer": [
+              "反正我就是喜欢他"
+            ]
+          },
+          {
+            "page": 188,
+            "prompt": "(4) 这件事虽然已经过去了，但是________________________。（影响）",
+            "answerSource": "model-suggested",
+            "id": "b12-i04",
+            "answer": [
+              "对我的影响还没有消失"
+            ]
+          },
+          {
+            "page": 188,
+            "prompt": "(5) 坐火车去太累，________________________。（干脆）",
+            "answerSource": "model-suggested",
+            "id": "b12-i05",
+            "answer": [
+              "我们干脆坐飞机去吧"
+            ]
+          },
+          {
+            "page": 188,
+            "prompt": "(6) 医生通过DNA检查可以________________________。（证明）",
+            "answerSource": "model-suggested",
+            "id": "b12-i06",
+            "answer": [
+              "证明两个人是否存在生物学上的亲子关系"
+            ]
+          },
+          {
+            "page": 188,
+            "prompt": "(7) 那里离这儿不远，________________________。（干脆）",
+            "answerSource": "model-suggested",
+            "id": "b12-i07",
+            "answer": [
+              "我们干脆走着去吧"
+            ]
+          },
+          {
+            "page": 188,
+            "prompt": "(8) 看中文电视，听中文广播，________________________。（无疑）",
+            "answerSource": "model-suggested",
+            "id": "b12-i08",
+            "answer": [
+              "无疑对提高汉语听力很有帮助"
+            ]
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          187,
+          188
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "5 完成会话 Complete the following dialogues",
+        "origin": "source",
+        "instructions": "Hoàn thành hội thoại",
+        "items": [
+          {
+            "page": 188,
+            "prompt": "(1) A: 你喜欢什么颜色？\nB: ________________________。（偏爱）",
+            "answerSource": "model-suggested",
+            "id": "b13-i01",
+            "answer": [
+              "我偏爱蓝色"
+            ]
+          },
+          {
+            "page": 188,
+            "prompt": "(2) A: 从颜色的好恶可以看出人的性格，这种说法我根本不相信。\nB: ________________________。（反正）",
+            "answerSource": "model-suggested",
+            "id": "b13-i02",
+            "answer": [
+              "反正我觉得不能仅凭颜色喜好判断性格"
+            ]
+          },
+          {
+            "page": 188,
+            "prompt": "(3) A: 我借你这本书看看可以吗？\nB: 你拿去吧，________________________。（反正）",
+            "answerSource": "model-suggested",
+            "id": "b13-i03",
+            "answer": [
+              "反正我已经看完了"
+            ]
+          },
+          {
+            "page": 188,
+            "prompt": "(4) A: 你怎么了？\nB: 咳，别提了，我刚要给她打电话________________________。（偏）",
+            "answerSource": "model-suggested",
+            "id": "b13-i04",
+            "answer": [
+              "手机偏偏没电了"
+            ]
+          },
+          {
+            "page": 188,
+            "prompt": "(5) A: 颜色真的会影响人的情绪吗？\nB: ________________________。（的确）",
+            "answerSource": "model-suggested",
+            "id": "b13-i05",
+            "answer": [
+              "的确，颜色有时会影响人的情绪"
+            ]
+          },
+          {
+            "page": 188,
+            "prompt": "(6) A: 长城是从什么时候开始修建的？\nB: ________________________。（据说）",
+            "answerSource": "model-suggested",
+            "id": "b13-i06",
+            "answer": [
+              "据说早在春秋战国时期，一些诸侯国就开始修筑长城了"
+            ]
+          },
+          {
+            "page": 188,
+            "prompt": "(7) A: 你喝了这种药觉得怎么样？\nB: ________________________。（作用）",
+            "answerSource": "model-suggested",
+            "id": "b13-i07",
+            "answer": [
+              "好像有点儿作用"
+            ]
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          188
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "ordering",
+        "title": "Sắp xếp câu thành đoạn văn",
+        "sourceHeading": "连句成段 Link the following sentences into paragraphs",
+        "origin": "source",
+        "instructions": "Sắp xếp các câu thành đoạn văn",
+        "items": [
+          {
+            "page": 189,
+            "prompt": "(1)",
+            "options": [
+              {
+                "id": "A",
+                "text": "科学技术的发展，把人类的竞争带到了太空。自 1957 年太空时代开始以来，至今全球已经进行了 3000 多次航天发射，把 4000 多颗卫星送上了我们头顶的星空"
+              },
+              {
+                "id": "B",
+                "text": "在地球静止轨道上的通讯卫星可以作为无线电中继站，非常方便地进行电视传播和电话、电报、传真等通讯业务"
+              },
+              {
+                "id": "C",
+                "text": "卫星在这样的轨道上自西向东绕地球一圈需要 23 小时 56 分 4 秒，正好与地球自转的速度相等"
+              },
+              {
+                "id": "D",
+                "text": "在距地球赤道 35786 公里的高空，有一条与地球同心、与赤道同面的轨道，叫做地球静止轨道"
+              },
+              {
+                "id": "E",
+                "text": "因此，你无论站在地球的哪一个位置看这颗星，它都像是静止不动的"
+              }
+            ],
+            "answer": [
+              "A",
+              "D",
+              "C",
+              "E",
+              "B"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 216,
+            "id": "b14-i01"
+          },
+          {
+            "page": 189,
+            "prompt": "(2)",
+            "options": [
+              {
+                "id": "A",
+                "text": "现在看来，卫星对人们的生活、生产越来越产生更为直接的影响。在未来的几年内，将有上千个大小不同的卫星从地球上发射升空"
+              },
+              {
+                "id": "B",
+                "text": "我们家中的电视不必通过有线系统，就能收到 200 多个频道的电视节目，并且比现在图像更清晰、音质更好，使你感到就像身在其中"
+              },
+              {
+                "id": "C",
+                "text": "将以非常个人化的方式，为我们提供新的通讯、信息、娱乐等服务"
+              },
+              {
+                "id": "D",
+                "text": "往返于世界各地的商人，将能够在任何一个地方使用手机，人类的现代化生活将与新型卫星密不可分"
+              }
+            ],
+            "answer": [
+              "A",
+              "C",
+              "B",
+              "D"
+            ],
+            "answerSource": "source-key",
+            "id": "b14-i02",
+            "answerPage": 216
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          189
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句 Correct the sentences",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 190,
+            "prompt": "(1) 他现在在公司里是很红人。",
+            "answerSource": "source-key",
+            "id": "b15-i01",
+            "answer": [
+              "他现在是公司里的红人。"
+            ],
+            "answerPage": 216
+          },
+          {
+            "page": 190,
+            "prompt": "(2) 我们都希望王老师下学期还进一步地教我们。",
+            "answerSource": "source-key",
+            "id": "b15-i02",
+            "answer": [
+              "我们都希望王老师下学期还教我们。"
+            ],
+            "answerPage": 216
+          },
+          {
+            "page": 190,
+            "prompt": "(3) 他说的情况是的确的，我可以证明。",
+            "answerSource": "source-key",
+            "id": "b15-i03",
+            "answer": [
+              "他说的情况是确实的，我可以证明。"
+            ],
+            "answerPage": 216
+          },
+          {
+            "page": 190,
+            "prompt": "(4) 家庭的影响对孩子很大。",
+            "answerSource": "source-key",
+            "id": "b15-i04",
+            "answer": [
+              "家庭对孩子的影响很大。"
+            ],
+            "answerPage": 216
+          },
+          {
+            "page": 190,
+            "prompt": "(5) 我对老师的讲课已经无疑了。",
+            "answerSource": "source-key",
+            "id": "b15-i05",
+            "answer": [
+              "老师讲的我都懂了，没什么疑问了。"
+            ],
+            "answerPage": 216
+          },
+          {
+            "page": 190,
+            "prompt": "(6) 一个有名的建筑物可以作为一个国家的代表，像天安门是中国的代表，白宫是美国的代表。",
+            "answerSource": "source-key",
+            "id": "b15-i06",
+            "answer": [
+              "一个有名的建筑物可以作为一个国家的象征，像天安门是中国的象征，白宫是美国的象征。"
+            ],
+            "answerPage": 217
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          190
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Diễn đạt theo tình huống dưới đây",
+        "sourceHeading": "情景表达 Language and context",
+        "origin": "source",
+        "instructions": "下列句子什么时候说？\n下列情景怎么表达？",
+        "items": [
+          {
+            "page": 190,
+            "prompt": "下列句子什么时候说？\n(1) 她可是个活跃分子。\n(2) 信不信由你，反正我信。\n(3) 你真是得了红眼病。\n下列情景怎么表达？\n(1) 你不太喜欢在人多的地方说话，怎么说？\n(2) 你总觉得爸爸妈妈比较喜欢最小的弟弟或妹妹，怎么说？\n(3) 电视上一个演员衣服的颜色你看着非常不舒服，怎么说？",
+            "answerSource": "model-suggested",
+            "id": "b16-i01",
+            "answer": [
+              "A：（1）介绍一个经常积极参加活动的人时。（2）别人不相信某件事，而自己坚持相信时。（3）别人因忌妒而说酸话时。B：（1）我比较害羞，不太喜欢在人多的地方说话。（2）我总觉得爸爸妈妈比较偏爱最小的妹妹。（3）这个演员的衣服颜色让我看着很不舒服。"
+            ]
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          190
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền từ vào chỗ trống",
+        "sourceHeading": "综合填空 Fill in the blanks",
+        "origin": "source",
+        "instructions": "Điền từ vào chỗ trống",
+        "items": [
+          {
+            "page": 191,
+            "prompt": "大自然存在的不同颜色被各国、各民族的人民赋予了不同的意义。因此，在进行国际交往的时候，一定也要特别加以注意。尤其是①__________社交场合。比如，参加庆祝活动，一定要穿色彩鲜艳，色调明亮的衣服。红色、黄色会成为这种场合主要的色调。而参加追悼会，一定不能穿红戴绿。适合这种场面的颜色只能②__________黑色或白色。",
+            "answerSource": "source-key",
+            "id": "b17-i01",
+            "answer": [
+              "在",
+              "是"
+            ],
+            "answerPage": 217
+          },
+          {
+            "page": 191,
+            "prompt": "生活中，生日聚会、结婚典礼、迎送朋友或情人约会时都常拿花当礼品。现在，越来越多的人用花来表达自己的情感。\n但花的颜色是多种多样的。\n有许多花被公认为有某种特别的象征意义，表达某种“花的语言”。红玫瑰（měiguī: rose）象征爱情，送对方一束红玫瑰表示“我真心地爱你”。康乃馨（kāngnǎixīn: carnation）象征母亲，母亲节时给母亲送一束康乃馨，能表达③__________母亲深深的敬意和美好的祝福；桃花象征发达；葵花象征光明和团结；百合花象征高洁……总之，红、橘黄、黄等暖色调的，花名含有吉祥意义的花，多用在喜庆场合。如果是白、蓝等冷色调的或花名有不好含义的，多用在伤感（shānggǎn: sick at heart）的场合。",
+            "answerSource": "source-key",
+            "id": "b17-i02",
+            "answer": [
+              "对"
+            ],
+            "answerPage": 217
+          },
+          {
+            "page": 191,
+            "prompt": "由于世界各国的文化不同，各种颜色被赋予不同的含义，因此，对某一种颜色的好恶有着很大的差别。\n比如，中国人认为红色象征吉祥，④__________有的国家则认为红色象征死亡。\n绿色本来是大自然的颜色，但有的国家认为绿色是不吉祥的颜色。\n在中国，传统的说法是黄色表示尊贵，而在有的国家则把黄色看作不幸和丧葬的颜色，因而他们去参加葬礼时要穿黄色的服装。",
+            "answerSource": "source-key",
+            "id": "b17-i03",
+            "answer": [
+              "而"
+            ],
+            "answerPage": 217
+          },
+          {
+            "page": 192,
+            "prompt": "也有一些国家的人民不喜欢蓝色。他们认为，⑤__________在梦中看到蓝色的东西，第二天也会遇到倒霉的事情。\n还有不少国家的人平时不穿黑色的衣服，只有在参加葬礼时⑥__________穿黑衣服。而有的国家一般不穿白色的衣服，他们认为白色是贫困的象征。\n可见，各种各样的颜色被不同的民族加上了不同的感情色彩。在国际交往越来越多的今天，了解各国人民⑦__________不同颜色的好恶，⑧__________产生不必要的误会，也便于世界各国人民之间的互相理解和尊重，增进人民之间的友谊。",
+            "answerSource": "source-key",
+            "id": "b17-i04",
+            "answer": [
+              "即使",
+              "才",
+              "对",
+              "以免"
+            ],
+            "answerPage": 217
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          191,
+          192
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 176,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 177,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 178,
+        "blockIds": [
+          "b01",
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 179,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 180,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 181,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 182,
+        "blockIds": [
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 183,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 184,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 185,
+        "blockIds": [
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 186,
+        "blockIds": [
+          "b08",
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 187,
+        "blockIds": [
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 188,
+        "blockIds": [
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 189,
+        "blockIds": [
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 190,
+        "blockIds": [
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 191,
+        "blockIds": [
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 192,
+        "blockIds": [
+          "b17"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v6/l25",
+    "sourceSha256": "b4b88bfcac2a2c5c046c2cd0ae9f45e1a702e632513dc330afb0edf1fed95c64",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 498235,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 9955,
+        "endMs": 12275,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 13625,
+        "endMs": 17995,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 19375,
+        "endMs": 27020,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 27785,
+        "endMs": 32460,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 37785,
+        "endMs": 54850,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 55955,
+        "endMs": 61720,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 62585,
+        "endMs": 67935,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 69415,
+        "endMs": 80440,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 81835,
+        "endMs": 92825,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 94195,
+        "endMs": 100250,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i13",
+        "startMs": 108255,
+        "endMs": 123910,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i14",
+        "startMs": 125175,
+        "endMs": 127790,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i15",
+        "startMs": 128965,
+        "endMs": 133245,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i16",
+        "startMs": 134465,
+        "endMs": 151730,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i17",
+        "startMs": 152945,
+        "endMs": 167015,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i18",
+        "startMs": 168175,
+        "endMs": 178615,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i19",
+        "startMs": 179685,
+        "endMs": 191595,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i20",
+        "startMs": 192525,
+        "endMs": 198925,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i21",
+        "startMs": 200465,
+        "endMs": 216230,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i22",
+        "startMs": 217755,
+        "endMs": 225010,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i23",
+        "startMs": 226405,
+        "endMs": 234130,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i24",
+        "startMs": 235125,
+        "endMs": 245765,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i25",
+        "startMs": 246935,
+        "endMs": 254640,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i26",
+        "startMs": 256035,
+        "endMs": 270980,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i27",
+        "startMs": 272345,
+        "endMs": 278240,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i28",
+        "startMs": 279445,
+        "endMs": 286360,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i29",
+        "startMs": 287675,
+        "endMs": 292440,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i30",
+        "startMs": 293415,
+        "endMs": 302315,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i31",
+        "startMs": 303525,
+        "endMs": 308300,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i32",
+        "startMs": 309145,
+        "endMs": 315015,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i33",
+        "startMs": 316315,
+        "endMs": 321290,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i34",
+        "startMs": 322575,
+        "endMs": 333150,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i35",
+        "startMs": 334125,
+        "endMs": 338395,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i36",
+        "startMs": 339645,
+        "endMs": 346450,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i37",
+        "startMs": 347395,
+        "endMs": 352645,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i39",
+        "startMs": 359665,
+        "endMs": 364095,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i40",
+        "startMs": 365195,
+        "endMs": 369670,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i41",
+        "startMs": 370605,
+        "endMs": 379550,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i42",
+        "startMs": 381045,
+        "endMs": 386310,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i43",
+        "startMs": 387365,
+        "endMs": 394305,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i44",
+        "startMs": 395145,
+        "endMs": 404055,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i45",
+        "startMs": 405525,
+        "endMs": 408170,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i46",
+        "startMs": 409305,
+        "endMs": 423050,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i47",
+        "startMs": 424195,
+        "endMs": 435705,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i48",
+        "startMs": 436900,
+        "endMs": 444100,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i49",
+        "startMs": 444875,
+        "endMs": 450830,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i50",
+        "startMs": 451965,
+        "endMs": 457880,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i51",
+        "startMs": 458945,
+        "endMs": 465230,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i52",
+        "startMs": 466165,
+        "endMs": 476800,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i53",
+        "startMs": 477995,
+        "endMs": 484550,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i54",
+        "startMs": 485285,
+        "endMs": 493065,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b09-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b09-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {
+    "b14-i01": {
+      "itemId": "b14-i01",
+      "mode": "ordering",
+      "expected": [
+        [
+          "A"
+        ],
+        [
+          "D"
+        ],
+        [
+          "C"
+        ],
+        [
+          "E"
+        ],
+        [
+          "B"
+        ]
+      ],
+      "sourcePage": 216,
+      "fingerprint": "[\"b14\",\"ordering\",\"b14-i01\",189,\"(1)\",null,[{\"id\":\"A\",\"text\":\"科学技术的发展，把人类的竞争带到了太空。自 1957 年太空时代开始以来，至今全球已经进行了 3000 多次航天发射，把 4000 多颗卫星送上了我们头顶的星空\"},{\"id\":\"B\",\"text\":\"在地球静止轨道上的通讯卫星可以作为无线电中继站，非常方便地进行电视传播和电话、电报、传真等通讯业务\"},{\"id\":\"C\",\"text\":\"卫星在这样的轨道上自西向东绕地球一圈需要 23 小时 56 分 4 秒，正好与地球自转的速度相等\"},{\"id\":\"D\",\"text\":\"在距地球赤道 35786 公里高空，有一条与地球同心、与赤道同面的轨道，叫做地球静止轨道\"},{\"id\":\"E\",\"text\":\"因此，你无论站在地球的哪一个位置看这颗星，它都像是静止不动的\"}],null,[\"A\",\"D\",\"C\",\"E\",\"B\"],\"source-key\",216]"
+    },
+    "b14-i02": {
+      "itemId": "b14-i02",
+      "mode": "ordering",
+      "expected": [
+        [
+          "A"
+        ],
+        [
+          "C"
+        ],
+        [
+          "B"
+        ],
+        [
+          "D"
+        ]
+      ],
+      "sourcePage": 216,
+      "fingerprint": "[\"b14\",\"ordering\",\"b14-i02\",189,\"(2)\",null,[{\"id\":\"A\",\"text\":\"现在看来，卫星对人们的生活、生产越来越产生更为直接的影响。在未来的几年内，将有上千大小不同的卫星从地球上发射升空\"},{\"id\":\"B\",\"text\":\"我们家中的电视不必通过有线系统，就能收到 200 多个频道的电视节目，并且比现在图像更清晰、音质更好，使你感到就像身在其中\"},{\"id\":\"C\",\"text\":\"将以非常个人化的方式，为我们提供新的通讯、信息、娱乐等服务\"},{\"id\":\"D\",\"text\":\"往返于世界各地的商人，将能够在任何一个地方使用手机，人类的现代化生活将与新型卫星密不可分\"}],null,[\"A\",\"C\",\"B\",\"D\"],\"source-key\",216]"
+    },
+    "b17-i01": {
+      "itemId": "b17-i01",
+      "mode": "slots",
+      "expected": [
+        [
+          "在"
+        ],
+        [
+          "是"
+        ]
+      ],
+      "sourcePage": 217,
+      "fingerprint": "[\"b17\",\"cloze\",\"b17-i01\",191,\"大自然存在的不同颜色被各国、各民族的人民赋予了不同的意义。因此，在进行国际交往的时候，一定也要特别加以注意。尤其是①__________社交场合。比如，参加庆祝活动，一定要穿色彩鲜艳，色调明亮的衣服。红色、黄色会成为这种场合主要的色调。而参加追悼会，一定不能穿红戴绿。适合这种场面的颜色只能②__________黑色或白色。\",null,null,null,[\"在\",\"是\"],\"source-key\",217]"
+    },
+    "b17-i02": {
+      "itemId": "b17-i02",
+      "mode": "slots",
+      "expected": [
+        [
+          "对"
+        ]
+      ],
+      "sourcePage": 217,
+      "fingerprint": "[\"b17\",\"cloze\",\"b17-i02\",191,\"生活中，生日聚会、结婚典礼、迎送朋友或情人约会时都常拿花当礼品。现在，越来越多的人用花来表达自己的情感。\\n但花的颜色是多种多样的。\\n有许多花被公认为有某种特别的象征意义，表达某种“花的语言”。红玫瑰（měiguī: rose）象征爱情，送对方一束红玫瑰表示“我真心地爱你”。康乃馨（kāngnǎixīn: carnation）象征母亲，母亲节时给母亲送一束康乃馨，能表达③__________母亲深深的敬意和美好的祝福；桃花象征发达；葵花象征光明和团结；百合花象征高洁……总之，红、橘黄、黄等暖色调的，花名含有吉祥意义的花，多用在喜庆场合。如果是白、蓝等冷色调的或花名有不好含义的，多用在伤感（shānggǎn: sick at heart）的场合。\",null,null,null,[\"对\"],\"source-key\",217]"
+    },
+    "b17-i03": {
+      "itemId": "b17-i03",
+      "mode": "slots",
+      "expected": [
+        [
+          "而"
+        ]
+      ],
+      "sourcePage": 217,
+      "fingerprint": "[\"b17\",\"cloze\",\"b17-i03\",191,\"由于世界各国的文化不同，各种颜色被赋予不同的含义，因此，对某一种颜色的好恶有着很大的差别。\\n比如，中国人认为红色象征吉祥，④__________有的国家则认为红色象征死亡。\\n绿色本来是大自然的颜色，但有的国家认为绿色是不吉祥的颜色。\\n在中国，传统的说法是黄色表示尊贵，而在有的国家则把黄色看作不幸和丧葬的颜色，因而他们去参加葬礼时要穿黄色的服装。\",null,null,null,[\"而\"],\"source-key\",217]"
+    },
+    "b17-i04": {
+      "itemId": "b17-i04",
+      "mode": "slots",
+      "expected": [
+        [
+          "即使"
+        ],
+        [
+          "才"
+        ],
+        [
+          "对"
+        ],
+        [
+          "以免"
+        ]
+      ],
+      "sourcePage": 217,
+      "fingerprint": "[\"b17\",\"cloze\",\"b17-i04\",192,\"也有一些国家的人不喜欢蓝色。他们认为，⑤__________在梦中看到蓝色的东西，第二天也会遇到倒霉的事情。\\n还有不少国家的人平时不穿黑色的衣服，只有在参加葬礼时⑥__________穿黑衣服。而有的国家一般不穿白色的衣服，他们认为白色是贫困的象征。\\n可见，各种各样的颜色被不同的民族加上了不同的感情色彩。在国际交往越来越多的今天，了解各国人民⑦__________不同颜色的好恶，⑧__________产生不必要的误会，也便于世界各国人民之间的互相理解和尊重，增进人民之间的友谊。\",null,null,null,[\"即使\",\"才\",\"对\",\"以免\"],\"source-key\",217]"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+kaggle.json
+kaggle/kernel/kernel-metadata.json
+*.zip
+__pycache__/
+*.pyc
+.pytest_cache/
+out/
+staging/
+.venv/
+venv/
+*.egg-info/

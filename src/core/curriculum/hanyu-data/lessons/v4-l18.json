@@ -1,0 +1,2904 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v4/l18",
+    "titleHanzi": "寒假你打算去哪儿旅行",
+    "titleVi": "Kỳ nghỉ đông bạn dự định đi đâu du lịch",
+    "pdfStart": 120,
+    "pdfEnd": 133,
+    "goals": [
+      "Học các từ vựng và cấu trúc liên quan đến chủ đề du lịch kỳ nghỉ đông.",
+      "Sử dụng linh hoạt đại từ nghi vấn (phiếm chỉ, chỉ định, hư chỉ).",
+      "Đọc hiểu các bài khóa về chủ đề du lịch Trung Quốc."
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1: Ăn gì cũng được",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "instructions": "(一) 吃什么都可以",
+        "items": [
+          {
+            "page": 120,
+            "speaker": "麦克",
+            "hanzi": "我有点儿饿了，想吃点儿什么，你呢？",
+            "pinyin": "Wǒ yǒudiǎnr è le, xiǎng chī diǎnr shénme, nǐ ne?",
+            "meaning": "Tôi hơi đói rồi, muốn ăn chút gì đó, còn bạn?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 120,
+            "speaker": "玛丽",
+            "hanzi": "我又饿又渴。咱们去饭馆吧。",
+            "pinyin": "Wǒ yòu è yòu kě. Zánmen qù fànguǎn ba.",
+            "meaning": "Tôi vừa đói vừa khát. Chúng ta đến quán cơm thôi.",
+            "id": "b01-i02"
+          },
+          {
+            "id": "b01-i12",
+            "page": 120,
+            "hanzi": "(在饭馆)",
+            "pinyin": "(Zài fànguǎn)",
+            "meaning": "(Tại quán cơm)"
+          },
+          {
+            "page": 120,
+            "speaker": "麦克",
+            "hanzi": "你吃点儿什么？",
+            "pinyin": "Nǐ chī diǎnr shénme?",
+            "meaning": "Bạn ăn chút gì nào?",
+            "id": "b01-i03"
+          },
+          {
+            "page": 120,
+            "speaker": "玛丽",
+            "hanzi": "你点吧，什么都可以。",
+            "pinyin": "Nǐ diǎn ba, shénme dōu kěyǐ.",
+            "meaning": "Bạn gọi đi, cái gì cũng được.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 120,
+            "speaker": "服务员",
+            "hanzi": "你们两位要点儿什么？",
+            "pinyin": "Nǐmen liǎng wèi yào diǎnr shénme?",
+            "meaning": "Hai vị muốn gọi chút gì?",
+            "id": "b01-i05"
+          },
+          {
+            "page": 120,
+            "speaker": "麦克",
+            "hanzi": "小姐，你们这儿有什么好吃的菜？什么好吃我们就吃什么。",
+            "pinyin": "Xiǎojiě, nǐmen zhèr yǒu shénme hǎochī de cài? Shénme hǎochī wǒmen jiù chī shénme.",
+            "meaning": "Cô ơi, ở đây các cô có món gì ngon? Món gì ngon thì chúng tôi ăn món đó.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 120,
+            "speaker": "服务员",
+            "hanzi": "我们这儿什么菜都好吃啊。",
+            "pinyin": "Wǒmen zhèr shénme cài dōu hǎochī a.",
+            "meaning": "Món nào ở chỗ chúng tôi cũng ngon.",
+            "id": "b01-i07"
+          },
+          {
+            "page": 120,
+            "speaker": "麦克",
+            "hanzi": "是吗？把你们这儿最好吃的菜给我们来两个。",
+            "pinyin": "Shì ma? Bǎ nǐmen zhèr zuì hǎochī de cài gěi wǒmen lái liǎng gè.",
+            "meaning": "Thế á? Đem cho chúng tôi hai món ngon nhất ở đây.",
+            "id": "b01-i08"
+          },
+          {
+            "page": 120,
+            "speaker": "服务员",
+            "hanzi": "这儿的辣子鸡丁和糖醋鱼都不错。",
+            "pinyin": "Zhèr de làzi jīdīng hé tángcù yú dōu bùcuò.",
+            "meaning": "Gà xào ớt và cá chua ngọt ở đây đều rất được.",
+            "id": "b01-i09"
+          },
+          {
+            "page": 121,
+            "speaker": "麦克",
+            "hanzi": "那就一样来一个吧。我们喝点儿什么呢？",
+            "pinyin": "Nà jiù yīyàng lái yī gè ba. Wǒmen hē diǎnr shénme ne?",
+            "meaning": "Vậy thì mỗi thứ một đĩa đi. Chúng ta uống chút gì nào?",
+            "id": "b01-i10"
+          },
+          {
+            "page": 121,
+            "speaker": "玛丽",
+            "hanzi": "随便。你说喝什么就喝什么吧。",
+            "pinyin": "Suíbiàn. Nǐ shuō hē shénme jiù hē shénme ba.",
+            "meaning": "Tùy thôi. Bạn bảo uống gì thì uống cái đó đi.",
+            "id": "b01-i11"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          120,
+          121
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2: Bạn lạnh ở đâu thì đi đến đấy",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "instructions": "(二) 你是哪儿冷去哪儿啊",
+        "items": [
+          {
+            "page": 121,
+            "speaker": "田中",
+            "hanzi": "时间过得真快，下周考完试就要放寒假了。",
+            "pinyin": "Shíjiān guò de zhēn kuài, xià zhōu kǎowán shì jiù yào fàng hánjià le.",
+            "meaning": "Thời gian trôi nhanh thật, tuần sau thi xong là nghỉ đông rồi.",
+            "id": "b02-i01"
+          },
+          {
+            "page": 121,
+            "speaker": "麦克",
+            "hanzi": "是啊，寒假你有什么打算吗？",
+            "pinyin": "Shì a, hánjià nǐ yǒu shénme dǎsuàn ma?",
+            "meaning": "Đúng thế, kỳ nghỉ đông bạn có dự định gì không?",
+            "id": "b02-i02"
+          },
+          {
+            "page": 121,
+            "speaker": "田中",
+            "hanzi": "学校要组织留学生去外地旅行，谁都可以报名，你报名吗？",
+            "pinyin": "Xuéxiào yào zǔzhī liúxuéshēng qù wàidì lǚxíng, shéi dōu kěyǐ bàomíng, nǐ bàomíng ma?",
+            "meaning": "Trường sẽ tổ chức cho lưu học sinh đi du lịch địa phương khác, ai cũng có thể đăng ký, bạn có đăng ký không?",
+            "id": "b02-i03"
+          },
+          {
+            "page": 121,
+            "speaker": "麦克",
+            "hanzi": "我听谁说过这件事。不过我想自己去旅行。",
+            "pinyin": "Wǒ tīng shéi shuōguò zhè jiàn shì. Bùguò wǒ xiǎng zìjǐ qù lǚxíng.",
+            "meaning": "Tôi có nghe ai nói qua việc này rồi. Nhưng tôi muốn tự đi du lịch.",
+            "id": "b02-i04"
+          },
+          {
+            "page": 121,
+            "speaker": "田中",
+            "hanzi": "去哪儿？",
+            "pinyin": "Qù nǎr?",
+            "meaning": "Đi đâu?",
+            "id": "b02-i05"
+          },
+          {
+            "page": 121,
+            "speaker": "麦克",
+            "hanzi": "哈尔滨。",
+            "pinyin": "Hā'ěrbīn.",
+            "meaning": "Cáp Nhĩ Tân.",
+            "id": "b02-i06"
+          },
+          {
+            "page": 121,
+            "speaker": "田中",
+            "hanzi": "哈尔滨？你是哪儿冷去哪儿啊。现在那儿白天已经零下二十多度了。",
+            "pinyin": "Hā'ěrbīn? Nǐ shì nǎr lěng qù nǎr a. Xiànzài nàr báitiān yǐjīng língxià èrshí duō dù le.",
+            "meaning": "Cáp Nhĩ Tân ư? Bạn đúng là chỗ nào lạnh thì đi chỗ đó nhỉ. Bây giờ ban ngày ở đó đã dưới âm hai mươi mấy độ rồi.",
+            "id": "b02-i07"
+          },
+          {
+            "page": 121,
+            "speaker": "麦克",
+            "hanzi": "听说哈尔滨的冰灯冰雕很好看，我想去看看。",
+            "pinyin": "Tīngshuō Hā'ěrbīn de bīngdēng bīngdiāo hěn hǎokàn, wǒ xiǎng qù kànkan.",
+            "meaning": "Nghe nói đèn băng và điêu khắc băng ở Cáp Nhĩ Tân rất đẹp, tôi muốn đi xem.",
+            "id": "b02-i08"
+          },
+          {
+            "page": 121,
+            "speaker": "田中",
+            "hanzi": "你想怎么去？",
+            "pinyin": "Nǐ xiǎng zěnme qù?",
+            "meaning": "Bạn định đi thế nào?",
+            "id": "b02-i09"
+          },
+          {
+            "page": 121,
+            "speaker": "麦克",
+            "hanzi": "除了骑自行车以外，怎么去都行。",
+            "pinyin": "Chúle qí zìxíngchē yǐwài, zěnme qù dōu xíng.",
+            "meaning": "Ngoài việc đi xe đạp ra, đi thế nào cũng được.",
+            "id": "b02-i10"
+          },
+          {
+            "page": 121,
+            "speaker": "田中",
+            "hanzi": "你又开玩笑。",
+            "pinyin": "Nǐ yòu kāiwánxiào.",
+            "meaning": "Bạn lại nói đùa nữa rồi.",
+            "id": "b02-i11"
+          },
+          {
+            "page": 121,
+            "speaker": "麦克",
+            "hanzi": "要是买不到火车票就坐飞机去。你的计划呢？",
+            "pinyin": "Yàoshi mǎibùdào huǒchēpiào jiù zuò fēijī qù. Nǐ de jìhuà ne?",
+            "meaning": "Nếu không mua được vé tàu hỏa thì đi máy bay. Kế hoạch của bạn thế nào?",
+            "id": "b02-i12"
+          },
+          {
+            "page": 121,
+            "speaker": "田中",
+            "hanzi": "我打算先去西安看看碑林和兵马俑，再到重庆，从重庆坐船游览长江三峡，然后去苏州、杭州，最后去桂林和云南。",
+            "pinyin": "Wǒ dǎsuàn xiān qù Xī'ān kànkan Bēilín hé bīngmǎyǒng, zài dào Chóngqìng, cóng Chóngqìng zuò chuán yóulǎn Chángjiāng Sānxiá, ránhòu qù Sūzhōu, Hángzhōu, zuìhòu qù Guìlín hé Yúnnán.",
+            "meaning": "Tôi dự định trước tiên đi Tây An xem Bi Lâm và đội quân tượng đất nung, sau đó đến Trùng Khánh, từ Trùng Khánh đi du thuyền ngắm Tam Hiệp Trường Giang, rồi đi Tô Châu, Hàng Châu, cuối cùng đi Quế Lâm và Vân Nam.",
+            "id": "b02-i13"
+          },
+          {
+            "page": 121,
+            "speaker": "麦克",
+            "hanzi": "田芳说，苏州、杭州很美。",
+            "pinyin": "Tián Fāng shuō, Sūzhōu, Hángzhōu hěn měi.",
+            "meaning": "Điền Phương nói, Tô Châu và Hàng Châu rất đẹp.",
+            "id": "b02-i14"
+          },
+          {
+            "page": 121,
+            "speaker": "田中",
+            "hanzi": "“上有天堂，下有苏杭”嘛。你去过桂林吗？听说“桂林山水甲天下”，风景像画儿一样，美极了。",
+            "pinyin": "\"Shàng yǒu tiāntáng, xià yǒu Sū Háng\" ma. Nǐ qùguò Guìlín ma? Tīngshuō \"Guìlín shānshuǐ jiǎ tiānxià\", fēngjǐng xiàng huàr yīyàng, měi jí le.",
+            "meaning": "\"Trên có thiên đường, dưới có Tô Hàng\" mà. Bạn đã đi Quế Lâm bao giờ chưa? Nghe nói \"non nước Quế Lâm đẹp nhất thiên hạ\", phong cảnh đẹp như tranh vẽ, đẹp vô cùng.",
+            "id": "b02-i15"
+          },
+          {
+            "page": 122,
+            "speaker": "麦克",
+            "hanzi": "没有。我对云南少数民族的风俗很感兴趣。要是有机会一定去看看。你的旅行路线很好，不过要花多少钱啊。",
+            "pinyin": "Méiyǒu. Wǒ duì Yúnnán shǎoshù mínzú de fēngsú hěn gǎn xìngqù. Yào shì yǒu jīhuì yīdìng qù kànkan. Nǐ de lǚxíng lùxiàn hěn hǎo, bùguò yào huā duōshǎo qián a.",
+            "meaning": "Chưa. Tôi rất có hứng thú với phong tục tập quán của các dân tộc thiểu số Vân Nam. Nếu có cơ hội nhất định sẽ đi xem. Lộ trình du lịch của bạn rất hay, nhưng mà sẽ tốn bao nhiêu tiền nhỉ.",
+            "id": "b02-i16"
+          },
+          {
+            "page": 122,
+            "speaker": "田中",
+            "hanzi": "是公司要求我利用假期一边旅行一边考察的。",
+            "pinyin": "Shì gōngsī yāoqiú wǒ lìyòng jiàqī yībiān lǚxíng yībiān kǎochá de.",
+            "meaning": "Là công ty yêu cầu tôi tranh thủ kỳ nghỉ vừa đi du lịch vừa khảo sát.",
+            "id": "b02-i17"
+          },
+          {
+            "page": 122,
+            "speaker": "麦克",
+            "hanzi": "原来你是公费旅行啊。",
+            "pinyin": "Yuánlái nǐ shì gōngfèi lǚxíng a.",
+            "meaning": "Hóa ra bạn đi du lịch bằng công quỹ à.",
+            "id": "b02-i18"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          121,
+          122
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ vựng",
+        "sourceHeading": "生词 Shēngcí",
+        "origin": "source",
+        "items": [
+          {
+            "page": 122,
+            "hanzi": "饿",
+            "pinyin": "è",
+            "hanViet": "ngạ",
+            "wordType": "形、动",
+            "meaning": "đói",
+            "id": "b03-i01"
+          },
+          {
+            "page": 122,
+            "hanzi": "渴",
+            "pinyin": "kě",
+            "hanViet": "khát",
+            "wordType": "形",
+            "meaning": "khát",
+            "id": "b03-i02"
+          },
+          {
+            "page": 122,
+            "hanzi": "点（菜）",
+            "pinyin": "diǎn (cài)",
+            "hanViet": "điểm thái",
+            "wordType": "动",
+            "meaning": "gọi món",
+            "id": "b03-i03"
+          },
+          {
+            "page": 122,
+            "hanzi": "好吃",
+            "pinyin": "hǎochī",
+            "hanViet": "hảo ngật",
+            "wordType": "形",
+            "meaning": "ngon miệng",
+            "id": "b03-i04"
+          },
+          {
+            "page": 122,
+            "hanzi": "辣子鸡丁",
+            "pinyin": "làzi jīdīng",
+            "hanViet": "lạt tử kê đinh",
+            "wordType": "名",
+            "meaning": "gà xào ớt",
+            "id": "b03-i05"
+          },
+          {
+            "page": 122,
+            "hanzi": "糖醋鱼",
+            "pinyin": "tángcù yú",
+            "hanViet": "đường thố ngư",
+            "wordType": "名",
+            "meaning": "cá chua ngọt",
+            "id": "b03-i06"
+          },
+          {
+            "page": 122,
+            "hanzi": "周",
+            "pinyin": "zhōu",
+            "hanViet": "chu",
+            "wordType": "名",
+            "meaning": "tuần",
+            "id": "b03-i07"
+          },
+          {
+            "page": 122,
+            "hanzi": "放假",
+            "pinyin": "fàng jià",
+            "hanViet": "phóng giả",
+            "wordType": "动",
+            "meaning": "nghỉ",
+            "id": "b03-i08"
+          },
+          {
+            "page": 122,
+            "hanzi": "寒假",
+            "pinyin": "hánjià",
+            "hanViet": "hàn giả",
+            "wordType": "名",
+            "meaning": "nghỉ đông",
+            "id": "b03-i09"
+          },
+          {
+            "page": 122,
+            "hanzi": "外地",
+            "pinyin": "wàidì",
+            "hanViet": "ngoại địa",
+            "wordType": "名",
+            "meaning": "ngoại tỉnh",
+            "id": "b03-i10"
+          },
+          {
+            "page": 122,
+            "hanzi": "零下",
+            "pinyin": "língxià",
+            "hanViet": "linh hạ",
+            "wordType": "名",
+            "meaning": "dưới không",
+            "id": "b03-i11"
+          },
+          {
+            "page": 122,
+            "hanzi": "冰灯",
+            "pinyin": "bīngdēng",
+            "hanViet": "băng đăng",
+            "wordType": "名",
+            "meaning": "băng đăng",
+            "id": "b03-i12"
+          },
+          {
+            "page": 122,
+            "hanzi": "冰雕",
+            "pinyin": "bīngdiāo",
+            "hanViet": "băng điêu",
+            "wordType": "名",
+            "meaning": "điêu khắc trên băng",
+            "id": "b03-i13"
+          },
+          {
+            "page": 122,
+            "hanzi": "开玩笑",
+            "pinyin": "kāi wánxiào",
+            "hanViet": "khai ngoạn tiếu",
+            "wordType": "动",
+            "meaning": "nói đùa",
+            "id": "b03-i14"
+          },
+          {
+            "id": "b03-i31",
+            "page": 122,
+            "hanzi": "玩笑",
+            "pinyin": "wánxiào",
+            "hanViet": "ngoạn tiếu",
+            "wordType": "名",
+            "meaning": "trò vui đùa"
+          },
+          {
+            "page": 122,
+            "hanzi": "计划",
+            "pinyin": "jìhuà",
+            "hanViet": "kế hoạch",
+            "wordType": "动、名",
+            "meaning": "kế hoạch",
+            "id": "b03-i15"
+          },
+          {
+            "page": 123,
+            "hanzi": "兵马俑",
+            "pinyin": "bīngmǎyǒng",
+            "hanViet": "binh mã dũng",
+            "wordType": "名",
+            "meaning": "tượng binh mã",
+            "id": "b03-i16"
+          },
+          {
+            "page": 123,
+            "hanzi": "船",
+            "pinyin": "chuán",
+            "hanViet": "thuyền",
+            "wordType": "名",
+            "meaning": "thuyền",
+            "id": "b03-i17"
+          },
+          {
+            "page": 123,
+            "hanzi": "游览",
+            "pinyin": "yóulǎn",
+            "hanViet": "du lãm",
+            "wordType": "动",
+            "meaning": "du lịch, ngao du",
+            "id": "b03-i18"
+          },
+          {
+            "page": 123,
+            "hanzi": "峡",
+            "pinyin": "xiá",
+            "hanViet": "hạp, hiệp",
+            "wordType": "名",
+            "meaning": "khe núi",
+            "id": "b03-i19"
+          },
+          {
+            "page": 123,
+            "hanzi": "天堂",
+            "pinyin": "tiāntáng",
+            "hanViet": "thiên đường",
+            "wordType": "名",
+            "meaning": "thiên đường",
+            "id": "b03-i20"
+          },
+          {
+            "page": 123,
+            "hanzi": "山水",
+            "pinyin": "shānshuǐ",
+            "hanViet": "sơn thủy",
+            "wordType": "名",
+            "meaning": "cảnh non nước",
+            "id": "b03-i21"
+          },
+          {
+            "page": 123,
+            "hanzi": "甲",
+            "pinyin": "jiǎ",
+            "hanViet": "giáp",
+            "wordType": "名",
+            "meaning": "đứng đầu, đệ nhất",
+            "id": "b03-i22"
+          },
+          {
+            "page": 123,
+            "hanzi": "天下",
+            "pinyin": "tiānxià",
+            "hanViet": "thiên hạ",
+            "wordType": "名",
+            "meaning": "thiên hạ",
+            "id": "b03-i23"
+          },
+          {
+            "page": 123,
+            "hanzi": "少数",
+            "pinyin": "shǎoshù",
+            "hanViet": "thiểu số",
+            "wordType": "名",
+            "meaning": "thiểu số",
+            "id": "b03-i24"
+          },
+          {
+            "page": 123,
+            "hanzi": "民族",
+            "pinyin": "mínzú",
+            "hanViet": "dân tộc",
+            "wordType": "名",
+            "meaning": "dân tộc",
+            "id": "b03-i25"
+          },
+          {
+            "page": 123,
+            "hanzi": "风俗",
+            "pinyin": "fēngsú",
+            "hanViet": "phong tục",
+            "wordType": "名",
+            "meaning": "phong tục",
+            "id": "b03-i26"
+          },
+          {
+            "page": 123,
+            "hanzi": "路线",
+            "pinyin": "lùxiàn",
+            "hanViet": "lộ tuyến",
+            "wordType": "名",
+            "meaning": "tuyến (du lịch)",
+            "id": "b03-i27"
+          },
+          {
+            "page": 123,
+            "hanzi": "一边……一边……",
+            "pinyin": "yìbiān... yìbiān...",
+            "hanViet": "nhất biên... nhất biên...",
+            "wordType": "",
+            "meaning": "vừa... vừa...",
+            "id": "b03-i28"
+          },
+          {
+            "page": 123,
+            "hanzi": "考察",
+            "pinyin": "kǎochá",
+            "hanViet": "khảo sát",
+            "wordType": "动",
+            "meaning": "khảo sát",
+            "id": "b03-i29"
+          },
+          {
+            "page": 123,
+            "hanzi": "公费",
+            "pinyin": "gōngfèi",
+            "hanViet": "công phí",
+            "wordType": "名",
+            "meaning": "công phí",
+            "id": "b03-i30"
+          },
+          {
+            "id": "b03-i39",
+            "page": 123,
+            "hanzi": "云南",
+            "pinyin": "Yúnnán",
+            "wordType": "专名",
+            "meaning": "Vân Nam"
+          },
+          {
+            "id": "b03-i38",
+            "page": 123,
+            "hanzi": "桂林",
+            "pinyin": "Guìlín",
+            "wordType": "专名",
+            "meaning": "Quế Lâm"
+          },
+          {
+            "id": "b03-i37",
+            "page": 123,
+            "hanzi": "杭州",
+            "pinyin": "Hángzhōu",
+            "wordType": "专名",
+            "meaning": "Hàng Châu"
+          },
+          {
+            "id": "b03-i36",
+            "page": 123,
+            "hanzi": "苏州",
+            "pinyin": "Sūzhōu",
+            "wordType": "专名",
+            "meaning": "Tô Châu"
+          },
+          {
+            "id": "b03-i35",
+            "page": 123,
+            "hanzi": "三峡",
+            "pinyin": "Sānxiá",
+            "wordType": "专名",
+            "meaning": "Tam Hiệp"
+          },
+          {
+            "id": "b03-i34",
+            "page": 123,
+            "hanzi": "长江",
+            "pinyin": "Cháng Jiāng",
+            "wordType": "专名",
+            "meaning": "Trường Giang"
+          },
+          {
+            "id": "b03-i33",
+            "page": 123,
+            "hanzi": "重庆",
+            "pinyin": "Chóngqìng",
+            "wordType": "专名",
+            "meaning": "Trùng Khánh"
+          },
+          {
+            "id": "b03-i32",
+            "page": 123,
+            "hanzi": "碑林",
+            "pinyin": "Bēilín",
+            "wordType": "专名",
+            "meaning": "Bi Lâm (Rừng bia ở thành phố Tây An)"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          122,
+          123
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì",
+        "origin": "source",
+        "items": [
+          {
+            "page": 124,
+            "title": "桂林山水甲天下",
+            "explanation": "Phong cảnh Quế Lâm đẹp nhất thiên hạ",
+            "id": "b04-i01"
+          },
+          {
+            "page": 124,
+            "title": "上有天堂，下有苏杭",
+            "explanation": "Trên có thiên đường, dưới có Hàng Châu, Tô Châu",
+            "id": "b04-i02"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          124
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp: Cách dùng linh hoạt của đại từ nghi vấn",
+        "sourceHeading": "语法 Yǔfǎ",
+        "origin": "source",
+        "instructions": "(一) 疑问代词的泛指 General reference",
+        "items": [
+          {
+            "page": 124,
+            "title": "Đại từ nghi vấn dùng phiếm chỉ",
+            "explanation": "疑问代词表示泛指时，“谁”表示任何人；“什么”表示任何东西；“怎么”表示任何方式或方法；“哪儿”表示任何地方；“什么时候”表示任何时间。句中常用副词“也”或“都”与之呼应。",
+            "examples": [
+              {
+                "hanzi": "我们班的同学谁都喜欢她。",
+                "pinyin": "Wǒmen bān de tóngxué shéi dōu xǐhuān tā.",
+                "meaning": "Học sinh lớp chúng tôi ai cũng thích cô ấy.",
+                "segments": [
+                  {
+                    "text": "我们班的同学",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "谁",
+                    "role": "object"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "喜欢",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "她",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "天太冷，我哪儿也不想去。",
+                "pinyin": "Tiān tài lěng, wǒ nǎr yě bù xiǎng qù.",
+                "meaning": "Trời lạnh quá, tôi chẳng muốn đi đâu cả.",
+                "segments": [
+                  {
+                    "text": "天",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "太",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "冷",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "哪儿",
+                    "role": "object"
+                  },
+                  {
+                    "text": "也",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "怎么办都行，我没意见。",
+                "pinyin": "Zěnme bàn dōu xíng, wǒ méi yìjiàn.",
+                "meaning": "Làm thế nào cũng được, tôi không có ý kiến.",
+                "segments": [
+                  {
+                    "text": "怎么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "办",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "行",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "没",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "意见",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "吃什么都可以。",
+                "pinyin": "Chī shénme dōu kěyǐ.",
+                "meaning": "Ăn gì cũng được.",
+                "segments": [
+                  {
+                    "text": "吃",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "什么",
+                    "role": "object"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "可以",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你什么时候来我都欢迎。",
+                "pinyin": "Nǐ shénme shíhou lái wǒ dōu huānyíng.",
+                "meaning": "Bạn đến lúc nào tôi cũng hoan nghênh.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "什么时候",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "欢迎",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          124
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Đại từ nghi vấn dùng trong các trường hợp khác",
+        "sourceHeading": "语法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 125,
+            "title": "特指 Specific reference - Đặc chỉ",
+            "explanation": "Dùng hai đại từ nghi vấn giống nhau, trước sau hô ứng, chỉ cùng một người, một sự vật, cùng một phương thức... Đại từ nghi vấn trước biểu thị ý phiếm chỉ, đại từ nghi vấn sau chỉ cụ thể một vật trong số những sự vật đã được chỉ ra ở trước, giữa hai phân câu hoặc đoạn ngữ đó có lúc dùng “就” để nối liền. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "哪儿好玩就去哪儿。",
+                "pinyin": "Nǎr hǎowán jiù qù nǎr.",
+                "meaning": "Chỗ nào vui thì đi chỗ đó.",
+                "segments": [
+                  {
+                    "text": "哪儿",
+                    "role": "other"
+                  },
+                  {
+                    "text": "好玩",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "就",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "哪儿",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "怎么好就怎么办。",
+                "pinyin": "Zěnme hǎo jiù zěnme bàn.",
+                "meaning": "Thế nào tốt thì làm thế ấy.",
+                "segments": [
+                  {
+                    "text": "怎么",
+                    "role": "other"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "就",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "怎么",
+                    "role": "other"
+                  },
+                  {
+                    "text": "办",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "什么好吃就吃什么。",
+                "pinyin": "Shénme hǎochī jiù chī shénme.",
+                "meaning": "Cái gì ngon thì ăn cái đó.",
+                "segments": [
+                  {
+                    "text": "什么",
+                    "role": "other"
+                  },
+                  {
+                    "text": "好吃",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "就",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "吃",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "什么",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "谁说得好我就跟谁学。",
+                "pinyin": "Shéi shuō de hǎo wǒ jiù gēn shéi xué.",
+                "meaning": "Ai nói hay thì tôi học theo người đó.",
+                "segments": [
+                  {
+                    "text": "谁",
+                    "role": "other"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "就",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "跟",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "谁",
+                    "role": "other"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你什么时候想来就什么时候来吧。",
+                "pinyin": "Nǐ shénme shíhou xiǎng lái jiù shénme shíhou lái ba.",
+                "meaning": "Khi nào bạn muốn đến thì khi nào đến nhé.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "什么时候",
+                    "role": "other"
+                  },
+                  {
+                    "text": "想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "就",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "什么时候",
+                    "role": "other"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吧",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01"
+          },
+          {
+            "page": 125,
+            "title": "Đại từ nghi vấn trước và sau dùng có thể chỉ hai người hoặc vật khác nhau",
+            "explanation": "前后两个疑问代词也可指不同的人或事物。例如：",
+            "examples": [
+              {
+                "hanzi": "我们好长时间没见面了，一见面谁也不认识谁。",
+                "pinyin": "Wǒmen hǎo cháng shíjiān méi jiànmiàn le, yí jiànmiàn shéi yě bú rènshi shéi.",
+                "meaning": "Chúng tôi rất lâu không gặp nhau, hễ gặp nhau là không nhận ra ai với ai nữa.",
+                "segments": [
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "长",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "时间",
+                    "role": "other"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "见面",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "一",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "见面",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "谁",
+                    "role": "other"
+                  },
+                  {
+                    "text": "也",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "认识",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "谁",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这些车哪辆跟哪辆都不一样。",
+                "pinyin": "Zhèxiē chē nǎ liàng gēn nǎ liàng dōu bù yíyàng.",
+                "meaning": "Những chiếc xe này chiếc nào với chiếc nào cũng không giống nhau.",
+                "segments": [
+                  {
+                    "text": "这些",
+                    "role": "other"
+                  },
+                  {
+                    "text": "车",
+                    "role": "other"
+                  },
+                  {
+                    "text": "哪辆",
+                    "role": "other"
+                  },
+                  {
+                    "text": "跟",
+                    "role": "other"
+                  },
+                  {
+                    "text": "哪辆",
+                    "role": "other"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "一样",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i02"
+          },
+          {
+            "page": 125,
+            "title": "虚指 Fuzzy reference - Hư chỉ",
+            "explanation": "表示不确定、不知道、说不清楚或不需要说的人或事物。例如：",
+            "examples": [
+              {
+                "hanzi": "这个人我好像在哪儿见过。",
+                "pinyin": "Zhè gè rén wǒ hǎoxiàng zài nǎr jiàn guò.",
+                "meaning": "Người này hình như tôi đã gặp ở đâu đó rồi.",
+                "segments": [
+                  {
+                    "text": "这个",
+                    "role": "other"
+                  },
+                  {
+                    "text": "人",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "好像",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "在",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "哪儿",
+                    "role": "other"
+                  },
+                  {
+                    "text": "见",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "过",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我的照相机不知怎么弄坏了。",
+                "pinyin": "Wǒ de zhàoxiàngjī bù zhī zěnme nòng huài le.",
+                "meaning": "Máy ảnh của tôi không biết làm hỏng từ bao giờ.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "照相机",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不知",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "怎么",
+                    "role": "other"
+                  },
+                  {
+                    "text": "弄",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "坏",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "朋友要回国了，我应该买点什么礼物送给她。",
+                "pinyin": "Péngyou yào huí guó le, wǒ yīnggāi mǎi diǎn shénme lǐwù sòng gěi tā.",
+                "meaning": "Bạn sắp về nước rồi, tôi nên mua chút quà gì tặng cho cô ấy.",
+                "segments": [
+                  {
+                    "text": "朋友",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "回",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "国",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "应该",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "买",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "点",
+                    "role": "other"
+                  },
+                  {
+                    "text": "什么",
+                    "role": "other"
+                  },
+                  {
+                    "text": "礼物",
+                    "role": "object"
+                  },
+                  {
+                    "text": "送",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "给",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "她",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我听谁说过这件事。",
+                "pinyin": "Wǒ tīng shéi shuōguò zhè jiàn shì.",
+                "meaning": "Tôi nghe ai nói qua chuyện này rồi.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "听",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "谁",
+                    "role": "other"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "过",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "这",
+                    "role": "other"
+                  },
+                  {
+                    "text": "件",
+                    "role": "other"
+                  },
+                  {
+                    "text": "事",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i03"
+          },
+          {
+            "page": 126,
+            "title": "两个动作同时进行：一边……一边…… - Vừa... vừa...",
+            "explanation": "关联副词“一边……，一边……”用在动词前，表示两种以上的动作同时进行。例如：",
+            "examples": [
+              {
+                "hanzi": "她一边说一边笑。",
+                "pinyin": "Tā yìbiān shuō yìbiān xiào.",
+                "meaning": "Cô ấy vừa nói vừa cười.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "一边",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一边",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "笑",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我喜欢一边听音乐，一边做练习。",
+                "pinyin": "Wǒ xǐhuan yìbiān tīng yīnyuè, yìbiān zuò liànxí.",
+                "meaning": "Tôi thích vừa nghe nhạc vừa làm bài tập.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "喜欢",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一边",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "听",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "音乐",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "一边",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "做",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "练习",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i04"
+          },
+          {
+            "page": 126,
+            "title": "连续动作的顺序：先……再/又……然后……最后…… - Thứ tự động tác liên tục",
+            "explanation": "Thứ tự của động tác liên tục: 先 (first) …再/又 (then) …然后 (after that) …最后 (finally) …",
+            "examples": [
+              {
+                "hanzi": "我先复习生词，再做练习，然后读课文，最后预习课文。",
+                "pinyin": "Wǒ xiān fùxí shēngcí, zài zuò liànxí, ránhòu dú kèwén, zuìhòu yùxí kèwén.",
+                "meaning": "Tôi trước tiên ôn từ mới, sau đó làm bài tập, rồi đọc bài khóa, cuối cùng chuẩn bị bài mới.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "先",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "复习",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "生词",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "再",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "做",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "练习",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "然后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "读",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "课文",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "最后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "预习",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "课文",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他先去西安，再去重庆，然后游览长江三峡，最后去香港。",
+                "pinyin": "Tā xiān qù Xī'ān, zài qù Chóngqìng, ránhòu yóulǎn Chángjiāng sānxiá, zuìhòu qù Xiānggǎng.",
+                "meaning": "Anh ấy trước tiên đi Tây An, sau đó đi Trùng Khánh, rồi tham quan Tam Hiệp Trường Giang, cuối cùng đi Hồng Kông.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "先",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "西安",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "再",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "重庆",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "然后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "游览",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "长江三峡",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "最后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "香港",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你先填申请表，再去办护照，然后去大使馆办签证，最后再订机票。",
+                "pinyin": "Nǐ xiān tián shēnqǐngbiǎo, zài qù bàn hùzhào, ránhòu qù dàshǐguǎn bàn qiānzhèng, zuìhòu zài dìng jīpiào.",
+                "meaning": "Bạn trước tiên điền đơn xin, sau đó đi làm hộ chiếu, rồi đến đại sứ quán làm visa, cuối cùng đặt vé máy bay.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "先",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "填",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "申请表",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "再",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "办",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "护照",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "然后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "大使馆",
+                    "role": "other"
+                  },
+                  {
+                    "text": "办",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "签证",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "最后",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "再",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "订",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "机票",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i05"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          125,
+          126
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm",
+        "sourceHeading": "练习",
+        "origin": "source",
+        "items": [
+          {
+            "page": 127,
+            "prompt": "辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu",
+            "rows": [
+              [
+                "hánjià",
+                "hángjiā",
+                "kǎochá",
+                "hǎo chá"
+              ],
+              [
+                "wàidì",
+                "dàitì",
+                "shānshuǐ",
+                "sān suì"
+              ],
+              [
+                "shǎoshù",
+                "shǒushù",
+                "mínzú",
+                "mínzhǔ"
+              ],
+              [
+                "fēngsú",
+                "fēng sù",
+                "lùxiàn",
+                "lùxiàng"
+              ]
+            ],
+            "id": "b09-i01"
+          },
+          {
+            "page": 127,
+            "prompt": "朗读 Read out the following phrases Đọc thành tiếng",
+            "rows": [
+              [
+                "少数民族",
+                "少数人",
+                "少数学生",
+                "少数国家"
+              ],
+              [
+                "游览长城",
+                "游览颐和园",
+                "游览长江三峡",
+                "游览桂林山水"
+              ],
+              [
+                "学习计划",
+                "工作计划",
+                "旅行计划",
+                "计划去旅行"
+              ],
+              [
+                "谁都喜欢她",
+                "怎么去都行"
+              ],
+              [
+                "哪儿都不舒服",
+                "什么地方都没去过"
+              ],
+              [
+                "一边看一边写",
+                "一边旅行一边考察"
+              ],
+              [
+                "一边听音乐一边做练习"
+              ]
+            ],
+            "id": "b09-i02"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          127
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "练习",
+        "origin": "source",
+        "items": [
+          {
+            "page": 127,
+            "prompt": "Mẫu:\nA: 我们去哪儿玩玩吧。\nB: 好吧。\nTừ thay thế: 给他送点儿什么礼物；去找谁问问路；去请谁帮帮忙；什么时候去看看她；吃点儿什么",
+            "rows": [
+              [
+                "给他送点儿什么礼物"
+              ],
+              [
+                "去找谁问问路"
+              ],
+              [
+                "去请谁帮帮忙"
+              ],
+              [
+                "什么时候去看看她"
+              ],
+              [
+                "吃点儿什么"
+              ]
+            ],
+            "id": "b10-i01",
+            "answer": [
+              "A: 我们给他送点儿什么礼物吧。\nB: 好吧。",
+              "A: 我们去找谁问问路吧。\nB: 好吧。",
+              "A: 我们去请谁帮帮忙吧。\nB: 好吧。",
+              "A: 我们什么时候去看看她吧。\nB: 好吧。",
+              "A: 我们吃点儿什么吧。\nB: 好吧。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 128,
+            "prompt": "Mẫu:\nA: 我们去哪儿呢？\nB: 你想去哪儿我们就去哪儿。\nTừ thay thế: 送什么礼物/她喜欢什么就送什么；怎么去/怎么去方便就怎么去；什么时候去/什么时候有空就什么时候去；派谁去/谁有能力就派谁去；借给他多少/他需要多少就借给他多少",
+            "rows": [
+              [
+                "送什么礼物",
+                "她喜欢什么就送什么"
+              ],
+              [
+                "怎么去",
+                "怎么去方便就怎么去"
+              ],
+              [
+                "什么时候去",
+                "什么时候有空就什么时候去"
+              ],
+              [
+                "派谁去",
+                "谁有能力就派谁去"
+              ],
+              [
+                "借给他多少",
+                "他需要多少就借给他多少"
+              ]
+            ],
+            "id": "b10-i02",
+            "answer": [
+              "A: 我们送什么礼物呢？\nB: 她喜欢什么就送什么。",
+              "A: 我们怎么去呢？\nB: 怎么去方便就怎么去。",
+              "A: 我们什么时候去呢？\nB: 什么时候有空就什么时候去。",
+              "A: 我们派谁去呢？\nB: 谁有能力就派谁去。",
+              "A: 我们借给他多少呢？\nB: 他需要多少就借给他多少。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 128,
+            "prompt": "Mẫu:\nA: 你想吃点儿什么？\nB: 什么都可以。\nTừ thay thế: 喝点儿什么/什么；去哪儿/哪儿；怎么去/怎么；跟谁去/跟谁；要哪个/哪个；要多少/多少",
+            "rows": [
+              [
+                "喝点儿什么",
+                "去哪儿",
+                "怎么去",
+                "跟谁去",
+                "要哪个",
+                "要多少"
+              ]
+            ],
+            "id": "b10-i03",
+            "answer": [
+              "A: 你想喝点儿什么？\nB: 什么都可以。",
+              "A: 你想去哪儿？\nB: 哪儿都可以。",
+              "A: 你想怎么去？\nB: 怎么都可以。",
+              "A: 你想跟谁去？\nB: 跟谁都可以。",
+              "A: 你想要哪个？\nB: 哪个都可以。",
+              "A: 你想要多少？\nB: 多少都可以。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 128,
+            "prompt": "Mẫu:\nA: 想吃点儿什么？\nB: 什么好吃我就吃什么。\nTừ thay thế: 喝点什么/什么好喝/喝/什么；要哪个/哪个好/要/哪个；看哪个/哪个好看/看/哪个；去哪儿/哪儿好玩/去/哪儿；怎么去/怎么方便/去/怎么",
+            "rows": [
+              [
+                "喝点什么",
+                "什么好喝",
+                "喝"
+              ],
+              [
+                "要哪个",
+                "哪个好",
+                "要"
+              ],
+              [
+                "看哪个",
+                "哪个好看",
+                "看"
+              ],
+              [
+                "去哪儿",
+                "哪儿好玩",
+                "去"
+              ],
+              [
+                "怎么去",
+                "怎么方便",
+                "去"
+              ]
+            ],
+            "id": "b10-i04",
+            "answer": [
+              "A: 喝点什么？\nB: 什么好喝我就喝什么。",
+              "A: 要哪个？\nB: 哪个好我就要哪个。",
+              "A: 看哪个？\nB: 哪个好看我就看哪个。",
+              "A: 去哪儿？\nB: 哪儿好玩我就去哪儿。",
+              "A: 怎么去？\nB: 怎么方便我就怎么去。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 129,
+            "prompt": "Mẫu:\n他一边旅行，一边考察。\nTừ thay thế: 吃饭/看电视；听音乐/做练习；跳/唱；想/写；哭/说",
+            "rows": [
+              [
+                "吃饭",
+                "看电视"
+              ],
+              [
+                "听音乐",
+                "做练习"
+              ],
+              [
+                "跳",
+                "唱"
+              ],
+              [
+                "想",
+                "写"
+              ],
+              [
+                "哭",
+                "说"
+              ]
+            ],
+            "id": "b10-i05",
+            "answer": [
+              "他一边吃饭，一边看电视。",
+              "他一边听音乐，一边做练习。",
+              "他一边跳，一边唱。",
+              "他一边想，一边写。",
+              "他一边哭，一边说。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          127,
+          128,
+          129
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền trống",
+        "sourceHeading": "练习",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "考察"
+          },
+          {
+            "id": "2",
+            "text": "除了"
+          },
+          {
+            "id": "3",
+            "text": "风俗"
+          },
+          {
+            "id": "4",
+            "text": "寒假"
+          },
+          {
+            "id": "5",
+            "text": "少数"
+          },
+          {
+            "id": "6",
+            "text": "要求"
+          },
+          {
+            "id": "7",
+            "text": "公费"
+          },
+          {
+            "id": "8",
+            "text": "零下"
+          },
+          {
+            "id": "9",
+            "text": "饭馆"
+          },
+          {
+            "id": "10",
+            "text": "计划"
+          },
+          {
+            "id": "11",
+            "text": "一边……一边……"
+          }
+        ],
+        "items": [
+          {
+            "page": 129,
+            "prompt": "（1）我想利用______去南方旅行。",
+            "answer": [
+              "寒假"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i01"
+          },
+          {
+            "page": 129,
+            "prompt": "（2）他______听音乐______做练习。",
+            "answer": [
+              "一边",
+              "一边"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i02"
+          },
+          {
+            "page": 129,
+            "prompt": "（3）这里有不少小______，饭菜又便宜又好吃。",
+            "answer": [
+              "饭馆"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i03"
+          },
+          {
+            "page": 129,
+            "prompt": "（4）我们那儿一年四季都很暖和，气温从来没有到过______一度。",
+            "answer": [
+              "零下"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i04"
+          },
+          {
+            "page": 129,
+            "prompt": "（5）______旅行以外，我还想______一下中国南方的城市交通。",
+            "answer": [
+              "除了",
+              "考察"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i05"
+          },
+          {
+            "page": 129,
+            "prompt": "（6）我们公司也______在这儿开展业务。",
+            "answer": [
+              "计划"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i06"
+          },
+          {
+            "page": 129,
+            "prompt": "（7）我想了解中国少数民族的______习惯。",
+            "answer": [
+              "风俗"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i07"
+          },
+          {
+            "page": 129,
+            "prompt": "（8）中国有五十五个______民族。",
+            "answer": [
+              "少数"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i08"
+          },
+          {
+            "page": 129,
+            "prompt": "（9）我们班只有两个______留学生。",
+            "answer": [
+              "公费"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i09"
+          },
+          {
+            "page": 129,
+            "prompt": "（10）请把你的______跟大家说说吧。",
+            "answer": [
+              "要求"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i10"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          129
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành câu và trả lời câu hỏi dùng từ trong ngoặc",
+        "sourceHeading": "用括号里的词语回答下列问题",
+        "origin": "source",
+        "instructions": "4. 用括号里的词完成句子 (Dùng từ trong ngoặc hoàn thành câu) / 5. 用括号里的词语回答下列问题 (Dùng từ trong ngoặc trả lời câu hỏi)",
+        "items": [
+          {
+            "page": 130,
+            "speaker": "B",
+            "prompt": "A: 她怎么样？\nB: 她又聪明又漂亮，班上的同学 ________ 。（谁）",
+            "id": "b12-i01",
+            "answer": [
+              "谁都喜欢她"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 130,
+            "speaker": "B",
+            "prompt": "A: 你今天出去吗？\nB: 今天外边太冷，我 ________ 。（哪儿）",
+            "id": "b12-i03",
+            "answer": [
+              "哪儿也不去"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 130,
+            "speaker": "B",
+            "prompt": "A: 你看这件事怎么办呢？\nB: ________ 。（怎么）",
+            "id": "b12-i05",
+            "answer": [
+              "怎么都行"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 130,
+            "speaker": "B",
+            "prompt": "A: 我想去看看你，什么时候去比较合适？\nB: 你 ________ 。（什么）",
+            "id": "b12-i07",
+            "answer": [
+              "什么时候来都行"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 130,
+            "speaker": "B",
+            "prompt": "A: 来中国以后，你去过什么地方？\nB: 除了北京以外，我 ________ 。（哪儿）",
+            "id": "b12-i09",
+            "answer": [
+              "哪儿也没去过"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 130,
+            "speaker": "B",
+            "prompt": "A: 我们坐火车去还是坐飞机去？\nB: ________ 。（怎么）",
+            "id": "b12-i11",
+            "answer": [
+              "怎么去都行"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 130,
+            "speaker": "B",
+            "prompt": "A: 你想吃点儿什么？\nB: ________ 。（什么……什么……）",
+            "id": "b12-i13",
+            "answer": [
+              "你想吃什么，我就吃什么"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 130,
+            "speaker": "B",
+            "prompt": "A: 你想让谁跟你去？\nB: ________ 。（谁……谁……）",
+            "id": "b12-i15",
+            "answer": [
+              "谁想跟我去，我就让谁跟我去"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 130,
+            "speaker": "B",
+            "prompt": "A: 我们怎么去呢？\nB: ________ 。（怎么……怎么……）",
+            "id": "b12-i17",
+            "answer": [
+              "你想怎么去，我们就怎么去"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 130,
+            "speaker": "B",
+            "prompt": "A: 我们什么时候出发？\nB: ________ 。（什么……什么……）",
+            "id": "b12-i19",
+            "answer": [
+              "你想什么时候出发，我们就什么时候出发"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 130,
+            "speaker": "B",
+            "prompt": "A: 我们去哪儿买？\nB: ________ 。（哪儿……哪儿……）",
+            "id": "b12-i21",
+            "answer": [
+              "你想去哪儿买，我们就去哪儿买"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 130,
+            "speaker": "B",
+            "prompt": "A: 你想学哪本书？\nB: ________ 。（哪……哪……）",
+            "id": "b12-i23",
+            "answer": [
+              "你学哪本书，我就学哪本书"
+            ],
+            "answerSource": "open-ended"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          129,
+          130
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "下列情况怎么说",
+        "sourceHeading": "下列情况怎么说（用疑问代词）",
+        "origin": "source",
+        "instructions": "Rephrase the sentences (using interrogative pronouns) / Dùng đại từ nghi vấn gợi ý nói theo các tình huống dưới đây",
+        "items": [
+          {
+            "page": 131,
+            "hanzi": "你们班的同学有的以后要学经济，有的要学法律，有的要学医学，有的要学历史……",
+            "pinyin": "Nǐmen bān de tóngxué yǒude yǐhòu yào xué jīngjì, yǒude yào xué fǎlǜ, yǒude yào xué yīxué, yǒude yào xué lìshǐ……",
+            "meaning": "Học sinh lớp các bạn có người sau này muốn học kinh tế, có người muốn học luật, có người muốn học y học, có người muốn học lịch sử...",
+            "prompt": "(1) 你们班的同学有的以后要学经济，有的要学法律，有的要学医学，有的要学历史……（什么）",
+            "id": "b13-i01",
+            "answer": [
+              "我们班的同学以后学什么的都有。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 131,
+            "hanzi": "我有很多朋友，有的是老师，有的是记者，有的是作家，有的是工程师，有的是大夫，有的是律师……",
+            "pinyin": "Wǒ yǒu hěnduō péngyou, yǒude shì lǎoshī, yǒude shì jìzhě, yǒude shì zuòjiā, yǒude shì gōngchéngshī, yǒude shì dàifu, yǒude shì lǜshī……",
+            "meaning": "Tôi có rất nhiều bạn bè, có người là giáo viên, có người là nhà báo, có người là nhà văn, có người là kỹ sư, có người là bác sĩ, có người là luật sư...",
+            "prompt": "(2) 我有很多朋友，有的是老师，有的是记者，有的是作家，有的是工程师，有的是大夫，有的是律师……（什么）",
+            "id": "b13-i02",
+            "answer": [
+              "我的朋友什么职业的都有。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 131,
+            "hanzi": "我喜欢看书，文学、历史、医学、经济、法律等方面的书我都喜欢。",
+            "pinyin": "Wǒ xǐhuān kàn shū, wénxué, lìshǐ, yīxué, jīngjì, fǎlǜ děng fāngmiàn de shū wǒ dōu xǐhuān.",
+            "meaning": "Tôi thích đọc sách, sách các lĩnh vực văn học, lịch sử, y học, kinh tế, luật pháp tôi đều thích.",
+            "prompt": "(3) 我喜欢看书，文学、历史、医学、经济、法律等方面的书我都喜欢。（什么）",
+            "id": "b13-i03",
+            "answer": [
+              "什么书我都喜欢看。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 131,
+            "hanzi": "他来中国快一年了，只去过一次北京，别的地方还没有去过。",
+            "pinyin": "Tā lái Zhōngguó kuài yì nián le, zhǐ qù guò yí cì Běijīng, bié de dìfang hái méiyǒu qù guò.",
+            "meaning": "Anh ấy đến Trung Quốc gần một năm rồi, chỉ mới đi Bắc Kinh một lần, những nơi khác vẫn chưa đi qua.",
+            "prompt": "(4) 他来中国快一年了，只去过一次北京，别的地方还没有去过。（除了……以外，哪儿）",
+            "id": "b13-i04",
+            "answer": [
+              "他除了北京以外，哪儿也没去过。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          131
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "改错句",
+        "sourceHeading": "改错句 Correct the sentences Sửa câu sai",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 131,
+            "hanzi": "哪个题容易，我就做什么题。",
+            "pinyin": "Nǎge tí róngyì, wǒ jiù zuò shénme tí.",
+            "meaning": "Câu hỏi nào dễ, tôi làm câu hỏi đó.",
+            "prompt": "(1) 哪个题容易，我就做什么题。",
+            "id": "b14-i01",
+            "answer": [
+              "哪个题容易，我就做哪个。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170
+          },
+          {
+            "page": 131,
+            "hanzi": "你说怎么，我就做怎么。",
+            "pinyin": "Nǐ shuō zěnme, wǒ jiù zuò zěnme.",
+            "meaning": "Bạn bảo thế nào, tôi làm thế ấy.",
+            "prompt": "(2) 你说怎么，我就做怎么。",
+            "id": "b14-i02",
+            "answer": [
+              "你怎么说，我就怎么做。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170
+          },
+          {
+            "page": 131,
+            "hanzi": "哪儿好玩儿，就我们去哪儿玩玩儿。",
+            "pinyin": "Nǎr hǎowánr, jiù wǒmen qù nǎr wánwanr.",
+            "meaning": "Đâu vui chơi, chúng ta liền đến đó chơi.",
+            "prompt": "(3) 哪儿好玩儿，就我们去哪儿玩玩儿。",
+            "id": "b14-i03",
+            "answer": [
+              "哪儿好玩儿，我们就去哪儿玩儿。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170
+          },
+          {
+            "page": 131,
+            "hanzi": "我的电脑坏了，什么也修不好。",
+            "pinyin": "Wǒ de diànnǎo huài le, shénme yě xiū bù hǎo.",
+            "meaning": "Máy tính của tôi hỏng rồi, cái gì cũng sửa không được.",
+            "prompt": "(4) 我的电脑坏了，什么也修不好。",
+            "id": "b14-i04",
+            "answer": [
+              "我的电脑坏了，怎么也修不好。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170
+          },
+          {
+            "page": 131,
+            "hanzi": "我刚来中国的时候，什么汉语不会说。",
+            "pinyin": "Wǒ gāng lái Zhōngguó de shíhou, shénme Hànyǔ bú huì shuō.",
+            "meaning": "Khi tôi mới đến Trung Quốc, tiếng Trung gì cũng không biết nói.",
+            "prompt": "(5) 我刚来中国的时候，什么汉语不会说。",
+            "id": "b14-i05",
+            "answer": [
+              "我刚来中国的时候，什么话也不会说。",
+              "我刚来中国的时候，一句汉语不会说。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170
+          },
+          {
+            "page": 132,
+            "prompt": "(6) 老师的话我一边听，一边不懂。",
+            "answer": [
+              "老师的话我听不懂。",
+              "老师的话我一边听，一边想。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b06-i06"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          131,
+          132
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "读后说",
+        "sourceHeading": "读后说 Read and express Đọc và nói",
+        "origin": "source",
+        "instructions": "Đọc và nói",
+        "items": [
+          {
+            "page": 132,
+            "hanzi": "吃药吃的",
+            "pinyin": "Chī yào chī de",
+            "meaning": "Do uống thuốc mà ra",
+            "prompt": "Tiêu đề bài đọc",
+            "id": "b15-i01"
+          },
+          {
+            "page": 132,
+            "hanzi": "因为吃得好也吃得多，我越来越胖。天冷了，为了减肥，我决定去游泳。那天，我去奥林匹克体育中心游泳馆游了一会儿泳，第二天头就疼起来了。我到医院去看病。大夫说我感冒了，开了一些药让我吃。吃了感冒药就想睡觉。睡了两天以后，头不疼了，但是嗓子却疼起来了。大夫说，天气太干燥，又让我吃药。过了三天，嗓子不疼了，又咳嗽起来了，而且越咳越厉害，咳得晚上睡不着觉。大夫看了以后给我开了一些咳嗽药。没想到，当天晚上我就发起烧来了。大夫只好又给我开退烧药。他说这药很好，但是要多喝水。",
+            "pinyin": "Yīnwei chī de hǎo yě chī de duō, wǒ yuè lái yuè pàng. Tiān lěng le, wèile jiǎnféi, wǒ juédìng qù yóuyǒng. Nà tiān, wǒ qù Àolínpǐkè Tǐyù Zhōngxīn yóuyǒngguǎn yóu le yíhuìr yǒng, dì èr tiān tóu jiù téng qǐlái le. Wǒ dào yīyuàn qù kànbìng. Dàifu shuō wǒ gǎnmào le, kāi le yìxiē yào ràng wǒ chī. Chī le gǎnmào yào jiù xiǎng shuìjiào. Shuì le liǎng tiān yǐhòu, tóu bù téng le, dànshi sǎngzi què téng qǐlái le. Dàifu shuō, tiānqì tài gānzào, yòu ràng wǒ chī yào. Guò le sān tiān, sǎngzi bù téng le, yòu késou qǐlái le, érqiě yuè ké yuè lìhai, ké de wǎnshang shuì bu zháo jiào. Dàifu kàn le yǐhòu gěi wǒ kāi le yìxiē késou yào. Méi xiǎngdào, dāngtiān wǎnshang wǒ jiù fāqǐ shāo lái le. Dàifu zhǐhǎo yòu gěi wǒ kāi tuìshāo yào. Tā shuō zhè yào hěn hǎo, dànshi yào duō hē shuǐ.",
+            "meaning": "Vì ăn ngon lại ăn nhiều, tôi ngày càng béo lên. Trời lạnh rồi, để giảm cân, tôi quyết định đi bơi. Hôm đó, tôi đến nhà bơi Trung tâm Thể thao Olympic bơi một lúc, hôm sau đầu đã bắt đầu đau lên. Tôi đến bệnh viện khám bệnh. Bác sĩ nói tôi bị cảm cúm, kê ít thuốc cho tôi uống. Uống thuốc cảm xong là muốn buồn ngủ. Ngủ hai ngày sau, đầu không đau nữa, nhưng cổ họng lại đau lên. Bác sĩ nói thời tiết quá khô, lại bảo tôi uống thuốc. Qua ba ngày, cổ họng không đau nữa, lại ho lên, hơn nữa càng ho càng dữ dội, ho đến mức tối ngủ không ngon giấc. Bác sĩ khám xong kê cho tôi ít thuốc ho. Không ngờ, tối hôm đó tôi đã bị sốt lên. Bác sĩ đành phải kê thuốc hạ sốt cho tôi. Ông ấy nói thuốc này rất tốt, nhưng phải uống nhiều nước.",
+            "id": "b15-i02"
+          },
+          {
+            "page": 132,
+            "hanzi": "药真的很好，很快就不发烧了。但是好几天没有大便了。大夫一检查说我大便干燥。这次，大夫说吃点儿中药吧。中药也很好，吃了以后，第二天就有了要大便的感觉，连忙去厕所，没想到又拉起肚子来了。去找大夫，他说我把肚子吃坏了，再开点儿治肚子的药吃吃吧。",
+            "pinyin": "Yào zhēn de hěn hǎo, hěn kuài jiù bù fāshāo le. Dànshi hǎojǐ tiān méiyǒu dàbiàn le. Dàifu yì jiǎnchá shuō wǒ dàbiàn gānzào. Zhè cì, dàifu shuō chī diǎnr zhōngyào ba. Zhōngyào yě hěn hǎo, chī le yǐhòu, dì èr tiān jiù yǒu le yào dàbiàn de gǎnjué, liánmáng qù cèsuǒ, méi xiǎngdào yòu lā qǐ dùzi lái le. Qù zhǎo dàifu, tā shuō wǒ bǎ dùzi chī huài le, zài kāi diǎnr zhì dùzi de yào chī chī ba.",
+            "meaning": "Thuốc thực sự rất tốt, rất nhanh đã không sốt nữa. Nhưng mấy ngày liền không đi đại tiện. Bác sĩ kiểm tra nói tôi đại tiện táo bón. Lần này, bác sĩ nói uống chút thuốc Đông y đi. Thuốc Đông y cũng rất tốt, uống xong, ngày hôm sau mới có cảm giác muốn đi đại tiện, vội vàng chạy vào nhà vệ sinh, không ngờ lại bị tiêu chảy. Đi tìm bác sĩ, bác sĩ nói tôi làm hỏng bụng rồi, kê thêm ít thuốc chữa đau bụng uống đi.",
+            "id": "b15-i03"
+          },
+          {
+            "page": 132,
+            "hanzi": "昨天下午，一位当医生的朋友来看我。他说：“你的脸色怎么这么难看，我给你开点儿药吃吃吧。”我说，不用了。我这难看的脸色都是吃药吃的。",
+            "pinyin": "Zuótiān xiàwǔ, yí wèi dāng yīshēng de péngyou lái kàn wǒ. Tā shuō: \"Nǐ de liǎnsè zěnme zhème nánkàn, wǒ gěi nǐ kāi diǎnr yào chī chī ba.\" Wǒ shuō, bú yòng le. Wǒ zhè nánkàn de liǎnsè dōu shì chī yào chī de.",
+            "meaning": "Chiều hôm qua, một người bạn làm bác sĩ đến thăm tôi. Cậu ấy nói: \"Sắc mặt bạn sao mà khó coi thế, để tôi kê chút thuốc cho bạn uống nhé.\" Tôi nói, không cần đâu. Sắc mặt khó coi này của tôi đều là do uống thuốc mà ra.",
+            "id": "b15-i04"
+          },
+          {
+            "page": 132,
+            "hanzi": "他好像听不懂我的话，我就把这些天看病的经过跟他说了说，他听了以后大笑起来，对我说，是，是，你不能再吃药了。不过，应该去运动运动。冬天太冷，到外边运动容易感冒，到奥体中心去游游泳吧。我一听他的话，头又立刻疼起来了。",
+            "pinyin": "Tā hǎoxiàng tīng bu dǒng wǒ de huà, wǒ jiù bǎ zhèxiē tiān kànbìng de jīngguò gēn tā shuō le shuō, tā tīng le yǐhòu dà xiào qǐlái, duì wǒ shuō, shì, shì, nǐ bùnéng zài chī yào le. Búguò, yīnggāi qù yùndòng yùndòng. Dōngtiān tài lěng, dào wàibian yùndòng róngyì gǎnmào, dào Àotǐ Zhōngxīn qù yóuyouyǒng ba. Wǒ yì tīng tā de huà, tóu yòu lìkè téng qǐlái le.",
+            "meaning": "Cậu ấy hình như nghe không hiểu lời tôi, tôi liền kể lại quá trình đi khám bệnh những ngày qua cho cậu ấy nghe, cậu ấy nghe xong cười lớn lên, nói với tôi rằng, phải, phải, bạn không thể uống thuốc nữa. Tuy nhiên, nên đi vận động vận động. Mùa đông quá lạnh, ra ngoài vận động dễ cảm cúm, hãy đến Trung tâm Olympic đi bơi đi. Tôi vừa nghe lời cậu ấy, đầu lại lập tức đau lên.",
+            "id": "b15-i05"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          132
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "写汉字",
+        "sourceHeading": "写汉字 Learn to write Viết chữ Hán",
+        "origin": "source",
+        "instructions": "Viết chữ Hán",
+        "items": [
+          {
+            "page": 133,
+            "hanzi": "丁",
+            "pinyin": "dīng",
+            "meaning": "đinh, miếng vuông nhỏ",
+            "id": "b16-i01"
+          },
+          {
+            "page": 133,
+            "hanzi": "兵",
+            "pinyin": "bīng",
+            "meaning": "binh, quân đội",
+            "id": "b16-i02"
+          },
+          {
+            "page": 133,
+            "hanzi": "俗",
+            "pinyin": "sú",
+            "meaning": "tục, thông tục",
+            "id": "b16-i03"
+          },
+          {
+            "page": 133,
+            "hanzi": "饿",
+            "pinyin": "è",
+            "meaning": "đói",
+            "id": "b16-i04"
+          },
+          {
+            "page": 133,
+            "hanzi": "渴",
+            "pinyin": "kě",
+            "meaning": "khát",
+            "id": "b16-i05"
+          },
+          {
+            "page": 133,
+            "hanzi": "辣",
+            "pinyin": "là",
+            "meaning": "cay",
+            "id": "b16-i06"
+          },
+          {
+            "page": 133,
+            "hanzi": "醋",
+            "pinyin": "cù",
+            "meaning": "giấm",
+            "id": "b16-i07"
+          },
+          {
+            "page": 133,
+            "hanzi": "零",
+            "pinyin": "líng",
+            "meaning": "không, lẻ",
+            "id": "b16-i08"
+          },
+          {
+            "page": 133,
+            "hanzi": "线",
+            "pinyin": "xiàn",
+            "meaning": "tuyến, dây",
+            "id": "b16-i09"
+          },
+          {
+            "page": 133,
+            "hanzi": "雕",
+            "pinyin": "diāo",
+            "meaning": "điêu, khắc",
+            "id": "b16-i10"
+          },
+          {
+            "page": 133,
+            "hanzi": "划",
+            "pinyin": "huá",
+            "meaning": "chèo, gạch",
+            "id": "b16-i11"
+          },
+          {
+            "page": 133,
+            "hanzi": "船",
+            "pinyin": "chuán",
+            "meaning": "thuyền",
+            "id": "b16-i12"
+          },
+          {
+            "page": 133,
+            "hanzi": "数",
+            "pinyin": "shù",
+            "meaning": "số, đếm",
+            "id": "b16-i13"
+          },
+          {
+            "page": 133,
+            "hanzi": "族",
+            "pinyin": "zú",
+            "meaning": "tộc, dân tộc",
+            "id": "b16-i14"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          133
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 120,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 121,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 122,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 123,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 124,
+        "blockIds": [
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 125,
+        "blockIds": [
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 126,
+        "blockIds": [
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 127,
+        "blockIds": [
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 128,
+        "blockIds": [
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 129,
+        "blockIds": [
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 130,
+        "blockIds": [
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 131,
+        "blockIds": [
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 132,
+        "blockIds": [
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 133,
+        "blockIds": [
+          "b16"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v4/l18",
+    "sourceSha256": "26a02d2789720f7a95d6400e7da3cc5b8d7887b73b90c6f3a2b8527f35b4c16a",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 225585,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 15875,
+        "endMs": 21465,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 22605,
+        "endMs": 26630,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 28675,
+        "endMs": 29780,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 30845,
+        "endMs": 33685,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 35225,
+        "endMs": 37320,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 38565,
+        "endMs": 46670,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 48035,
+        "endMs": 51085,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 52225,
+        "endMs": 58120,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 59555,
+        "endMs": 63815,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 64945,
+        "endMs": 70070,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 71475,
+        "endMs": 75470,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 83615,
+        "endMs": 89550,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 91085,
+        "endMs": 95435,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 96525,
+        "endMs": 104460,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 105895,
+        "endMs": 112560,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 113725,
+        "endMs": 114450,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 117975,
+        "endMs": 126815,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 127615,
+        "endMs": 133430,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 134635,
+        "endMs": 135820,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 136995,
+        "endMs": 140700,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i11",
+        "startMs": 141815,
+        "endMs": 142890,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i12",
+        "startMs": 144545,
+        "endMs": 150570,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i13",
+        "startMs": 152335,
+        "endMs": 170730,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i14",
+        "startMs": 171865,
+        "endMs": 175550,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i15",
+        "startMs": 176805,
+        "endMs": 190970,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i16",
+        "startMs": 192165,
+        "endMs": 208360,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i17",
+        "startMs": 210315,
+        "endMs": 216310,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i18",
+        "startMs": 217265,
+        "endMs": 219530,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {},
+  "notes": {},
+  "approvals": {}
+}

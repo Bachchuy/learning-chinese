@@ -1,0 +1,2576 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v3/l8",
+    "titleHanzi": "第八课 我的眼镜摔坏了",
+    "titleVi": "BÀI 8 KÍNH CỦA TÔI HỎNG RỒI",
+    "pdfStart": 128,
+    "pdfEnd": 141,
+    "goals": [
+      "Nói về sự cố và tai nạn",
+      "Diễn đạt mức độ quá mức với trợ từ"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1: Ảnh của chúng tôi rửa xong rồi",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "(玛丽和麦克在看刚洗好的照片……)",
+        "items": [
+          {
+            "page": 128,
+            "speaker": "玛丽",
+            "hanzi": "我们在长城照的照片洗好了吗？",
+            "pinyin": "Wǒmen zài Chángchéng zhào de zhàopiàn xǐ hǎo le ma?",
+            "meaning": "Ảnh chúng ta chụp ở Vạn Lý Trường Thành đã rửa xong chưa?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 128,
+            "speaker": "麦克",
+            "hanzi": "洗好了。",
+            "pinyin": "Xǐ hǎo le.",
+            "meaning": "Rửa xong rồi.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 128,
+            "speaker": "玛丽",
+            "hanzi": "照得怎么样？快让我看看。",
+            "pinyin": "Zhào de zěnmeyàng? Kuài ràng wǒ kànkan.",
+            "meaning": "Chụp thế nào? Mau cho tôi xem nào.",
+            "id": "b01-i03"
+          },
+          {
+            "page": 128,
+            "speaker": "麦克",
+            "hanzi": "这些照得非常好，张张都很漂亮。这些照得不太好。",
+            "pinyin": "Zhèxiē zhào de fēicháng hǎo, zhāngzhāng dōu hěn piàoliang. Zhèxiē zhào de bú tài hǎo.",
+            "meaning": "Những tấm này chụp rất đẹp, tấm nào cũng rất rực rỡ. Những tấm này chụp không tốt lắm.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 128,
+            "speaker": "玛丽",
+            "hanzi": "这张也没照好，人照小了，一点儿也不清楚。你再看看这张，眼睛都闭上了，像睡着了一样。",
+            "pinyin": "Zhè zhāng yě méi zhào hǎo, rén zhào xiǎo le, yìdiǎnr yě bù qīngchu. Nǐ zài kànkan zhè zhāng, yǎnjīng dōu bì shàng le, xiàng shuìzháo le yíyàng.",
+            "meaning": "Tấm này cũng chụp không tốt, người chụp bị nhỏ, một chút cũng không rõ. Bạn nhìn lại tấm này xem, mắt đều nhắm lại rồi, giống như đang ngủ vậy.",
+            "id": "b01-i05"
+          },
+          {
+            "page": 128,
+            "speaker": "麦克",
+            "hanzi": "这张怎么样？",
+            "pinyin": "Zhè zhāng zěnmeyàng?",
+            "meaning": "Tấm này thế nào?",
+            "id": "b01-i06"
+          },
+          {
+            "page": 129,
+            "speaker": "玛丽",
+            "hanzi": "不怎么样。洗得不太好，颜色深了一点儿。这两张洗得最好，像油画一样。",
+            "pinyin": "Bù zěnmeyàng. Xǐ de bú tài hǎo, yánsè shēn le yìdiǎnr. Zhè liǎng zhāng xǐ de zuì hǎo, xiàng yóuhuà yíyàng.",
+            "meaning": "Bình thường. Rửa không tốt lắm, màu sắc đậm hơn một chút. Hai tấm này rửa tốt nhất, giống như tranh sơn dầu vậy.",
+            "id": "b01-i07"
+          },
+          {
+            "page": 129,
+            "speaker": "麦克",
+            "hanzi": "再放大两张吧。",
+            "pinyin": "Zài fàngdà liǎng zhāng ba.",
+            "meaning": "Phóng to thêm hai tấm đi.",
+            "id": "b01-i08"
+          },
+          {
+            "page": 129,
+            "speaker": "玛丽",
+            "hanzi": "放成多大的？放大一倍怎么样？",
+            "pinyin": "Fàng chéng duō dà de? Fàngdà yí bèi zěnmeyàng?",
+            "meaning": "Phóng to thành cỡ bao nhiêu? Phóng to gấp đôi thì thế nào?",
+            "id": "b01-i09"
+          },
+          {
+            "page": 129,
+            "speaker": "麦克",
+            "hanzi": "放成十公分的就行了。",
+            "pinyin": "Fàng chéng shí gōngfēn de jiù xíng le.",
+            "meaning": "Phóng thành mười phân là được rồi.",
+            "id": "b01-i10"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          128,
+          129
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2: Kính của tôi hỏng rồi",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "(一个下雪天的早上，在办公室里，两个人在说城市交通问题……)",
+        "items": [
+          {
+            "page": 129,
+            "speaker": "小白",
+            "hanzi": "哎呀，差点儿迟到。",
+            "pinyin": "Āiyā, chàdiǎnr chídào.",
+            "meaning": "Ấy da, suýt thì đến muộn.",
+            "id": "b02-i01"
+          },
+          {
+            "page": 129,
+            "speaker": "小黄",
+            "hanzi": "是开车来的吗？",
+            "pinyin": "Shì kāichē lái de ma?",
+            "meaning": "Là lái xe đến à?",
+            "id": "b02-i02"
+          },
+          {
+            "page": 129,
+            "speaker": "小白",
+            "hanzi": "是，一下雪就堵车，又碰上一起交通事故，我的车在路上整整堵了二十分钟。",
+            "pinyin": "Shì, yí xià xuě jiù dǔchē, yòu pèngshàng yì qǐ jiāotōng shìgù, wǒ de chē zài lùshang zhěngzhěng dǔ le èrshí fēnzhōng.",
+            "meaning": "Đúng vậy, cứ có tuyết là tắc đường, lại gặp phải một vụ tai nạn giao thông, xe của tôi bị tắc trên đường trọn vẹn hai mươi phút.",
+            "id": "b02-i03"
+          },
+          {
+            "page": 129,
+            "speaker": "小黄",
+            "hanzi": "你的眼镜怎么了？",
+            "pinyin": "Nǐ de yǎnjīng zěnme le?",
+            "meaning": "Kính của bạn bị làm sao thế?",
+            "id": "b02-i04"
+          },
+          {
+            "page": 129,
+            "speaker": "小白",
+            "hanzi": "别提了，今天倒霉得很。我刚出门就摔了一跤，眼镜也掉在地上摔坏了。",
+            "pinyin": "Bié tí le, jīntiān dǎoméi de hěn. Wǒ gāng chūmén jiù shuāi le yì jiāo, yǎnjīng yě diào zài dìshang shuāihuài le.",
+            "meaning": "Đừng nhắc nữa, hôm nay xui xẻo lắm. Tôi vừa ra khỏi cửa thì ngã một cú, kính cũng rơi xuống đất hỏng mất rồi.",
+            "id": "b02-i05"
+          },
+          {
+            "page": 129,
+            "speaker": "小黄",
+            "hanzi": "几点从家里出来的？",
+            "pinyin": "Jǐ diǎn cóng jiālǐ chūlái de?",
+            "meaning": "Mấy giờ ra khỏi nhà thế?",
+            "id": "b02-i06"
+          },
+          {
+            "page": 129,
+            "speaker": "小白",
+            "hanzi": "六点钟就从家里出来了，你看，快八点了才到。",
+            "pinyin": "Liù diǎn zhōng jiù cóng jiālǐ chūlái le, nǐ kàn, kuài bā diǎn le cái dào.",
+            "meaning": "Sáu giờ đúng đã ra khỏi nhà rồi, bạn xem, gần tám giờ mới đến.",
+            "id": "b02-i07"
+          },
+          {
+            "page": 129,
+            "speaker": "小黄",
+            "hanzi": "所以，我还是愿意骑车上班，骑车能保证时间，还可以锻炼身体。",
+            "pinyin": "Suǒyǐ, wǒ háishì yuànyì qíchē shàngbān, qíchē néng bǎozhèng shíjiān, hái kěyǐ duànliàn shēntǐ.",
+            "meaning": "Cho nên, tôi vẫn thích đi xe đạp đi làm hơn, đi xe đạp có thể đảm bảo thời gian, lại còn có thể rèn luyện sức khỏe.",
+            "id": "b02-i08"
+          },
+          {
+            "page": 129,
+            "speaker": "小白",
+            "hanzi": "可是，你别忘了，骑车的人太多，有的人又不遵守交通规则，也是造成交通拥挤的主要原因之一。今天的事故",
+            "pinyin": "Kěshì, nǐ bié wàng le, qíchē de rén tài duō, yǒu de rén yòu bù zūnshǒu jiāotōng guīzé, yě shì zàochéng jiāotōng yōngjǐ de zhǔyào yuányīn zhī yī. Jīntiān de shìgù",
+            "meaning": "Nhưng mà, bạn đừng quên, người đi xe đạp quá nhiều, có người lại không tuân thủ quy tắc giao thông, cũng là một trong những nguyên nhân chính gây ra ùn tắc giao thông. Vụ tai nạn hôm nay",
+            "id": "b02-i09"
+          },
+          {
+            "page": 130,
+            "speaker": "小白",
+            "hanzi": "就是一辆自行车引起的。",
+            "pinyin": "jiù shì yí liàng zìxíngchē yǐnqǐ de.",
+            "meaning": "chính là do một chiếc xe đạp gây ra.",
+            "id": "b02-i10"
+          },
+          {
+            "page": 130,
+            "speaker": "小黄",
+            "hanzi": "有汽车的人也一年比一年多，城市交通是一个大问题。我看最好还是赶快发展地铁。",
+            "pinyin": "Yǒu qìchē de rén yě yì nián bǐ yì nián duō, chéngshì jiāotōng shì yí gè dà wèntí. Wǒ kàn zuì hǎo háishì gǎnkuài fāzhǎn dìtiě.",
+            "meaning": "Người có ô tô cũng ngày một nhiều lên, giao thông thành phố là một vấn đề lớn. Tôi thấy tốt nhất vẫn là nhanh chóng phát triển tàu điện ngầm.",
+            "id": "b02-i11"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          129,
+          130
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 130,
+            "hanzi": "照",
+            "pinyin": "zhào",
+            "hanViet": "chiếu",
+            "wordType": "động từ",
+            "meaning": "chụp (ảnh)",
+            "id": "b03-i01"
+          },
+          {
+            "page": 130,
+            "hanzi": "洗",
+            "pinyin": "xǐ",
+            "hanViet": "tẩy",
+            "wordType": "động từ",
+            "meaning": "rửa (phim ảnh)",
+            "id": "b03-i02"
+          },
+          {
+            "page": 130,
+            "hanzi": "闭",
+            "pinyin": "bì",
+            "hanViet": "bế",
+            "wordType": "động từ",
+            "meaning": "đóng, nhắm",
+            "id": "b03-i03"
+          },
+          {
+            "page": 130,
+            "hanzi": "油画",
+            "pinyin": "yóuhuà",
+            "hanViet": "du họa",
+            "wordType": "danh từ",
+            "meaning": "tranh sơn dầu",
+            "id": "b03-i04"
+          },
+          {
+            "page": 130,
+            "hanzi": "放大",
+            "pinyin": "fàngdà",
+            "hanViet": "phóng đại",
+            "wordType": "động từ",
+            "meaning": "phóng to",
+            "id": "b03-i05"
+          },
+          {
+            "page": 130,
+            "hanzi": "倍",
+            "pinyin": "bèi",
+            "hanViet": "bội",
+            "wordType": "lượng từ",
+            "meaning": "lần",
+            "id": "b03-i06"
+          },
+          {
+            "page": 130,
+            "hanzi": "公分",
+            "pinyin": "gōngfēn",
+            "hanViet": "công phần",
+            "wordType": "lượng từ",
+            "meaning": "xentimét (cm)",
+            "id": "b03-i07"
+          },
+          {
+            "page": 130,
+            "hanzi": "差（一）点儿",
+            "pinyin": "chà (yi) diǎnr",
+            "hanViet": "sai nhất điểm nhi",
+            "wordType": "phó từ",
+            "meaning": "suýt, suýt nữa",
+            "id": "b03-i08"
+          },
+          {
+            "page": 130,
+            "hanzi": "碰",
+            "pinyin": "pèng",
+            "hanViet": "bàng",
+            "wordType": "động từ",
+            "meaning": "gặp, va chạm",
+            "id": "b03-i09"
+          },
+          {
+            "page": 130,
+            "hanzi": "起",
+            "pinyin": "qǐ",
+            "hanViet": "khởi",
+            "wordType": "lượng từ",
+            "meaning": "vụ (tai nạn)",
+            "id": "b03-i10"
+          },
+          {
+            "page": 130,
+            "hanzi": "事故",
+            "pinyin": "shìgù",
+            "hanViet": "sự cố",
+            "wordType": "danh từ",
+            "meaning": "sự cố, tai nạn",
+            "id": "b03-i11"
+          },
+          {
+            "page": 130,
+            "hanzi": "整",
+            "pinyin": "zhěng",
+            "hanViet": "chỉnh",
+            "wordType": "tính từ",
+            "meaning": "cả, nguyên, tròn",
+            "id": "b03-i12"
+          },
+          {
+            "page": 130,
+            "hanzi": "眼镜",
+            "pinyin": "yǎnjīng",
+            "hanViet": "nhãn kính",
+            "wordType": "danh từ",
+            "meaning": "kính mắt",
+            "id": "b03-i13"
+          },
+          {
+            "page": 130,
+            "hanzi": "别提了",
+            "pinyin": "bié tí le",
+            "hanViet": "biệt đề liễu",
+            "wordType": "thán từ",
+            "meaning": "đừng nhắc đến nữa",
+            "id": "b03-i14"
+          },
+          {
+            "page": 130,
+            "hanzi": "倒霉",
+            "pinyin": "dǎoméi",
+            "hanViet": "đảo mai",
+            "wordType": "tính từ",
+            "meaning": "xui xẻo, đen đủi",
+            "id": "b03-i15"
+          },
+          {
+            "page": 130,
+            "hanzi": "摔跤",
+            "pinyin": "shuāi jiāo",
+            "hanViet": "suất giao",
+            "wordType": "động từ",
+            "meaning": "ngã",
+            "id": "b03-i16"
+          },
+          {
+            "page": 130,
+            "hanzi": "摔",
+            "pinyin": "shuāi",
+            "hanViet": "suất",
+            "wordType": "động từ",
+            "meaning": "ngã, làm vỡ",
+            "id": "b03-i17"
+          },
+          {
+            "page": 130,
+            "hanzi": "掉",
+            "pinyin": "diào",
+            "hanViet": "tiêu",
+            "wordType": "động từ",
+            "meaning": "rơi, rụng",
+            "id": "b03-i18"
+          },
+          {
+            "page": 131,
+            "hanzi": "地上",
+            "pinyin": "dìshang",
+            "hanViet": "địa thượng",
+            "wordType": "danh từ",
+            "meaning": "mặt đất",
+            "id": "b03-i19"
+          },
+          {
+            "page": 131,
+            "hanzi": "上班",
+            "pinyin": "shàngbān",
+            "hanViet": "thượng ban",
+            "wordType": "động từ",
+            "meaning": "đi làm",
+            "id": "b03-i20"
+          },
+          {
+            "page": 131,
+            "hanzi": "下班",
+            "pinyin": "xiàbān",
+            "hanViet": "hạ ban",
+            "wordType": "động từ",
+            "meaning": "tan làm",
+            "id": "b03-i21"
+          },
+          {
+            "page": 131,
+            "hanzi": "保证",
+            "pinyin": "bǎozhèng",
+            "hanViet": "bảo chứng",
+            "wordType": "động từ",
+            "meaning": "bảo đảm",
+            "id": "b03-i22"
+          },
+          {
+            "page": 131,
+            "hanzi": "遵守",
+            "pinyin": "zūnshǒu",
+            "hanViet": "tuân thủ",
+            "wordType": "động từ",
+            "meaning": "tuân thủ",
+            "id": "b03-i23"
+          },
+          {
+            "page": 131,
+            "hanzi": "规则",
+            "pinyin": "guīzé",
+            "hanViet": "quy tắc",
+            "wordType": "danh từ",
+            "meaning": "quy tắc, luật lệ",
+            "id": "b03-i24"
+          },
+          {
+            "page": 131,
+            "hanzi": "造成",
+            "pinyin": "zàochéng",
+            "hanViet": "tạo thành",
+            "wordType": "động từ",
+            "meaning": "gây ra, tạo thành",
+            "id": "b03-i25"
+          },
+          {
+            "page": 131,
+            "hanzi": "拥挤",
+            "pinyin": "yōngjǐ",
+            "hanViet": "ủng tễ",
+            "wordType": "tính từ",
+            "meaning": "chật chội, đông đúc",
+            "id": "b03-i26"
+          },
+          {
+            "page": 131,
+            "hanzi": "主要",
+            "pinyin": "zhǔyào",
+            "hanViet": "chủ yếu",
+            "wordType": "tính từ",
+            "meaning": "chủ yếu",
+            "id": "b03-i27"
+          },
+          {
+            "page": 131,
+            "hanzi": "原因",
+            "pinyin": "yuányīn",
+            "hanViet": "nguyên nhân",
+            "wordType": "danh từ",
+            "meaning": "nguyên nhân",
+            "id": "b03-i28"
+          },
+          {
+            "page": 131,
+            "hanzi": "之一",
+            "pinyin": "zhī yī",
+            "hanViet": "chi nhất",
+            "wordType": "đại từ",
+            "meaning": "một trong những",
+            "id": "b03-i29"
+          },
+          {
+            "page": 131,
+            "hanzi": "引起",
+            "pinyin": "yǐnqǐ",
+            "hanViet": "dẫn khởi",
+            "wordType": "động từ",
+            "meaning": "gây ra, dẫn tới",
+            "id": "b03-i30"
+          },
+          {
+            "page": 131,
+            "hanzi": "赶快",
+            "pinyin": "gǎnkuài",
+            "hanViet": "cảm khoái",
+            "wordType": "phó từ",
+            "meaning": "nhanh lên, mau",
+            "id": "b03-i31"
+          },
+          {
+            "page": 131,
+            "hanzi": "发展",
+            "pinyin": "fāzhǎn",
+            "hanViet": "phát triển",
+            "wordType": "động từ",
+            "meaning": "phát triển",
+            "id": "b03-i32"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          130,
+          131
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Chú thích ngữ pháp",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 131,
+            "title": "不怎么样",
+            "explanation": "“不怎么样”的意思是不好。表示不满意。",
+            "examples": [],
+            "id": "b04-i01"
+          },
+          {
+            "page": 131,
+            "title": "颜色深了一点儿",
+            "explanation": "“形容词＋了（一）点儿”表示跟某个标准相比，程度不合适。表示不满意。",
+            "examples": [
+              {
+                "hanzi": "这条裤子长了一点儿。",
+                "pinyin": "Zhè tiáo kùzi zhǎng le yìdiǎnr.",
+                "meaning": "Cái quần này dài hơn một chút.",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "other"
+                  },
+                  {
+                    "text": "条",
+                    "role": "other"
+                  },
+                  {
+                    "text": "裤子",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "长",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "了一点儿",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这本书贵了一点儿。",
+                "pinyin": "Zhè běn shū guì le yìdiǎnr.",
+                "meaning": "Cuốn sách này đắt hơn một chút.",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "other"
+                  },
+                  {
+                    "text": "本",
+                    "role": "other"
+                  },
+                  {
+                    "text": "书",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "贵",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "了一点儿",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i02"
+          },
+          {
+            "page": 132,
+            "title": "别提了",
+            "explanation": "“别提了”的意思是：别说了。表示人或事非常让人不满或苦恼，使说话人不愿说起。有感叹语气。",
+            "examples": [
+              {
+                "hanzi": "A：你怎么了？",
+                "pinyin": "A: Nǐ zěnme le?",
+                "meaning": "A: Bạn bị làm sao thế?",
+                "segments": [
+                  {
+                    "text": "A",
+                    "role": "other"
+                  },
+                  {
+                    "text": "：",
+                    "role": "other"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "怎么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "B：嗨，别提了，昨天又拉肚子了。",
+                "pinyin": "B: Hāi, bié tí le, zuótiān yòu lādùzi le.",
+                "meaning": "B: Hài, đừng nhắc nữa, hôm qua lại bị đau bụng rồi.",
+                "segments": [
+                  {
+                    "text": "B",
+                    "role": "other"
+                  },
+                  {
+                    "text": "：",
+                    "role": "other"
+                  },
+                  {
+                    "text": "嗨",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "别提了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "昨天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "又",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "拉肚子",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i03"
+          },
+          {
+            "page": 132,
+            "title": "差（一）点儿",
+            "explanation": "副词。在句中作状语。如果是不好的事情，表示几乎发生而没有发生，有庆幸的意思。后边的动词用肯定式或否定式，意思相同。都是没有发生。",
+            "examples": [
+              {
+                "hanzi": "今天早上，我差点儿迟到。／今天早上我差点儿没迟到。（都是没有迟到）",
+                "pinyin": "Jīntiān zǎoshang, wǒ chàdiǎnr chídào. / Jīntiān zǎoshang wǒ chàdiǎnr méi chídào. (Dōushì méiyǒu chídào)",
+                "meaning": "Sáng nay, tôi suýt đến muộn. (Đều là chưa đến muộn)",
+                "segments": [
+                  {
+                    "text": "今天早上，我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "差点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "迟到。／今天早上我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "差点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "迟到。（都是",
+                    "role": "other"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "有迟到）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我差点儿摔倒。／我差点儿没摔倒。（都是没有摔倒）",
+                "pinyin": "Wǒ chàdiǎnr shuāidǎo. / Wǒ chàdiǎnr méi shuāidǎo. (Dōushì méiyǒu shuāidǎo)",
+                "meaning": "Tôi suýt ngã. (Đều là chưa ngã)",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "差点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "摔倒。／我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "差点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "摔倒。（都是",
+                    "role": "other"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "有摔倒）",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i04"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          131,
+          132
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Biểu thị ý nghĩa sự không thực hiện được khi dùng '差点儿'",
+        "sourceHeading": "B. 如果是好事，“差点儿”后面的动词用否定式时，表示最后实现了，有庆幸的意思。",
+        "origin": "source",
+        "instructions": "Nếu là việc tốt, khi động từ phía sau “差点儿” dùng hình thức phủ định thì biểu thị ý nghĩa cuối cùng đã thực hiện được, có ý đáng mừng. Khi động từ dùng hình thức khẳng định, biểu thị cuối cùng không thực hiện được, mang ý nghĩa tiếc nuối.",
+        "items": [
+          {
+            "page": 133,
+            "title": "Ví dụ với 差点儿",
+            "explanation": "Ví dụ cấu trúc 差点儿 kết hợp với động từ khẳng định/phủ định",
+            "examples": [
+              {
+                "hanzi": "只有这一个了，我差点儿没买到。",
+                "pinyin": "Zhǐ yǒu zhè yí gè le, wǒ chàdiǎnr méi mǎi dào.",
+                "meaning": "Chỉ còn cái này thôi, tôi suýt không mua được (cuối cùng đã mua được).",
+                "segments": [
+                  {
+                    "text": "只有这一个了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "差点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "买到",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "到我这儿正好卖完，我差点儿就买到了。",
+                "pinyin": "Dào wǒ zhèr zhènghǎo mài wán, wǒ chàdiǎnr jiù mǎi dào le.",
+                "meaning": "Đến chỗ tôi thì vừa vặn bán hết, tôi suýt mua được (cuối cùng không mua được).",
+                "segments": [
+                  {
+                    "text": "到我这儿",
+                    "role": "other"
+                  },
+                  {
+                    "text": "正好",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "卖完",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "差点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "买到了",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我差点儿没考上大学。",
+                "pinyin": "Wǒ chàdiǎnr méi kǎo shàng dàxué.",
+                "meaning": "Tôi suýt không thi đỗ đại học (cuối cùng đã đỗ).",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "差点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "考上",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "大学",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "去年，他差点儿就考上了。",
+                "pinyin": "Qùnián, tā chàdiǎnr jiù kǎo shàng le.",
+                "meaning": "Năm ngoái, anh ấy suýt thi đỗ (cuối cùng không đỗ).",
+                "segments": [
+                  {
+                    "text": "去年",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "差点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "考上了",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          133
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Phó từ “很” làm bổ ngữ biểu thị mức độ cao",
+        "sourceHeading": "五 今天倒霉得很 Today is not my day.",
+        "origin": "source",
+        "instructions": "Phó từ “很” làm bổ ngữ biểu thị mức độ cao.",
+        "items": [
+          {
+            "page": 133,
+            "title": "Cấu trúc với 很 làm bổ ngữ",
+            "explanation": "Khi “很” đứng sau tính từ làm bổ ngữ, nó nhấn mạnh mức độ cao của trạng thái.",
+            "examples": [
+              {
+                "hanzi": "今天倒霉得很。",
+                "pinyin": "Jīntiān dǎoméi de hěn.",
+                "meaning": "Hôm nay xui xẻo hết chỗ nói.",
+                "segments": [
+                  {
+                    "text": "今天",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "倒霉得很",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "听说北京的冬天冷得很。",
+                "pinyin": "Tīngshuō Běijīng de dōngtiān lěng de hěn.",
+                "meaning": "Nghe nói mùa đông ở Bắc Kinh lạnh lắm.",
+                "segments": [
+                  {
+                    "text": "听说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "北京的冬天",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "冷得很",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "昨天的晚会开得好得很。",
+                "pinyin": "Zuótiān de wǎnhuì kāi de hǎo de hěn.",
+                "meaning": "Bữa tiệc tối qua tổ chức tuyệt lắm.",
+                "segments": [
+                  {
+                    "text": "昨天的晚会",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "开得好得很",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          133
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Câu bị động (被动句)",
+        "sourceHeading": "四 语法 Yǔfǎ Grammar - Ngữ pháp",
+        "origin": "source",
+        "instructions": "Biểu thị ý nghĩa bị động: Câu bị động",
+        "items": [
+          {
+            "page": 133,
+            "title": "Khái niệm câu bị động",
+            "explanation": "汉语句子的主语可以是动作发出者，也可以是动作接受者。前者是主动句，后者是被动句。强调或说明动作对象怎么样时，可以用被动句。",
+            "examples": [
+              {
+                "hanzi": "我的眼镜摔坏了。",
+                "pinyin": "Wǒ de yǎnjīng shuāi huài le.",
+                "meaning": "Kính của tôi bị rơi hỏng rồi.",
+                "segments": [
+                  {
+                    "text": "我的眼镜",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "摔坏了",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "照片洗好了。",
+                "pinyin": "Zhàopiàn xǐ hǎo le.",
+                "meaning": "Ảnh đã rửa xong rồi.",
+                "segments": [
+                  {
+                    "text": "照片",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "洗好了",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我的护照找到了吗？",
+                "pinyin": "Wǒ de hùzhào zhǎo dào le ma?",
+                "meaning": "Hộ chiếu của tôi tìm thấy chưa?",
+                "segments": [
+                  {
+                    "text": "我的护照",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "找到了",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吗",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她的字写得真不错。",
+                "pinyin": "Tā de zì xiě de zhēn búcuò.",
+                "meaning": "Chữ của cô ấy viết thực sự rất khá.",
+                "segments": [
+                  {
+                    "text": "她的字",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "写得真不错",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          133,
+          134
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Sự lặp lại của lượng từ (量词重叠)",
+        "sourceHeading": "（二）量词重叠 The reduplication of classifiers Lượng từ lặp lại",
+        "origin": "source",
+        "instructions": "汉语的名量词和动量词都可重叠使用，表示“每”的意思。",
+        "items": [
+          {
+            "page": 134,
+            "title": "Cấu trúc lượng từ lặp lại",
+            "explanation": "Biểu thị ý nghĩa 'mỗi'.",
+            "examples": [
+              {
+                "hanzi": "这些照片张张照得很好。",
+                "pinyin": "Zhèxiē zhàopiàn zhāng zhāng zhào de hěn hǎo.",
+                "meaning": "Những bức ảnh này tấm nào chụp cũng rất đẹp.",
+                "segments": [
+                  {
+                    "text": "这些照片",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "张张",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "照得很好",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们班的同学个个都很努力。",
+                "pinyin": "Wǒmen bān de tóngxué gè gè dōu hěn nǔlì.",
+                "meaning": "Học sinh lớp chúng ta ai nấy đều rất nỗ lực.",
+                "segments": [
+                  {
+                    "text": "我们班的同学",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "个个",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "都很努力",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他们跟我们班赛足球场场输。",
+                "pinyin": "Tāmen gēn wǒmen bān sài zúqiú chǎng chǎng shū.",
+                "meaning": "Họ thi đấu bóng đá với lớp chúng ta, trận nào cũng thua.",
+                "segments": [
+                  {
+                    "text": "他们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "跟我们班",
+                    "role": "other"
+                  },
+                  {
+                    "text": "赛足球",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "场场",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "输",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          134
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Cấu trúc 一年比一年",
+        "sourceHeading": "（三）一年比一年 year by year mỗi năm một...",
+        "origin": "source",
+        "instructions": "“一年比一年”作状语，说明随着时间的推移，事物变化程度的递增。还可以说“一天比一天”。",
+        "items": [
+          {
+            "page": 134,
+            "title": "Cấu trúc 一 + 名词/动词 + 比 + 一 + 名词/动词",
+            "explanation": "Diễn tả sự thay đổi tăng tiến theo thời gian.",
+            "examples": [
+              {
+                "hanzi": "有汽车的人一年比一年多。",
+                "pinyin": "Yǒu qìchē de rén yì nián bǐ yì nián duō.",
+                "meaning": "Người có ô tô ngày càng nhiều lên qua mỗi năm.",
+                "segments": [
+                  {
+                    "text": "有汽车的人",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "一年比一年多",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "来中国以后，我一天比一天胖。",
+                "pinyin": "Lái Zhōngguó yǐhòu, wǒ yì tiān bǐ yì tiān pàng.",
+                "meaning": "Sau khi đến Trung Quốc, tôi ngày càng béo lên.",
+                "segments": [
+                  {
+                    "text": "来中国以后",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "一天比一天胖",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i01"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          134
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "tone",
+        "title": "Phân biệt âm, thanh điệu",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "Pronunciations and tones - Phân biệt âm, thanh điệu",
+        "items": [
+          {
+            "page": 135,
+            "hanzi": "zhǔyào - zhòngyào - yǎnjìng - yǎnjīng",
+            "pinyin": "zhǔyào - zhòngyào - yǎnjìng - yǎnjīng",
+            "id": "b10-i01"
+          },
+          {
+            "page": 135,
+            "hanzi": "chídào - zhīdào - shìgù - shīfu",
+            "pinyin": "chídào - zhīdào - shìgù - shīfu",
+            "id": "b10-i02"
+          },
+          {
+            "page": 135,
+            "hanzi": "bǎozhèng - bǎozhēn - yōngjǐ - yǐngjí",
+            "pinyin": "bǎozhèng - bǎozhēn - yōngjǐ - yǐngjí",
+            "id": "b10-i03"
+          },
+          {
+            "page": 135,
+            "hanzi": "yuányīn - yuǎnyǐng - dìtiě - tǐtiē",
+            "pinyin": "yuányīn - yuǎnyǐng - dìtiě - tǐtiē",
+            "id": "b10-i04"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          135
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Đọc thành tiếng các cụm từ sau",
+        "sourceHeading": "（2）朗读 Read out the following phrases - Đọc thành tiếng các cụm từ sau",
+        "origin": "source",
+        "instructions": "Đọc thành tiếng các cụm từ sau",
+        "items": [
+          {
+            "page": 135,
+            "hanzi": "好得很 - 坏得很 - 忙得很 - 快得很",
+            "pinyin": "hǎo de hěn - huài de hěn - máng de hěn - kuài de hěn",
+            "id": "b11-i01"
+          },
+          {
+            "page": 135,
+            "hanzi": "疼得很 - 冷得很 - 热得很 - 困得很",
+            "pinyin": "téng de hěn - lěng de hěn - rè de hěn - kùn de hěn",
+            "id": "b11-i02"
+          },
+          {
+            "page": 135,
+            "hanzi": "碰见了 - 碰坏了 - 碰疼了",
+            "pinyin": "pèng jiàn le - pèng huài le - pèng téng le",
+            "id": "b11-i03"
+          },
+          {
+            "page": 135,
+            "hanzi": "眼镜摔坏了 - 杯子摔坏了 - 手机摔坏了",
+            "pinyin": "yǎnjìng shuāi huài le - bēizi shuāi huài le - shǒujī shuāi huài le",
+            "id": "b11-i04"
+          },
+          {
+            "page": 135,
+            "hanzi": "作业做完了 - 生词预习好了 - 课文读熟了",
+            "pinyin": "zuòyè zuò wán le - shēngcí yùxí hǎo le - kèwén dú shú le",
+            "id": "b11-i05"
+          },
+          {
+            "page": 135,
+            "hanzi": "差点儿迟到 - 差点儿没迟到 - 差点儿摔坏",
+            "pinyin": "chàdiǎnr chídào - chàdiǎnr méi chídào - chàdiǎnr shuāihuài",
+            "id": "b11-i06"
+          },
+          {
+            "page": 135,
+            "hanzi": "张张都很漂亮 - 人人都很忙 - 个个都很努力",
+            "pinyin": "zhāng zhāng dōu hěn piàoliang - rén rén dōu hěn máng - gè gè dōu hěn nǔlì",
+            "id": "b11-i07"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          135
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế (1)",
+        "sourceHeading": "2 替换 Substitution exercise. Bài tập thay thế.",
+        "origin": "source",
+        "instructions": "Thay thế các từ vào hội thoại mẫu.",
+        "items": [
+          {
+            "page": 135,
+            "prompt": "Mẫu:\nA: 怎么了？\nB: 眼镜摔坏了。\nTừ thay thế: 杯子/摔破；照相机/摔破；碗/摔破；头/碰破；手/碰破",
+            "rows": [
+              [
+                "杯子",
+                "摔破"
+              ],
+              [
+                "照相机",
+                "摔破"
+              ],
+              [
+                "碗",
+                "摔破"
+              ],
+              [
+                "头",
+                "碰破"
+              ],
+              [
+                "手",
+                "碰破"
+              ]
+            ],
+            "id": "b12-i01",
+            "answer": [
+              "A: 怎么了？\nB: 杯子摔破了。",
+              "A: 怎么了？\nB: 照相机摔破了。",
+              "A: 怎么了？\nB: 碗摔破了。",
+              "A: 怎么了？\nB: 头碰破了。",
+              "A: 怎么了？\nB: 手碰破了。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          135
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế (2)",
+        "sourceHeading": "2 替换 Substitution exercise. Bài tập thay thế.",
+        "origin": "source",
+        "instructions": "Thay thế các từ vào hội thoại mẫu.",
+        "items": [
+          {
+            "page": 136,
+            "prompt": "Mẫu:\nA: 眼镜摔坏了没有？\nB: 没有。\nTừ thay thế: 手/碰破；腿/摔伤；花瓶/摔破；车/碰坏；人/碰伤",
+            "rows": [
+              [
+                "手",
+                "碰破"
+              ],
+              [
+                "腿",
+                "摔伤"
+              ],
+              [
+                "花瓶",
+                "摔破"
+              ],
+              [
+                "车",
+                "碰坏"
+              ],
+              [
+                "人",
+                "碰伤"
+              ]
+            ],
+            "id": "b13-i01",
+            "answer": [
+              "A: 手碰破了没有？\nB: 没有。",
+              "A: 腿摔伤了没有？\nB: 没有。",
+              "A: 花瓶摔破了没有？\nB: 没有。",
+              "A: 车碰坏了没有？\nB: 没有。",
+              "A: 人碰伤了没有？\nB: 没有。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          136
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế (3)",
+        "sourceHeading": "2 替换 Substitution exercise. Bài tập thay thế.",
+        "origin": "source",
+        "instructions": "Thay thế các từ vào hội thoại mẫu.",
+        "items": [
+          {
+            "page": 136,
+            "prompt": "Mẫu:\nA: 照片洗好了吗？\nB: 洗好了。\nTừ thay thế: 饭/做好；作文/写好；书/借到；地图/买着；护照/找到",
+            "rows": [
+              [
+                "饭",
+                "做好"
+              ],
+              [
+                "作文",
+                "写好"
+              ],
+              [
+                "书",
+                "借到"
+              ],
+              [
+                "地图",
+                "买着"
+              ],
+              [
+                "护照",
+                "找到"
+              ]
+            ],
+            "id": "b14-i01",
+            "answer": [
+              "A: 饭做好了吗？\nB: 做好了。",
+              "A: 作文写好了吗？\nB: 写好了。",
+              "A: 书借到了吗？\nB: 借到了。",
+              "A: 地图买着了吗？\nB: 买着了。",
+              "A: 护照找到了吗？\nB: 找到了。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          136
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế (4)",
+        "sourceHeading": "2 替换 Substitution exercise. Bài tập thay thế.",
+        "origin": "source",
+        "instructions": "Thay thế các từ vào hội thoại mẫu.",
+        "items": [
+          {
+            "page": 136,
+            "prompt": "Mẫu:\nA: 作业做完了吗？\nB: 还没做完呢。/快做完了。\nTừ thay thế: 饭/做好；衣服/洗完；钱/用完；作文/写好；照片/洗好",
+            "rows": [
+              [
+                "饭",
+                "做好"
+              ],
+              [
+                "衣服",
+                "洗完"
+              ],
+              [
+                "钱",
+                "用完"
+              ],
+              [
+                "作文",
+                "写好"
+              ],
+              [
+                "照片",
+                "洗好"
+              ]
+            ],
+            "id": "b15-i01",
+            "answer": [
+              "A: 饭做好了吗？\nB: 还没做好呢。/快做好了。",
+              "A: 衣服洗完了吗？\nB: 还没洗完呢。/快洗完了。",
+              "A: 钱用完了吗？\nB: 还没用完呢。/快用完了。",
+              "A: 作文写好了吗？\nB: 还没写好呢。/快写好了。",
+              "A: 照片洗好了吗？\nB: 还没洗好呢。/快洗好了。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          136
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế (5)",
+        "sourceHeading": "2 替换 Substitution exercise. Bài tập thay thế.",
+        "origin": "source",
+        "instructions": "Thay thế các từ vào hội thoại mẫu.",
+        "items": [
+          {
+            "page": 137,
+            "prompt": "Mẫu:\nA: 这张照片照得怎么样？\nB: 不怎么样。\nTừ thay thế: 这张画儿/画；你的汉字/写；他的歌/唱；你的英语/说；这件衣服/做",
+            "rows": [
+              [
+                "这张画儿",
+                "画"
+              ],
+              [
+                "你的汉字",
+                "写"
+              ],
+              [
+                "他的歌",
+                "唱"
+              ],
+              [
+                "你的英语",
+                "说"
+              ],
+              [
+                "这件衣服",
+                "做"
+              ]
+            ],
+            "id": "b16-i01",
+            "answer": [
+              "A: 这张画儿画得怎么样？\nB: 不怎么样。",
+              "A: 你的汉字写得怎么样？\nB: 不怎么样。",
+              "A: 他的歌唱得怎么样？\nB: 不怎么样。",
+              "A: 你的英语说得怎么样？\nB: 不怎么样。",
+              "A: 这件衣服做得怎么样？\nB: 不怎么样。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          137
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế (6)",
+        "sourceHeading": "2 替换 Substitution exercise. Bài tập thay thế.",
+        "origin": "source",
+        "instructions": "Thay thế các từ vào hội thoại mẫu.",
+        "items": [
+          {
+            "page": 137,
+            "prompt": "Mẫu:\n这张照片一点儿也不清楚。\nTừ thay thế: 这道题/不难；这个菜/不好吃；这件衣服/不贵；那本书/没有意思；这个电影/不好看",
+            "rows": [
+              [
+                "这道题",
+                "不难"
+              ],
+              [
+                "这个菜",
+                "不好吃"
+              ],
+              [
+                "这件衣服",
+                "不贵"
+              ],
+              [
+                "那本书",
+                "没有意思"
+              ],
+              [
+                "这个电影",
+                "不好看"
+              ]
+            ],
+            "id": "b17-i01",
+            "answer": [
+              "这道题一点儿也不难。",
+              "这个菜一点儿也不好吃。",
+              "这件衣服一点儿也不贵。",
+              "那本书一点儿也没有意思。",
+              "这个电影一点儿也不好看。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          137
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in the blanks. Chọn từ thích hợp điền vào chỗ trống.",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống.",
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "放"
+          },
+          {
+            "id": "w2",
+            "text": "赶快"
+          },
+          {
+            "id": "w3",
+            "text": "造成"
+          },
+          {
+            "id": "w4",
+            "text": "多"
+          },
+          {
+            "id": "w5",
+            "text": "很"
+          },
+          {
+            "id": "w6",
+            "text": "就"
+          },
+          {
+            "id": "w7",
+            "text": "一样"
+          },
+          {
+            "id": "w8",
+            "text": "摔"
+          },
+          {
+            "id": "w9",
+            "text": "照"
+          },
+          {
+            "id": "w10",
+            "text": "差点儿"
+          }
+        ],
+        "items": [
+          {
+            "page": 137,
+            "prompt": "(1) 这张照片__________得好极了。",
+            "answer": [
+              "照"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b18-i01"
+          },
+          {
+            "page": 137,
+            "prompt": "(2) 买汽车的人一年比一年__________。",
+            "answer": [
+              "多"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b18-i02"
+          },
+          {
+            "page": 137,
+            "prompt": "(3) 这张照片请再给我__________大三张。",
+            "answer": [
+              "放"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b18-i03"
+          },
+          {
+            "page": 137,
+            "prompt": "(4) 我的眼镜都__________破了。",
+            "answer": [
+              "摔"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b18-i04"
+          },
+          {
+            "page": 137,
+            "prompt": "(5) 我__________没摔倒。",
+            "answer": [
+              "差点儿"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b18-i05"
+          },
+          {
+            "page": 137,
+            "prompt": "(6) 一到下班时间路上__________堵车。",
+            "answer": [
+              "就"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b18-i06"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          137
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền trống (tiếp)",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in the blanks. Chọn từ thích hợp điền vào chỗ trống.",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống.",
+        "items": [
+          {
+            "page": 138,
+            "prompt": "(7) 自行车太多是________交通拥挤的主要原因。",
+            "answer": [
+              "造成"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b19-i01"
+          },
+          {
+            "page": 138,
+            "prompt": "(8) 最好的办法还是________发展地铁。",
+            "answer": [
+              "赶快"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b19-i02"
+          },
+          {
+            "page": 138,
+            "prompt": "(9) 最近我忙得________。",
+            "answer": [
+              "很"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b19-i03"
+          },
+          {
+            "page": 138,
+            "prompt": "(10) 这些照片张张都像油画________。",
+            "answer": [
+              "一样"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b19-i04"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          138
+        ],
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "放"
+          },
+          {
+            "id": "w2",
+            "text": "赶快"
+          },
+          {
+            "id": "w3",
+            "text": "造成"
+          },
+          {
+            "id": "w4",
+            "text": "多"
+          },
+          {
+            "id": "w5",
+            "text": "很"
+          },
+          {
+            "id": "w6",
+            "text": "就"
+          },
+          {
+            "id": "w7",
+            "text": "一样"
+          },
+          {
+            "id": "w8",
+            "text": "摔"
+          },
+          {
+            "id": "w9",
+            "text": "照"
+          },
+          {
+            "id": "w10",
+            "text": "差点儿"
+          }
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền bổ ngữ kết quả",
+        "sourceHeading": "填结果补语",
+        "origin": "source",
+        "instructions": "Fill in the complements of result. Điền bổ ngữ kết quả.",
+        "items": [
+          {
+            "page": 138,
+            "prompt": "(1) 衣服洗___了。",
+            "answer": [
+              "干净/完/好"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b20-i01"
+          },
+          {
+            "page": 138,
+            "prompt": "(2) 作业做___了。",
+            "answer": [
+              "完"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b20-i02"
+          },
+          {
+            "page": 138,
+            "prompt": "(3) 钥匙找___了。",
+            "answer": [
+              "到"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b20-i03"
+          },
+          {
+            "page": 138,
+            "prompt": "(4) 自行车修___了。",
+            "answer": [
+              "好"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b20-i04"
+          },
+          {
+            "page": 138,
+            "prompt": "(5) 这篇课文我一点儿也没看___。",
+            "answer": [
+              "懂"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b20-i05"
+          },
+          {
+            "page": 138,
+            "prompt": "(6) 花瓶摔___了。",
+            "answer": [
+              "坏"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b20-i06"
+          },
+          {
+            "page": 138,
+            "prompt": "(7) 你要的词典买___了。",
+            "answer": [
+              "到"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b20-i07"
+          },
+          {
+            "page": 138,
+            "prompt": "(8) 对不起，你的话我没听___，我正在听录音呢。",
+            "answer": [
+              "清楚"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b20-i08"
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          138
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句",
+        "origin": "source",
+        "instructions": "Correct the sentences. Sửa câu sai.",
+        "items": [
+          {
+            "page": 138,
+            "prompt": "(1) 照相机我不小心坏了。",
+            "answer": [
+              "照相机我不小心摔坏了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 172,
+            "id": "b21-i01"
+          },
+          {
+            "page": 138,
+            "prompt": "(2) 我已经完了今天的作业。",
+            "answer": [
+              "今天的作业我已经做完了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 172,
+            "id": "b21-i02"
+          },
+          {
+            "page": 138,
+            "prompt": "(3) 上课完了我就去商店买衣服。",
+            "answer": [
+              "上完课我就去商店买衣服。",
+              "下了课我就去商店买衣服。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 172,
+            "id": "b21-i03"
+          },
+          {
+            "page": 138,
+            "prompt": "(4) 我的自行车朋友借了。",
+            "answer": [
+              "我的自行车朋友借去了。",
+              "我的自行车让朋友借去了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 172,
+            "id": "b21-i04"
+          },
+          {
+            "page": 138,
+            "prompt": "(5) 黑板上的字你看见清楚了吗？",
+            "answer": [
+              "黑板上的字你看清楚了吗？",
+              "你看见黑板上的字了吗？"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 172,
+            "id": "b21-i05"
+          },
+          {
+            "page": 139,
+            "prompt": "(6) 那本书找了很长时间也不找到。",
+            "answer": [
+              "那本书找了很长时间也没找到。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 172,
+            "id": "b21-i06"
+          }
+        ],
+        "id": "b21",
+        "pages": [
+          138,
+          139
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền từ tổng hợp",
+        "sourceHeading": "综合填空",
+        "origin": "source",
+        "instructions": "Fill in the blanks. Điền từ tổng hợp.",
+        "items": [
+          {
+            "page": 139,
+            "prompt": "你去哪儿\n\n我的一个朋友在首都剧场附近开①________一个小公司。那天很忙，职员们都没有吃午饭，她为了②________大家买吃的，就打的去了“麦当劳”（Màidāngláo: McDonald）。买好了饭就又打的③________回走。司机问她去哪儿，她说：“首都jī场”，司机奇怪地看了她一眼，但是还是开车走了。走④________好长时间，我的朋友觉得不对，就⑤________司机说，错了。司机说没错，这就是去首都机场的路。朋友一听，坏了，忙说，我不去首都机场，我去王府井（Wángfǔjǐng）的首都剧场。司机说，你刚才说的是去“首都机场”。我朋友才知道自己发音有问题，只好对司机说，对不起，我汉语说得不好，发音不清楚。\n\n回到公司，大家问她去哪儿⑥________，她⑦________大家讲了这件事，大家都笑了。\n\n我想不少外国留学生都会遇⑧________这种叫人哭笑不得的事吧，要学⑨________汉语，发音是非常重要的。",
+            "answer": [
+              "了",
+              "给",
+              "往",
+              "了",
+              "对",
+              "了",
+              "给",
+              "到",
+              "好"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 172,
+            "id": "b22-i01"
+          }
+        ],
+        "id": "b22",
+        "pages": [
+          139
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Luyện nói sau khi đọc",
+        "sourceHeading": "读后说",
+        "origin": "source",
+        "instructions": "Read and express. Luyện nói sau khi đọc.",
+        "items": [
+          {
+            "page": 139,
+            "hanzi": "早上起床一看，外边正在下雪，就想早点出发，平时我一般七点才从家里走，今天怕迟到，不到六点就出来了。刚出门就摔了一跤，眼镜也掉在地上摔坏了。你说倒霉不倒霉。路上又碰上一起交通事故，我的车整整堵了二十分钟。快八点了才到办公室。差点儿迟到。",
+            "pinyin": "Zǎoshang qǐchuáng yí kàn, wàibian zhèngzài xià xuě, jiù xiǎng zǎodiǎn chūfā, píngshí wǒ yìbān qī diǎn cái cóng jiālǐ zǒu, jīntiān pà chídào, bú dào liù diǎn jiù chūlái le. Gāng chūmén jiù shuāi le yì jiāo, yǎnjìng yě diào zài dìshang shuāihuài le. Nǐ shuō dǎoméi bù dǎoméi. Lùshang yòu pèngshang yì qǐ jiāotōng shìgù, wǒ de chē zhěngzhěng dǔ le èrshí fēnzhōng. Kuài bā diǎn le cái dào bàngōngshì. Chàdiǎnr chídào.",
+            "meaning": "Sáng ngủ dậy nhìn ra ngoài, bên ngoài đang tuyết rơi, liền muốn xuất phát sớm một chút. Bình thường tôi khoảng bảy giờ mới từ nhà đi, hôm nay sợ muộn, chưa đến sáu giờ đã ra ngoài rồi. Vừa ra khỏi cửa liền ngã một cú, kính cũng rơi xuống đất làm hỏng rồi. Bạn nói xui không xui chứ. Trên đường lại đụng phải một vụ tai nạn giao thông, xe của tôi kẹt cứng đúng hai mươi phút. Gần tám giờ mới đến văn phòng. Suýt thì muộn.",
+            "id": "b23-i01"
+          },
+          {
+            "page": 140,
+            "hanzi": "骑自行车的人多，有汽车的人也一年比一年多；有的人又不遵守交通规则，这是造成交通拥挤的主要原因。城市交通是一个大问题。小黄说，最好赶快发展地铁。我想也是。",
+            "pinyin": "Qí zìxíngchē de rén duō, yǒu qìchē de rén yě yì nián bǐ yì nián duō; yǒu de rén yòu bù zūnshǒu jiāotōng guīzé, zhè shì zàochéng jiāotōng yōngjǐ de zhǔyào yuányīn. Chéngshì jiāotōng shì yí gè dà wèntí. Xiǎo Huáng shuō, zuì hǎo gǎnkuài fāzhǎn dìtiě. Wǒ xiǎng yě shì.",
+            "meaning": "Người đi xe đạp nhiều, người có ô tô cũng năm này qua năm khác nhiều lên; có người lại không tuân thủ quy tắc giao thông, đây là nguyên nhân chính gây ra ách tắc giao thông. Giao thông thành phố là một vấn đề lớn. Tiểu Hoàng nói, tốt nhất là mau chóng phát triển tàu điện ngầm. Tôi nghĩ cũng vậy.",
+            "id": "b23-i02"
+          }
+        ],
+        "id": "b23",
+        "pages": [
+          139,
+          140
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词",
+        "origin": "source",
+        "instructions": "Supplementary words. Từ bổ sung.",
+        "items": [
+          {
+            "page": 140,
+            "hanzi": "得",
+            "pinyin": "děi",
+            "meaning": "phải",
+            "id": "b24-i01"
+          },
+          {
+            "page": 140,
+            "hanzi": "平时",
+            "pinyin": "píngshí",
+            "meaning": "(lúc) bình thường",
+            "id": "b24-i02"
+          },
+          {
+            "page": 140,
+            "hanzi": "怕",
+            "pinyin": "pà",
+            "meaning": "sợ",
+            "id": "b24-i03"
+          }
+        ],
+        "id": "b24",
+        "pages": [
+          140
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "写汉字",
+        "origin": "source",
+        "instructions": "Learn to write. Viết chữ Hán.",
+        "items": [
+          {
+            "page": 140,
+            "hanzi": "之",
+            "pinyin": "zhī",
+            "meaning": "chi",
+            "id": "b25-i01"
+          },
+          {
+            "page": 140,
+            "hanzi": "引",
+            "pinyin": "yǐn",
+            "meaning": "dẫn",
+            "id": "b25-i02"
+          },
+          {
+            "page": 140,
+            "hanzi": "闭",
+            "pinyin": "bì",
+            "meaning": "bế",
+            "id": "b25-i03"
+          },
+          {
+            "page": 140,
+            "hanzi": "油",
+            "pinyin": "yóu",
+            "meaning": "dầu",
+            "id": "b25-i04"
+          },
+          {
+            "page": 140,
+            "hanzi": "画",
+            "pinyin": "huà",
+            "meaning": "họa",
+            "id": "b25-i05"
+          },
+          {
+            "page": 140,
+            "hanzi": "倍",
+            "pinyin": "bèi",
+            "meaning": "bội",
+            "id": "b25-i06"
+          },
+          {
+            "page": 140,
+            "hanzi": "镜",
+            "pinyin": "jìng",
+            "meaning": "kính",
+            "id": "b25-i07"
+          },
+          {
+            "page": 140,
+            "hanzi": "摔",
+            "pinyin": "shuāi",
+            "meaning": "suất",
+            "id": "b25-i08"
+          },
+          {
+            "page": 140,
+            "hanzi": "碰",
+            "pinyin": "pèng",
+            "meaning": "bàng",
+            "id": "b25-i09"
+          },
+          {
+            "page": 141,
+            "hanzi": "造",
+            "pinyin": "zào",
+            "meaning": "tạo",
+            "id": "b25-i10"
+          },
+          {
+            "page": 141,
+            "hanzi": "掉",
+            "pinyin": "diào",
+            "meaning": "trạo",
+            "id": "b25-i11"
+          },
+          {
+            "page": 141,
+            "hanzi": "尊",
+            "pinyin": "zūn",
+            "meaning": "tôn",
+            "id": "b25-i12"
+          },
+          {
+            "page": 141,
+            "hanzi": "守",
+            "pinyin": "shǒu",
+            "meaning": "thủ",
+            "id": "b25-i13"
+          },
+          {
+            "page": 141,
+            "hanzi": "规",
+            "pinyin": "guī",
+            "meaning": "quy",
+            "id": "b25-i14"
+          },
+          {
+            "page": 141,
+            "hanzi": "则",
+            "pinyin": "zé",
+            "meaning": "tắc",
+            "id": "b25-i15"
+          },
+          {
+            "page": 141,
+            "hanzi": "保",
+            "pinyin": "bǎo",
+            "meaning": "bảo",
+            "id": "b25-i16"
+          }
+        ],
+        "id": "b25",
+        "pages": [
+          140,
+          141
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 128,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 129,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 130,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 131,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 132,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 133,
+        "blockIds": [
+          "b05",
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 134,
+        "blockIds": [
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 135,
+        "blockIds": [
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 136,
+        "blockIds": [
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 137,
+        "blockIds": [
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 138,
+        "blockIds": [
+          "b19",
+          "b20",
+          "b21"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 139,
+        "blockIds": [
+          "b21",
+          "b22",
+          "b23"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 140,
+        "blockIds": [
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 141,
+        "blockIds": [
+          "b25"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v3/l8",
+    "sourceSha256": "5edf6c92f7cb2dab9b9b1955bd2d322654aebad3950b4b4dc54b8c378679617c",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 175325,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 16265,
+        "endMs": 19860,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 20905,
+        "endMs": 21730,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 22525,
+        "endMs": 25295,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 27015,
+        "endMs": 34810,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 36205,
+        "endMs": 48970,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 50425,
+        "endMs": 51700,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 52825,
+        "endMs": 63170,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 64405,
+        "endMs": 65890,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 66885,
+        "endMs": 71120,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 72165,
+        "endMs": 74605,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 80885,
+        "endMs": 83755,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 84725,
+        "endMs": 86430,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 87435,
+        "endMs": 98870,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 99965,
+        "endMs": 101830,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 102945,
+        "endMs": 114530,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 116015,
+        "endMs": 118180,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 119185,
+        "endMs": 125230,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 126415,
+        "endMs": 135330,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 136265,
+        "endMs": 154165,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 154455,
+        "endMs": 156765,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i11",
+        "startMs": 158355,
+        "endMs": 169830,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b11-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b11-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b11-i03": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b11-i04": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b11-i05": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b11-i06": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b11-i07": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

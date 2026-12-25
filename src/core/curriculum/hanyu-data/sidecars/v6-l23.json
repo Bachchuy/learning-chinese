@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v6/l23",
+  "sourceSha256": "995926975981c7489436f62399f809139dab7229cc3d253e12d778a70f07d8c4",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 255925,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 8095,
+      "endMs": 24935,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 25975,
+      "endMs": 53355,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 54875,
+      "endMs": 62725,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 62938,
+      "endMs": 102151,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 102895,
+      "endMs": 160535,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 161915,
+      "endMs": 185505,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 186515,
+      "endMs": 251235,
+      "tokens": []
+    },
+    {
+      "itemId": "b08-i02",
+      "startMs": 466285,
+      "endMs": 469580,
+      "tokens": []
+    },
+    {
+      "itemId": "b08-i03",
+      "startMs": 470915,
+      "endMs": 473255,
+      "tokens": [
+        {
+          "text": "不",
+          "pinyin": "Bú",
+          "startMs": 470915,
+          "endMs": 471140
+        },
+        {
+          "text": "怕",
+          "pinyin": "pà",
+          "startMs": 471140,
+          "endMs": 471480
+        },
+        {
+          "text": "慢",
+          "pinyin": "màn",
+          "startMs": 471480,
+          "endMs": 471780
+        },
+        {
+          "text": "只",
+          "pinyin": "zhǐ",
+          "startMs": 472320,
+          "endMs": 472480
+        },
+        {
+          "text": "怕",
+          "pinyin": "pà",
+          "startMs": 472480,
+          "endMs": 472780
+        },
+        {
+          "text": "站",
+          "pinyin": "zhàn",
+          "startMs": 472780,
+          "endMs": 473080
+        }
+      ]
+    }
+  ]
+}

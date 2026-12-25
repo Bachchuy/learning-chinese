@@ -1,0 +1,2529 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v6/l23",
+    "titleHanzi": "第二十三课 网络学校",
+    "titleVi": "Bài 23: Trường học trên mạng",
+    "pdfStart": 148,
+    "pdfEnd": 159,
+    "goals": [
+      "Học từ vựng và cấu trúc liên quan đến trường học trên mạng và công nghệ thông tin."
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Bài khóa",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "instructions": "",
+        "items": [
+          {
+            "page": 148,
+            "hanzi": "我是新时代网络学校的教师。每天早晨，当人们都坐汽车、挤地铁去上班、上学时，我只需在家里打开电脑就开始工作了。",
+            "pinyin": "Wǒ shì xīn shídài wǎngluò xuéxiào de jiàoshī. Měitiān zǎochén, dāng rénmen dōu zuò qìchē, jǐ dìtiě qù shàngbān, shàngxué shí, wǒ zhǐ xū zài jiālǐ dǎkāi diànnǎo jiù kāishǐ gōngzuò le.",
+            "meaning": "Tôi là giáo viên của trường học trên mạng thời đại mới. Mỗi buổi sáng, khi mọi người đều ngồi ô tô, chen chúc tàu điện ngầm đi làm, đi học, tôi chỉ cần ở nhà mở máy tính là bắt đầu làm việc rồi.",
+            "id": "b01-i01"
+          },
+          {
+            "page": 148,
+            "hanzi": "我把电脑接到“新时代教学网站”，从屏幕上查到新一天的教学安排，还收到许多电子邮件，其中有教务主任发来的教学要求，有国内外同行发来的最新教学信息和要与我讨论的有关问题，还有学生交来的作业……",
+            "pinyin": "Wǒ bǎ diànnǎo jiē dào “xīn shídài jiàoxué wǎngzhàn”, cóng píngmù shàng chá dào xīn yītiān de jiàoxué ānpái, hái shōudào xǔduō diànzǐ yóujiàn, qízhōng yǒu jiàowù zhǔrèn fā lái de jiàoxué yàoqiú, yǒu guónèiwài tóngháng fā lái de zuìxīn jiàoxué xìnxī hé yào yǔ wǒ tǎolùn de yǒuguān wèntí, hái yǒu xuéshēng jiāo lái de zuòyè……",
+            "meaning": "Tôi nối máy tính với \"Trang web giảng dạy thời đại mới\", từ màn hình tra xem sắp xếp giảng dạy của ngày mới, lại nhận được rất nhiều thư điện tử, trong đó có yêu cầu giảng dạy do chủ nhiệm giáo vụ gửi đến, có thông tin giảng dạy mới nhất và vấn đề liên quan muốn thảo luận với tôi do đồng nghiệp trong và ngoài nước gửi đến, lại có bài tập học sinh nộp đến...",
+            "id": "b01-i02"
+          },
+          {
+            "page": 148,
+            "hanzi": "新时代网校不是只学电脑，而是通过电脑，在多媒体的环境下，",
+            "pinyin": "Xīn shídài wǎngxiào bú shì zhǐ xué diànnǎo, ér shì tōngguò diànnǎo, zài duōméitǐ de huánjìng xià,",
+            "meaning": "Trường học trên mạng thời đại mới không phải chỉ học máy tính, mà là thông qua máy tính, trong môi trường đa phương tiện,",
+            "id": "b01-i03"
+          },
+          {
+            "page": 149,
+            "hanzi": "学习各种现代科学文化知识。比如，学生学化学，可以看到原子间的相互碰撞；学物理，可以看到和听到宇宙的各种声像；学外语，可以一边看有趣的动画片，一边听标准的发音。当他们跟读时，读书声从我的电脑中传出，我可以通过电脑分辨出每一个学生的声音，纠正他们的语音错误。",
+            "pinyin": "xuéxí gèzhǒng xiàndài kēxué wénhuà zhīshì. Bǐrú, xuéshēng xué huàxué, kěyǐ kàn dào yuánzǐ jiān de xiānghù pèngzhuàng; xué wùlǐ, kěyǐ kàn dào hé tīng dào yǔzhòu de gèzhǒng shēngxiàng; xué wàiyǔ, kěyǐ yībiān kàn yǒuqù de dònghuàpiàn, yībiān tīng biāozhǔn de fāyīn. Dāng tāmen gēndú shí, dúshū shēng cóng wǒ de diànnǎo zhōng chuán chū, wǒ kěyǐ tōngguò diànnǎo fēnbiàn chū měi yī gè xuéshēng de shēngyīn, jiūzhèng tāmen de yǔyīn cuòwù.",
+            "meaning": "học tập các loại kiến thức văn hóa khoa học hiện đại. Ví dụ, học sinh học hóa học, có thể nhìn thấy sự va chạm lẫn nhau giữa các nguyên tử; học vật lý, có thể nhìn thấy và nghe được các loại âm thanh hình ảnh của vũ trụ; học ngoại ngữ, có thể vừa xem phim hoạt hình thú vị, vừa nghe phát âm chuẩn. Khi các tiếng đọc theo của họ truyền ra từ máy tính của tôi, tôi có thể thông qua máy tính phân biệt tiếng của từng học sinh, sửa chữa lỗi phát âm của các em.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 149,
+            "hanzi": "我们的汉语远程教育课堂面向全世界，各国学生都可以申请入学。程度分初、中、高，技能训练包括听说读写。我们为学生制作了各种教学软件，语音、汉字、语法、词语、短文以及相关的文化知识，应有尽有。学生可以按照自己的意愿，随心所欲地安排自己的学习时间，随心所欲地选择适合自己程度的教材和自己喜欢的教师。想学时，只需用鼠标轻轻一点，就可以进入汉语教学课堂。",
+            "pinyin": "Wǒmen de hànyǔ yuǎnchéng jiàoyù kètáng miànxiàng quán shìjiè, gèguó xuéshēng dōu kěyǐ shēnqǐng rùxué. Chéngdù fēn chū, zhōng, gāo, jìnéng xùnliàn bāokuò tīng shuō dú xiě. Wǒmen wèi xuéshēng zhìzuò le gèzhǒng jiàoxué ruǎnjiàn, yǔyīn, hànzì, yǔfǎ, cíyǔ, duǎnwén yǐjí xiāngguān de wénhuà zhīshì, yīngyǒu jìnyǒu. Xuéshēng kěyǐ ànzhào zìjǐ de yìyuàn, suíxīnsuǒyù de ānpái zìjǐ de xuéxí shíjiān, suíxīnsuǒyù de xuǎnzé shìhé zìjǐ chéngdù de jiàocái hé zìjǐ xǐhuān de jiàoshī. Xiǎng xué shí, zhǐ xū yòng shǔbiāo qīngqīng yī diǎn, jiù kěyǐ jìnrù hànyǔ jiàoxué kètáng.",
+            "meaning": "Lớp học giáo dục từ xa tiếng Hán của chúng tôi hướng ra toàn thế giới, học sinh các nước đều có thể xin nhập học. Trình độ chia sơ, trung, cao, huấn luyện kỹ năng bao gồm nghe nói đọc viết. Chúng tôi đã làm cho học sinh các loại phần mềm giảng dạy, ngữ âm, chữ Hán, ngữ pháp, từ ngữ, bài văn ngắn cũng như kiến thức văn hóa liên quan, cái gì cần có đều có đủ. Học sinh có thể theo ý nguyện của mình, tùy tâm sở dục sắp xếp thời gian học tập của mình, tùy tâm sở dục lựa chọn giáo trình thích hợp với trình độ của mình và giáo viên mình yêu thích. Lúc muốn học, chỉ cần dùng chuột khẽ nhấp một cái, là có thể đi vào lớp học tiếng Hán.",
+            "id": "b01-i05"
+          },
+          {
+            "page": 149,
+            "hanzi": "新时代的教学网站是个非常受欢迎的教学网站，因此，我们每天都从网上接到不少入网申请。教师们为新入网的学生制订学习计划，同时也为学习结束的同学颁发毕业证书。",
+            "pinyin": "Xīn shídài de jiàoxué wǎngzhàn shì gè fēicháng shòu huānyíng de jiàoxué wǎngzhàn, yīncǐ, wǒmen měitiān dōu cóng wǎng shàng jiē dào bùshǎo rùwǎng shēnqǐng. Jiàoshīmen wèi xīn rù wǎng de xuéshēng zhìdìng xuéxí jìhuà, tóngshí yě wèi xuéxí jiéshù de tóngxué bānfā bìyè zhèngshū.",
+            "meaning": "Trang web giảng dạy thời đại mới là một trang web giảng dạy rất được hoan nghênh, cho nên chúng tôi mỗi ngày đều nhận được không ít đơn xin vào mạng từ trên mạng. Các giáo viên lập kế hoạch học tập cho học sinh mới vào mạng, đồng thời cũng cấp chứng chỉ tốt nghiệp cho các bạn học kết thúc việc học.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 149,
+            "hanzi": "作为一个从事远程教育的教师，我为自己培养了无数学生而感到自豪。但也有一个遗憾，这就是，我既没有见过我的校长，也没有跟我的学生见过面。一台电脑成了我的耳目。因此，学校决定在今年暑假开办一个“新时代夏令营”，让学生们和老师一起过一个愉快的暑假。大家一起交流经验，一起玩游戏，一起去海边游泳，一起去爬山野营。用这样的方式增进师生之间的了解和友谊。我们已经通过电子信箱发出了通知，我想，今年的暑假一定非常有意思。",
+            "pinyin": "Zuòwéi yī gè cóngshì yuǎnchéng jiàoyù de jiàoshī, wǒ wèi zìjǐ péiyǎng le wúshù xuéshēng ér gǎndào zìháo. Dàn yěyǒu yī gè yíhàn, zhè jiùshì, wǒ jì méiyǒu jiàn guò wǒ de xiàozhǎng, yě méiyǒu gēn wǒ de xuéshēng jiàn guò miàn. Yī tái diànnǎo chéng le wǒ de ěrmù. Yīncǐ, xuéxiào juédìng zài jīnnián shǔjià kāibàn yī gè “xīn shídài xiàlìngyíng”, ràng xuéshēngmen hé lǎoshī yīqǐ guò yī gè yúkuài de shǔjià. Dàjiā yīqǐ jiāoliú jīngyàn, yīqǐ wán yóuxì, yīqǐ qù hǎibiān yóuyǒng, yīqǐ qù páshān yěyíng. Yòng zhèyàng de fāngshì zēngjìn shīshēng zhījiān de liǎojiě hé yǒuyì. Wǒmen yǐjīng tōngguò diànzǐ xìnxiāng fā chū le tōngzhī, wǒ xiǎng, jīnnián de shǔjià yīdìng fēicháng yǒuyìsi.",
+            "meaning": "Là một giáo viên làm công tác giáo dục từ xa, tôi cảm thấy tự hào vì bản thân đã đào tạo ra vô số học sinh. Nhưng cũng có một niềm tiếc nuối, đó chính là, tôi vừa chưa từng gặp hiệu trưởng của mình, cũng chưa từng gặp mặt học sinh của mình. Một chiếc máy tính đã trở thành tai mắt của tôi. Do đó, nhà trường quyết định trong dịp nghỉ hè năm nay mở một \"Trại hè thời đại mới\", để các học sinh và thầy cô cùng nhau trải qua một kỳ nghỉ hè vui vẻ. Mọi người cùng nhau trao đổi kinh nghiệm, cùng nhau chơi trò chơi, cùng nhau đi bãi biển bơi lội, cùng nhau đi leo núi cắm trại. Dùng phương thức như vậy để tăng cường sự hiểu biết và tình hữu nghị giữa thầy trò. Chúng tôi đã phát thông báo qua hòm thư điện tử, tôi nghĩ, kỳ nghỉ hè năm nay nhất định rất thú vị.",
+            "id": "b01-i07"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          148,
+          149
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "comprehension",
+        "title": "Trả lời câu hỏi theo bài khóa",
+        "sourceHeading": "回答课文问题 Answer the questions according to the text",
+        "origin": "source",
+        "instructions": "Trả lời câu hỏi theo bài khóa",
+        "items": [
+          {
+            "page": 149,
+            "prompt": "(1) 作者是从事什么工作的？",
+            "answerSource": "model-suggested",
+            "id": "b02-i01",
+            "answer": [
+              "她是新时代网络学校的教师，从事远程教育工作。"
+            ]
+          },
+          {
+            "page": 149,
+            "prompt": "(2) 她每天怎么工作？",
+            "answerSource": "model-suggested",
+            "id": "b02-i02",
+            "answer": [
+              "她每天在家打开电脑，连接教学网站，查看教学安排、收发电子邮件，并给学生上课、纠正语音。"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "(3) 网络学校是怎么进行教学的？",
+            "answerSource": "model-suggested",
+            "id": "b02-i03",
+            "answer": [
+              "通过电脑和多媒体环境，让学生学习各种知识；教师可以在线指导学生、检查作业和纠正发音。"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "(4) 他们的汉语远程教育怎么样？",
+            "answerSource": "model-suggested",
+            "id": "b02-i04",
+            "answer": [
+              "面向全世界招生，分初中高三个程度，训练听说读写，学生可以自主安排时间、选择教材和教师，网站很受欢迎。"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "(5) 他们为什么要举办夏令营？",
+            "answerSource": "model-suggested",
+            "id": "b02-i05",
+            "answer": [
+              "因为老师和学生一直没有见过面，希望利用夏令营增进师生之间的了解和友谊。"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "(6) 夏令营准备开展哪些活动？",
+            "answerSource": "model-suggested",
+            "id": "b02-i06",
+            "answer": [
+              "一起交流经验、玩游戏、去海边游泳、爬山野营。"
+            ]
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          149,
+          150
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí New Words",
+        "origin": "source",
+        "instructions": "",
+        "items": [
+          {
+            "page": 150,
+            "hanzi": "网络",
+            "pinyin": "wǎngluò",
+            "hanViet": "võng lạc",
+            "wordType": "名",
+            "meaning": "mạng máy tính; hệ thống",
+            "id": "b03-i01"
+          },
+          {
+            "page": 150,
+            "hanzi": "时代",
+            "pinyin": "shídài",
+            "hanViet": "thời đại",
+            "wordType": "名",
+            "meaning": "thời đại",
+            "id": "b03-i02"
+          },
+          {
+            "page": 150,
+            "hanzi": "教师",
+            "pinyin": "jiàoshī",
+            "hanViet": "giáo sư",
+            "wordType": "名",
+            "meaning": "giáo viên; giảng viên",
+            "id": "b03-i03"
+          },
+          {
+            "page": 150,
+            "hanzi": "早晨",
+            "pinyin": "zǎochén",
+            "hanViet": "tảo thần",
+            "wordType": "名",
+            "meaning": "buổi sáng sớm",
+            "id": "b03-i04"
+          },
+          {
+            "page": 150,
+            "hanzi": "接",
+            "pinyin": "jiē",
+            "hanViet": "tiếp",
+            "wordType": "动",
+            "meaning": "nối, tiếp; kết nối",
+            "id": "b03-i05"
+          },
+          {
+            "page": 150,
+            "hanzi": "网站",
+            "pinyin": "wǎngzhàn",
+            "hanViet": "võng trạm",
+            "wordType": "名",
+            "meaning": "trang web, website",
+            "id": "b03-i06"
+          },
+          {
+            "page": 150,
+            "hanzi": "屏幕",
+            "pinyin": "píngmù",
+            "hanViet": "bình mộ",
+            "wordType": "名",
+            "meaning": "màn hình",
+            "id": "b03-i07"
+          },
+          {
+            "page": 150,
+            "hanzi": "电子邮件",
+            "pinyin": "diànzǐ yóujiàn",
+            "hanViet": "điện tử, bưu kiện",
+            "wordType": "名",
+            "meaning": "thư điện tử",
+            "id": "b03-i08"
+          },
+          {
+            "page": 150,
+            "hanzi": "信息",
+            "pinyin": "xìnxī",
+            "hanViet": "tín tức",
+            "wordType": "名",
+            "meaning": "tin tức, thông tin",
+            "id": "b03-i09"
+          },
+          {
+            "page": 150,
+            "hanzi": "教务",
+            "pinyin": "jiàowù",
+            "hanViet": "giáo vụ",
+            "wordType": "名",
+            "meaning": "giáo vụ",
+            "id": "b03-i10"
+          },
+          {
+            "page": 150,
+            "hanzi": "主任",
+            "pinyin": "zhǔrèn",
+            "hanViet": "chủ nhiệm",
+            "wordType": "名",
+            "meaning": "chủ nhiệm",
+            "id": "b03-i11"
+          },
+          {
+            "page": 150,
+            "hanzi": "同行",
+            "pinyin": "tóngháng",
+            "hanViet": "đồng hàng",
+            "wordType": "名",
+            "meaning": "đồng nghiệp",
+            "id": "b03-i12"
+          },
+          {
+            "page": 150,
+            "hanzi": "讨论",
+            "pinyin": "tǎolùn",
+            "hanViet": "thảo luận",
+            "wordType": "动",
+            "meaning": "thảo luận",
+            "id": "b03-i13"
+          },
+          {
+            "page": 150,
+            "hanzi": "有关",
+            "pinyin": "yǒuguān",
+            "hanViet": "hữu quan",
+            "wordType": "动",
+            "meaning": "có quan hệ, có liên quan",
+            "id": "b03-i14"
+          },
+          {
+            "page": 150,
+            "hanzi": "多媒体",
+            "pinyin": "duōméitǐ",
+            "hanViet": "đa môi thể",
+            "wordType": "名",
+            "meaning": "truyền thông đa phương tiện",
+            "id": "b03-i15"
+          },
+          {
+            "page": 150,
+            "hanzi": "化学",
+            "pinyin": "huàxué",
+            "hanViet": "hóa học",
+            "wordType": "名",
+            "meaning": "hóa học",
+            "id": "b03-i16"
+          },
+          {
+            "page": 150,
+            "hanzi": "原子",
+            "pinyin": "yuánzǐ",
+            "hanViet": "nguyên tử",
+            "wordType": "名",
+            "meaning": "nguyên tử",
+            "id": "b03-i17"
+          },
+          {
+            "page": 150,
+            "hanzi": "相互",
+            "pinyin": "xiānghù",
+            "hanViet": "tương hỗ",
+            "wordType": "副",
+            "meaning": "với nhau, lẫn nhau",
+            "id": "b03-i18"
+          },
+          {
+            "page": 150,
+            "hanzi": "碰撞",
+            "pinyin": "pèngzhuàng",
+            "hanViet": "bàng tràng",
+            "wordType": "动",
+            "meaning": "va chạm",
+            "id": "b03-i19"
+          },
+          {
+            "page": 150,
+            "hanzi": "物理",
+            "pinyin": "wùlǐ",
+            "hanViet": "vật lý",
+            "wordType": "名",
+            "meaning": "vật lý",
+            "id": "b03-i20"
+          },
+          {
+            "page": 150,
+            "hanzi": "声像",
+            "pinyin": "shēngxiàng",
+            "hanViet": "thanh tượng",
+            "wordType": "名",
+            "meaning": "âm thanh và hình ảnh",
+            "id": "b03-i21"
+          },
+          {
+            "page": 150,
+            "hanzi": "动画片",
+            "pinyin": "dònghuàpiàn",
+            "hanViet": "động họa phiến",
+            "wordType": "名",
+            "meaning": "phim hoạt hình",
+            "id": "b03-i22"
+          },
+          {
+            "page": 150,
+            "hanzi": "分辨",
+            "pinyin": "fēnbiàn",
+            "hanViet": "phân biện",
+            "wordType": "动",
+            "meaning": "phân biệt",
+            "id": "b03-i23"
+          },
+          {
+            "page": 151,
+            "hanzi": "语音",
+            "pinyin": "yǔyīn",
+            "hanViet": "ngữ âm",
+            "wordType": "名",
+            "meaning": "ngữ âm",
+            "id": "b03-i24"
+          },
+          {
+            "page": 151,
+            "hanzi": "远程教育",
+            "pinyin": "yuǎnchéng jiàoyù",
+            "hanViet": "viễn trình giáo dục",
+            "wordType": "",
+            "meaning": "giáo dục từ xa",
+            "id": "b03-i25"
+          },
+          {
+            "page": 151,
+            "hanzi": "教育",
+            "pinyin": "jiàoyù",
+            "hanViet": "giáo dục",
+            "wordType": "名、动",
+            "meaning": "giáo dục",
+            "id": "b03-i26"
+          },
+          {
+            "page": 151,
+            "hanzi": "面向",
+            "pinyin": "miànxiàng",
+            "hanViet": "diện hướng",
+            "wordType": "动",
+            "meaning": "hướng tới",
+            "id": "b03-i27"
+          },
+          {
+            "page": 151,
+            "hanzi": "入",
+            "pinyin": "rù",
+            "hanViet": "nhập",
+            "wordType": "动",
+            "meaning": "nhập",
+            "id": "b03-i28"
+          },
+          {
+            "page": 151,
+            "hanzi": "分",
+            "pinyin": "fēn",
+            "hanViet": "phân",
+            "wordType": "动",
+            "meaning": "chia, phân chia",
+            "id": "b03-i29"
+          },
+          {
+            "page": 151,
+            "hanzi": "初",
+            "pinyin": "chū",
+            "hanViet": "sơ",
+            "wordType": "形",
+            "meaning": "ban đầu, sơ cấp",
+            "id": "b03-i30"
+          },
+          {
+            "page": 151,
+            "hanzi": "中",
+            "pinyin": "zhōng",
+            "hanViet": "trung",
+            "wordType": "名",
+            "meaning": "trung, trung cấp",
+            "id": "b03-i31"
+          },
+          {
+            "page": 151,
+            "hanzi": "技能",
+            "pinyin": "jìnéng",
+            "hanViet": "kỹ năng",
+            "wordType": "名",
+            "meaning": "kỹ năng",
+            "id": "b03-i32"
+          },
+          {
+            "page": 151,
+            "hanzi": "训练",
+            "pinyin": "xùnliàn",
+            "hanViet": "huấn luyện",
+            "wordType": "动",
+            "meaning": "huấn luyện",
+            "id": "b03-i33"
+          },
+          {
+            "page": 151,
+            "hanzi": "包括",
+            "pinyin": "bāokuò",
+            "hanViet": "bao quát",
+            "wordType": "动",
+            "meaning": "bao quát; bao gồm",
+            "id": "b03-i34"
+          },
+          {
+            "page": 151,
+            "hanzi": "制作",
+            "pinyin": "zhìzuò",
+            "hanViet": "chế tác",
+            "wordType": "动",
+            "meaning": "chế tác",
+            "id": "b03-i35"
+          },
+          {
+            "page": 151,
+            "hanzi": "软件",
+            "pinyin": "ruǎnjiàn",
+            "hanViet": "nhuyễn kiện",
+            "wordType": "名",
+            "meaning": "phần mềm; mềm",
+            "id": "b03-i36"
+          },
+          {
+            "page": 151,
+            "hanzi": "短文",
+            "pinyin": "duǎnwén",
+            "hanViet": "đoản văn",
+            "wordType": "名",
+            "meaning": "bài văn (ngắn)",
+            "id": "b03-i37"
+          },
+          {
+            "page": 151,
+            "hanzi": "以及",
+            "pinyin": "yǐjí",
+            "hanViet": "dĩ cập",
+            "wordType": "连",
+            "meaning": "và, với, cùng",
+            "id": "b03-i38"
+          },
+          {
+            "page": 151,
+            "hanzi": "相关",
+            "pinyin": "xiāngguān",
+            "hanViet": "tương quan",
+            "wordType": "动",
+            "meaning": "(có) liên quan",
+            "id": "b03-i39"
+          },
+          {
+            "page": 151,
+            "hanzi": "应有尽有",
+            "pinyin": "yīngyǒu jìnyǒu",
+            "hanViet": "ứng hữu tận hữu",
+            "wordType": "",
+            "meaning": "có đầy đủ, cần gì có nấy",
+            "id": "b03-i40"
+          },
+          {
+            "page": 151,
+            "hanzi": "意愿",
+            "pinyin": "yìyuàn",
+            "hanViet": "ý nguyện",
+            "wordType": "名",
+            "meaning": "ý nguyện, mong muốn",
+            "id": "b03-i41"
+          },
+          {
+            "page": 151,
+            "hanzi": "随心所欲",
+            "pinyin": "suíxīn suǒyù",
+            "hanViet": "tùy tâm sở dục",
+            "wordType": "",
+            "meaning": "làm theo ý muốn, muốn làm sao làm vậy",
+            "id": "b03-i42"
+          },
+          {
+            "page": 151,
+            "hanzi": "鼠标",
+            "pinyin": "shǔbiāo",
+            "hanViet": "thủ tiêu",
+            "wordType": "名",
+            "meaning": "con chuột (máy tính)",
+            "id": "b03-i43"
+          },
+          {
+            "page": 151,
+            "hanzi": "点",
+            "pinyin": "diǎn",
+            "hanViet": "điểm",
+            "wordType": "动",
+            "meaning": "chấm, kích (chuột)",
+            "id": "b03-i44"
+          },
+          {
+            "page": 151,
+            "hanzi": "制订",
+            "pinyin": "zhìdìng",
+            "hanViet": "chế định",
+            "wordType": "动",
+            "meaning": "chế định; đặt sẵn",
+            "id": "b03-i45"
+          },
+          {
+            "page": 151,
+            "hanzi": "结束",
+            "pinyin": "jiéshù",
+            "hanViet": "kết thúc",
+            "wordType": "动",
+            "meaning": "kết thúc",
+            "id": "b03-i46"
+          },
+          {
+            "page": 151,
+            "hanzi": "作为",
+            "pinyin": "zuòwéi",
+            "hanViet": "tác vi",
+            "wordType": "动",
+            "meaning": "coi là, với tư cách là...",
+            "id": "b03-i47"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          150,
+          151
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ vựng (tiếp theo)",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 152,
+            "hanzi": "从事",
+            "pinyin": "cóngshì",
+            "hanViet": "tòng sự",
+            "wordType": "động từ",
+            "meaning": "làm nghề gì đó, theo đuổi sự nghiệp đó",
+            "id": "b04-i01"
+          },
+          {
+            "page": 152,
+            "hanzi": "无数",
+            "pinyin": "wúshù",
+            "hanViet": "vô số",
+            "wordType": "tính từ",
+            "meaning": "vô số",
+            "id": "b04-i02"
+          },
+          {
+            "page": 152,
+            "hanzi": "自豪",
+            "pinyin": "zìháo",
+            "hanViet": "tự hào",
+            "wordType": "tính từ",
+            "meaning": "tự hào",
+            "id": "b04-i03"
+          },
+          {
+            "page": 152,
+            "hanzi": "耳目",
+            "pinyin": "ěrmù",
+            "hanViet": "nhĩ mục",
+            "wordType": "danh từ",
+            "meaning": "tai mắt, nghe và nhìn, hiểu biết",
+            "id": "b04-i04"
+          },
+          {
+            "page": 152,
+            "hanzi": "夏令营",
+            "pinyin": "xiàlìngyíng",
+            "hanViet": "hạ lệnh doanh",
+            "wordType": "danh từ",
+            "meaning": "trại hè",
+            "id": "b04-i05"
+          },
+          {
+            "page": 152,
+            "hanzi": "经验",
+            "pinyin": "jīngyàn",
+            "hanViet": "kinh nghiệm",
+            "wordType": "danh từ",
+            "meaning": "kinh nghiệm",
+            "id": "b04-i06"
+          },
+          {
+            "page": 152,
+            "hanzi": "游戏",
+            "pinyin": "yóuxì",
+            "hanViet": "du hý",
+            "wordType": "danh từ, động từ",
+            "meaning": "trò chơi, chơi đùa",
+            "id": "b04-i07"
+          },
+          {
+            "page": 152,
+            "hanzi": "海边",
+            "pinyin": "hǎibiān",
+            "hanViet": "hải biên",
+            "wordType": "danh từ",
+            "meaning": "ven biển, bờ biển",
+            "id": "b04-i08"
+          },
+          {
+            "page": 152,
+            "hanzi": "野营",
+            "pinyin": "yěyíng",
+            "hanViet": "dã doanh",
+            "wordType": "động từ",
+            "meaning": "cắm trại dã ngoại",
+            "id": "b04-i09"
+          },
+          {
+            "page": 152,
+            "hanzi": "方式",
+            "pinyin": "fāngshì",
+            "hanViet": "phương thức",
+            "wordType": "danh từ",
+            "meaning": "phương thức",
+            "id": "b04-i10"
+          },
+          {
+            "page": 152,
+            "hanzi": "增进",
+            "pinyin": "zēngjìn",
+            "hanViet": "tăng tiến",
+            "wordType": "động từ",
+            "meaning": "tăng tiến; gia tăng",
+            "id": "b04-i11"
+          },
+          {
+            "page": 152,
+            "hanzi": "之间",
+            "pinyin": "zhījiān",
+            "hanViet": "chi gian",
+            "wordType": "danh từ",
+            "meaning": "giữa",
+            "id": "b04-i12"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          152
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 152,
+            "title": "网络学校",
+            "hanzi": "网络学校",
+            "pinyin": "wǎngluò xuéxiào",
+            "meaning": "Trường học trên mạng",
+            "explanation": "利用网络进行教学的学校。A school whose courses are taught through the computer network. Là trường học sử dụng phương thức lên mạng máy tính để học tập (học trên mạng).",
+            "id": "b05-i01"
+          },
+          {
+            "page": 152,
+            "title": "夏令营",
+            "hanzi": "夏令营",
+            "pinyin": "xiàlìngyíng",
+            "meaning": "Trại hè",
+            "explanation": "夏季在海边、山林等地开办的供青少年或集体成员休息、娱乐等的营地。A camp site at seaside or in mountains for youngsters to rest or organize recreational activities in summer. Là hình thức cắm trại vào mùa hè thanh thiếu niên hoặc các tập thể thường đến các vùng ven biển hoặc vùng núi nghỉ ngơi vui chơi.",
+            "id": "b05-i02"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          152
+        ]
+      },
+      {
+        "kind": "wordUsage",
+        "format": "word-usage",
+        "title": "Cách sử dụng từ ngữ",
+        "sourceHeading": "词语用法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 152,
+            "title": "有关",
+            "explanation": "A. 涉及到（的人或事），可带名词、动词作宾语。\n“有关” means “related to (person or thing)”. It may take a noun or verb as the object.\n“有关” (người hoặc vật) đề cập đến. Có thể mang danh từ, động từ làm tân ngữ.",
+            "examples": [
+              {
+                "hanzi": "其中有国内外同行发来的最新教学信息和要与我讨论的有关问题。",
+                "pinyin": "qízhōng yǒu guónèiwài tóngháng fālái de zuìxīn jiàoxué xìnxī hé yào yǔ wǒ tǎolùn de yǒuguān wèntí.",
+                "meaning": "Trong đó có những thông tin giảng dạy mới nhất do đồng nghiệp trong và ngoài nước gửi tới và những vấn đề liên quan cần thảo luận với tôi.",
+                "segments": [
+                  {
+                    "text": "其中",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "国内外同行发来的最新教学信息和要与我讨论的有关问题",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他去图书馆查一些有关中国经济的资料。",
+                "pinyin": "tā qù túshūguǎn chá yīxiē yǒuguān zhōngguó jīngjì de zīliào.",
+                "meaning": "Anh ấy đến thư viện tìm một số tài liệu liên quan đến kinh tế Trung Quốc.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "图书馆",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "查",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一些有关中国经济的资料",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我在网上查到了那个公司的有关情况。",
+                "pinyin": "wǒ zài wǎngshàng chádào le nàge gōngsī de yǒuguān qíngkuàng.",
+                "meaning": "Tôi đã tra trên mạng được tình hình liên quan của công ty đó.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "在网上",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "查到",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "那个公司的有关情况",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "张教授要开办一个有关国际关系的讲座。",
+                "pinyin": "zhāng jiàoshòu yào kāibàn yīgè yǒuguān guójì guānxì de jiǎngzuò.",
+                "meaning": "Giáo sư Trương muốn mở một buổi giảng về quan hệ quốc tế.",
+                "segments": [
+                  {
+                    "text": "张教授",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "要",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "开办",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一个有关国际关系的讲座",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          },
+          {
+            "page": 153,
+            "title": "有关 (tiếp theo)",
+            "explanation": "B. 有关系（与“无关”相对），前边与“和”、“跟”、“与”、“同”等相呼应。\n“有关” means “have something to do with” (antonym of “have nothing to do with”). It is used correspondingly with the preceding words such as “和”, “跟”, “与”, “同”, etc.\nCó quan hệ (trái nghĩa với “无关”). Kết hợp chặt chẽ với “和”, “跟”, “与”, “同” ở phía trước.",
+            "examples": [
+              {
+                "hanzi": "发生环境污染问题与他们厂不重视环境保护有关。",
+                "pinyin": "fāshēng huánjìng wūrǎn wèntí yǔ tāmen chǎng bù zhòngshì huánjìng bǎohù yǒuguān.",
+                "meaning": "Việc xảy ra vấn đề ô nhiễm môi trường có liên quan đến việc nhà máy của họ không coi trọng việc bảo vệ môi trường.",
+                "segments": [
+                  {
+                    "text": "发生环境污染问题",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "与",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "他们厂不重视环境保护",
+                    "role": "object"
+                  },
+                  {
+                    "text": "有关",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这件事跟他无关。",
+                "pinyin": "zhè jiàn shì gēn tā wúguān.",
+                "meaning": "Việc này không liên quan gì đến anh ấy.",
+                "segments": [
+                  {
+                    "text": "这件事",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "跟他",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "无关",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他学习成绩不好，跟他经常不上课有关。",
+                "pinyin": "tā xuéxí chéngjī bù hǎo, gēn tā jīngcháng bù shàngkè yǒuguān.",
+                "meaning": "Kết quả học tập của anh ấy không tốt có liên quan đến việc anh ấy thường xuyên không lên lớp.",
+                "segments": [
+                  {
+                    "text": "他学习成绩不好",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "跟他经常不上课",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "有关",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i02"
+          },
+          {
+            "page": 153,
+            "title": "不是……，而是……",
+            "explanation": "not ..., but ... Không phải...; mà là...\n“而”前后两部分一否定一肯定，对比说明一件事或一件事的两个方面。\nThe part before “而” is negative, and the part after it is affirmative; the phrase is used to explain two things in contrast or the two sides of the same thing.\nTrước và sau “而” là 2 thành phần (bộ phận) một phủ định, một khẳng định để so sánh nói rõ về một sự việc hoặc hai mặt của một sự việc.",
+            "examples": [
+              {
+                "hanzi": "新时代网校不是只学电脑，而是通过电脑，在多媒体的环境下，学习各种现代科学文化知识。",
+                "pinyin": "xīn shídài wǎngxiào bù shì zhǐ xué diànnǎo, ér shì tōngguò diànnǎo, zài duōméitǐ de huánjìng xià, xuéxí gèzhǒng xiàndài kēxué wénhuà zhīshì.",
+                "meaning": "Trường học mạng thời đại mới không chỉ học máy tính, mà là thông qua máy tính, trong môi trường đa phương tiện, học tập các loại tri thức văn hóa khoa học hiện đại.",
+                "segments": [
+                  {
+                    "text": "新时代网校",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "只学电脑",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "而是",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "通过电脑，在多媒体的环境下，学习各种现代科学文化知识",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这不是一件小事，而是一件与国家未来发展有关的大事。",
+                "pinyin": "zhè bù shì yī jiàn xiǎoshì, ér shì yī jiàn yǔ guójiā wèilái fāzhǎn yǒuguān de dàshì.",
+                "meaning": "Đây không phải là một việc nhỏ, mà là một việc lớn có liên quan đến sự phát triển tương lai của đất nước.",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一件小事",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "而是",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一件与国家未来发展有关的大事",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "不是我不愿意去，而是没有时间。",
+                "pinyin": "bù shì wǒ bù yuànyì qù, ér shì méiyǒu shíjiān.",
+                "meaning": "Không phải tôi không muốn đi, mà là không có thời gian.",
+                "segments": [
+                  {
+                    "text": "不是我不愿意去",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "而是",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "没有时间",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这不是他一个人的意见，而是大家讨论决定的。",
+                "pinyin": "zhè bù shì tā yīgè rén de yìjiàn, ér shì dàjiā tǎolùn juédìng de.",
+                "meaning": "Đây không phải là ý kiến của một mình anh ấy, mà là do mọi người thảo luận quyết định.",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "他一个人的意见",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "而是",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "大家讨论决定的",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i03"
+          },
+          {
+            "page": 153,
+            "title": "适合",
+            "explanation": "suit Phù hợp, thích hợp\n符合实际情况或客观要求，可带名词、代词、动词、小句作宾语。可带“了”。可受程度副词修饰，不能重叠。\n“适合” means “to have the right qualities”, “be the right kind for”, “be appropriate for” or “be suitable to”. The word may take a noun, pronoun, verb or clause as its object. It may take “了” and may be modified by an adverb indicating degree such as “很”. It cannot be reduplicated.\n“适合” phù hợp với tình hình thực tế hoặc yêu cầu khách quan. Có thể mang danh từ, đại từ, động từ, cụm chủ vị làm tân ngữ, có thể mang “了”. Có thể nhận sự tu sức của phó từ chỉ mức độ, không thể lặp lại.",
+            "examples": [
+              {
+                "hanzi": "学生可以按照自己的意愿，随心所欲地选择适合自己程度的教材和自己喜欢的教师。",
+                "pinyin": "xuéshēng kěyǐ ànzhào zìjǐ de yìyuàn, suíxīnsuǒyù de xuǎnzé shìhé zìjǐ chéngdù de jiàocái hé zìjǐ xǐhuān de jiàoshī.",
+                "meaning": "Học sinh có thể theo ý nguyện của mình, tùy ý lựa chọn giáo trình phù hợp với trình độ của mình và giáo viên mình yêu thích.",
+                "segments": [
+                  {
+                    "text": "学生",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "可以按照自己的意愿，随心所欲地选择",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "适合自己程度的教材和自己喜欢的教师",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这本书适合不适合学生的水平？",
+                "pinyin": "zhè běn shū shìhé bù shìhé xuéshēng de shuǐpíng?",
+                "meaning": "Cuốn sách này có phù hợp với trình độ của học sinh hay không?",
+                "segments": [
+                  {
+                    "text": "这本书",
+                    "role": "other"
+                  },
+                  {
+                    "text": "适合",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "适合",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "学生的水平",
+                    "role": "object"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这个菜很适合我的口味。",
+                "pinyin": "zhège cài hěn shìhé wǒ de kǒuwèi.",
+                "meaning": "Món ăn này rất hợp khẩu vị của tôi.",
+                "segments": [
+                  {
+                    "text": "这个菜",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "适合",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我的口味",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这儿的气候不适合种这种花。",
+                "pinyin": "zhèr de qìhòu bù shìhé zhǒng zhè zhǒng huā.",
+                "meaning": "Khí hậu ở đây không thích hợp trồng loại hoa này.",
+                "segments": [
+                  {
+                    "text": "这儿的气候",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "适合",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "种这种花",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i04"
+          },
+          {
+            "page": 154,
+            "title": "通过",
+            "explanation": "pass through/ through Thông qua A. (动) 从一端或一侧到另一端或另一侧，带处所宾语。As a verb, “通过” means to go from one end (or one side) to the other end (or the other side). It is followed by the words denoting places. (Động từ) từ một đầu này hoặc bên này đến một đầu kia hoặc bên kia. Mang tân ngữ chỉ nơi chốn.",
+            "examples": [
+              {
+                "hanzi": "从这儿到那儿去，必须通过这座桥。",
+                "pinyin": "cóng zhèr dào nàr qù, bìxū tōngguò zhè zuò qiáo.",
+                "meaning": "Từ đây sang đó, nhất định phải đi qua cây cầu này.",
+                "segments": [
+                  {
+                    "text": "从这儿到那儿去",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "必须",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "通过",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "这座桥",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i05"
+          },
+          {
+            "page": 154,
+            "title": "通过 (tiếp theo)",
+            "explanation": "B. (介) 引进动作的媒介或手段，可用在主语前。As a preposition, “通过” means “by means of” or “because of”, and is used before the subjects. (Giới tử) đưa ra vật trung gian hay phương thức của động tác. Có thể dùng trước chủ ngữ.",
+            "examples": [
+              {
+                "hanzi": "新时代网校不是只学电脑，而是通过电脑，在多媒体的环境下，学习各种现代科学文化知识。",
+                "pinyin": "xīn shídài wǎngxiào bù shì zhǐ xué diànnǎo, ér shì tōngguò diànnǎo, zài duōméitǐ de huánjìng xià, xuéxí gèzhǒng xiàndài kēxué wénhuà zhīshì.",
+                "meaning": "Trường học mạng thời đại mới không chỉ học máy tính, mà là thông qua máy tính, trong môi trường đa phương tiện, học tập các loại tri thức văn hóa khoa học hiện đại.",
+                "segments": [
+                  {
+                    "text": "新时代网校",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "只学电脑",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "而是",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "通过电脑，在多媒体的环境下，学习各种现代科学文化知识",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "两国领导人通过翻译谈了一个多小时。",
+                "pinyin": "liǎng guó lǐngdǎorén tōngguò fānyì tán le yīgè duō xiǎoshí.",
+                "meaning": "Lãnh đạo hai nước thông qua phiên dịch nói chuyện hơn một tiếng đồng hồ.",
+                "segments": [
+                  {
+                    "text": "两国领导人",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "通过翻译",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "谈",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一个多小时",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "通过半年多的学习，我已经能用汉语跟中国人谈话了。",
+                "pinyin": "tōngguò bànnián duō de xuéxí, wǒ yǐjīng néng yòng hànyǔ gēn zhōngguó rén tánhuà le.",
+                "meaning": "Thông qua hơn nửa năm học tập, tôi đã có thể dùng tiếng Trung nói chuyện với người Trung Quốc rồi.",
+                "segments": [
+                  {
+                    "text": "通过半年多的学习",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "已经",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "能",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "用汉语跟中国人谈话",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "通过小田的介绍我认识了小张。",
+                "pinyin": "tōngguò xiǎotián de jièshào wǒ rènshi le xiǎozhāng.",
+                "meaning": "Thông qua sự giới thiệu của Tiểu Điền, tôi đã quen Tiểu Trương.",
+                "segments": [
+                  {
+                    "text": "通过小田的介绍",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "认识",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "小张",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i06"
+          },
+          {
+            "page": 154,
+            "title": "为……而……",
+            "explanation": "for the purpose of... (so) ... vì… mà…\n“为”后边表示该动作的目的，“而”后边表示某动作。\n“为” explains the purpose of an act; “而” tells the act proper.\nSau “为” biểu thị mục đích của động tác, sau “而” biểu thị động tác nào đó.",
+            "examples": [
+              {
+                "hanzi": "作为一个从事远程教育的教师，我为自己培养了无数学生而感到自豪。",
+                "pinyin": "zuòwéi yīgè cóngshì yuǎnchéng jiàoyù de jiàoshī, wǒ wèi zìjǐ péiyǎng le wúshù xuéshēng ér gǎndào zìháo.",
+                "meaning": "Là một giáo viên làm công tác giáo dục từ xa, tôi cảm thấy tự hào vì bản thân đã đào tạo được vô số học sinh.",
+                "segments": [
+                  {
+                    "text": "作为一个从事远程教育的教师",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "为",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "自己培养了无数学生",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "而",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "感到自豪",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他为以后在中国开展业务而来学习汉语。",
+                "pinyin": "tā wèi yǐhòu zài zhōngguó kāizhǎn yèwù ér lái xuéxí hànyǔ.",
+                "meaning": "Anh ấy vì sau này phát triển nghiệp vụ ở Trung Quốc mà đến học tiếng Hán.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "为以后在中国开展业务",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "而",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "来学习汉语",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我是为开办公司而来的。",
+                "pinyin": "wǒ shì wèi kāibàn gōngsī ér lái de.",
+                "meaning": "Tôi là vì mở công ty mà đến.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "为开办公司",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "而",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "来的",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们是为查清这个问题而来找你的。",
+                "pinyin": "wǒmen shì wèi cháqīng zhège wèntí ér lái zhǎo nǐ de.",
+                "meaning": "Chúng tôi là vì làm rõ vấn đề này mà đến tìm bạn.",
+                "segments": [
+                  {
+                    "text": "我们是",
+                    "role": "other"
+                  },
+                  {
+                    "text": "为",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "查清这个问题",
+                    "role": "other"
+                  },
+                  {
+                    "text": "而",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "来找你的。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i07"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          152,
+          153,
+          154
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm - Phân biệt âm, thanh điệu",
+        "sourceHeading": "练习 语音 辨音辨调",
+        "origin": "source",
+        "instructions": "Phân biệt âm, thanh điệu",
+        "items": [
+          {
+            "page": 155,
+            "columns": [
+              "Từ 1",
+              "Pinyin 1",
+              "Từ 2",
+              "Pinyin 2"
+            ],
+            "rows": [
+              [
+                "同行",
+                "tóngháng",
+                "懂行",
+                "dǒngháng"
+              ],
+              [
+                "信息",
+                "xìnxī",
+                "欣喜",
+                "xīnxǐ"
+              ],
+              [
+                "原子",
+                "yuánzǐ",
+                "院子",
+                "yuànzi"
+              ],
+              [
+                "意愿",
+                "yìyuàn",
+                "医院",
+                "yīyuàn"
+              ],
+              [
+                "作为",
+                "zuòwéi",
+                "座位",
+                "zuòwèi"
+              ],
+              [
+                "无数",
+                "wúshù",
+                "武术",
+                "wǔshù"
+              ],
+              [
+                "之间",
+                "zhījiān",
+                "只见",
+                "zhǐjiàn"
+              ]
+            ],
+            "id": "b07-i01"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          155
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Đọc thành tiếng tục ngữ",
+        "sourceHeading": "朗读 Read out the following proverbs",
+        "origin": "source",
+        "instructions": "Đọc thành tiếng các câu tục ngữ sau",
+        "items": [
+          {
+            "page": 155,
+            "hanzi": "机不可失，时不再来。",
+            "pinyin": "Jī bù kě shī, shí bú zài lái.",
+            "meaning": "Cơ hội không thể mất, thời gian không trở lại. (Cơ hội hiếm có, thời gian không quay lại).",
+            "id": "b08-i01"
+          },
+          {
+            "page": 155,
+            "hanzi": "己所不欲，勿施于人。",
+            "pinyin": "Jǐ suǒ bú yù, wù shī yú rén.",
+            "meaning": "Điều mình không muốn, thì đừng làm cho người.",
+            "id": "b08-i02"
+          },
+          {
+            "page": 155,
+            "hanzi": "不怕慢，只怕站。",
+            "pinyin": "Bú pà màn, zhǐ pà zhàn.",
+            "meaning": "Không sợ chậm, chỉ sợ đứng (dừng lại).",
+            "id": "b08-i03"
+          },
+          {
+            "page": 155,
+            "hanzi": "近朱者赤，近墨者黑。",
+            "pinyin": "Jìn zhū zhě chì, jìn mò zhě hēi.",
+            "meaning": "Gần mực thì đen, gần đèn thì rạng.",
+            "id": "b08-i04"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          155
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Đọc các cụm từ sau",
+        "sourceHeading": "词语 Read out the following phrases",
+        "origin": "source",
+        "instructions": "Đọc các cụm từ sau",
+        "items": [
+          {
+            "page": 155,
+            "hanzi": "工业信息",
+            "pinyin": "gōngyè xìnxī",
+            "meaning": "Thông tin công nghiệp",
+            "id": "b09-i01"
+          },
+          {
+            "page": 155,
+            "hanzi": "农业信息",
+            "pinyin": "nóngyè xìnxī",
+            "meaning": "Thông tin nông nghiệp",
+            "id": "b09-i02"
+          },
+          {
+            "page": 155,
+            "hanzi": "得到信息",
+            "pinyin": "dédào xìnxī",
+            "meaning": "Nhận được thông tin",
+            "id": "b09-i03"
+          },
+          {
+            "id": "b09-i04",
+            "page": 156,
+            "hanzi": "有关问题",
+            "pinyin": "yǒuguān wèntí",
+            "meaning": "vấn đề liên quan"
+          },
+          {
+            "id": "b09-i05",
+            "page": 156,
+            "hanzi": "有关国家",
+            "pinyin": "yǒuguān guójiā",
+            "meaning": "quốc gia liên quan"
+          },
+          {
+            "id": "b09-i06",
+            "page": 156,
+            "hanzi": "有关情况",
+            "pinyin": "yǒuguān qíngkuàng",
+            "meaning": "tình hình liên quan"
+          },
+          {
+            "id": "b09-i07",
+            "page": 156,
+            "hanzi": "很遗憾",
+            "pinyin": "hěn yíhàn",
+            "meaning": "rất đáng tiếc"
+          },
+          {
+            "id": "b09-i08",
+            "page": 156,
+            "hanzi": "真遗憾",
+            "pinyin": "zhēn yíhàn",
+            "meaning": "thật đáng tiếc"
+          },
+          {
+            "id": "b09-i09",
+            "page": 156,
+            "hanzi": "非常遗憾",
+            "pinyin": "fēicháng yíhàn",
+            "meaning": "vô cùng đáng tiếc"
+          },
+          {
+            "id": "b09-i10",
+            "page": 156,
+            "hanzi": "增进友谊",
+            "pinyin": "zēngjìn yǒuyì",
+            "meaning": "tăng cường tình hữu nghị"
+          },
+          {
+            "id": "b09-i11",
+            "page": 156,
+            "hanzi": "增进了解",
+            "pinyin": "zēngjìn liǎojiě",
+            "meaning": "tăng cường sự hiểu biết"
+          },
+          {
+            "id": "b09-i12",
+            "page": 156,
+            "hanzi": "增进团结",
+            "pinyin": "zēngjìn tuánjié",
+            "meaning": "tăng cường đoàn kết"
+          },
+          {
+            "id": "b09-i13",
+            "page": 156,
+            "hanzi": "选择学校",
+            "pinyin": "xuǎnzé xuéxiào",
+            "meaning": "chọn trường"
+          },
+          {
+            "id": "b09-i14",
+            "page": 156,
+            "hanzi": "选择专业",
+            "pinyin": "xuǎnzé zhuānyè",
+            "meaning": "chọn chuyên ngành"
+          },
+          {
+            "id": "b09-i15",
+            "page": 156,
+            "hanzi": "选择工作",
+            "pinyin": "xuǎnzé gōngzuò",
+            "meaning": "chọn công việc"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          155,
+          156
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền vào chỗ trống",
+        "sourceHeading": "选词填空",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp trong bảng điền vào chỗ trống.",
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "选择"
+          },
+          {
+            "id": "w2",
+            "text": "遗憾"
+          },
+          {
+            "id": "w3",
+            "text": "作为"
+          },
+          {
+            "id": "w4",
+            "text": "有关"
+          },
+          {
+            "id": "w5",
+            "text": "自豪"
+          },
+          {
+            "id": "w6",
+            "text": "开办"
+          },
+          {
+            "id": "w7",
+            "text": "增进"
+          },
+          {
+            "id": "w8",
+            "text": "申请"
+          },
+          {
+            "id": "w9",
+            "text": "按照"
+          },
+          {
+            "id": "w10",
+            "text": "无数"
+          },
+          {
+            "id": "w11",
+            "text": "信息"
+          },
+          {
+            "id": "w12",
+            "text": "之间"
+          }
+        ],
+        "items": [
+          {
+            "page": 156,
+            "prompt": "我们已经进入了一个______时代。",
+            "answer": [
+              "信息"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i01"
+          },
+          {
+            "page": 156,
+            "prompt": "我对______多媒体的知识知道得还不太多。",
+            "answer": [
+              "有关"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i02"
+          },
+          {
+            "page": 156,
+            "prompt": "______学校的要求，我们不但要学习汉语，还要学习中国文化。",
+            "answer": [
+              "按照"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i03"
+          },
+          {
+            "page": 156,
+            "prompt": "一个人的一生都在______，选择学校、选择工作、选择爱人等。",
+            "answer": [
+              "选择"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i04"
+          },
+          {
+            "page": 156,
+            "prompt": "我已经向学校提出______，想再延长一年。",
+            "answer": [
+              "申请"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i05"
+          },
+          {
+            "page": 156,
+            "prompt": "______一个大夫，我要对病人负责。",
+            "answer": [
+              "作为"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i06"
+          },
+          {
+            "page": 156,
+            "prompt": "这个大学已经有一百多年的历史了，一百多年来他们为社会培养了______人才。",
+            "answer": [
+              "无数"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i07"
+          },
+          {
+            "page": 156,
+            "prompt": "我为有这样的学生而感到______。",
+            "answer": [
+              "自豪"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i08"
+          },
+          {
+            "page": 156,
+            "prompt": "这次回国，没有见到我的导师张教授，感到十分______。",
+            "answer": [
+              "遗憾"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i09"
+          },
+          {
+            "page": 156,
+            "prompt": "我们学校暑假______了一个科技夏令营。",
+            "answer": [
+              "开办"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i10"
+          },
+          {
+            "page": 156,
+            "prompt": "我们想通过这种方式______同学们之间的了解和友谊。",
+            "answer": [
+              "增进"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i11"
+          },
+          {
+            "page": 156,
+            "prompt": "我们两国人民______有着传统友谊。",
+            "answer": [
+              "之间"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i12"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          156
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Hoàn thành câu",
+        "sourceHeading": "4 完成句子 Complete the following sentences",
+        "origin": "source",
+        "instructions": "Hoàn thành câu bằng từ gợi ý; đáp án chỉ là ví dụ.",
+        "items": [
+          {
+            "page": 156,
+            "prompt": "这封信我已经贴好邮票了，你______。（只需）",
+            "answerSource": "open-ended",
+            "id": "b11-i01",
+            "answer": [
+              "只需把它投进邮筒就行了"
+            ]
+          },
+          {
+            "page": 157,
+            "prompt": "我每天都会接到许多电子邮件，______。（其中）",
+            "answerSource": "open-ended",
+            "id": "b11-i02",
+            "answer": [
+              "其中有几封是朋友发来的"
+            ]
+          },
+          {
+            "page": 157,
+            "prompt": "我来这儿不是只学语言，______。（而是）",
+            "answerSource": "open-ended",
+            "id": "b11-i03",
+            "answer": [
+              "而是想通过学习语言进一步了解这里的文化"
+            ]
+          },
+          {
+            "page": 157,
+            "prompt": "______，我为自己没能参加这次比赛而感到难过。（作为）",
+            "answerSource": "open-ended",
+            "id": "b11-i04",
+            "answer": [
+              "作为一名运动员"
+            ]
+          },
+          {
+            "page": 157,
+            "prompt": "我______，也没有读过他的书。（既）",
+            "answerSource": "open-ended",
+            "id": "b11-i05",
+            "answer": [
+              "既没有见过他"
+            ]
+          },
+          {
+            "page": 157,
+            "prompt": "他的性格______。（适合）",
+            "answerSource": "open-ended",
+            "id": "b11-i06",
+            "answer": [
+              "很适合做老师"
+            ]
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          156,
+          157
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "5 完成会话 Complete the following dialogues",
+        "origin": "source",
+        "instructions": "Hoàn thành hội thoại",
+        "items": [
+          {
+            "page": 157,
+            "prompt": "1) A: 按照学校的要求，你每周应该上多少节必修课？\n   B: ______。",
+            "answerSource": "open-ended",
+            "id": "b12-i01",
+            "answer": [
+              "我每周应该上二十节必修课"
+            ]
+          },
+          {
+            "page": 157,
+            "prompt": "2) A: 中国有多少大学？\n   B: 一千多所吧，______。（其中）",
+            "answerSource": "open-ended",
+            "id": "b12-i02",
+            "answer": [
+              "其中有不少大学招收外国留学生"
+            ]
+          },
+          {
+            "page": 157,
+            "prompt": "3) A: 你 HSK 考得怎么样？\n   B: 还可以，______。（通过）",
+            "answerSource": "open-ended",
+            "id": "b12-i03",
+            "answer": [
+              "我已经通过了考试"
+            ]
+          },
+          {
+            "page": 157,
+            "prompt": "4) A: 你现在的听力水平比过去有很大提高。\n   B: 哪里，我觉得有的音和声调______。（分辨）",
+            "answerSource": "open-ended",
+            "id": "b12-i04",
+            "answer": [
+              "我还是分辨不清"
+            ]
+          },
+          {
+            "page": 157,
+            "prompt": "5) A: 来中国以后都去过什么地方？\n   B: 我这个人不爱动，来中国半年多了，______。（既……也……）",
+            "answerSource": "open-ended",
+            "id": "b12-i05",
+            "answer": [
+              "既没去过上海，也没去过西安"
+            ]
+          },
+          {
+            "page": 157,
+            "prompt": "6) A: 学校组织我们去西安旅行，你报名了吗？\n   B: 报了，我觉得这样的活动可以______，所以我很愿意参加。（增进）",
+            "answerSource": "open-ended",
+            "id": "b12-i06",
+            "answer": [
+              "增进同学之间的友谊"
+            ]
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          157
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "ordering",
+        "title": "Sắp xếp câu thành đoạn văn",
+        "sourceHeading": "6 连句成段 Link the following sentences into paragraphs",
+        "origin": "source",
+        "instructions": "Sắp xếp câu thành đoạn văn",
+        "items": [
+          {
+            "page": 158,
+            "prompt": "(1) A. 但应当看到网络发展的前途是不可限量的\nB. 虽然目前世界各国都还没有达到人人上网的程度\nC. 网络是当今社会通讯交流的工具\nD. 虽然有的地区因为经济落后还没有享受到网络所带来的便利",
+            "options": [
+              {
+                "id": "A",
+                "text": "但应当看到网络发展的前途是不可限量的"
+              },
+              {
+                "id": "B",
+                "text": "虽然目前世界各国都还没有达到人人上网的程度"
+              },
+              {
+                "id": "C",
+                "text": "网络是当今社会通讯交流的工具"
+              },
+              {
+                "id": "D",
+                "text": "虽然有的地区因为经济落后还没有享受到网络所带来的便利"
+              }
+            ],
+            "answer": [
+              "C",
+              "D",
+              "B",
+              "A"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 215,
+            "id": "b13-i01"
+          },
+          {
+            "page": 158,
+            "prompt": "(2) A. 你甚至可以不用出国，就能买到法国香水\nB. 在现代社会中，它带给我们的便利是巨大的，没有使用过互联网的人，很难想象网络的好处\nC. 你能够在网上发信、读书、看报、进行网络购物或网络办公\nD. 互联网（hùliánwǎng：Internet）就像传说中的百宝箱",
+            "options": [
+              {
+                "id": "A",
+                "text": "你甚至可以不用出国，就能买到法国香水"
+              },
+              {
+                "id": "B",
+                "text": "在现代社会中，它带给我们的便利是巨大的，没有使用过互联网的人，很难想象网络的好处"
+              },
+              {
+                "id": "C",
+                "text": "你能够在网上发信、读书、看报、进行网络购物或网络办公"
+              },
+              {
+                "id": "D",
+                "text": "互联网（hùliánwǎng：Internet）就像传说中的百宝箱"
+              }
+            ],
+            "answer": [
+              "D",
+              "C",
+              "A",
+              "B"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 215,
+            "id": "b13-i02"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          158
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "7 改错句 Correct the sentences",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 158,
+            "prompt": "(1) 昨天我去看京剧，连半支歌也听不懂。",
+            "answerSource": "source-key",
+            "id": "b14-i01",
+            "answer": [
+              "昨天我去看京剧，连一句也听不懂。"
+            ],
+            "answerPage": 215
+          },
+          {
+            "page": 158,
+            "prompt": "(2) 我的发烧终于好了点儿。",
+            "answerSource": "source-key",
+            "id": "b14-i02",
+            "answer": [
+              "我终于退烧了。",
+              "我的烧终于退了。"
+            ],
+            "answerPage": 215
+          },
+          {
+            "page": 158,
+            "prompt": "(3) 作业难得我直有头疼。",
+            "answerSource": "source-key",
+            "id": "b14-i03",
+            "answer": [
+              "作业难得我直头疼。"
+            ],
+            "answerPage": 215
+          },
+          {
+            "page": 158,
+            "prompt": "(4) 北京的公共汽车总是很挤满。",
+            "answerSource": "source-key",
+            "id": "b14-i04",
+            "answer": [
+              "北京的公共汽车总是很挤。"
+            ],
+            "answerPage": 215
+          },
+          {
+            "page": 158,
+            "prompt": "(5) 每个月的最后我都没有了我的钱。",
+            "answerSource": "source-key",
+            "id": "b14-i05",
+            "answer": [
+              "每个月末我的钱都花光了。"
+            ],
+            "answerPage": 215
+          },
+          {
+            "page": 159,
+            "prompt": "(6) 你把这篇课文看得懂吗？",
+            "answerSource": "source-key",
+            "id": "b14-i06",
+            "answer": [
+              "这篇课文你看得懂吗？"
+            ],
+            "answerPage": 215
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          158,
+          159
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Diễn đạt theo tình huống dưới đây",
+        "sourceHeading": "8 情景表达 Language and context",
+        "origin": "source",
+        "instructions": "Diễn đạt theo tình huống dưới đây",
+        "items": [
+          {
+            "page": 159,
+            "prompt": "A. 下列句子在什么情况下说？\n(1) 我为他的做法感到遗憾。\n(2) 他为有这样的朋友感到自豪。",
+            "answerSource": "model-suggested",
+            "id": "b15-i01",
+            "answer": [
+              "（1）看到朋友采取了自己认为不妥的做法，又觉得可惜时。（2）朋友取得好成绩或做了值得称赞的事时。"
+            ]
+          },
+          {
+            "page": 159,
+            "prompt": "B. 下列情景怎么说？\n(1) 在中国银行自动取款机前，有人不会用，你怎么告诉他？（把，只需，按）\n(2) 你想在网上查找今天《人民日报》有什么消息，但不知道它的网址，怎么问？",
+            "answerSource": "model-suggested",
+            "id": "b15-i02",
+            "answer": [
+              "（1）先把银行卡插进去，然后只需按屏幕上的提示操作就行了。（2）请问，《人民日报》的网址是什么？我想看看今天的新闻。"
+            ]
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          159
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền từ vào chỗ trống",
+        "sourceHeading": "9 综合填空 Fill in the blanks",
+        "origin": "source",
+        "instructions": "Điền từ vào chỗ trống",
+        "items": [
+          {
+            "page": 159,
+            "prompt": "我上网已经差不多半年①______。与很多人不同，我上网完全是②______了与在国外留学的先生通信。以前，我们总是每周写一封信，③______投进邮箱的那一天起，就得等十几天。等信到了，上面的新闻也变④______旧闻了。\n有了电子邮件真是太方便⑤______，最大的好处是快。有时我们刚关⑥______电脑，突然觉得还有什么话没讲完，就又打开电脑，再写一封。\n每⑦______过年过节，我还可以收到很多学生从世界各国发⑧______的贺卡，听着音乐、读着那些温暖的话语，你会感到，网络世界真是有无穷的乐趣。",
+            "answerSource": "source-key",
+            "id": "b16-i01",
+            "answer": [
+              "了",
+              "为",
+              "从",
+              "成",
+              "了",
+              "上",
+              "到/逢",
+              "来"
+            ],
+            "answerPage": 215
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          159
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 148,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 149,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 150,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 151,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 152,
+        "blockIds": [
+          "b04",
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 153,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 154,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 155,
+        "blockIds": [
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 156,
+        "blockIds": [
+          "b09",
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 157,
+        "blockIds": [
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 158,
+        "blockIds": [
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 159,
+        "blockIds": [
+          "b14",
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v6/l23",
+    "sourceSha256": "995926975981c7489436f62399f809139dab7229cc3d253e12d778a70f07d8c4",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 255925,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 8095,
+        "endMs": 24935,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 25975,
+        "endMs": 53355,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 54875,
+        "endMs": 62725,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 62938,
+        "endMs": 102151,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 102895,
+        "endMs": 160535,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 161915,
+        "endMs": 185505,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 186515,
+        "endMs": 251235,
+        "tokens": []
+      },
+      {
+        "itemId": "b08-i02",
+        "startMs": 466285,
+        "endMs": 469580,
+        "tokens": []
+      },
+      {
+        "itemId": "b08-i03",
+        "startMs": 470915,
+        "endMs": 473255,
+        "tokens": [
+          {
+            "text": "不",
+            "pinyin": "Bú",
+            "startMs": 470915,
+            "endMs": 471140
+          },
+          {
+            "text": "怕",
+            "pinyin": "pà",
+            "startMs": 471140,
+            "endMs": 471480
+          },
+          {
+            "text": "慢",
+            "pinyin": "màn",
+            "startMs": 471480,
+            "endMs": 471780
+          },
+          {
+            "text": "只",
+            "pinyin": "zhǐ",
+            "startMs": 472320,
+            "endMs": 472480
+          },
+          {
+            "text": "怕",
+            "pinyin": "pà",
+            "startMs": 472480,
+            "endMs": 472780
+          },
+          {
+            "text": "站",
+            "pinyin": "zhàn",
+            "startMs": 472780,
+            "endMs": 473080
+          }
+        ]
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {},
+  "notes": {},
+  "approvals": {
+    "b13-i01": {
+      "itemId": "b13-i01",
+      "mode": "ordering",
+      "sourcePage": 215,
+      "expected": [
+        [
+          "C"
+        ],
+        [
+          "D"
+        ],
+        [
+          "B"
+        ],
+        [
+          "A"
+        ]
+      ],
+      "fingerprint": "[\"b13\",\"ordering\",\"b13-i01\",158,\"(1) A. 但应当看到网络发展的前途是不可限量的\\nB. 虽然目前世界各国都还没有达到人人上网的程度\\nC. 网络是当今社会通讯交流的工具\\nD. 虽然有的地区因为经济落后还没有享受到网络所带来的便利\",null,[{\"id\":\"A\",\"text\":\"但应当看到网络发展的前途是不可限量的\"},{\"id\":\"B\",\"text\":\"虽然目前世界各国都还没有达到人人上网的程度\"},{\"id\":\"C\",\"text\":\"网络是当今社会通讯交流的工具\"},{\"id\":\"D\",\"text\":\"虽然有的地区因为经济落后还没有享受到网络所带来的便利\"}],null,[\"C\",\"D\",\"B\",\"A\"],\"source-key\",215]"
+    },
+    "b13-i02": {
+      "itemId": "b13-i02",
+      "mode": "ordering",
+      "sourcePage": 215,
+      "expected": [
+        [
+          "D"
+        ],
+        [
+          "C"
+        ],
+        [
+          "A"
+        ],
+        [
+          "B"
+        ]
+      ],
+      "fingerprint": "[\"b13\",\"ordering\",\"b13-i02\",158,\"(2) A. 你甚至可以不用出国，就能买到法国香水\\nB. 在现代社会中，它带给我们的便利是巨大的，没有使用过互联网的人，很难想象网络的好处\\nC. 你能够在网上发信、读书、看报、进行网络购物或网络办公\\nD. 互联网（hùliánwǎng：Internet）就像传说中的百宝箱\",null,[{\"id\":\"A\",\"text\":\"你甚至可以不用出国，就能买到法国香水\"},{\"id\":\"B\",\"text\":\"在现代社会中，它带给我们的便利是巨大的，没有使用过互联网的人，很难想象网络的好处\"},{\"id\":\"C\",\"text\":\"你能够在网上发信、读书、看报、进行网络购物或网络办公\"},{\"id\":\"D\",\"text\":\"互联网（hùliánwǎng：Internet）就像传说中的百宝箱\"}],null,[\"D\",\"C\",\"A\",\"B\"],\"source-key\",215]"
+    }
+  }
+}

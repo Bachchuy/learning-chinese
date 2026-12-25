@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v2/l23",
+  "sourceSha256": "fb0613002b1176543dce785d52fb965dade233b3c7f0f583570be514969d4a6b",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 101322,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 18235,
+      "endMs": 20600,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 21845,
+      "endMs": 22440,
+      "tokens": [
+        {
+          "text": "有",
+          "pinyin": "Yǒu",
+          "startMs": 21845,
+          "endMs": 22220
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 23805,
+      "endMs": 25285,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 26465,
+      "endMs": 28300,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 29445,
+      "endMs": 30740,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 32115,
+      "endMs": 34180,
+      "tokens": [
+        {
+          "text": "不",
+          "pinyin": "Bù",
+          "startMs": 32140,
+          "endMs": 32300
+        },
+        {
+          "text": "远",
+          "pinyin": "yuǎn",
+          "startMs": 32300,
+          "endMs": 32640
+        },
+        {
+          "text": "很",
+          "pinyin": "Hěn",
+          "startMs": 33400,
+          "endMs": 33740
+        },
+        {
+          "text": "近",
+          "pinyin": "jìn",
+          "startMs": 33740,
+          "endMs": 34080
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 35455,
+      "endMs": 38350,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 39535,
+      "endMs": 43130,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 52595,
+      "endMs": 57620,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 58925,
+      "endMs": 66175,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 67755,
+      "endMs": 69480,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 70435,
+      "endMs": 74410,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 75715,
+      "endMs": 76830,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 78075,
+      "endMs": 92240,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 93145,
+      "endMs": 94240,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i08",
+      "startMs": 95145,
+      "endMs": 96090,
+      "tokens": []
+    }
+  ]
+}

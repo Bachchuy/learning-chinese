@@ -1,0 +1,2250 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v2/l20",
+    "titleHanzi": "祝你生日快乐",
+    "titleVi": "Chúc bạn sinh nhật vui vẻ",
+    "pdfStart": 66,
+    "pdfEnd": 79,
+    "goals": [
+      "Hỏi và nói về năm, tháng, ngày sinh nhật",
+      "Hỏi và nói về tuổi tác",
+      "Sử dụng câu vị ngữ danh từ"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Text - Bài đọc",
+        "items": [
+          {
+            "page": 66,
+            "speaker": "A",
+            "hanzi": "你哪一年大学毕业？",
+            "pinyin": "Nǐ nǎ yì nián dàxué bìyè?",
+            "id": "b01-i01",
+            "meaning": "Bạn tốt nghiệp đại học năm nào?"
+          },
+          {
+            "page": 66,
+            "speaker": "B",
+            "hanzi": "明年。你呢？",
+            "pinyin": "Míngnián. Nǐ ne?",
+            "id": "b01-i02",
+            "meaning": "Năm sau. Còn bạn?"
+          },
+          {
+            "page": 66,
+            "speaker": "A",
+            "hanzi": "我后年。你今年多大？",
+            "pinyin": "Wǒ hòunián. Nǐ jīnnián duō dà?",
+            "id": "b01-i03",
+            "meaning": "Tôi năm sau nữa (năm kia). Năm nay bạn bao nhiêu tuổi?"
+          },
+          {
+            "page": 66,
+            "speaker": "B",
+            "hanzi": "我二十一岁。",
+            "pinyin": "Wǒ èrshíyī suì.",
+            "id": "b01-i04",
+            "meaning": "Tôi hai mươi mốt tuổi."
+          },
+          {
+            "page": 66,
+            "speaker": "A",
+            "hanzi": "属什么的？",
+            "pinyin": "Shǔ shénme de?",
+            "id": "b01-i05",
+            "meaning": "Bạn tuổi con gì?"
+          },
+          {
+            "page": 66,
+            "speaker": "B",
+            "hanzi": "属狗的。",
+            "pinyin": "Shǔ gǒu de.",
+            "id": "b01-i06",
+            "meaning": "Tôi tuổi Tuất (con chó)."
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          66
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "祝你生日快乐",
+        "items": [
+          {
+            "page": 67,
+            "speaker": "A",
+            "hanzi": "你的生日是几月几号？",
+            "pinyin": "Nǐ de shēngri shì jǐ yuè jǐ hào?",
+            "id": "b02-i01",
+            "meaning": "Sinh nhật của bạn là ngày mấy tháng mấy?"
+          },
+          {
+            "page": 67,
+            "speaker": "B",
+            "hanzi": "我的生日是十月十八号，正好是星期六。",
+            "pinyin": "Wǒ de shēngri shì shí yuè shíbā hào, zhènghǎo shì xīngqīliù.",
+            "id": "b02-i02",
+            "meaning": "Sinh nhật của tôi là ngày 18 tháng 10, đúng vào thứ Bảy."
+          },
+          {
+            "page": 67,
+            "speaker": "A",
+            "hanzi": "是吗？你打算怎么过？",
+            "pinyin": "Shì ma? Nǐ dǎsuan zěnme guò?",
+            "id": "b02-i03",
+            "meaning": "Thế à? Bạn định tổ chức như thế nào?"
+          },
+          {
+            "page": 67,
+            "speaker": "B",
+            "hanzi": "我准备举行一个生日晚会。你也来参加，好吗？",
+            "pinyin": "Wǒ zhǔnbèi jǔxíng yí ge shēngri wǎnhuì. Nǐ yě lái cānjiā, hǎo ma?",
+            "id": "b02-i04",
+            "meaning": "Tôi chuẩn bị tổ chức một bữa tiệc sinh nhật. Bạn cũng đến tham gia nhé?"
+          },
+          {
+            "page": 67,
+            "speaker": "A",
+            "hanzi": "什么时间举行？",
+            "pinyin": "Shénme shíjiān jǔxíng?",
+            "id": "b02-i05",
+            "meaning": "Tổ chức vào lúc mấy giờ?"
+          },
+          {
+            "page": 67,
+            "speaker": "B",
+            "hanzi": "星期六晚上七点。",
+            "pinyin": "Xīngqīliù wǎnshang qī diǎn.",
+            "id": "b02-i06",
+            "meaning": "Bảy giờ tối thứ Bảy."
+          },
+          {
+            "page": 67,
+            "speaker": "A",
+            "hanzi": "在哪儿？",
+            "pinyin": "Zài nǎr?",
+            "id": "b02-i07",
+            "meaning": "Ở đâu?"
+          },
+          {
+            "page": 67,
+            "speaker": "B",
+            "hanzi": "就在我的房间。",
+            "pinyin": "Jiù zài wǒ de fángjiān.",
+            "id": "b02-i08",
+            "meaning": "Ngay tại phòng của tôi."
+          },
+          {
+            "page": 67,
+            "speaker": "A",
+            "hanzi": "好。我一定去。祝你生日快乐！",
+            "pinyin": "Hǎo. Wǒ yídìng qù. Zhù nǐ shēngri kuàilè!",
+            "id": "b02-i09",
+            "meaning": "Được. Tôi nhất định sẽ đến. Chúc bạn sinh nhật vui vẻ!"
+          },
+          {
+            "page": 68,
+            "speaker": "B",
+            "hanzi": "谢谢！",
+            "pinyin": "Xièxie!",
+            "id": "b02-i10",
+            "meaning": "Cảm ơn!"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          67,
+          68
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "instructions": "New Words - Từ mới",
+        "items": [
+          {
+            "page": 68,
+            "hanzi": "年",
+            "pinyin": "nián",
+            "hanViet": "niên",
+            "wordType": "名",
+            "meaning": "năm",
+            "id": "b03-i01"
+          },
+          {
+            "page": 68,
+            "hanzi": "今年",
+            "pinyin": "jīnnián",
+            "hanViet": "kim niên",
+            "wordType": "名",
+            "meaning": "năm nay",
+            "id": "b03-i02"
+          },
+          {
+            "page": 68,
+            "hanzi": "明年",
+            "pinyin": "míngnián",
+            "hanViet": "minh niên",
+            "wordType": "名",
+            "meaning": "sang năm",
+            "id": "b03-i03"
+          },
+          {
+            "page": 68,
+            "hanzi": "后年",
+            "pinyin": "hòunián",
+            "hanViet": "hậu niên",
+            "wordType": "名",
+            "meaning": "năm sau nữa, năm kia",
+            "id": "b03-i04"
+          },
+          {
+            "page": 68,
+            "hanzi": "去年",
+            "pinyin": "qùnián",
+            "hanViet": "khứ niên",
+            "wordType": "名",
+            "meaning": "năm ngoái",
+            "id": "b03-i05"
+          },
+          {
+            "page": 68,
+            "hanzi": "毕业",
+            "pinyin": "bì yè",
+            "hanViet": "tốt nghiệp",
+            "wordType": "",
+            "meaning": "tốt nghiệp",
+            "id": "b03-i06"
+          },
+          {
+            "page": 68,
+            "hanzi": "多",
+            "pinyin": "duō",
+            "hanViet": "đa",
+            "wordType": "副",
+            "meaning": "nhiều, bao nhiêu",
+            "id": "b03-i07"
+          },
+          {
+            "page": 68,
+            "hanzi": "多大",
+            "pinyin": "duō dà",
+            "hanViet": "đa đại",
+            "wordType": "",
+            "meaning": "bao nhiêu",
+            "id": "b03-i08"
+          },
+          {
+            "page": 68,
+            "hanzi": "岁",
+            "pinyin": "suì",
+            "hanViet": "tuế",
+            "wordType": "量",
+            "meaning": "tuổi",
+            "id": "b03-i09"
+          },
+          {
+            "page": 68,
+            "hanzi": "属",
+            "pinyin": "shǔ",
+            "hanViet": "thuộc",
+            "wordType": "动",
+            "meaning": "thuộc, cầm tinh",
+            "id": "b03-i10"
+          },
+          {
+            "page": 68,
+            "hanzi": "狗",
+            "pinyin": "gǒu",
+            "hanViet": "cẩu",
+            "wordType": "名",
+            "meaning": "chó",
+            "id": "b03-i11"
+          },
+          {
+            "page": 68,
+            "hanzi": "月",
+            "pinyin": "yuè",
+            "hanViet": "nguyệt",
+            "wordType": "名",
+            "meaning": "tháng",
+            "id": "b03-i12"
+          },
+          {
+            "page": 68,
+            "hanzi": "号",
+            "pinyin": "hào",
+            "hanViet": "hiệu",
+            "wordType": "量",
+            "meaning": "số, ngày",
+            "id": "b03-i13"
+          },
+          {
+            "page": 68,
+            "hanzi": "生日",
+            "pinyin": "shēngri",
+            "hanViet": "sinh nhật",
+            "wordType": "名",
+            "meaning": "sinh nhật",
+            "id": "b03-i14"
+          },
+          {
+            "page": 68,
+            "hanzi": "正好",
+            "pinyin": "zhènghǎo",
+            "hanViet": "chính hảo",
+            "wordType": "副、形",
+            "meaning": "đúng lúc",
+            "id": "b03-i15"
+          },
+          {
+            "page": 68,
+            "hanzi": "打算",
+            "pinyin": "dǎsuan",
+            "hanViet": "đả toán",
+            "wordType": "动、名",
+            "meaning": "dự định, tính toán",
+            "id": "b03-i16"
+          },
+          {
+            "page": 68,
+            "hanzi": "过",
+            "pinyin": "guò",
+            "hanViet": "quá",
+            "wordType": "动",
+            "meaning": "quá, đón",
+            "id": "b03-i17"
+          },
+          {
+            "page": 68,
+            "hanzi": "准备",
+            "pinyin": "zhǔnbèi",
+            "hanViet": "chuẩn bị",
+            "wordType": "动",
+            "meaning": "chuẩn bị",
+            "id": "b03-i18"
+          },
+          {
+            "page": 68,
+            "hanzi": "举行",
+            "pinyin": "jǔxíng",
+            "hanViet": "cử hành",
+            "wordType": "动",
+            "meaning": "cử hành, tổ chức",
+            "id": "b03-i19"
+          },
+          {
+            "page": 69,
+            "hanzi": "晚会",
+            "pinyin": "wǎnhuì",
+            "hanViet": "vãn hội",
+            "wordType": "名",
+            "meaning": "dạ hội",
+            "id": "b03-i20"
+          },
+          {
+            "page": 69,
+            "hanzi": "参加",
+            "pinyin": "cānjiā",
+            "hanViet": "tham gia",
+            "wordType": "动",
+            "meaning": "tham gia",
+            "id": "b03-i21"
+          },
+          {
+            "page": 69,
+            "hanzi": "时间",
+            "pinyin": "shíjiān",
+            "hanViet": "thời gian",
+            "wordType": "名",
+            "meaning": "thời gian",
+            "id": "b03-i22"
+          },
+          {
+            "page": 69,
+            "hanzi": "点（钟）",
+            "pinyin": "diǎn（zhōng）",
+            "hanViet": "điểm（chung）",
+            "wordType": "量",
+            "meaning": "giờ",
+            "id": "b03-i23"
+          },
+          {
+            "page": 69,
+            "hanzi": "就",
+            "pinyin": "jiù",
+            "hanViet": "tự",
+            "wordType": "副",
+            "meaning": "ngay, liền",
+            "id": "b03-i24"
+          },
+          {
+            "page": 69,
+            "hanzi": "一定",
+            "pinyin": "yídìng",
+            "hanViet": "nhất định",
+            "wordType": "副",
+            "meaning": "nhất định",
+            "id": "b03-i25"
+          },
+          {
+            "page": 69,
+            "hanzi": "祝",
+            "pinyin": "zhù",
+            "hanViet": "chúc",
+            "wordType": "动",
+            "meaning": "chúc",
+            "id": "b03-i26"
+          },
+          {
+            "page": 69,
+            "hanzi": "快乐",
+            "pinyin": "kuàilè",
+            "hanViet": "khoái lạc",
+            "wordType": "形",
+            "meaning": "vui vẻ",
+            "id": "b03-i27"
+          },
+          {
+            "page": 69,
+            "hanzi": "祝你生日快乐",
+            "pinyin": "zhù nǐ shēngri kuàilè",
+            "hanViet": "chúc nhĩ sinh nhật khoái lạc",
+            "wordType": "",
+            "meaning": "Chúc bạn sinh nhật vui vẻ.",
+            "id": "b03-i28"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          68,
+          69
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "instructions": "Notes - Chú thích",
+        "items": [
+          {
+            "page": 69,
+            "title": "属狗",
+            "explanation": "Ý nghĩa của từ \"属\" là dùng cầm tinh 12 con vật để tính năm sinh. 12 loại cầm tinh là 12 loại động vật, đó là các con vật: Tí (chuột), Sửu (trâu), Dần (hổ), Mão (mèo), Thìn (rồng), Tỵ (rắn), Ngọ (ngựa), Mùi (dê), Thân (khỉ), Dậu (gà), Tuất (chó), Hợi (lợn).",
+            "id": "b04-i01"
+          },
+          {
+            "page": 69,
+            "title": "是吗？",
+            "explanation": "Biểu thị ngữ khí kinh ngạc, ngạc nhiên và mừng rỡ.",
+            "id": "b04-i02"
+          },
+          {
+            "page": 69,
+            "title": "就在我的房间",
+            "explanation": "Phó từ \"就\" ở đây biểu thị sự nhấn mạnh.",
+            "id": "b04-i03"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          69
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp",
+        "sourceHeading": "语法",
+        "origin": "source",
+        "instructions": "Grammar - Ngữ pháp",
+        "items": [
+          {
+            "page": 70,
+            "title": "名词谓语句 (Câu vị ngữ danh từ)",
+            "explanation": "Câu vị ngữ danh từ là câu có thành phần vị ngữ do các danh tử, cụm danh từ, số lượng từ, từ chỉ thời gian... đảm nhiệm. Thứ tự trong câu vị ngữ danh từ là: chủ ngữ (S) + vị ngữ (N) ý nghĩa là \"S là P\", nhưng trước vị ngữ không dùng \"是\". Câu phủ định dùng \"不是 + vị ngữ (N)\". Câu vị ngữ danh từ biểu đạt thời gian, giá cả, ngày tháng, số lượng, thời tiết, tuổi tác, quê quán...",
+            "formula": [
+              {
+                "text": "S",
+                "role": "subject"
+              },
+              {
+                "text": "N",
+                "role": "other"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "今天几号？",
+                "pinyin": "Jīntiān jǐ hào?",
+                "meaning": "Hôm nay ngày mấy?",
+                "segments": [
+                  {
+                    "text": "今天",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "几号",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "今天十月十八号。",
+                "pinyin": "Jīntiān shí yuè shíbā hào.",
+                "meaning": "Hôm nay ngày 18 tháng 10.",
+                "segments": [
+                  {
+                    "text": "今天",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "十月十八号",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "今天星期几？",
+                "pinyin": "Jīntiān xīngqí jǐ?",
+                "meaning": "Hôm nay thứ mấy?",
+                "segments": [
+                  {
+                    "text": "今天",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "星期几",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "今天星期二。",
+                "pinyin": "Jīntiān xīngqí èr.",
+                "meaning": "Hôm nay thứ ba.",
+                "segments": [
+                  {
+                    "text": "今天",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "星期二",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "苹果一斤多少钱？",
+                "pinyin": "Píngguǒ yì jīn duōshǎo qián?",
+                "meaning": "Táo một cân bao nhiêu tiền?",
+                "segments": [
+                  {
+                    "text": "苹果",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "一斤多少钱",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "一斤两块五。",
+                "pinyin": "Yì jīn liǎng kuài wǔ.",
+                "meaning": "Một cân hai đồng rưỡi.",
+                "segments": [
+                  {
+                    "text": "一斤",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "两块五",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他二十岁。",
+                "pinyin": "Tā èrshí suì.",
+                "meaning": "Anh ấy 20 tuổi.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "二十岁",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "明天阴天。",
+                "pinyin": "Míngtiān yīntiān.",
+                "meaning": "Ngày mai trời âm u.",
+                "segments": [
+                  {
+                    "text": "明天",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "阴天",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我中国人，他美国人。",
+                "pinyin": "Wǒ Zhōngguó rén, tā Měiguó rén.",
+                "meaning": "Tôi người Trung Quốc, anh ấy người Mỹ.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "中国人",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "美国人",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "现在几点？",
+                "pinyin": "Xiànzài jǐ diǎn?",
+                "meaning": "Bây giờ mấy giờ?",
+                "segments": [
+                  {
+                    "text": "现在",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "几点",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "现在八点半。",
+                "pinyin": "Xiànzài bā diǎn bàn.",
+                "meaning": "Bây giờ 8 giờ rưỡi.",
+                "segments": [
+                  {
+                    "text": "现在",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "八点半",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          70
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Năm, tháng, ngày",
+        "sourceHeading": "(二) 年、月、日 Year, month, day Ngày, tháng, năm",
+        "origin": "source",
+        "items": [
+          {
+            "page": 71,
+            "title": "1. 年的读法 How to read the years Cách đọc năm",
+            "hanzi": "1840年",
+            "pinyin": "yī bā sì líng nián",
+            "meaning": "Năm 1840",
+            "id": "b06-i01"
+          },
+          {
+            "page": 71,
+            "hanzi": "1949年",
+            "pinyin": "yī jiǔ sì jiǔ nián",
+            "meaning": "Năm 1949",
+            "id": "b06-i02"
+          },
+          {
+            "page": 71,
+            "hanzi": "1978年",
+            "pinyin": "yī jiǔ qī bā nián",
+            "meaning": "Năm 1978",
+            "id": "b06-i03"
+          },
+          {
+            "page": 71,
+            "hanzi": "2008年",
+            "pinyin": "èr líng líng bā nián",
+            "meaning": "Năm 2008",
+            "id": "b06-i04"
+          },
+          {
+            "page": 71,
+            "title": "2. 12个月份的名称 Names of the 12 months Cách gọi của 12 tháng",
+            "hanzi": "一月 二月 三月 四月 五月 六月 七月 八月 九月 十月 十一月 十二月",
+            "meaning": "Tháng 1 đến tháng 12",
+            "id": "b06-i05"
+          },
+          {
+            "page": 71,
+            "title": "3. 日期的名称 The date Cách gọi của ngày",
+            "hanzi": "一日 (号) 二日 (号) 三日 (号) 四日 (号) 五日 (号) 六日 (号) 七日 (号) 八日 (号) 九日 (号) 十日 (号) 十一日 (号) 二十日 (号) 二十一日 (号) 三十日 (号) 三十一日 (号)",
+            "meaning": "Cách gọi các ngày trong tháng",
+            "id": "b06-i06"
+          },
+          {
+            "page": 71,
+            "title": "4. 日期的表达顺序是：年、月、日 The order for the expression of a date is: year, month, day. Trật tự biểu đạt thời gian: ngày, tháng, năm",
+            "hanzi": "1919年5月4日 (号)",
+            "meaning": "Ngày 4 tháng 5 năm 1919",
+            "id": "b06-i07"
+          },
+          {
+            "page": 71,
+            "hanzi": "1949年10月1日",
+            "meaning": "Ngày 1 tháng 10 năm 1949",
+            "id": "b06-i08"
+          },
+          {
+            "page": 71,
+            "title": "Cách dùng 日 và 号",
+            "explanation": "“日” 和 “号” 都表示某一天，“日” 用于书面语；“号” 用于口语。Both “日” and “号” mean a particular day. “日” is used in writing; “号” is used in the spoken language. “日” và “号” đều biểu thị ngày nhưng “日” dùng trong văn viết, còn “号” dùng trong khẩu ngữ.",
+            "id": "b06-i09"
+          },
+          {
+            "page": 71,
+            "title": "Câu biểu đạt ngày tháng",
+            "explanation": "表达日期、星期等时间可以用名词谓语句也可以用 “是” 字句。A sentence with a nominal predicate and the 是 sentence can also be used to indicate dates and weeks, etc., e.g. Khi biểu đạt ngày, tuần có thể dùng câu vị ngữ danh từ hoặc câu chữ “是”. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "今天是十月二十七号。",
+                "pinyin": "Jīntiān shì shíyuè èrshíqī hào.",
+                "meaning": "Hôm nay là ngày 27 tháng 10.",
+                "segments": [
+                  {
+                    "text": "今天",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "十月二十七号",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "今天是星期三。",
+                "pinyin": "Jīntiān shì xīngqīsān.",
+                "meaning": "Hôm nay là thứ Tư.",
+                "segments": [
+                  {
+                    "text": "今天",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "星期三",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i10"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          71
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ điệu nghi vấn",
+        "sourceHeading": "(三) 怎么问 (6): 疑问语调 Hỏi như thế nào (6): Ngữ điệu nghi vấn",
+        "origin": "source",
+        "items": [
+          {
+            "page": 72,
+            "title": "Ngữ điệu nghi vấn",
+            "explanation": "陈述句只要带上疑问语气就构成一个疑问句。例如：An indicative sentence becomes a question if the interrogative tone is used. Câu trần thuật chỉ cần mang thêm ngữ khí nghi vấn thì tạo thành câu nghi vấn. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "你属狗？",
+                "pinyin": "Nǐ shǔ gǒu?",
+                "meaning": "Bạn tuổi Tuất à?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "属",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "狗？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你今年二十岁？",
+                "pinyin": "Nǐ jīnnián èrshí suì?",
+                "meaning": "Năm nay bạn 20 tuổi à?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "今年",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "二十岁",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他也参加？",
+                "pinyin": "Tā yě cānjiā?",
+                "meaning": "Anh ấy cũng tham gia à?",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "也",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "参加",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          72
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "intonation",
+        "title": "Ngữ âm",
+        "sourceHeading": "五 语音 Yǔyīn Phonetics - Ngữ âm",
+        "origin": "source",
+        "items": [
+          {
+            "page": 72,
+            "title": "语调 Intonation Ngữ điệu",
+            "explanation": "用疑问语调来提问时句尾是上升语调。例如：When we raise a question with an interrogative tone, we use the rising tone at the end of the sentence, e. g. Khi dùng ngữ khí nghi vấn để nêu câu hỏi thì cuối câu phải lên giọng. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "你属狗？↑",
+                "pinyin": "Nǐ shǔ gǒu?",
+                "meaning": "Bạn tuổi Tuất à?",
+                "segments": [
+                  {
+                    "text": "你属狗？↑",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你今年二十岁？↑",
+                "pinyin": "Nǐ jīnnián èrshí suì?",
+                "meaning": "Năm nay bạn 20 tuổi à?",
+                "segments": [
+                  {
+                    "text": "你今年二十岁？↑",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他也去？↑",
+                "pinyin": "Tā yě qù?",
+                "meaning": "Anh ấy cũng đi à?",
+                "segments": [
+                  {
+                    "text": "他也去？↑",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          72
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Bài tập phát âm",
+        "sourceHeading": "六 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "items": [
+          {
+            "page": 72,
+            "prompt": "1. 语音 Phonetics Ngữ âm (1) 辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu",
+            "rows": [
+              [
+                "shēngri",
+                "shēnglì",
+                "jīnnián",
+                "qīngnián"
+              ],
+              [
+                "kuàilè",
+                "kuài le",
+                "zhènghǎo",
+                "zhēn hǎo"
+              ],
+              [
+                "shíjiān",
+                "shíjiàn",
+                "yídìng",
+                "yùdìng"
+              ]
+            ],
+            "id": "b09-i01"
+          },
+          {
+            "page": 73,
+            "prompt": "(2) 多音节连读 Multisyllabic liaison Đọc liền nhiều âm tiết",
+            "rows": [
+              [
+                "Guóqìng Jié",
+                "Zhōngqiū Jié",
+                "Jiàoshī Jié"
+              ],
+              [
+                "Láodòng Jié",
+                "Fùnǚ Jié",
+                "Shèngdàn Jié"
+              ]
+            ],
+            "id": "b09-i02"
+          },
+          {
+            "page": 73,
+            "prompt": "(3) 朗读 Read out the following phrases Đọc thành tiếng",
+            "rows": [
+              [
+                "祝你生日快乐",
+                "祝你新年快乐"
+              ],
+              [
+                "祝你圣诞快乐",
+                "祝你春节快乐"
+              ],
+              [
+                "过生日",
+                "过新年",
+                "过圣诞节",
+                "过春节"
+              ],
+              [
+                "一定去",
+                "一定来",
+                "一定买",
+                "一定学"
+              ],
+              [
+                "打算怎么去",
+                "打算怎么来",
+                "打算怎么过",
+                "打算怎么做"
+              ]
+            ],
+            "id": "b09-i03"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          72,
+          73
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词 Supplementary words Từ bổ sung",
+        "origin": "source",
+        "items": [
+          {
+            "page": 73,
+            "hanzi": "新年",
+            "pinyin": "xīnnián",
+            "meaning": "năm mới",
+            "id": "b10-i01",
+            "hanViet": "tân niên"
+          },
+          {
+            "page": 73,
+            "hanzi": "春节",
+            "pinyin": "Chūn Jié",
+            "meaning": "Tết âm lịch",
+            "id": "b10-i02",
+            "hanViet": "Xuân Tiết"
+          },
+          {
+            "page": 73,
+            "hanzi": "圣诞节",
+            "pinyin": "Shèngdàn Jié",
+            "meaning": "lễ Giáng sinh",
+            "id": "b10-i03",
+            "hanViet": "Thánh Đản Tiết"
+          },
+          {
+            "page": 73,
+            "hanzi": "健康",
+            "pinyin": "jiànkāng",
+            "meaning": "khỏe mạnh",
+            "id": "b10-i04",
+            "hanViet": "kiện khang"
+          },
+          {
+            "page": 73,
+            "hanzi": "大后年",
+            "pinyin": "dàhòunián",
+            "meaning": "ba năm sau, ba năm nữa",
+            "id": "b10-i05",
+            "hanViet": "đại hậu niên"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          73
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises Bài tập thay thế",
+        "origin": "source",
+        "items": [
+          {
+            "page": 73,
+            "prompt": "Mẫu:\nA: 你哪年大学毕业？\nB: 我明年大学毕业。\nTừ/cụm từ thay thế (lần lượt): 去留学/今年；出国/明年；去中国/后年；回国/大后年",
+            "rows": [
+              [
+                "去留学",
+                "今年"
+              ],
+              [
+                "出国",
+                "明年"
+              ],
+              [
+                "去中国",
+                "后年"
+              ],
+              [
+                "回国",
+                "大后年"
+              ]
+            ],
+            "id": "b11-i01",
+            "answer": [
+              "A: 你哪年去留学？\nB: 我今年去留学。",
+              "A: 你哪年出国？\nB: 我明年出国。",
+              "A: 你哪年去中国？\nB: 我后年去中国。",
+              "A: 你哪年回国？\nB: 我大后年回国。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 74,
+            "prompt": "Mẫu:\nA: 你的生日是几月几号？\nB: 十月二十五号。\nTừ/cụm từ thay thế (lần lượt): 国庆节/十月一号；圣诞节/十二月二十五号；她的生日/六月八号；今年的春节/一月二十八号",
+            "rows": [
+              [
+                "国庆节",
+                "十月一号"
+              ],
+              [
+                "圣诞节",
+                "十二月二十五号"
+              ],
+              [
+                "她的生日",
+                "六月八号"
+              ],
+              [
+                "今年的春节",
+                "一月二十八号"
+              ]
+            ],
+            "id": "b11-i02",
+            "answer": [
+              "A: 国庆节是几月几号？\nB: 十月一号。",
+              "A: 圣诞节是几月几号？\nB: 十二月二十五号。",
+              "A: 她的生日是几月几号？\nB: 六月八号。",
+              "A: 今年的春节是几月几号？\nB: 一月二十八号。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 74,
+            "prompt": "Mẫu:\nA: 你星期一去还是星期二去？\nB: 我星期二去。\nTừ/cụm từ thay thế (lần lượt): 今天/明天；今年/明年；这个星期/下个星期；这个月/下个月",
+            "rows": [
+              [
+                "今天",
+                "明天"
+              ],
+              [
+                "今年",
+                "明年"
+              ],
+              [
+                "这个星期",
+                "下个星期"
+              ],
+              [
+                "这个月",
+                "下个月"
+              ]
+            ],
+            "id": "b11-i03",
+            "answer": [
+              "A: 你今天去还是明天去？\nB: 我明天去。",
+              "A: 你今年去还是明年去？\nB: 我明年去。",
+              "A: 你这个星期去还是下个星期去？\nB: 我下个星期去。",
+              "A: 你这个月去还是下个月去？\nB: 我下个月去。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 74,
+            "prompt": "Mẫu:\nA: 这个月十号是星期几？\nB: 星期六。\nTừ/cụm từ thay thế (lần lượt): 明年春节/星期四；今年圣诞节/星期三；你的生日/星期二；十月一号/星期一",
+            "rows": [
+              [
+                "明年春节",
+                "星期四"
+              ],
+              [
+                "今年圣诞节",
+                "星期三"
+              ],
+              [
+                "你的生日",
+                "星期二"
+              ],
+              [
+                "十月一号",
+                "星期一"
+              ]
+            ],
+            "id": "b11-i04",
+            "answer": [
+              "A: 明年春节是星期几？\nB: 星期四。",
+              "A: 今年圣诞节是星期几？\nB: 星期三。",
+              "A: 你的生日是星期几？\nB: 星期二。",
+              "A: 十月一号是星期几？\nB: 星期一。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 74,
+            "prompt": "Mẫu:\nA: 祝你生日快乐！\nB: 谢谢！\nTừ/cụm từ thay thế (lần lượt): 新年快乐；春节快乐；圣诞快乐；身体健康",
+            "rows": [
+              [
+                "新年快乐",
+                "春节快乐"
+              ],
+              [
+                "圣诞快乐",
+                "身体健康"
+              ]
+            ],
+            "id": "b11-i05",
+            "answer": [
+              "A: 祝你新年快乐！\nB: 谢谢！",
+              "A: 祝你春节快乐！\nB: 谢谢！",
+              "A: 祝你圣诞快乐！\nB: 谢谢！",
+              "A: 祝你身体健康！\nB: 谢谢！"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 75,
+            "prompt": "Mẫu:\nA: 他今年多大？\nB: 十八岁。\nTừ/cụm từ thay thế (lần lượt): 十九；二十；二十二；二十五",
+            "rows": [
+              [
+                "十九",
+                "二十"
+              ],
+              [
+                "二十二",
+                "二十五"
+              ]
+            ],
+            "id": "b11-i06",
+            "answer": [
+              "A: 他今年多大？\nB: 十九岁。",
+              "A: 他今年多大？\nB: 二十岁。",
+              "A: 他今年多大？\nB: 二十二岁。",
+              "A: 他今年多大？\nB: 二十五岁。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          73,
+          74,
+          75
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền vào chỗ trống",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in the blanks Tìm từ thích hợp điền vào chỗ trống",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "参加"
+          },
+          {
+            "id": "2",
+            "text": "打算"
+          },
+          {
+            "id": "3",
+            "text": "号"
+          },
+          {
+            "id": "4",
+            "text": "在"
+          },
+          {
+            "id": "5",
+            "text": "正好"
+          },
+          {
+            "id": "6",
+            "text": "快乐"
+          }
+        ],
+        "items": [
+          {
+            "page": 75,
+            "prompt": "(1) 你的生日是几月几______？",
+            "id": "b12-i01",
+            "answer": [
+              "号"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 75,
+            "prompt": "(2) 祝你生日______！",
+            "id": "b12-i02",
+            "answer": [
+              "快乐"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 75,
+            "prompt": "(3) 她的生日______是星期六。",
+            "id": "b12-i03",
+            "answer": [
+              "正好"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 75,
+            "prompt": "(4) 我______毕业后当翻译。",
+            "id": "b12-i04",
+            "answer": [
+              "打算"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 75,
+            "prompt": "(5) 我一定______你的生日晚会。",
+            "id": "b12-i05",
+            "answer": [
+              "参加"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 75,
+            "prompt": "(6) 晚上七点______学校举行欢迎会。",
+            "id": "b12-i06",
+            "answer": [
+              "在"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          75
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Đọc ngày tháng năm",
+        "sourceHeading": "4 读出下列年月日 Read out the following dates Đọc ngày tháng năm dưới đây:",
+        "origin": "source",
+        "items": [
+          {
+            "page": 75,
+            "hanzi": "1919年5月4日",
+            "meaning": "Ngày 4 tháng 5 năm 1919",
+            "id": "b13-i01",
+            "prompt": "1919年5月4日",
+            "answer": [
+              "一九一九年五月四日"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 75,
+            "hanzi": "1949年10月1日",
+            "meaning": "Ngày 1 tháng 10 năm 1949",
+            "id": "b13-i02",
+            "prompt": "1949年10月1日",
+            "answer": [
+              "一九四九年十月一日"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 75,
+            "hanzi": "1997年7月1日",
+            "meaning": "Ngày 1 tháng 7 năm 1997",
+            "id": "b13-i03",
+            "prompt": "1997年7月1日",
+            "answer": [
+              "一九九七年七月一日"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 75,
+            "hanzi": "2008年8月15日",
+            "meaning": "Ngày 15 tháng 8 năm 2008",
+            "id": "b13-i04",
+            "prompt": "2008年8月15日",
+            "answer": [
+              "二〇〇八年八月十五日"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 75,
+            "hanzi": "2010年1月1日",
+            "meaning": "Ngày 1 tháng 1 năm 2010",
+            "id": "b13-i05",
+            "prompt": "2010年1月1日",
+            "answer": [
+              "二〇一〇年一月一日"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          75
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Đặt câu hỏi với ngữ khí nghi vấn",
+        "sourceHeading": "5 用疑问语气提问 Ask questions with the interrogative tones Dùng ngữ khí vấn đặt câu hỏi",
+        "origin": "source",
+        "items": [
+          {
+            "page": 75,
+            "prompt": "(1) A: ________________________? B: 他是中国人。",
+            "id": "b14-i01",
+            "answer": [
+              "他是中国人"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          75
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành đoạn hội thoại",
+        "sourceHeading": "",
+        "origin": "source",
+        "items": [
+          {
+            "page": 76,
+            "speaker": "B",
+            "hanzi": "这是我的。",
+            "pinyin": "zhè shì wǒ de.",
+            "meaning": "Đây là của tôi.",
+            "prompt": "(2) A: ________________________? B: 这是我的。",
+            "id": "b15-i01",
+            "answer": [
+              "这是你的"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 76,
+            "speaker": "B",
+            "hanzi": "我去上海。",
+            "pinyin": "wǒ qù shànghǎi.",
+            "meaning": "Tôi đi Thượng Hải.",
+            "prompt": "(3) A: ________________________? B: 我去上海。",
+            "id": "b15-i02",
+            "answer": [
+              "你去上海"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 76,
+            "speaker": "B",
+            "hanzi": "一件四百块。",
+            "pinyin": "yī jiàn sìbǎi kuài.",
+            "meaning": "Một chiếc bốn trăm tệ.",
+            "prompt": "(4) A: ________________________? B: 一件四百块。",
+            "id": "b15-i03",
+            "answer": [
+              "一件四百块"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 76,
+            "speaker": "B",
+            "hanzi": "今天十八号。",
+            "pinyin": "jīntiān shíbā hào.",
+            "meaning": "Hôm nay là ngày 18.",
+            "prompt": "(5) A: ________________________? B: 今天十八号。",
+            "id": "b15-i04",
+            "answer": [
+              "今天十八号"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 76,
+            "speaker": "B",
+            "hanzi": "对，明天是我的生日。",
+            "pinyin": "duì, míngtiān shì wǒ de shēngrì.",
+            "meaning": "Đúng, ngày mai là sinh nhật của tôi.",
+            "prompt": "(6) A: ________________________? B: 对，明天是我的生日。",
+            "id": "b15-i05",
+            "answer": [
+              "明天是你的生日"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          76
+        ],
+        "instructions": "Dùng ngữ khí nghi vấn, không thêm 吗 (tiếp theo câu 2–6)."
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Căn cứ vào tình huống thực tế trả lời câu hỏi",
+        "sourceHeading": "6 根据实际情况回答下列问题",
+        "origin": "source",
+        "instructions": "Answer the questions according to actual situations. Căn cứ vào tình huống thực tế trả lời câu hỏi.",
+        "items": [
+          {
+            "page": 76,
+            "prompt": "(1) 今天是几月几号？ 星期几？",
+            "id": "b16-i01",
+            "answer": [
+              "假设今天是五月十号，星期六。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 76,
+            "prompt": "(2) 你的生日是几月几号？",
+            "id": "b16-i02",
+            "answer": [
+              "我的生日是六月八号。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 76,
+            "prompt": "(3) 你怎么过生日？",
+            "id": "b16-i03",
+            "answer": [
+              "我常跟朋友一起过生日。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 76,
+            "prompt": "(4) 生日晚会在哪儿举行？",
+            "id": "b16-i04",
+            "answer": [
+              "生日晚会在我家举行。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 76,
+            "prompt": "(5) 谁来参加你的生日晚会？",
+            "id": "b16-i05",
+            "answer": [
+              "我的同学和朋友来参加。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 77,
+            "prompt": "(6) 你今年多大？",
+            "id": "b16-i06",
+            "answer": [
+              "我今年二十岁。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          76,
+          77
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Diễn đạt thành đoạn văn",
+        "sourceHeading": "7 成段表达 Express yourself",
+        "origin": "source",
+        "items": [
+          {
+            "page": 77,
+            "hanzi": "爸爸妈妈：",
+            "pinyin": "bàba māmā:",
+            "meaning": "Bố mẹ:",
+            "id": "b17-i01"
+          },
+          {
+            "page": 77,
+            "hanzi": "好久没有给你们写信了，你们身体好吗？",
+            "pinyin": "hǎojiǔ méiyǒu gěi nǐmen xiě xìn le, nǐmen shēntǐ hǎo ma?",
+            "meaning": "Lâu lắm không viết thư cho bố mẹ, sức khỏe bố mẹ có tốt không?",
+            "id": "b17-i02"
+          },
+          {
+            "page": 77,
+            "hanzi": "我很好。你们给我寄的生日礼物很好看。谢谢！",
+            "pinyin": "wǒ hěn hǎo. nǐmen gěi wǒ jì de shēngrì lǐwù hěn hǎokàn. xièxiè!",
+            "meaning": "Con rất khỏe. Quà sinh nhật bố mẹ gửi cho con rất đẹp. Cảm ơn bố mẹ!",
+            "id": "b17-i03"
+          },
+          {
+            "page": 77,
+            "hanzi": "今天我在宿舍举行生日晚会。我们班的同学和几个中国朋友都来参加。",
+            "pinyin": "jīntiān wǒ zài sùshè jǔxíng shēngrì wǎnhuì. wǒmen bān de tóngxué hé jǐ gè zhōngguó péngyǒu dōu lái cānjiā.",
+            "meaning": "Hôm nay con tổ chức tiệc sinh nhật ở kí túc xá. Các bạn cùng lớp và mấy người bạn Trung Quốc đều đến tham dự.",
+            "id": "b17-i04"
+          },
+          {
+            "page": 77,
+            "hanzi": "同学们送我很多礼物。中国朋友田芳送我一只玩具小狗，她说我是属狗的。我不懂什么是“属狗的”，田芳说，我是狗年出生的，所以属狗。我觉得很有意思。",
+            "pinyin": "tóngxuémen sòng wǒ hěnduō lǐwù. zhōngguó péngyǒu tiánfāng sòng wǒ yī zhǐ wánjù xiǎogǒu, tā shuō wǒ shì shǔ gǒu de. wǒ bù dǒng shénme shì “shǔ gǒu de”, tiánfāng shuō, wǒ shì gǒu nián chūshēng de, suǒyǐ shǔ gǒu. wǒ juédé hěn yǒuyìsi.",
+            "meaning": "Các bạn tặng con rất nhiều quà. Bạn người Trung Quốc Điền Phương tặng con một con chó đồ chơi, bạn ấy nói con cầm tinh con chó. Con không hiểu \"tuổi tuất\" là gì, Điền Phương nói, con sinh năm tuất, nên cầm tinh con chó. Con thấy rất thú vị.",
+            "id": "b17-i05"
+          },
+          {
+            "page": 77,
+            "hanzi": "晚会上，我们一起唱歌，吃蛋糕，玩得很高兴。能在中国跟同学们一起过生日，我觉得很快乐。",
+            "pinyin": "wǎnhuì shàng, wǒmen yīqǐ chànggē, chī dàngāo, wán dé hěn gāoxìng. néng zài zhōngguó gēn tóngxuémen yīqǐ guò shēngrì, wǒ juédé hěn kuàilè.",
+            "meaning": "Trong buổi tiệc, chúng con cùng nhau hát hò, ăn bánh kem, chơi rất vui. Có thể ở Trung Quốc cùng các bạn đón sinh nhật, con cảm thấy rất vui vẻ.",
+            "id": "b17-i06"
+          },
+          {
+            "page": 77,
+            "hanzi": "祝爸爸妈妈好！",
+            "pinyin": "zhù bàba māmā hǎo!",
+            "meaning": "Chúc bố mẹ mạnh khỏe!",
+            "id": "b17-i07"
+          },
+          {
+            "page": 77,
+            "hanzi": "玛丽\n十月十八",
+            "pinyin": "mǎlì\nshíyuè shíbā",
+            "meaning": "Mary\nNgày 18 tháng 10",
+            "id": "b17-i08"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          77
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词 Supplementary words",
+        "origin": "source",
+        "items": [
+          {
+            "page": 77,
+            "hanzi": "礼物",
+            "pinyin": "lǐwù",
+            "wordType": "Danh từ",
+            "meaning": "quà tặng, tặng phẩm",
+            "id": "b18-i01",
+            "hanViet": "lễ vật"
+          },
+          {
+            "page": 77,
+            "hanzi": "玩具",
+            "pinyin": "wánjù",
+            "wordType": "Danh từ",
+            "meaning": "đồ chơi",
+            "id": "b18-i02",
+            "hanViet": "ngoạn cụ"
+          },
+          {
+            "page": 77,
+            "hanzi": "有意思",
+            "pinyin": "yǒu yìsi",
+            "wordType": "Tính từ",
+            "meaning": "có ý nghĩa, hay",
+            "id": "b18-i03",
+            "hanViet": "hữu ý tứ"
+          },
+          {
+            "page": 77,
+            "hanzi": "出生",
+            "pinyin": "chūshēng",
+            "wordType": "Động từ",
+            "meaning": "ra đời, sinh",
+            "id": "b18-i04",
+            "hanViet": "xuất sinh"
+          },
+          {
+            "page": 77,
+            "hanzi": "唱歌",
+            "pinyin": "chàng gē",
+            "wordType": "Động từ",
+            "meaning": "ca hát, hát (bài hát)",
+            "id": "b18-i05",
+            "hanViet": "xướng ca"
+          },
+          {
+            "page": 77,
+            "hanzi": "蛋糕",
+            "pinyin": "dàngāo",
+            "wordType": "Danh từ",
+            "meaning": "bánh ngọt, bánh ga tô",
+            "id": "b18-i06",
+            "hanViet": "đản cao"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          77
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "8 写汉字 Learn to write",
+        "origin": "source",
+        "items": [
+          {
+            "page": 78,
+            "hanzi": "年",
+            "pinyin": "nián",
+            "meaning": "năm",
+            "id": "b19-i01"
+          },
+          {
+            "page": 78,
+            "hanzi": "月",
+            "pinyin": "yuè",
+            "meaning": "tháng",
+            "id": "b19-i02"
+          },
+          {
+            "page": 78,
+            "hanzi": "岁",
+            "pinyin": "suì",
+            "meaning": "tuổi",
+            "id": "b19-i03"
+          },
+          {
+            "page": 78,
+            "hanzi": "祝",
+            "pinyin": "zhù",
+            "meaning": "chúc",
+            "id": "b19-i04"
+          },
+          {
+            "page": 78,
+            "hanzi": "快",
+            "pinyin": "kuài",
+            "meaning": "nhanh, vui vẻ",
+            "id": "b19-i05"
+          },
+          {
+            "page": 78,
+            "hanzi": "过",
+            "pinyin": "guò",
+            "meaning": "qua, trải qua",
+            "id": "b19-i06"
+          },
+          {
+            "page": 78,
+            "hanzi": "定",
+            "pinyin": "dìng",
+            "meaning": "định",
+            "id": "b19-i07"
+          },
+          {
+            "page": 78,
+            "hanzi": "毕",
+            "pinyin": "bì",
+            "meaning": "tốt (nghiệp)",
+            "id": "b19-i08"
+          },
+          {
+            "page": 78,
+            "hanzi": "业",
+            "pinyin": "yè",
+            "meaning": "nghiệp",
+            "id": "b19-i09"
+          },
+          {
+            "page": 78,
+            "hanzi": "举",
+            "pinyin": "jǔ",
+            "meaning": "cử (hành)",
+            "id": "b19-i10"
+          },
+          {
+            "page": 78,
+            "hanzi": "出",
+            "pinyin": "chū",
+            "meaning": "ra",
+            "id": "b19-i11"
+          },
+          {
+            "page": 78,
+            "hanzi": "打",
+            "pinyin": "dǎ",
+            "meaning": "đánh",
+            "id": "b19-i12"
+          },
+          {
+            "page": 78,
+            "hanzi": "准",
+            "pinyin": "zhǔn",
+            "meaning": "chuẩn",
+            "id": "b19-i13"
+          },
+          {
+            "page": 78,
+            "hanzi": "备",
+            "pinyin": "bèi",
+            "meaning": "bị, chuẩn bị",
+            "id": "b19-i14"
+          },
+          {
+            "page": 78,
+            "hanzi": "加",
+            "pinyin": "jiā",
+            "meaning": "thêm, gia",
+            "id": "b19-i15"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          78
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Mười hai con giáp",
+        "sourceHeading": "十二生肖 The 12 symbolic animals",
+        "origin": "source",
+        "items": [
+          {
+            "page": 79,
+            "hanzi": "鼠",
+            "pinyin": "shǔ",
+            "meaning": "chuột",
+            "id": "b20-i01",
+            "hanViet": "thử"
+          },
+          {
+            "page": 79,
+            "hanzi": "牛",
+            "pinyin": "niú",
+            "meaning": "trâu",
+            "id": "b20-i02",
+            "hanViet": "ngưu"
+          },
+          {
+            "page": 79,
+            "hanzi": "虎",
+            "pinyin": "hǔ",
+            "meaning": "hổ",
+            "id": "b20-i03",
+            "hanViet": "hổ"
+          },
+          {
+            "page": 79,
+            "hanzi": "兔",
+            "pinyin": "tù",
+            "meaning": "mèo (thỏ)",
+            "id": "b20-i04",
+            "hanViet": "thố"
+          },
+          {
+            "page": 79,
+            "hanzi": "龙",
+            "pinyin": "lóng",
+            "meaning": "rồng",
+            "id": "b20-i05",
+            "hanViet": "long"
+          },
+          {
+            "page": 79,
+            "hanzi": "蛇",
+            "pinyin": "shé",
+            "meaning": "rắn",
+            "id": "b20-i06",
+            "hanViet": "xà"
+          },
+          {
+            "page": 79,
+            "hanzi": "马",
+            "pinyin": "mǎ",
+            "meaning": "ngựa",
+            "id": "b20-i07",
+            "hanViet": "mã"
+          },
+          {
+            "page": 79,
+            "hanzi": "羊",
+            "pinyin": "yáng",
+            "meaning": "dê",
+            "id": "b20-i08",
+            "hanViet": "dương"
+          },
+          {
+            "page": 79,
+            "hanzi": "猴",
+            "pinyin": "hóu",
+            "meaning": "khỉ",
+            "id": "b20-i09",
+            "hanViet": "hầu"
+          },
+          {
+            "page": 79,
+            "hanzi": "鸡",
+            "pinyin": "jī",
+            "meaning": "gà",
+            "id": "b20-i10",
+            "hanViet": "kê"
+          },
+          {
+            "page": 79,
+            "hanzi": "狗",
+            "pinyin": "gǒu",
+            "meaning": "chó",
+            "id": "b20-i11",
+            "hanViet": "cẩu"
+          },
+          {
+            "page": 79,
+            "hanzi": "猪",
+            "pinyin": "zhū",
+            "meaning": "lợn",
+            "id": "b20-i12",
+            "hanViet": "trư"
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          79
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 66,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 67,
+        "blockIds": [
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 68,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 69,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 70,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 71,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 72,
+        "blockIds": [
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 73,
+        "blockIds": [
+          "b09",
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 74,
+        "blockIds": [
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 75,
+        "blockIds": [
+          "b11",
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 76,
+        "blockIds": [
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 77,
+        "blockIds": [
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 78,
+        "blockIds": [
+          "b19"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 79,
+        "blockIds": [
+          "b20"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v2/l20",
+    "sourceSha256": "0bdfdab4af89953f3acfd47ba6fbb1cc5cc203a5e5ea209c135d3c491ead1a95",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 97135,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 17175,
+        "endMs": 20010,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 21225,
+        "endMs": 23740,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 25475,
+        "endMs": 29450,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 30965,
+        "endMs": 32465,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 33905,
+        "endMs": 35215,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 36375,
+        "endMs": 37385,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 44695,
+        "endMs": 47850,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 48935,
+        "endMs": 56625,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 57985,
+        "endMs": 61265,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 62255,
+        "endMs": 70340,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 71445,
+        "endMs": 73300,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 74415,
+        "endMs": 77505,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 78765,
+        "endMs": 79495,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 80605,
+        "endMs": 82740,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 84025,
+        "endMs": 88595,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 89285,
+        "endMs": 90070,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b09-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b09-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b09-i03": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

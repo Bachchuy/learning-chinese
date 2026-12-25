@@ -1,0 +1,2745 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v2/l25",
+    "titleHanzi": "第二十五课 她学得很好",
+    "titleVi": "Bài 25 Cô ấy học rất giỏi",
+    "pdfStart": 141,
+    "pdfEnd": 155,
+    "goals": [
+      "Học cách sử dụng bổ ngữ trạng thái với 得",
+      "Mở rộng từ vựng về thể thao, học tập và hoạt động hàng ngày"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc (一) Cô ấy học rất giỏi",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "items": [
+          {
+            "page": 141,
+            "speaker": "老师",
+            "hanzi": "罗兰，电视台想请留学生表演一个汉语节目，你愿意去吗？",
+            "pinyin": "Luólán, diànshìtái xiǎng qǐng liúxuéshēng biǎoyǎn yí ge hànyǔ jiémù, nǐ yuànyì qù ma?",
+            "id": "b01-i01",
+            "meaning": "Roland, đài truyền hình muốn mời lưu học sinh biểu diễn một tiết mục tiếng Hán, em có đồng ý tham gia không?"
+          },
+          {
+            "page": 141,
+            "speaker": "罗兰",
+            "hanzi": "老师，我不想去。",
+            "pinyin": "Lǎoshī, wǒ bù xiǎng qù.",
+            "id": "b01-i02",
+            "meaning": "Thưa thầy, em không muốn đi ạ."
+          },
+          {
+            "page": 141,
+            "speaker": "老师",
+            "hanzi": "为什么？",
+            "pinyin": "Wèi shénme?",
+            "id": "b01-i03",
+            "meaning": "Tại sao vậy?"
+          },
+          {
+            "page": 141,
+            "speaker": "罗兰",
+            "hanzi": "我汉语说得不好，也不会表演。",
+            "pinyin": "Wǒ Hànyǔ shuō de bù hǎo, yě bú huì biǎoyǎn.",
+            "id": "b01-i04",
+            "meaning": "Tiếng Hán của em nói không tốt, em cũng không biết biểu diễn ạ."
+          },
+          {
+            "page": 141,
+            "speaker": "老师",
+            "hanzi": "你学得不错，有很大进步，汉语水平提高得很快。",
+            "pinyin": "Nǐ xué de búcuò, yǒu hěn dà jìnbù, Hànyǔ shuǐpíng tígāo de hěn kuài.",
+            "id": "b01-i05",
+            "meaning": "Em học khá lắm, có tiến bộ rất lớn, trình độ tiếng Hán nâng cao rất nhanh."
+          },
+          {
+            "page": 142,
+            "speaker": "罗兰",
+            "hanzi": "哪里，我发音发得不准，说得也不流利。让玛丽去吧。她汉语学得很好，说得很流利。玛丽还会唱京剧。",
+            "pinyin": "Nǎli, wǒ fā yīn fā de bù zhǔn, shuō de yě bù liúlì. Ràng Mǎlì qù ba. Tā Hànyǔ xué de hěn hǎo, shuō de hěn liúlì. Mǎlì hái huì chàng jīngjù.",
+            "id": "b01-i06",
+            "meaning": "Đâu có ạ, em phát âm chưa chuẩn, nói cũng không lưu loát. Thầy để Mary đi đi ạ. Bạn ấy học tiếng Hán rất giỏi, nói rất trôi chảy. Mary còn biết hát Kinh kịch nữa ạ."
+          },
+          {
+            "page": 142,
+            "speaker": "老师",
+            "hanzi": "是吗？她京剧唱得怎么样？",
+            "pinyin": "Shì ma? Tā jīngjù chàng de zěnmeyàng?",
+            "id": "b01-i07",
+            "meaning": "Thế à? Bạn ấy hát Kinh kịch thế nào?"
+          },
+          {
+            "page": 142,
+            "speaker": "罗兰",
+            "hanzi": "王老师说她唱得不错。",
+            "pinyin": "Wáng lǎoshī shuō tā chàng de búcuò.",
+            "id": "b01-i08",
+            "meaning": "Thầy Vương nói bạn ấy hát khá lắm."
+          },
+          {
+            "page": 142,
+            "speaker": "老师",
+            "hanzi": "她怎么学得这么好？",
+            "pinyin": "Tā zěnme xué de zhème hǎo?",
+            "id": "b01-i09",
+            "meaning": "Sao bạn ấy học giỏi thế nhỉ?"
+          },
+          {
+            "page": 142,
+            "speaker": "罗兰",
+            "hanzi": "她非常努力，也很认真。",
+            "pinyin": "Tā fēicháng nǔlì, yě hěn rènzhēn.",
+            "id": "b01-i10",
+            "meaning": "Bạn ấy vô cùng chăm chỉ, cũng rất nghiêm túc nữa."
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          141,
+          142
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc (二) Cô ấy ngày nào cũng dậy rất sớm",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "items": [
+          {
+            "id": "b02-i10",
+            "page": 142,
+            "hanzi": "(学校的操场上，玛丽在打太极拳。)",
+            "meaning": "(Trên sân tập của trường, Mary đang đánh thái cực quyền.)"
+          },
+          {
+            "page": 142,
+            "speaker": "麦克",
+            "hanzi": "老师，您看她太极拳打得怎么样？",
+            "pinyin": "Lǎoshī, nín kàn tā tàijíquán dǎ de zěnmeyàng?",
+            "id": "b02-i01",
+            "meaning": "Thưa thầy, thầy xem bạn ấy đánh Thái cực quyền thế nào ạ?"
+          },
+          {
+            "page": 142,
+            "speaker": "老师",
+            "hanzi": "打得不错。",
+            "pinyin": "Dǎ de búcuò.",
+            "id": "b02-i02",
+            "meaning": "Đánh khá lắm."
+          },
+          {
+            "page": 142,
+            "speaker": "麦克",
+            "hanzi": "为学太极拳，她每天都起得很早。",
+            "pinyin": "Wèi xué tàijíquán, tā měi tiān dōu qǐ de hěn zǎo.",
+            "id": "b02-i03",
+            "meaning": "Để học Thái cực quyền, ngày nào bạn ấy cũng dậy rất sớm."
+          },
+          {
+            "page": 142,
+            "speaker": "老师",
+            "hanzi": "麦克，你喜欢什么运动？",
+            "pinyin": "Màikè, nǐ xǐhuan shénme yùndòng?",
+            "id": "b02-i04",
+            "meaning": "Mike, bạn thích môn thể thao nào?"
+          },
+          {
+            "page": 143,
+            "speaker": "麦克",
+            "hanzi": "我喜欢跑步、打篮球。",
+            "pinyin": "Wǒ xǐhuan pǎo bù, dǎ lánqiú.",
+            "id": "b02-i05",
+            "meaning": "Tôi thích chạy bộ, chơi bóng rổ."
+          },
+          {
+            "page": 143,
+            "speaker": "老师",
+            "hanzi": "刚才我看你跑得很快。你篮球打得怎么样？",
+            "pinyin": "Gāngcái wǒ kàn nǐ pǎo de hěn kuài. Nǐ lánqiú dǎ de zěnmeyàng?",
+            "id": "b02-i06",
+            "meaning": "Vừa nãy tôi thấy bạn chạy rất nhanh. Bạn chơi bóng rổ thế nào?"
+          },
+          {
+            "page": 143,
+            "speaker": "麦克",
+            "hanzi": "打得还可以。老师，您每天都来锻炼吗？",
+            "pinyin": "Dǎ de hái kěyǐ. Lǎoshī, nín měi tiān dōu lái duànliàn ma?",
+            "id": "b02-i07",
+            "meaning": "Chơi cũng tạm được. Thưa thầy, ngày nào thầy cũng đến rèn luyện ạ?"
+          },
+          {
+            "page": 143,
+            "speaker": "老师",
+            "hanzi": "对，我每天都坚持锻炼。你呢？",
+            "pinyin": "Duì, wǒ měi tiān dōu jiānchí duànliàn. Nǐ ne?",
+            "id": "b02-i08",
+            "meaning": "Đúng vậy, ngày nào tôi cũng kiên trì tập luyện. Còn bạn?"
+          },
+          {
+            "page": 143,
+            "speaker": "麦克",
+            "hanzi": "我不常锻炼，因为我晚上常常睡得很晚，早上起得也很晚。",
+            "pinyin": "Wǒ bù cháng duànliàn, yīnwèi wǒ wǎnshang chángchang shuì de hěn wǎn, zǎoshang qǐ de yě hěn wǎn.",
+            "id": "b02-i09",
+            "meaning": "Tôi không thường tập luyện, vì buổi tối tôi thường ngủ rất muộn, buổi sáng dậy cũng rất muộn."
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          142,
+          143
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 143,
+            "hanzi": "电视台",
+            "pinyin": "diànshìtái",
+            "hanViet": "điện thị đài",
+            "wordType": "Danh từ",
+            "meaning": "station TV, đài truyền hình",
+            "id": "b03-i01"
+          },
+          {
+            "page": 143,
+            "hanzi": "台",
+            "pinyin": "tái",
+            "hanViet": "đài",
+            "wordType": "Danh từ",
+            "meaning": "station, đài, bệ",
+            "id": "b03-i02"
+          },
+          {
+            "page": 143,
+            "hanzi": "表演",
+            "pinyin": "biǎoyǎn",
+            "hanViet": "biểu diễn",
+            "wordType": "Động từ",
+            "meaning": "biểu diễn",
+            "id": "b03-i03"
+          },
+          {
+            "page": 143,
+            "hanzi": "节目",
+            "pinyin": "jiémù",
+            "hanViet": "tiết mục",
+            "wordType": "Danh từ",
+            "meaning": "program, tiết mục",
+            "id": "b03-i04"
+          },
+          {
+            "page": 143,
+            "hanzi": "愿意",
+            "pinyin": "yuànyì",
+            "hanViet": "nguyện ý",
+            "wordType": "Động từ năng nguyện",
+            "meaning": "bằng lòng, muốn",
+            "id": "b03-i05"
+          },
+          {
+            "page": 143,
+            "hanzi": "为什么",
+            "pinyin": "wèi shénme",
+            "hanViet": "vị thập ma",
+            "meaning": "why, tại sao, vì sao",
+            "id": "b03-i06"
+          },
+          {
+            "page": 143,
+            "hanzi": "得",
+            "pinyin": "de",
+            "hanViet": "đắc",
+            "wordType": "Trợ từ",
+            "meaning": "trợ từ (được) hoặc dùng sau động từ hay tính từ để giới thiệu bổ ngữ kết quả hoặc độ dài/trạng thái",
+            "id": "b03-i07"
+          },
+          {
+            "page": 144,
+            "hanzi": "不错",
+            "pinyin": "búcuò",
+            "hanViet": "bất thố",
+            "wordType": "Tính từ",
+            "meaning": "not bad, pretty good, không tồi, tuyệt",
+            "id": "b03-i08"
+          },
+          {
+            "page": 144,
+            "hanzi": "错",
+            "pinyin": "cuò",
+            "hanViet": "thố",
+            "wordType": "Tính từ",
+            "meaning": "wrong, tồi, sai",
+            "id": "b03-i09"
+          },
+          {
+            "page": 144,
+            "hanzi": "进步",
+            "pinyin": "jìnbù",
+            "hanViet": "tiến bộ",
+            "wordType": "Động từ",
+            "meaning": "tiến bộ",
+            "id": "b03-i10"
+          },
+          {
+            "page": 144,
+            "hanzi": "水平",
+            "pinyin": "shuǐpíng",
+            "hanViet": "thủy bình",
+            "wordType": "Danh từ",
+            "meaning": "level, trình độ",
+            "id": "b03-i11"
+          },
+          {
+            "page": 144,
+            "hanzi": "提高",
+            "pinyin": "tígāo",
+            "hanViet": "đề cao",
+            "wordType": "Động từ",
+            "meaning": "đề cao, nâng cao",
+            "id": "b03-i12"
+          },
+          {
+            "page": 144,
+            "hanzi": "快",
+            "pinyin": "kuài",
+            "hanViet": "khoái",
+            "wordType": "Tính từ",
+            "meaning": "fast, quick, nhanh",
+            "id": "b03-i13"
+          },
+          {
+            "page": 144,
+            "hanzi": "哪里",
+            "pinyin": "nǎli",
+            "hanViet": "ná lý",
+            "wordType": "Đại từ",
+            "meaning": "I am flattered, đâu có (dùng khi khiêm tốn đáp lại lời khen)",
+            "id": "b03-i14"
+          },
+          {
+            "page": 144,
+            "hanzi": "准",
+            "pinyin": "zhǔn",
+            "hanViet": "chuẩn",
+            "wordType": "Tính từ",
+            "meaning": "accurate, chuẩn",
+            "id": "b03-i15"
+          },
+          {
+            "page": 144,
+            "hanzi": "流利",
+            "pinyin": "liúlì",
+            "hanViet": "lưu lợi",
+            "wordType": "Tính từ",
+            "meaning": "fluent, lưu loát, trôi chảy",
+            "id": "b03-i16"
+          },
+          {
+            "page": 144,
+            "hanzi": "努力",
+            "pinyin": "nǔlì",
+            "hanViet": "nỗ lực",
+            "wordType": "Tính từ",
+            "meaning": "hard working, nỗ lực, cố gắng",
+            "id": "b03-i17"
+          },
+          {
+            "page": 144,
+            "hanzi": "认真",
+            "pinyin": "rènzhēn",
+            "hanViet": "nhận chân",
+            "wordType": "Tính từ",
+            "meaning": "conscientious, serious, chăm chỉ, nghiêm túc",
+            "id": "b03-i18"
+          },
+          {
+            "page": 144,
+            "hanzi": "看",
+            "pinyin": "kàn",
+            "hanViet": "khán",
+            "wordType": "Động từ",
+            "meaning": "consider, judge, nhìn, xem, thấy",
+            "id": "b03-i19"
+          },
+          {
+            "page": 144,
+            "hanzi": "为",
+            "pinyin": "wèi",
+            "hanViet": "vi",
+            "wordType": "Giới từ",
+            "meaning": "vì, để",
+            "id": "b03-i20"
+          },
+          {
+            "page": 144,
+            "hanzi": "这么",
+            "pinyin": "zhème",
+            "hanViet": "giá ma",
+            "wordType": "Đại từ",
+            "meaning": "so, like this, như thế này, như thế",
+            "id": "b03-i21"
+          },
+          {
+            "id": "b03-i33",
+            "page": 144,
+            "hanzi": "那么",
+            "pinyin": "nàme",
+            "hanViet": "ná ma",
+            "wordType": "Đại từ",
+            "meaning": "như vậy"
+          },
+          {
+            "page": 144,
+            "hanzi": "早",
+            "pinyin": "zǎo",
+            "hanViet": "tảo",
+            "wordType": "Tính từ",
+            "meaning": "early, sớm",
+            "id": "b03-i22"
+          },
+          {
+            "page": 144,
+            "hanzi": "运动",
+            "pinyin": "yùndòng",
+            "hanViet": "vận động",
+            "wordType": "Động từ",
+            "meaning": "vận động, thể thao",
+            "id": "b03-i23"
+          },
+          {
+            "page": 144,
+            "hanzi": "跑步",
+            "pinyin": "pǎo bù",
+            "hanViet": "bão bộ",
+            "meaning": "chạy bộ",
+            "id": "b03-i24"
+          },
+          {
+            "page": 144,
+            "hanzi": "跑",
+            "pinyin": "pǎo",
+            "hanViet": "bão",
+            "wordType": "Động từ",
+            "meaning": "chạy",
+            "id": "b03-i25"
+          },
+          {
+            "page": 144,
+            "hanzi": "篮球",
+            "pinyin": "lánqiú",
+            "hanViet": "lam cầu",
+            "wordType": "Danh từ",
+            "meaning": "basketball, bóng rổ",
+            "id": "b03-i26"
+          },
+          {
+            "page": 144,
+            "hanzi": "球",
+            "pinyin": "qiú",
+            "hanViet": "cầu",
+            "wordType": "Danh từ",
+            "meaning": "ball, bóng",
+            "id": "b03-i27"
+          },
+          {
+            "page": 144,
+            "hanzi": "刚才",
+            "pinyin": "gāngcái",
+            "hanViet": "cương tài",
+            "wordType": "Danh từ",
+            "meaning": "just now, vừa rồi, vừa mới",
+            "id": "b03-i28"
+          },
+          {
+            "page": 144,
+            "hanzi": "可以",
+            "pinyin": "kěyǐ",
+            "hanViet": "khả dĩ",
+            "wordType": "Tính từ",
+            "meaning": "pretty good, not bad, passable, có thể, được",
+            "id": "b03-i29"
+          },
+          {
+            "page": 145,
+            "hanzi": "坚持",
+            "pinyin": "jiānchí",
+            "hanViet": "kiên trì",
+            "wordType": "Động từ",
+            "meaning": "kiên trì",
+            "id": "b03-i30"
+          },
+          {
+            "page": 145,
+            "hanzi": "因为",
+            "pinyin": "yīnwèi",
+            "hanViet": "nhân vị",
+            "wordType": "Liên từ",
+            "meaning": "because, bởi vì, vì",
+            "id": "b03-i31"
+          },
+          {
+            "page": 145,
+            "hanzi": "晚",
+            "pinyin": "wǎn",
+            "hanViet": "vãn",
+            "wordType": "Tính từ",
+            "meaning": "late, muộn",
+            "id": "b03-i32"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          143,
+          144,
+          145
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 145,
+            "title": "哪里",
+            "explanation": "回答别人称赞时说的客套话。也说“哪里，哪里”。A polite expression in response to a compliment. Câu nói xã giao khi trả lời lời khen của người khác. Có thể nói: “哪里，哪里”.",
+            "id": "b04-i01"
+          },
+          {
+            "page": 145,
+            "title": "你看她太极拳打得怎么样？",
+            "explanation": "It means: What do you think of her taiji? Bạn thấy cô ấy múa thái cực quyền như thế nào?",
+            "id": "b04-i02"
+          },
+          {
+            "page": 145,
+            "title": "打得还可以",
+            "explanation": "Múa (đánh) cũng tàm tạm. “还” 在这里表示程度上勉强过得去。一般用在形容词前，有往好的方面说的意味。“还” indicates the acceptability in degree. It is usually used before an adjective to emphasize the positive side of something. Biểu thị mức độ có thể chấp nhận được. Thường dùng trước hình dung từ, có ý nói về phương diện tốt.",
+            "examples": [
+              {
+                "hanzi": "他汉语说得还可以。",
+                "pinyin": "Tā hànyǔ shuō de hái kěyǐ.",
+                "meaning": "Anh ấy nói tiếng Trung cũng tàm tạm.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "还可以",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这个房子还不错。",
+                "pinyin": "Zhège fángzi hái búcuò.",
+                "meaning": "Căn nhà này khá được/không tồi.",
+                "segments": [
+                  {
+                    "text": "这个",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "房子",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "还",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不错",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "爸爸妈妈身体还好。",
+                "pinyin": "Bàba māmā shēntǐ hái hǎo.",
+                "meaning": "Sức khỏe bố mẹ vẫn tốt.",
+                "segments": [
+                  {
+                    "text": "爸爸",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "妈妈",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "身体",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "还",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i03"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          145
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp: Bổ ngữ trạng thái (1)",
+        "sourceHeading": "语法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 145,
+            "title": "状态补语（1） The complement of state (1)",
+            "explanation": "状态补语是指动词后边用 “得” 连接的补语。由形容词和形容词词组充当，一般前面要加 “很”。状态补语的主要功能是对结果、程度、状态等进行描写、判断和评价。状态补语所描述和评价的动作行为或状态是经常性的、已经发生的或正在进行的。The complement of state is a complement connected by “得” following the verb. It is usually an adjective or adjective phrase. A “很” (very) is often used before this.",
+            "id": "b05-i01"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          145
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Bổ ngữ trạng thái (Khẳng định, Phủ định, Chính phản)",
+        "sourceHeading": "状态补语 (1)",
+        "origin": "source",
+        "instructions": "Bổ ngữ chỉ trạng thái là bổ ngữ được dùng “得” để nối liền vào sau động từ. Do hình dung từ hoặc từ tổ hình dung từ đảm nhiệm, phía trước thường có “得”。\nChức năng chủ yếu của bổ ngữ trạng thái là miêu tả, phán đoán hoặc đánh giá về kết quả, trình độ, trạng thái... Hành vi động tác hoặc trạng thái mà bổ ngữ miêu tả hoặc đánh giá là mang tính thường xuyên, đã xảy ra hoặc đang tiến hành.",
+        "items": [
+          {
+            "page": 146,
+            "title": "Thể khẳng định",
+            "formula": [
+              {
+                "text": "动词",
+                "role": "verb"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "得",
+                "role": "marker"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "(很)",
+                "role": "adverb"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "形容词",
+                "role": "adjective"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "你每天起得早不早？",
+                "pinyin": "Nǐ měitiān qǐ de zǎo bù zǎo?",
+                "meaning": "Bạn mỗi ngày thức dậy sớm không?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "每天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "起",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "早",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "早",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我每天起得很早。",
+                "pinyin": "Wǒ měitiān qǐ de hěn zǎo.",
+                "meaning": "Tôi mỗi ngày thức dậy rất sớm.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "每天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "起",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "早",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她太极拳打得怎么样？",
+                "pinyin": "Tā tàijíquán dǎ de zěnmeyàng?",
+                "meaning": "Cô ấy đánh thái cực quyền thế nào?",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "太极拳",
+                    "role": "object"
+                  },
+                  {
+                    "text": "打",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "怎么样",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "打得很不错。（她太极拳打得很不错。）",
+                "pinyin": "Dǎ de hěn búcuò. (Tā tàijíquán dǎ de hěn búcuò.)",
+                "meaning": "Đánh rất khá. (Cô ấy đánh thái cực quyền rất khá.)",
+                "segments": [
+                  {
+                    "text": "打",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不错",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。（她太极拳",
+                    "role": "other"
+                  },
+                  {
+                    "text": "打",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不错",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她说汉语说得好吗？",
+                "pinyin": "Tā shuō hànyǔ shuō de hǎo ma?",
+                "meaning": "Cô ấy nói tiếng Trung có tốt không?",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "吗",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "说得很好。（她汉语说得很好。）",
+                "pinyin": "Shuō de hěn hǎo. (Tā hànyǔ shuō de hěn hǎo.)",
+                "meaning": "Nói rất tốt. (Cô ấy nói tiếng Trung rất tốt.)",
+                "segments": [
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。（她汉语",
+                    "role": "other"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他喝啤酒喝得很多。",
+                "pinyin": "Tā hē píjiǔ hē de hěn duō.",
+                "meaning": "Anh ấy uống bia uống rất nhiều.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "喝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "啤酒",
+                    "role": "object"
+                  },
+                  {
+                    "text": "喝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "多",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "answerSource": "none",
+            "id": "b06-i01"
+          },
+          {
+            "page": 146,
+            "title": "Thể phủ định",
+            "formula": [
+              {
+                "text": "动词",
+                "role": "verb"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "得",
+                "role": "marker"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "不",
+                "role": "adverb"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "形容词",
+                "role": "adjective"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "你星期天起得早吗？",
+                "pinyin": "Nǐ xīngqítiān qǐ de zǎo ma?",
+                "meaning": "Chủ nhật bạn dậy sớm không?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "星期天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "起",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "早",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "吗",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "不早。（我星期天起得不早。）",
+                "pinyin": "Bù zǎo. (Wǒ xīngqítiān qǐ de bù zǎo.)",
+                "meaning": "Không sớm. (Tôi chủ nhật dậy không sớm.)",
+                "segments": [
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "早",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。（我星期天",
+                    "role": "other"
+                  },
+                  {
+                    "text": "起",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "早",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你汉语说得怎么样？",
+                "pinyin": "Nǐ hànyǔ shuō de zěnmeyàng?",
+                "meaning": "Bạn nói tiếng Trung thế nào?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "怎么样",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我汉语说得不好。",
+                "pinyin": "Wǒ hànyǔ shuō de bù hǎo.",
+                "meaning": "Tôi nói tiếng Trung không tốt.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他汉字写得好不好？",
+                "pinyin": "Tā hànzì xiě de hǎo bù hǎo?",
+                "meaning": "Chữ Hán của anh ấy viết có tốt không?",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "汉字",
+                    "role": "object"
+                  },
+                  {
+                    "text": "写",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "answerSource": "none",
+            "id": "b06-i02"
+          },
+          {
+            "page": 147,
+            "title": "Thể chính phản",
+            "formula": [
+              {
+                "text": "动词",
+                "role": "verb"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "得",
+                "role": "marker"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "形容词",
+                "role": "adjective"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "不",
+                "role": "adverb"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "形容词",
+                "role": "adjective"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "不好。（他汉字写得不好。）",
+                "pinyin": "Bù hǎo. (Tā hànzì xiě de bù hǎo.)",
+                "meaning": "Không tốt. (Anh ấy viết chữ Hán không tốt.)",
+                "segments": [
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。（他汉字",
+                    "role": "other"
+                  },
+                  {
+                    "text": "写",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你今天起得早不早？",
+                "pinyin": "Nǐ jīntiān qǐ de zǎo bù zǎo?",
+                "meaning": "Hôm nay bạn dậy sớm không?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "今天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "起",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "早",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "早",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她汉语说得好不好？",
+                "pinyin": "Tā hànyǔ shuō de hǎo bù hǎo?",
+                "meaning": "Cô ấy nói tiếng Trung có tốt không?",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "answerSource": "none",
+            "id": "b06-i03"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          146,
+          147
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "note",
+        "title": "Chú ý khi động từ mang tân ngữ",
+        "sourceHeading": "动词带宾语",
+        "origin": "source",
+        "instructions": "Khi động từ mang tân ngữ, kết cấu hình thức của câu mang bổ ngữ chỉ trạng thái: động từ + tân ngữ + động từ +得 + hình dung từ",
+        "items": [
+          {
+            "page": 147,
+            "title": "Động từ mang tân ngữ",
+            "formula": [
+              {
+                "text": "动词",
+                "role": "verb"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "宾语",
+                "role": "object"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "动词",
+                "role": "verb"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "得",
+                "role": "marker"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "(很)",
+                "role": "adverb"
+              },
+              {
+                "text": "＋",
+                "role": "marker"
+              },
+              {
+                "text": "形容词",
+                "role": "adjective"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "他打太极拳打得很好。",
+                "pinyin": "Tā dǎ tàijíquán dǎ de hěn hǎo.",
+                "meaning": "Anh ấy đánh thái cực quyền rất tốt.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "打",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "太极拳",
+                    "role": "object"
+                  },
+                  {
+                    "text": "打",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她汉语说得很好。",
+                "pinyin": "Tā hànyǔ shuō de hěn hǎo.",
+                "meaning": "Cô ấy nói tiếng Trung rất tốt.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他太极拳打得很好。",
+                "pinyin": "Tā tàijíquán dǎ de hěn hǎo.",
+                "meaning": "Anh ấy đánh thái cực quyền rất tốt.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "太极拳",
+                    "role": "object"
+                  },
+                  {
+                    "text": "打",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她汉语说得很流利。",
+                "pinyin": "Tā hànyǔ shuō de hěn liúlì.",
+                "meaning": "Cô ấy nói tiếng Trung rất trôi chảy.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "很",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "流利",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "answerSource": "none",
+            "id": "b07-i01"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          147
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "stress",
+        "title": "Ngữ âm",
+        "sourceHeading": "五 语音 Yǔyīn Phonetics - Ngữ âm",
+        "origin": "source",
+        "instructions": "Trong câu mang bổ ngữ chỉ trạng thái, bổ ngữ chỉ trạng thái phải được đọc nhấn mạnh.",
+        "items": [
+          {
+            "page": 147,
+            "examples": [
+              {
+                "hanzi": "老师说得很’清楚。",
+                "pinyin": "Lǎoshī shuō de hěn 'qīngchǔ.",
+                "meaning": "Thầy giáo nói rất rõ ràng.",
+                "segments": []
+              },
+              {
+                "hanzi": "她教得很’好。",
+                "pinyin": "Tā jiāo de hěn 'hǎo.",
+                "meaning": "Cô ấy dạy rất tốt.",
+                "segments": []
+              },
+              {
+                "hanzi": "麦克跑步跑得很’快。",
+                "pinyin": "Màikè pǎobù pǎo de hěn 'kuài.",
+                "meaning": "Mike chạy bộ chạy rất nhanh.",
+                "segments": []
+              }
+            ],
+            "answerSource": "none",
+            "id": "b08-i01"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          147
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Phân biệt âm, thanh điệu",
+        "sourceHeading": "六 练习 Liàn xí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "1 语音 Phonetics Ngữ âm\n(1) 辨音辨调 Pronunciations and tones",
+        "items": [
+          {
+            "page": 148,
+            "prompt": "liúlì    nǔlì    biǎoyǎn    biǎoyáng\njiémù    juéwù    jìnbù    xīngfú\nnǎli    nàli    pǎo bù    bàofù",
+            "answerSource": "none",
+            "id": "b09-i01"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          148
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Đọc liền nhiều âm tiết",
+        "sourceHeading": "六 练习 Liàn xí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "(2) 多音节连读 Multisyllabic liaison",
+        "items": [
+          {
+            "page": 148,
+            "prompt": "shì shàng wú nán shì (世上无难事)\nzhǐ pà yǒu xīn rén (只怕有心人)\nyù qióng qiān lǐ mù (欲穷千里目)\ngèng shàng yì céng lóu (更上一层楼)",
+            "answerSource": "none",
+            "id": "b10-i01"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          148
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Đọc thành tiếng các cụm từ",
+        "sourceHeading": "六 练习 Liàn xí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "(3) 朗读 Read out the following phrases",
+        "items": [
+          {
+            "page": 148,
+            "prompt": "为学习汉语    为练习书法    为练习打太极拳\n坚持学习    坚持锻炼    坚持练习\n这么便宜    这么容易    这么难    这么努力\n怎么这么便宜    怎么这么难    怎么这么容易    怎么这么努力\n学得怎么样    说得怎么样    写得怎么样    唱得怎么样\n读得很快    打得很好    做得很对    表演得很好\n说得很流利    唱得很好    写得很快    学得很认真\n说得对不对    唱得好不好    起得早不早    睡得晚不晚\n说得不对    唱得不好    起得不早    睡得不晚",
+            "answerSource": "none",
+            "id": "b11-i01"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          148
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "六 练习 Liàn xí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "(2) 替换 Substitutions",
+        "items": [
+          {
+            "page": 148,
+            "prompt": "Mẫu:\nA: 她学得好吗？\nB: 她学得很好。\nTừ/cụm từ thay thế (lần lượt): 起得早；睡得晚；喝得多；打得好；跑得快；说得流利",
+            "answerSource": "model-suggested",
+            "id": "b12-i01",
+            "answer": [
+              "A: 她起得早吗？\nB: 她起得很早。",
+              "A: 她睡得晚吗？\nB: 她睡得很晚。",
+              "A: 她喝得多吗？\nB: 她喝得很多。",
+              "A: 她打得好吗？\nB: 她打得很好。",
+              "A: 她跑得快吗？\nB: 她跑得很快。",
+              "A: 她说得流利吗？\nB: 她说得很流利。"
+            ]
+          },
+          {
+            "page": 149,
+            "prompt": "Mẫu:\nA: 他（说）汉语说得好不好？\nB: 说得很好。\nTừ/cụm từ thay thế (lần lượt): 发音发得准不准；打篮球打得好不好；做练习做得认真不认真；说汉语说得流利不流利；写汉字写得快不快；唱歌唱得好不好",
+            "answerSource": "model-suggested",
+            "id": "b12-i02",
+            "answer": [
+              "A: 他发音发得准不准？\nB: 发得很准。",
+              "A: 他打篮球打得好不好？\nB: 打得很好。",
+              "A: 他做练习做得认真不认真？\nB: 做得很认真。",
+              "A: 他说汉语说得流利不流利？\nB: 说得很流利。",
+              "A: 他写汉字写得快不快？\nB: 写得很快。",
+              "A: 他唱歌唱得好不好？\nB: 唱得很好。"
+            ]
+          },
+          {
+            "page": 149,
+            "prompt": "Mẫu:\nA: 你汉字写得怎么样？\nB: 写得不太好。\nTừ/cụm từ thay thế (lần lượt): 歌/唱/好；汉语/说/流利；音/发/准；声调/说/对；太极拳/打/好；课文/读/流利",
+            "answerSource": "model-suggested",
+            "id": "b12-i03",
+            "answer": [
+              "A: 你歌唱得怎么样？\nB: 唱得不太好。",
+              "A: 你汉语说得怎么样？\nB: 说得不太流利。",
+              "A: 你音发得怎么样？\nB: 发得不太准。",
+              "A: 你声调说得怎么样？\nB: 说得不太对。",
+              "A: 你太极拳打得怎么样？\nB: 打得不太好。",
+              "A: 你课文读得怎么样？\nB: 读得不太流利。"
+            ]
+          },
+          {
+            "page": 149,
+            "rows": [
+              [
+                "歌",
+                "唱",
+                "好"
+              ],
+              [
+                "汉语",
+                "说",
+                "流利"
+              ],
+              [
+                "音",
+                "发",
+                "准"
+              ],
+              [
+                "声调",
+                "说",
+                "对"
+              ],
+              [
+                "太极拳",
+                "打",
+                "好"
+              ],
+              [
+                "课文",
+                "读",
+                "流利"
+              ]
+            ],
+            "answerSource": "none",
+            "id": "b12-i04"
+          },
+          {
+            "page": 150,
+            "prompt": "Mẫu:\n她怎么学得这么好？\nTừ/cụm từ thay thế (lần lượt): 说得这么流利；来得这么早；打得这么好；跑得这么快；写得这么好；到得这么晚",
+            "answerSource": "model-suggested",
+            "id": "b12-i05",
+            "answer": [
+              "她怎么说得这么流利？",
+              "她怎么来得这么早？",
+              "她怎么打得这么好？",
+              "她怎么跑得这么快？",
+              "她怎么写得这么好？",
+              "她怎么到得这么晚？"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "说得这么流利    来得这么早\n打得这么好    跑得这么快\n写得这么好    到得这么晚",
+            "answerSource": "none",
+            "id": "b12-i06"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          148,
+          149,
+          150
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "六 练习 Liàn xí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "(3) 选词填空 Choose the right words to fill in the blanks",
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "怎么"
+          },
+          {
+            "id": "w2",
+            "text": "说"
+          },
+          {
+            "id": "w3",
+            "text": "努力"
+          },
+          {
+            "id": "w4",
+            "text": "快"
+          },
+          {
+            "id": "w5",
+            "text": "打"
+          },
+          {
+            "id": "w6",
+            "text": "为"
+          },
+          {
+            "id": "w7",
+            "text": "表演"
+          },
+          {
+            "id": "w8",
+            "text": "都"
+          }
+        ],
+        "items": [
+          {
+            "page": 150,
+            "prompt": "(1) 她汉语__________得很流利。",
+            "answerSource": "model-suggested",
+            "id": "b13-i01",
+            "answer": [
+              "说"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "(2) 她__________学得这么好？",
+            "answerSource": "model-suggested",
+            "id": "b13-i02",
+            "answer": [
+              "怎么"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "(3) 她非常__________，每天都起得很早，睡得很晚。",
+            "answerSource": "model-suggested",
+            "id": "b13-i03",
+            "answer": [
+              "努力"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "(4) 你最近进步很__________。",
+            "answerSource": "model-suggested",
+            "id": "b13-i04",
+            "answer": [
+              "快"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "(5) 她太极拳__________得怎么样？",
+            "answerSource": "model-suggested",
+            "id": "b13-i05",
+            "answer": [
+              "打"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "(6) 他们班汉语节目__________得非常好。",
+            "answerSource": "model-suggested",
+            "id": "b13-i06",
+            "answer": [
+              "表演"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "(7) 我每天__________坚持锻炼。",
+            "answerSource": "model-suggested",
+            "id": "b13-i07",
+            "answer": [
+              "都"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "(8) __________学习汉语，她要去中国。",
+            "answerSource": "model-suggested",
+            "id": "b13-i08",
+            "answer": [
+              "为"
+            ]
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          150
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sắp xếp từ thành câu",
+        "sourceHeading": "六 练习 Liàn xí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "(4) 组句 Construct sentences",
+        "items": [
+          {
+            "page": 150,
+            "prompt": "(1) 他 都 早上 得 起 很 每 天 早",
+            "answerSource": "model-suggested",
+            "id": "b14-i01",
+            "answer": [
+              "他每天早上都起得很早。"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "(2) 他 跑步 非常 跑 快 得",
+            "answerSource": "model-suggested",
+            "id": "b14-i02",
+            "answer": [
+              "他跑步跑得非常快。"
+            ]
+          },
+          {
+            "page": 150,
+            "prompt": "(3) 中文 玛丽 歌 不错 得 唱 很",
+            "answerSource": "model-suggested",
+            "id": "b14-i03",
+            "answer": [
+              "玛丽中文歌唱得很不错。"
+            ]
+          },
+          {
+            "id": "b14-i04",
+            "page": 151,
+            "prompt": "(4) 得 汉字 写 她 很 好",
+            "answer": [
+              "她汉字写得很好。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b14-i05",
+            "page": 151,
+            "prompt": "(5) 我 不太 太极拳 好 得 打",
+            "answer": [
+              "我太极拳打得不太好。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b14-i06",
+            "page": 151,
+            "prompt": "(6) 她 发 音 准 得 很",
+            "answer": [
+              "她发音发得很准。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          150,
+          151
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Điền hình dung từ thích hợp vào chỗ trống",
+        "sourceHeading": "5 在空格里填入适当的形容词",
+        "origin": "source",
+        "instructions": "Complete the sentences with appropriate adjectives\nĐiền hình dung từ thích hợp vào chỗ trống",
+        "items": [
+          {
+            "page": 151,
+            "prompt": "例：昨天我们在公园玩得很高兴。",
+            "answerSource": "none",
+            "id": "b15-i01"
+          },
+          {
+            "page": 151,
+            "prompt": "(1) 他汉语说得很________。",
+            "answerSource": "model-suggested",
+            "id": "b15-i02",
+            "answer": [
+              "流利"
+            ]
+          },
+          {
+            "page": 151,
+            "prompt": "(2) 你太极拳打得不________。",
+            "answerSource": "model-suggested",
+            "id": "b15-i03",
+            "answer": [
+              "好"
+            ]
+          },
+          {
+            "page": 151,
+            "prompt": "(3) 这个音你发得不________。",
+            "answerSource": "model-suggested",
+            "id": "b15-i04",
+            "answer": [
+              "准"
+            ]
+          },
+          {
+            "page": 151,
+            "prompt": "(4) 他汉字写得很________。",
+            "answerSource": "model-suggested",
+            "id": "b15-i05",
+            "answer": [
+              "漂亮"
+            ]
+          },
+          {
+            "page": 151,
+            "prompt": "(5) 你今天的练习做得很________。",
+            "answerSource": "model-suggested",
+            "id": "b15-i06",
+            "answer": [
+              "认真"
+            ]
+          },
+          {
+            "page": 151,
+            "prompt": "(6) 麦克跑步跑得很________。",
+            "answerSource": "model-suggested",
+            "id": "b15-i07",
+            "answer": [
+              "快"
+            ]
+          },
+          {
+            "page": 151,
+            "prompt": "(7) 她每天都来得很________。",
+            "answerSource": "model-suggested",
+            "id": "b15-i08",
+            "answer": [
+              "早"
+            ]
+          },
+          {
+            "page": 151,
+            "prompt": "(8) 这个句子他翻译得不________。",
+            "answerSource": "model-suggested",
+            "id": "b15-i09",
+            "answer": [
+              "准确"
+            ]
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          151
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Nói theo nội dung tranh",
+        "sourceHeading": "6 看图说话",
+        "origin": "source",
+        "instructions": "Describe the pictures\nNói theo nội dung tranh",
+        "items": [
+          {
+            "page": 151,
+            "prompt": "Nhìn cặp tranh 1, dùng 起床／早／晚 để miêu tả theo thứ tự trái, phải.",
+            "answerSource": "model-suggested",
+            "id": "b16-i01",
+            "answer": [
+              "她起得很早。",
+              "他起得很晚。"
+            ]
+          },
+          {
+            "page": 152,
+            "prompt": "Nhìn cặp tranh 2, dùng 来教室／早／晚 để miêu tả theo thứ tự trái, phải.",
+            "answerSource": "model-suggested",
+            "id": "b16-i02",
+            "answer": [
+              "她来得很早。",
+              "他来得很晚。"
+            ]
+          },
+          {
+            "page": 152,
+            "prompt": "Nhìn cặp tranh 3, dùng 喝啤酒／多／少 để miêu tả theo thứ tự trái, phải.",
+            "answerSource": "model-suggested",
+            "id": "b16-i03",
+            "answer": [
+              "他啤酒喝得很多。",
+              "他啤酒喝得很少。"
+            ]
+          },
+          {
+            "page": 152,
+            "prompt": "Nhìn cặp tranh 4, dùng 吃饺子／多／少 để miêu tả theo thứ tự trái, phải.",
+            "answerSource": "model-suggested",
+            "id": "b16-i04",
+            "answer": [
+              "他饺子吃得很多。",
+              "她饺子吃得很少。"
+            ]
+          },
+          {
+            "page": 152,
+            "prompt": "Nhìn cặp tranh 5, dùng 写汉字／好／不好 để miêu tả theo thứ tự trái, phải.",
+            "answerSource": "model-suggested",
+            "id": "b16-i05",
+            "answer": [
+              "他汉字写得不太好。",
+              "他汉字写得很好。"
+            ]
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          151,
+          152
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "7 完成会话",
+        "origin": "source",
+        "instructions": "Complete the following dialogues\nHoàn thành hội thoại.",
+        "items": [
+          {
+            "page": 153,
+            "prompt": "例：A：你们学得快不快？\nB：我们学得不快。\nA：________________________?\nB：她汉语说得不太好。\nA：________________________?\nB：她跑得不快。\nA：________________________?\nB：他这个句子翻译得不对。\nA：________________________?\nB：他昨天酒喝得不太多。\nA：________________________?\nB：我今天起得不早。\nA：________________________?\nB：我英语说得不流利。",
+            "answerSource": "model-suggested",
+            "id": "b17-i01",
+            "answer": [
+              "她汉语说得好不好",
+              "她跑得快不快",
+              "他这个句子翻译得对不对",
+              "他昨天酒喝得多不多",
+              "你今天起得早不早",
+              "你英语说得流利不流利"
+            ]
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          153
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "8 改错句",
+        "origin": "source",
+        "instructions": "Correct the sentences\nSửa câu sai",
+        "items": [
+          {
+            "page": 153,
+            "prompt": "(1) 我说汉语不很流利。",
+            "answerSource": "model-suggested",
+            "id": "b18-i01",
+            "answer": [
+              "我汉语说得不很流利。"
+            ]
+          },
+          {
+            "page": 153,
+            "prompt": "(2) 麦克跑步得非常快。",
+            "answerSource": "model-suggested",
+            "id": "b18-i02",
+            "answer": [
+              "麦克跑步跑得非常快。"
+            ]
+          },
+          {
+            "page": 153,
+            "prompt": "(3) 她每天吃饭得很少。",
+            "answerSource": "model-suggested",
+            "id": "b18-i03",
+            "answer": [
+              "她每天吃饭吃得很少。"
+            ]
+          },
+          {
+            "page": 153,
+            "prompt": "(4) 田芳学习很努力，她英语说不错。",
+            "answerSource": "model-suggested",
+            "id": "b18-i04",
+            "answer": [
+              "田芳学习很努力，她英语说得不错。"
+            ]
+          },
+          {
+            "page": 154,
+            "prompt": "(5) 她每天起床得很早。",
+            "answerSource": "model-suggested",
+            "id": "b18-i05",
+            "answer": [
+              "她每天起床起得很早。"
+            ]
+          },
+          {
+            "page": 154,
+            "prompt": "(6) 老师说话得比较快。",
+            "answerSource": "model-suggested",
+            "id": "b18-i06",
+            "answer": [
+              "老师说话说得比较快。"
+            ]
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          153,
+          154
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Diễn đạt thành đoạn",
+        "sourceHeading": "9 成段表达",
+        "origin": "source",
+        "instructions": "Express yourself\nDiễn đạt thành đoạn",
+        "items": [
+          {
+            "page": 154,
+            "answerSource": "none",
+            "hanzi": "(1) 今天办公室的李老师来找我，他说，电视台想请留学生去表演汉语节目，问我愿意不愿意去。我说，我不行。我汉语说得不太好，很多音发得不准，也不会表演节目。我对老师说，玛丽行，玛丽学得很好，她汉语说得很流利，还会唱京剧，听王老师说，她京剧唱得很不错。你让玛丽去吧，老师问我玛丽愿意去吗？我说，你跟她谈谈，我想她可能愿意。",
+            "id": "b19-i01",
+            "pinyin": "(1) Jīntiān bàngōngshì de Lǐ lǎoshī lái zhǎo wǒ, tā shuō, diànshìtái xiǎng qǐng liúxuéshēng qù biǎoyǎn Hànyǔ jiémù, wèn wǒ yuànyì bu yuànyì qù. Wǒ shuō, wǒ bù xíng. Wǒ Hànyǔ shuō de bú tài hǎo, hěn duō yīn fā de bù zhǔn, yě bú huì biǎoyǎn jiémù. Wǒ duì lǎoshī shuō, Mǎlì xíng, Mǎlì xué de hěn hǎo, tā Hànyǔ shuō de hěn liúlì, hái huì chàng jīngjù, tīng Wáng lǎoshī shuō, tā jīngjù chàng de hěn búcuò. Nǐ ràng Mǎlì qù ba, lǎoshī wèn wǒ Mǎlì yuànyì qù ma? Wǒ shuō, nǐ gēn tā tántan, wǒ xiǎng tā kěnéng yuànyì.",
+            "meaning": "(1) Hôm nay thầy Lý ở văn phòng đến tìm tôi, thầy nói đài truyền hình muốn mời lưu học sinh đi biểu diễn tiết mục tiếng Hán, hỏi tôi có bằng lòng đi không. Tôi nói tôi không được đâu. Tiếng Hán của tôi nói không tốt lắm, nhiều âm phát chưa chuẩn, cũng không biết biểu diễn tiết mục. Tôi nói với thầy rằng Mary được đấy, Mary học rất giỏi, bạn ấy nói tiếng Hán rất lưu loát, còn biết hát Kinh kịch, nghe thầy Vương nói bạn ấy hát Kinh kịch rất hay. Thầy để Mary đi đi, thầy hỏi tôi Mary có đồng ý đi không? Tôi nói thầy cứ trao đổi với bạn ấy xem, em nghĩ có lẽ bạn ấy đồng ý đấy."
+          },
+          {
+            "page": 154,
+            "answerSource": "none",
+            "hanzi": "(2) 今天上课的时候，老师问大家，毕业后打算做什么工作。同学们都说了自己的打算。爱德华文章写得不错，还喜欢摄影，照相照得很好，他想当一个记者。李美淑（Měishū）觉得在学校工作很有意思，想当个老师。玛丽想当律师。麦克汉语学得很好，他打算当翻译。山本想到父亲的公司工作。罗兰对秘书工作很感兴趣，她希望能去大使馆当秘书。",
+            "id": "b19-i02",
+            "pinyin": "(2) Jīntiān shàngkè de shíhou, lǎoshī wèn dàjiā, bìyè hòu dǎsuan zuò shénme gōngzuò. Tóngxuémen dōu shuō le zìjǐ de dǎsuan. Àidéhuá wénzhāng xiě de búcuò, hái xǐhuan shèyǐng, zhàoxiàng zhào de hěn hǎo, tā xiǎng dāng yí ge jìzhě. Lǐ Měishū juéde zài xuéxiào gōngzuò hěn yǒu yìsi, xiǎng dāng ge lǎoshī. Mǎlì xiǎng dāng lǜshī. Màikè Hànyǔ xué de hěn hǎo, tā dǎsuan dāng fānyì. Shānběn xiǎng dào fùqin de gōngsī gōngzuò. Luólán duì mìshū gōngzuò hěn gǎn xìngqù, tā xīwàng néng qù dàshǐguǎn dāng mìshū.",
+            "meaning": "(2) Lúc lên lớp hôm nay, thầy giáo hỏi mọi người sau khi tốt nghiệp dự định làm công việc gì. Các bạn học đều nói ra dự định của mình. Edward viết văn rất khá, lại thích nhiếp ảnh, chụp ảnh rất đẹp, bạn ấy muốn làm nhà báo. Lee Mi-sook cảm thấy làm việc ở trường học rất thú vị, muốn làm giáo viên. Mary muốn làm luật sư. Mike học tiếng Hán rất giỏi, bạn ấy định làm phiên dịch. Yamamoto muốn đến công ty của bố làm việc. Roland rất có hứng thú với công việc thư ký, bạn ấy hy vọng có thể đến đại sứ quán làm thư ký."
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          154
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 154,
+            "hanzi": "行",
+            "pinyin": "xíng",
+            "hanViet": "hành",
+            "wordType": "động từ",
+            "meaning": "được",
+            "id": "b20-i01"
+          },
+          {
+            "page": 154,
+            "hanzi": "文章",
+            "pinyin": "wénzhāng",
+            "hanViet": "văn chương",
+            "wordType": "danh từ",
+            "meaning": "bài văn",
+            "id": "b20-i02"
+          },
+          {
+            "page": 154,
+            "hanzi": "摄影",
+            "pinyin": "shèyǐng",
+            "hanViet": "nhiếp ảnh",
+            "wordType": "động từ",
+            "meaning": "nhiếp ảnh",
+            "id": "b20-i03"
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          154
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "10 写汉字",
+        "origin": "source",
+        "instructions": "Learn to write\nViết chữ Hán",
+        "items": [
+          {
+            "page": 155,
+            "hanzi": "为",
+            "answerSource": "none",
+            "id": "b21-i01"
+          },
+          {
+            "page": 155,
+            "hanzi": "步",
+            "answerSource": "none",
+            "id": "b21-i02"
+          },
+          {
+            "page": 155,
+            "hanzi": "平",
+            "answerSource": "none",
+            "id": "b21-i03"
+          },
+          {
+            "page": 155,
+            "hanzi": "坚",
+            "answerSource": "none",
+            "id": "b21-i04"
+          },
+          {
+            "page": 155,
+            "hanzi": "持",
+            "answerSource": "none",
+            "id": "b21-i05"
+          },
+          {
+            "page": 155,
+            "hanzi": "错",
+            "answerSource": "none",
+            "id": "b21-i06"
+          },
+          {
+            "page": 155,
+            "hanzi": "认",
+            "answerSource": "none",
+            "id": "b21-i07"
+          },
+          {
+            "page": 155,
+            "hanzi": "真",
+            "answerSource": "none",
+            "id": "b21-i08"
+          },
+          {
+            "page": 155,
+            "hanzi": "运",
+            "answerSource": "none",
+            "id": "b21-i09"
+          },
+          {
+            "page": 155,
+            "hanzi": "动",
+            "answerSource": "none",
+            "id": "b21-i10"
+          },
+          {
+            "page": 155,
+            "hanzi": "跑",
+            "answerSource": "none",
+            "id": "b21-i11"
+          },
+          {
+            "page": 155,
+            "hanzi": "得",
+            "answerSource": "none",
+            "id": "b21-i12"
+          },
+          {
+            "page": 155,
+            "hanzi": "才",
+            "answerSource": "none",
+            "id": "b21-i13"
+          },
+          {
+            "page": 155,
+            "hanzi": "目",
+            "answerSource": "none",
+            "id": "b21-i14"
+          },
+          {
+            "page": 155,
+            "hanzi": "愿",
+            "answerSource": "none",
+            "id": "b21-i15"
+          },
+          {
+            "page": 155,
+            "hanzi": "因",
+            "answerSource": "none",
+            "id": "b21-i16"
+          }
+        ],
+        "id": "b21",
+        "pages": [
+          155
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 141,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 142,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 143,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 144,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 145,
+        "blockIds": [
+          "b03",
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 146,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 147,
+        "blockIds": [
+          "b06",
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 148,
+        "blockIds": [
+          "b09",
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 149,
+        "blockIds": [
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 150,
+        "blockIds": [
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 151,
+        "blockIds": [
+          "b14",
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 152,
+        "blockIds": [
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 153,
+        "blockIds": [
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 154,
+        "blockIds": [
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 155,
+        "blockIds": [
+          "b21"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v2/l25",
+    "sourceSha256": "c269e120e3e4faac0d3b906c2f40a54d25bba9354db7d64419d6c1e02ad2a651",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 137605,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 14985,
+        "endMs": 23650,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 24945,
+        "endMs": 27640,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 30365,
+        "endMs": 34525,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 35505,
+        "endMs": 42460,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 43795,
+        "endMs": 59440,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 60555,
+        "endMs": 64185,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 65275,
+        "endMs": 67620,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 68545,
+        "endMs": 70635,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 71495,
+        "endMs": 74760,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 82295,
+        "endMs": 86785,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 87565,
+        "endMs": 88455,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 89555,
+        "endMs": 93785,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 95070,
+        "endMs": 97880,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 99025,
+        "endMs": 102110,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 103285,
+        "endMs": 108515,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 109285,
+        "endMs": 115550,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 116575,
+        "endMs": 121245,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 122455,
+        "endMs": 131850,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b09-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b10-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b11-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b12-i04": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b12-i03"
+    },
+    "b12-i06": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b12-i05"
+    },
+    "b15-i01": {
+      "role": "context",
+      "category": "worked-example",
+      "target": null
+    },
+    "b16-i01": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p16-b16-i01-23.png",
+          "label": "Cặp tranh 1",
+          "width": 702,
+          "height": 186,
+          "role": "question"
+        }
+      ]
+    },
+    "b16-i02": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p16-b16-i02-24.png",
+          "label": "Cặp tranh 2",
+          "width": 724,
+          "height": 215,
+          "role": "question"
+        }
+      ]
+    },
+    "b16-i03": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p16-b16-i03-25.png",
+          "label": "Cặp tranh 3",
+          "width": 715,
+          "height": 209,
+          "role": "question"
+        }
+      ]
+    },
+    "b16-i04": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p16-b16-i04-26.png",
+          "label": "Cặp tranh 4",
+          "width": 705,
+          "height": 182,
+          "role": "question"
+        }
+      ]
+    },
+    "b16-i05": {
+      "images": [
+        {
+          "src": "/curriculum/hanyu/images/p16-b16-i05-27.png",
+          "label": "Cặp tranh 5",
+          "width": 696,
+          "height": 194,
+          "role": "question"
+        }
+      ]
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

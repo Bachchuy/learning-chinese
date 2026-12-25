@@ -1,0 +1,2445 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v1/l5",
+    "titleHanzi": "这是王老师",
+    "titleVi": "Đây là thầy giáo Vương",
+    "pdfStart": 55,
+    "pdfEnd": 63,
+    "goals": [
+      "Làm quen với các từ vựng và mẫu câu giới thiệu người khác, chào hỏi và khách sáo.",
+      "Luyện phát âm các phụ âm quặt lưỡi zh, ch, sh, r và vần -i [ʅ]."
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "items": [
+          {
+            "page": 55,
+            "speaker": "A",
+            "hanzi": "这是王老师，这是我爸爸。",
+            "pinyin": "Zhè shì Wáng lǎoshī, zhè shì wǒ bàba.",
+            "id": "b01-i01",
+            "meaning": "Đây là thầy giáo Vương, đây là bố em."
+          },
+          {
+            "page": 55,
+            "speaker": "B",
+            "hanzi": "王老师，您好！",
+            "pinyin": "Wáng lǎoshī, nín hǎo!",
+            "id": "b01-i02",
+            "meaning": "Thầy Vương, chào thầy ạ!"
+          },
+          {
+            "page": 55,
+            "speaker": "C",
+            "hanzi": "您好！请进！请坐！请喝茶！",
+            "pinyin": "Nín hǎo! Qǐng jìn! Qǐng zuò! Qǐng hē chá!",
+            "id": "b01-i03",
+            "meaning": "Chào em! Mời vào! Mời ngồi! Mời uống trà!"
+          },
+          {
+            "page": 55,
+            "speaker": "B",
+            "hanzi": "谢谢！",
+            "pinyin": "Xièxie!",
+            "id": "b01-i04",
+            "meaning": "Cảm ơn thầy!"
+          },
+          {
+            "page": 55,
+            "speaker": "C",
+            "hanzi": "不客气！",
+            "pinyin": "Bú kèqi!",
+            "id": "b01-i05",
+            "meaning": "Không có gì!"
+          },
+          {
+            "page": 55,
+            "speaker": "C",
+            "hanzi": "工作忙吗？",
+            "pinyin": "Gōngzuò máng ma?",
+            "id": "b01-i06",
+            "meaning": "Công việc bận không?"
+          },
+          {
+            "page": 56,
+            "speaker": "B",
+            "hanzi": "不太忙。",
+            "pinyin": "Bú tài máng.",
+            "id": "b01-i07",
+            "meaning": "Không bận lắm."
+          },
+          {
+            "page": 56,
+            "speaker": "C",
+            "hanzi": "身体好吗？",
+            "pinyin": "Shēntǐ hǎo ma?",
+            "id": "b01-i08",
+            "meaning": "Sức khỏe tốt không?"
+          },
+          {
+            "page": 56,
+            "speaker": "B",
+            "hanzi": "很好！",
+            "pinyin": "Hěn hǎo!",
+            "id": "b01-i09",
+            "meaning": "Rất tốt!"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          55,
+          56
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí New Words - Từ mới",
+        "origin": "source",
+        "items": [
+          {
+            "page": 56,
+            "hanzi": "这",
+            "pinyin": "zhè",
+            "hanViet": "giá",
+            "wordType": "代",
+            "meaning": "đây này",
+            "id": "b02-i01"
+          },
+          {
+            "page": 56,
+            "hanzi": "是",
+            "pinyin": "shì",
+            "hanViet": "thị",
+            "wordType": "动",
+            "meaning": "là",
+            "id": "b02-i02"
+          },
+          {
+            "page": 56,
+            "hanzi": "老师",
+            "pinyin": "lǎoshī",
+            "hanViet": "lão sư",
+            "wordType": "名",
+            "meaning": "thầy giáo",
+            "id": "b02-i03"
+          },
+          {
+            "page": 56,
+            "hanzi": "您",
+            "pinyin": "nín",
+            "hanViet": "nhẩm",
+            "wordType": "代",
+            "meaning": "ngài",
+            "id": "b02-i04"
+          },
+          {
+            "page": 56,
+            "hanzi": "请",
+            "pinyin": "qǐng",
+            "hanViet": "thỉnh",
+            "wordType": "动",
+            "meaning": "mời",
+            "id": "b02-i05"
+          },
+          {
+            "page": 56,
+            "hanzi": "进",
+            "pinyin": "jìn",
+            "hanViet": "tiến",
+            "wordType": "动",
+            "meaning": "vào",
+            "id": "b02-i06"
+          },
+          {
+            "page": 56,
+            "hanzi": "坐",
+            "pinyin": "zuò",
+            "hanViet": "tọa",
+            "wordType": "动",
+            "meaning": "ngồi",
+            "id": "b02-i07"
+          },
+          {
+            "page": 56,
+            "hanzi": "喝",
+            "pinyin": "hē",
+            "hanViet": "hát",
+            "wordType": "动",
+            "meaning": "uống",
+            "id": "b02-i08"
+          },
+          {
+            "page": 56,
+            "hanzi": "茶",
+            "pinyin": "chá",
+            "hanViet": "trà",
+            "wordType": "名",
+            "meaning": "trà, chè",
+            "id": "b02-i09"
+          },
+          {
+            "page": 56,
+            "hanzi": "谢谢",
+            "pinyin": "xièxie",
+            "hanViet": "tạ tạ",
+            "wordType": "动",
+            "meaning": "cảm ơn",
+            "id": "b02-i10"
+          },
+          {
+            "page": 56,
+            "hanzi": "不客气",
+            "pinyin": "bú kèqi",
+            "hanViet": "bất khách khí",
+            "wordType": "",
+            "meaning": "Không có gì",
+            "id": "b02-i11"
+          },
+          {
+            "page": 56,
+            "hanzi": "客气",
+            "pinyin": "kèqi",
+            "hanViet": "khách khí",
+            "wordType": "形",
+            "meaning": "khách khí, lịch sự",
+            "id": "b02-i12"
+          },
+          {
+            "page": 56,
+            "hanzi": "工作",
+            "pinyin": "gōngzuò",
+            "hanViet": "công tác",
+            "wordType": "名、动",
+            "meaning": "công việc, làm việc",
+            "id": "b02-i13"
+          },
+          {
+            "page": 56,
+            "hanzi": "身体",
+            "pinyin": "shēntǐ",
+            "hanViet": "thân thể",
+            "wordType": "名",
+            "meaning": "sức khỏe, thân thể",
+            "id": "b02-i14"
+          },
+          {
+            "page": 56,
+            "hanzi": "十",
+            "pinyin": "shí",
+            "hanViet": "thập",
+            "wordType": "数",
+            "meaning": "mười",
+            "id": "b02-i15"
+          },
+          {
+            "page": 56,
+            "hanzi": "日",
+            "pinyin": "rì",
+            "hanViet": "nhật",
+            "wordType": "名",
+            "meaning": "ngày",
+            "id": "b02-i16"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          56
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Tên riêng",
+        "sourceHeading": "专名词 Zhuānmíng Proper Name - Tên riêng",
+        "origin": "source",
+        "items": [
+          {
+            "page": 57,
+            "hanzi": "王",
+            "pinyin": "Wáng",
+            "hanViet": "Vương",
+            "wordType": "",
+            "meaning": "Họ của người Trung Quốc, Họ Vương",
+            "id": "b03-i01"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          57
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "matrix",
+        "title": "Ngữ âm",
+        "sourceHeading": "三 语音 Yǔyīn Phonetics - Ngữ âm",
+        "origin": "source",
+        "items": [
+          {
+            "page": 57,
+            "prompt": "Thanh mẫu (Initials)",
+            "columns": [
+              "zh",
+              "ch",
+              "sh",
+              "r"
+            ],
+            "rows": [],
+            "id": "b04-i01"
+          },
+          {
+            "page": 57,
+            "prompt": "Vận mẫu (Finals)",
+            "columns": [
+              "-i [ʅ]"
+            ],
+            "rows": [],
+            "id": "b04-i02"
+          },
+          {
+            "page": 57,
+            "prompt": "Ghép vần (Initial-final Combinations)",
+            "columns": [
+              "a",
+              "e",
+              "-i [ʅ]",
+              "ai",
+              "ei",
+              "ao",
+              "ou"
+            ],
+            "rows": [
+              [
+                "zh",
+                "zha",
+                "zhe",
+                "zhi",
+                "zhai",
+                "zhei",
+                "zhao",
+                "zhou"
+              ],
+              [
+                "ch",
+                "cha",
+                "che",
+                "chi",
+                "chai",
+                "",
+                "chao",
+                "chou"
+              ],
+              [
+                "sh",
+                "sha",
+                "she",
+                "shi",
+                "shai",
+                "shei",
+                "shao",
+                "shou"
+              ],
+              [
+                "r",
+                "",
+                "re",
+                "ri",
+                "",
+                "",
+                "rao",
+                "rou"
+              ]
+            ],
+            "id": "b04-i03"
+          },
+          {
+            "page": 57,
+            "prompt": "Ghép vần (Initial-final Combinations - tiếp)",
+            "columns": [
+              "an",
+              "en",
+              "ang",
+              "eng",
+              "ong"
+            ],
+            "rows": [
+              [
+                "zh",
+                "zhan",
+                "zhen",
+                "zhang",
+                "zheng",
+                "zhong"
+              ],
+              [
+                "ch",
+                "chan",
+                "chen",
+                "chang",
+                "cheng",
+                "chong"
+              ],
+              [
+                "sh",
+                "shan",
+                "shen",
+                "shang",
+                "sheng",
+                ""
+              ],
+              [
+                "r",
+                "ran",
+                "ren",
+                "rang",
+                "reng",
+                "rong"
+              ]
+            ],
+            "id": "b04-i04"
+          },
+          {
+            "page": 57,
+            "prompt": "Ghép vần (Initial-final Combinations - tiếp)",
+            "columns": [
+              "u",
+              "ua",
+              "uo",
+              "uai",
+              "uei (ui)",
+              "uan",
+              "uen (un)",
+              "uang"
+            ],
+            "rows": [
+              [
+                "zh",
+                "zhu",
+                "zhua",
+                "zhuo",
+                "zhuai",
+                "zhui",
+                "zhuan",
+                "zhun",
+                "zhuang"
+              ],
+              [
+                "ch",
+                "chu",
+                "chua",
+                "chuo",
+                "chuai",
+                "chui",
+                "chuan",
+                "chun",
+                "chuang"
+              ],
+              [
+                "sh",
+                "shu",
+                "shua",
+                "shuo",
+                "shuai",
+                "shui",
+                "shuan",
+                "shun",
+                "shuang"
+              ],
+              [
+                "r",
+                "ru",
+                "rua",
+                "ruo",
+                "",
+                "rui",
+                "ruan",
+                "run",
+                ""
+              ]
+            ],
+            "id": "b04-i05"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          57
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "四 注释 Zhùshì Notes - Chú thích",
+        "origin": "source",
+        "items": [
+          {
+            "page": 58,
+            "title": "Cách phát âm",
+            "explanation": "zh [tʂ]: Âm đầu lưỡi quặt, không bật hơi, tắc xát, trong. Khi phát âm, đầu lưỡi cong lên chạm vào ngạc cứng, luồng hơi từ chỗ đầu lưỡi và ngạc cứng ma sát bật ra ngoài. Dây thanh không rung.\nch [tʂʻ]: Âm đầu lưỡi quặt, bật hơi, tắc xát, trong. Vị trí phát âm giống như zh, nhưng cần bật hơi mạnh hơi ra.\nsh [ʂ]: Âm đầu lưỡi quặt, xát trong. Khi phát âm, đầu lưỡi cong lên tiếp cận với ngạc cứng luồng hơi từ khe giữa ngạc cứng và đầu lưỡi ma sát ra ngoài. Dây thanh không rung.\nr [ʐ]: Âm đầu lưỡi quặt, âm đục, xát. Vị trí phát âm giống như sh, nhưng r là âm xát, đục. Dây thanh rung.",
+            "id": "b05-i01"
+          },
+          {
+            "page": 59,
+            "title": "Vận mẫu -i [ʅ]",
+            "explanation": "Vận mẫu của zhi, chi, shi và ri là nguyên âm [ʅ] đầu lưỡi sau. Biểu hiện bằng chữ cái -i. Vì trong tiếng Hán phổ thông, [i] không xuất hiện sau zhi, chi, ri, cho nên vận mẫu i trong zhi, chi, shi và ri nhất định không được đọc thành [i].",
+            "id": "b05-i02"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          58,
+          59
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Bài tập",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "items": [
+          {
+            "page": 59,
+            "prompt": "1. Thanh điệu (Tones)\nzhē zhé zhě zhè — zhè 这\nshī shí shǐ shì — shí, shì 十、是\nshū shú shǔ shù — shū 书\nzhī zhí zhǐ zhì — zázhì 杂志\nshuī shuí shuǐ shuì — shuǐ 水\nshī shí shǐ shì — lǎoshī 老师\nrēn rén rěn rèn — rén 人\nshēn shén shěn shèn — shēn 身\nzuō zuó zuǒ zuò — zuò 作、坐",
+            "id": "b06-i01"
+          },
+          {
+            "page": 59,
+            "prompt": "2. Phân biệt âm, thanh điệu\nzhī chī shī rì | zhè chē shè rè\nzhàn chǎn shān rán | zhāng cháng shàng ràng\nzhēn chèn shén rén | zhèng chéng shēng réng\nzá zhá cā chá sǎ shǎ\nzé zhé cè chè sè shè\nzì zhì cí chí sì shì",
+            "id": "b06-i02"
+          },
+          {
+            "id": "b06-i03",
+            "page": 60,
+            "prompt": "2. Phân biệt âm, thanh điệu (tiếp tr.42)\nsìshí shísì xiūxi xiāoxi\nzhīdào chídào zhēnchéng zhēnzhèng\nChángchéng chángzhǎng Zhōngwén chōngfèn\nchēzhàn qīxiàn chūntiān qiūtiān\nchéngnián qīngnián chuán shang chuáng shang\nshīwàng xīwàng shāngxīn xiāngxìn\nzhījǐ shíjī shènglì jīnglǐ\nshēnghuó jīngguò shāngdiàn jiàn miàn\nrènshi línshí rénlì rìlì",
+            "rows": [
+              [
+                "sìshí",
+                "shísì",
+                "xiūxi",
+                "xiāoxi"
+              ],
+              [
+                "zhīdào",
+                "chídào",
+                "zhēnchéng",
+                "zhēnzhèng"
+              ],
+              [
+                "Chángchéng",
+                "chángzhǎng",
+                "Zhōngwén",
+                "chōngfèn"
+              ],
+              [
+                "chēzhàn",
+                "qīxiàn",
+                "chūntiān",
+                "qiūtiān"
+              ],
+              [
+                "chéngnián",
+                "qīngnián",
+                "chuán shang",
+                "chuáng shang"
+              ],
+              [
+                "shīwàng",
+                "xīwàng",
+                "shāngxīn",
+                "xiāngxìn"
+              ],
+              [
+                "zhījǐ",
+                "shíjī",
+                "shènglì",
+                "jīnglǐ"
+              ],
+              [
+                "shēnghuó",
+                "jīngguò",
+                "shāngdiàn",
+                "jiàn miàn"
+              ],
+              [
+                "rènshi",
+                "línshí",
+                "rénlì",
+                "rìlì"
+              ]
+            ]
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          59,
+          60
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Biến điệu của thanh 3",
+        "sourceHeading": "3 三声变调 The Modulations of the 3rd tone",
+        "origin": "source",
+        "items": [
+          {
+            "page": 60,
+            "hanzi": "jiǎndān",
+            "pinyin": "jiǎndān",
+            "meaning": "đơn giản",
+            "id": "b07-i01"
+          },
+          {
+            "page": 60,
+            "hanzi": "hǎi biān",
+            "pinyin": "hǎi biān",
+            "meaning": "bờ biển",
+            "id": "b07-i02"
+          },
+          {
+            "page": 60,
+            "hanzi": "hǎixiān",
+            "pinyin": "hǎixiān",
+            "meaning": "hải sản",
+            "id": "b07-i03"
+          },
+          {
+            "page": 60,
+            "hanzi": "hǎo chī",
+            "pinyin": "hǎo chī",
+            "meaning": "ngon",
+            "id": "b07-i04"
+          },
+          {
+            "page": 60,
+            "hanzi": "biǎoyáng",
+            "pinyin": "biǎoyáng",
+            "meaning": "biểu dương",
+            "id": "b07-i05"
+          },
+          {
+            "page": 60,
+            "hanzi": "gǎnjué",
+            "pinyin": "gǎnjué",
+            "meaning": "cảm giác",
+            "id": "b07-i06"
+          },
+          {
+            "page": 60,
+            "hanzi": "jiǎnchá",
+            "pinyin": "jiǎnchá",
+            "meaning": "kiểm tra",
+            "id": "b07-i07"
+          },
+          {
+            "page": 60,
+            "hanzi": "lǚxíng",
+            "pinyin": "lǚxíng",
+            "meaning": "du lịch",
+            "id": "b07-i08"
+          },
+          {
+            "page": 60,
+            "hanzi": "yǔfǎ",
+            "pinyin": "yǔfǎ",
+            "meaning": "ngữ pháp",
+            "id": "b07-i09"
+          },
+          {
+            "page": 60,
+            "hanzi": "chǎngzhǎng",
+            "pinyin": "chǎngzhǎng",
+            "meaning": "xưởng trưởng",
+            "id": "b07-i10"
+          },
+          {
+            "page": 60,
+            "hanzi": "biǎoyǎn",
+            "pinyin": "biǎoyǎn",
+            "meaning": "biểu diễn",
+            "id": "b07-i11"
+          },
+          {
+            "page": 60,
+            "hanzi": "kěyǐ",
+            "pinyin": "kěyǐ",
+            "meaning": "có thể",
+            "id": "b07-i12"
+          },
+          {
+            "page": 60,
+            "hanzi": "bǐsài",
+            "pinyin": "bǐsài",
+            "meaning": "thi đấu",
+            "id": "b07-i13"
+          },
+          {
+            "page": 60,
+            "hanzi": "děngdài",
+            "pinyin": "děngdài",
+            "meaning": "chờ đợi",
+            "id": "b07-i14"
+          },
+          {
+            "page": 60,
+            "hanzi": "biǎoshì",
+            "pinyin": "biǎoshì",
+            "meaning": "biểu thị",
+            "id": "b07-i15"
+          },
+          {
+            "page": 60,
+            "hanzi": "gǎnxiè",
+            "pinyin": "gǎnxiè",
+            "meaning": "cảm tạ",
+            "id": "b07-i16"
+          },
+          {
+            "page": 60,
+            "hanzi": "nǎinai",
+            "pinyin": "nǎinai",
+            "meaning": "bà nội",
+            "id": "b07-i17"
+          },
+          {
+            "page": 60,
+            "hanzi": "érduo",
+            "pinyin": "érduo",
+            "meaning": "tai",
+            "id": "b07-i18"
+          },
+          {
+            "page": 60,
+            "hanzi": "yǐzi",
+            "pinyin": "yǐzi",
+            "meaning": "cái ghế",
+            "id": "b07-i19"
+          },
+          {
+            "page": 60,
+            "hanzi": "sǎngzi",
+            "pinyin": "sǎngzi",
+            "meaning": "cổ họng",
+            "id": "b07-i20"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          60
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Nhận mặt chữ Hán và đọc",
+        "sourceHeading": "4 认读 Read and learn Nhận mặt chữ Hán và đọc",
+        "origin": "source",
+        "items": [
+          {
+            "page": 60,
+            "hanzi": "一",
+            "pinyin": "yī",
+            "meaning": "một",
+            "id": "b08-i01",
+            "hanViet": "nhất"
+          },
+          {
+            "page": 60,
+            "hanzi": "二",
+            "pinyin": "èr",
+            "meaning": "hai",
+            "id": "b08-i02",
+            "hanViet": "nhị"
+          },
+          {
+            "page": 60,
+            "hanzi": "三",
+            "pinyin": "sān",
+            "meaning": "ba",
+            "id": "b08-i03",
+            "hanViet": "tam"
+          },
+          {
+            "page": 60,
+            "hanzi": "四",
+            "pinyin": "sì",
+            "meaning": "bốn",
+            "id": "b08-i04",
+            "hanViet": "tứ"
+          },
+          {
+            "page": 60,
+            "hanzi": "五",
+            "pinyin": "wǔ",
+            "meaning": "năm",
+            "id": "b08-i05",
+            "hanViet": "ngũ"
+          },
+          {
+            "page": 60,
+            "hanzi": "六",
+            "pinyin": "liù",
+            "meaning": "sáu",
+            "id": "b08-i06",
+            "hanViet": "lục"
+          },
+          {
+            "page": 60,
+            "hanzi": "七",
+            "pinyin": "qī",
+            "meaning": "bảy",
+            "id": "b08-i07",
+            "hanViet": "thất"
+          },
+          {
+            "page": 60,
+            "hanzi": "八",
+            "pinyin": "bā",
+            "meaning": "tám",
+            "id": "b08-i08",
+            "hanViet": "bát"
+          },
+          {
+            "page": 60,
+            "hanzi": "九",
+            "pinyin": "jiǔ",
+            "meaning": "chín",
+            "id": "b08-i09",
+            "hanViet": "cửu"
+          },
+          {
+            "page": 60,
+            "hanzi": "十",
+            "pinyin": "shí",
+            "meaning": "mười",
+            "id": "b08-i10",
+            "hanViet": "thập"
+          },
+          {
+            "page": 60,
+            "hanzi": "星期一",
+            "pinyin": "xīngqīyī",
+            "meaning": "Thứ Hai",
+            "id": "b08-i11",
+            "hanViet": "tinh kỳ nhất"
+          },
+          {
+            "page": 60,
+            "hanzi": "星期二",
+            "pinyin": "xīngqīèr",
+            "meaning": "Thứ Ba",
+            "id": "b08-i12",
+            "hanViet": "tinh kỳ nhị"
+          },
+          {
+            "page": 60,
+            "hanzi": "星期三",
+            "pinyin": "xīngqīsān",
+            "meaning": "Thứ Tư",
+            "id": "b08-i13",
+            "hanViet": "tinh kỳ tam"
+          },
+          {
+            "page": 60,
+            "hanzi": "星期四",
+            "pinyin": "xīngqīsì",
+            "meaning": "Thứ Năm",
+            "id": "b08-i14",
+            "hanViet": "tinh kỳ tứ"
+          },
+          {
+            "page": 60,
+            "hanzi": "星期五",
+            "pinyin": "xīngqīwǔ",
+            "meaning": "Thứ Sáu",
+            "id": "b08-i15",
+            "hanViet": "tinh kỳ ngũ"
+          },
+          {
+            "page": 60,
+            "hanzi": "星期六",
+            "pinyin": "xīngqīliù",
+            "meaning": "Thứ Bảy",
+            "id": "b08-i16",
+            "hanViet": "tinh kỳ lục"
+          },
+          {
+            "page": 60,
+            "hanzi": "星期天",
+            "pinyin": "xīngqītiān",
+            "meaning": "Chủ Nhật",
+            "id": "b08-i17",
+            "hanViet": "tinh kỳ thiên"
+          },
+          {
+            "page": 60,
+            "hanzi": "星期日",
+            "pinyin": "xīngqīrì",
+            "meaning": "Chủ Nhật",
+            "id": "b08-i18",
+            "hanViet": "tinh kỳ nhật"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          60
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ vựng bổ sung",
+        "sourceHeading": "(3)",
+        "origin": "source",
+        "items": [
+          {
+            "page": 61,
+            "hanzi": "您好",
+            "pinyin": "nínhǎo",
+            "meaning": "xin chào (kính trọng)",
+            "id": "b09-i01",
+            "hanViet": "ninh hảo"
+          },
+          {
+            "page": 61,
+            "hanzi": "请进",
+            "pinyin": "qǐng jìn",
+            "meaning": "mời vào",
+            "id": "b09-i02",
+            "hanViet": "thỉnh tiến"
+          },
+          {
+            "page": 61,
+            "hanzi": "请坐",
+            "pinyin": "qǐng zuò",
+            "meaning": "mời ngồi",
+            "id": "b09-i03",
+            "hanViet": "thỉnh tọa"
+          },
+          {
+            "page": 61,
+            "hanzi": "请喝茶",
+            "pinyin": "qǐng hē chá",
+            "meaning": "mời uống trà",
+            "id": "b09-i04",
+            "hanViet": "thỉnh hát trà"
+          },
+          {
+            "page": 61,
+            "hanzi": "谢谢",
+            "pinyin": "xièxie",
+            "meaning": "cảm ơn",
+            "id": "b09-i05",
+            "hanViet": "tạ tạ"
+          },
+          {
+            "page": 61,
+            "hanzi": "不客气",
+            "pinyin": "bú kèqi",
+            "meaning": "không có gì",
+            "id": "b09-i06",
+            "hanViet": "bất khách khí"
+          },
+          {
+            "page": 61,
+            "hanzi": "工作忙",
+            "pinyin": "gōngzuò máng",
+            "meaning": "công việc bận rộn",
+            "id": "b09-i07",
+            "hanViet": "công tác mang"
+          },
+          {
+            "page": 61,
+            "hanzi": "身体好",
+            "pinyin": "shēntǐ hǎo",
+            "meaning": "sức khỏe tốt",
+            "id": "b09-i08",
+            "hanViet": "thân thể hảo"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          61
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Hội thoại",
+        "sourceHeading": "(4)",
+        "origin": "source",
+        "items": [
+          {
+            "page": 61,
+            "speaker": "A",
+            "hanzi": "这是王老师，这是我爸爸。",
+            "pinyin": "Zhè shì Wáng lǎoshī, zhè shì wǒ bàba.",
+            "id": "b10-i01",
+            "meaning": "Đây là thầy giáo Vương, đây là bố em."
+          },
+          {
+            "page": 61,
+            "speaker": "B",
+            "hanzi": "王老师，您好！",
+            "pinyin": "Wáng lǎoshī, nín hǎo!",
+            "id": "b10-i02",
+            "meaning": "Thầy Vương, chào thầy ạ!"
+          },
+          {
+            "page": 61,
+            "speaker": "C",
+            "hanzi": "您好！请进！请坐！请喝茶！",
+            "pinyin": "Nín hǎo! Qǐng jìn! Qǐng zuò! Qǐng hē chá!",
+            "id": "b10-i03",
+            "meaning": "Chào em! Mời vào! Mời ngồi! Mời uống trà!"
+          },
+          {
+            "page": 61,
+            "speaker": "B",
+            "hanzi": "谢谢！",
+            "pinyin": "Xièxie!",
+            "id": "b10-i04",
+            "meaning": "Cảm ơn!"
+          },
+          {
+            "page": 61,
+            "speaker": "C",
+            "hanzi": "不客气！",
+            "pinyin": "Bú kèqi!",
+            "id": "b10-i05",
+            "meaning": "Không có gì!"
+          },
+          {
+            "page": 61,
+            "speaker": "C",
+            "hanzi": "工作忙吗？",
+            "pinyin": "Gōngzuò máng ma?",
+            "id": "b10-i06",
+            "meaning": "Công việc bận không?"
+          },
+          {
+            "page": 61,
+            "speaker": "B",
+            "hanzi": "不太忙。",
+            "pinyin": "Bú tài máng.",
+            "id": "b10-i07",
+            "meaning": "Không bận lắm."
+          },
+          {
+            "page": 61,
+            "speaker": "C",
+            "hanzi": "身体好吗？",
+            "pinyin": "Shēntǐ hǎo ma?",
+            "id": "b10-i08",
+            "meaning": "Sức khỏe tốt không?"
+          },
+          {
+            "page": 61,
+            "speaker": "B",
+            "hanzi": "很好！",
+            "pinyin": "Hěn hǎo!",
+            "id": "b10-i09",
+            "meaning": "Rất tốt!"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          61
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "5 完成会话 Complete the following dialogues Hoàn thành những câu hội thoại sau:",
+        "origin": "source",
+        "instructions": "Hoàn thành những câu hội thoại sau:",
+        "items": [
+          {
+            "page": 61,
+            "prompt": "(1) A: Zhè shì Wáng lǎoshī, zhè shì wǒ bàba.\nB: _____________, _____________\nC: Nín hǎo! Qǐng jìn! Qǐng zuò! Qǐng hē chá!\nB: _________________________________________!\nC: Bú kèqi!",
+            "id": "b11-i01",
+            "answer": [
+              "Wáng lǎoshī",
+              "nín hǎo",
+              "Xièxie"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 61,
+            "prompt": "(2) A: Gōngzuò máng ma?\nB: ___________________________\nA: Shēntǐ hǎo ma?\nB: _________________________________________!",
+            "id": "b11-i02",
+            "answer": [
+              "Bú tài máng",
+              "Hěn hǎo"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 61,
+            "prompt": "(3) A: ________, ________.\nB: Wáng lǎoshī, nín hǎo!\nC: ________! ________! ________! ________!",
+            "id": "b11-i03",
+            "answer": [
+              "Zhè shì Wáng lǎoshī",
+              "zhè shì wǒ bàba",
+              "Nín hǎo",
+              "Qǐng jìn",
+              "Qǐng zuò",
+              "Qǐng hē chá"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 62,
+            "prompt": "B: Xièxie!\nC: _________________________________________!",
+            "id": "b11-i04",
+            "answer": [
+              "Bú kèqi"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 62,
+            "prompt": "(4) A: _______________________________________?\nB: Bú tài máng.\nA: _______________________________________?\nB: Hěn hǎo!",
+            "id": "b11-i05",
+            "answer": [
+              "Gōngzuò máng ma",
+              "Shēntǐ hǎo ma"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          61,
+          62
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "6 写汉字 Learn to write Tập viết chữ Hán",
+        "origin": "source",
+        "items": [
+          {
+            "page": 62,
+            "hanzi": "十",
+            "id": "b12-i01"
+          },
+          {
+            "page": 62,
+            "hanzi": "工",
+            "id": "b12-i02"
+          },
+          {
+            "page": 62,
+            "hanzi": "作",
+            "id": "b12-i03"
+          },
+          {
+            "page": 62,
+            "hanzi": "日",
+            "id": "b12-i04"
+          },
+          {
+            "page": 62,
+            "hanzi": "是",
+            "id": "b12-i05"
+          },
+          {
+            "page": 62,
+            "hanzi": "这",
+            "id": "b12-i06"
+          },
+          {
+            "page": 62,
+            "hanzi": "进",
+            "id": "b12-i07"
+          },
+          {
+            "page": 62,
+            "hanzi": "老",
+            "id": "b12-i08"
+          },
+          {
+            "page": 62,
+            "hanzi": "师",
+            "id": "b12-i09"
+          },
+          {
+            "page": 62,
+            "hanzi": "身",
+            "id": "b12-i10"
+          },
+          {
+            "page": 62,
+            "hanzi": "体",
+            "id": "b12-i11"
+          },
+          {
+            "page": 62,
+            "hanzi": "谢",
+            "id": "b12-i12"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          62
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "matrix",
+        "title": "Bảng kết hợp âm giữa thanh mẫu và vận mẫu tiếng Hán phổ thông",
+        "sourceHeading": "附： 汉语普通话声母韵母拼音表 INITIAL FINAL COMBINATIONS IN STANDARD CHINESE COMMON SPEECH BẢNG KẾT HỢP ÂM GIỮA THANH MẪU VÀ VẬN MẪU TIẾNG HÁN PHỔ THÔNG",
+        "origin": "source",
+        "items": [
+          {
+            "page": 63,
+            "prompt": "Bảng phụ lục âm tiết tiếng Trung",
+            "id": "b13-i01",
+            "columns": [
+              "",
+              "a",
+              "o",
+              "e",
+              "ê",
+              "-i",
+              "er",
+              "ai",
+              "ei",
+              "ao",
+              "ou",
+              "an",
+              "en",
+              "ang",
+              "eng",
+              "-ong",
+              "-i",
+              "-ia",
+              "-iao",
+              "-ie",
+              "-iu",
+              "-ian",
+              "-in",
+              "-iang",
+              "-ing",
+              "-iong",
+              "-u",
+              "-ua",
+              "-uo",
+              "-uai",
+              "-ui",
+              "-uan",
+              "-un",
+              "-uang",
+              "-ü",
+              "-üe",
+              "-üan",
+              "-ün"
+            ],
+            "rows": [
+              [
+                "",
+                "a",
+                "o",
+                "e",
+                "ê",
+                "",
+                "er",
+                "ai",
+                "ei",
+                "ao",
+                "ou",
+                "an",
+                "en",
+                "ang",
+                "eng",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "b",
+                "ba",
+                "bo",
+                "",
+                "",
+                "",
+                "",
+                "bai",
+                "bei",
+                "bao",
+                "",
+                "ban",
+                "ben",
+                "bang",
+                "beng",
+                "",
+                "bi",
+                "",
+                "biao",
+                "bie",
+                "",
+                "bian",
+                "bin",
+                "",
+                "bing",
+                "",
+                "bu",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "p",
+                "pa",
+                "po",
+                "",
+                "",
+                "",
+                "",
+                "pai",
+                "pei",
+                "pao",
+                "pou",
+                "pan",
+                "pen",
+                "pang",
+                "peng",
+                "",
+                "pi",
+                "",
+                "piao",
+                "pie",
+                "",
+                "pian",
+                "pin",
+                "",
+                "ping",
+                "",
+                "pu",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "m",
+                "ma",
+                "mo",
+                "me",
+                "",
+                "",
+                "",
+                "mai",
+                "mei",
+                "mao",
+                "mou",
+                "man",
+                "men",
+                "mang",
+                "meng",
+                "",
+                "mi",
+                "",
+                "miao",
+                "mie",
+                "miu",
+                "mian",
+                "min",
+                "",
+                "ming",
+                "",
+                "mu",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "f",
+                "fa",
+                "fo",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "fei",
+                "",
+                "fou",
+                "fan",
+                "fen",
+                "fang",
+                "feng",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "fu",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "d",
+                "da",
+                "",
+                "de",
+                "",
+                "",
+                "",
+                "dai",
+                "dei",
+                "dao",
+                "dou",
+                "dan",
+                "den",
+                "dang",
+                "deng",
+                "dong",
+                "di",
+                "",
+                "diao",
+                "die",
+                "diu",
+                "dian",
+                "",
+                "",
+                "ding",
+                "",
+                "du",
+                "",
+                "duo",
+                "",
+                "dui",
+                "duan",
+                "dun",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "t",
+                "ta",
+                "",
+                "te",
+                "",
+                "",
+                "",
+                "tai",
+                "",
+                "tao",
+                "tou",
+                "tan",
+                "",
+                "tang",
+                "teng",
+                "tong",
+                "ti",
+                "",
+                "tiao",
+                "tie",
+                "",
+                "tian",
+                "",
+                "",
+                "ting",
+                "",
+                "tu",
+                "",
+                "tuo",
+                "",
+                "tui",
+                "tuan",
+                "tun",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "n",
+                "na",
+                "",
+                "ne",
+                "",
+                "",
+                "",
+                "nai",
+                "nei",
+                "nao",
+                "nou",
+                "nan",
+                "nen",
+                "nang",
+                "neng",
+                "nong",
+                "ni",
+                "",
+                "niao",
+                "nie",
+                "niu",
+                "nian",
+                "nin",
+                "niang",
+                "ning",
+                "",
+                "nu",
+                "",
+                "nuo",
+                "",
+                "",
+                "nuan",
+                "",
+                "",
+                "nü",
+                "nüe",
+                "",
+                ""
+              ],
+              [
+                "l",
+                "la",
+                "",
+                "le",
+                "",
+                "",
+                "",
+                "lai",
+                "lei",
+                "lao",
+                "lou",
+                "lan",
+                "",
+                "lang",
+                "leng",
+                "long",
+                "li",
+                "lia",
+                "liao",
+                "lie",
+                "liu",
+                "lian",
+                "lin",
+                "liang",
+                "ling",
+                "",
+                "lu",
+                "",
+                "luo",
+                "",
+                "",
+                "luan",
+                "lun",
+                "",
+                "lü",
+                "lüe",
+                "",
+                ""
+              ],
+              [
+                "z",
+                "za",
+                "",
+                "ze",
+                "",
+                "zi",
+                "",
+                "zai",
+                "zei",
+                "zao",
+                "zou",
+                "zan",
+                "zen",
+                "zang",
+                "zeng",
+                "zong",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "zu",
+                "",
+                "zuo",
+                "",
+                "zui",
+                "zuan",
+                "zun",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "c",
+                "ca",
+                "",
+                "ce",
+                "",
+                "ci",
+                "",
+                "cai",
+                "",
+                "cao",
+                "cou",
+                "can",
+                "cen",
+                "cang",
+                "ceng",
+                "cong",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "cu",
+                "",
+                "cuo",
+                "",
+                "cui",
+                "cuan",
+                "cun",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "s",
+                "sa",
+                "",
+                "se",
+                "",
+                "si",
+                "",
+                "sai",
+                "",
+                "sao",
+                "sou",
+                "san",
+                "sen",
+                "sang",
+                "seng",
+                "song",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "su",
+                "",
+                "suo",
+                "",
+                "sui",
+                "suan",
+                "sun",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "zh",
+                "zha",
+                "",
+                "zhe",
+                "",
+                "zhi",
+                "",
+                "zhai",
+                "zhei",
+                "zhao",
+                "zhou",
+                "zhan",
+                "zhen",
+                "zhang",
+                "zheng",
+                "zhong",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "zhu",
+                "zhua",
+                "zhuo",
+                "zhuai",
+                "zhui",
+                "zhuan",
+                "zhun",
+                "zhuang",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ch",
+                "cha",
+                "",
+                "che",
+                "",
+                "chi",
+                "",
+                "chai",
+                "",
+                "chao",
+                "chou",
+                "chan",
+                "chen",
+                "chang",
+                "cheng",
+                "chong",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "chu",
+                "chua",
+                "chuo",
+                "chuai",
+                "chui",
+                "chuan",
+                "chun",
+                "chuang",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "sh",
+                "sha",
+                "",
+                "she",
+                "",
+                "shi",
+                "",
+                "shai",
+                "shei",
+                "shao",
+                "shou",
+                "shan",
+                "shen",
+                "shang",
+                "sheng",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "shu",
+                "shua",
+                "shuo",
+                "shuai",
+                "shui",
+                "shuan",
+                "shun",
+                "shuang",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "r",
+                "",
+                "",
+                "re",
+                "",
+                "ri",
+                "",
+                "",
+                "",
+                "rao",
+                "rou",
+                "ran",
+                "ren",
+                "rang",
+                "reng",
+                "rong",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "ru",
+                "rua",
+                "ruo",
+                "",
+                "rui",
+                "ruan",
+                "run",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "j",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "ji",
+                "jia",
+                "jiao",
+                "jie",
+                "jiu",
+                "jian",
+                "jin",
+                "jiang",
+                "jing",
+                "jiong",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "ju",
+                "jue",
+                "juan",
+                "jun"
+              ],
+              [
+                "q",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "qi",
+                "qia",
+                "qiao",
+                "qie",
+                "qiu",
+                "qian",
+                "qin",
+                "qiang",
+                "qing",
+                "qiong",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "qu",
+                "que",
+                "quan",
+                "qun"
+              ],
+              [
+                "x",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "xi",
+                "xia",
+                "xiao",
+                "xie",
+                "xiu",
+                "xian",
+                "xin",
+                "xiang",
+                "xing",
+                "xiong",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "xu",
+                "xue",
+                "xuan",
+                "xun"
+              ],
+              [
+                "g",
+                "ga",
+                "",
+                "ge",
+                "",
+                "",
+                "",
+                "gai",
+                "gei",
+                "gao",
+                "gou",
+                "gan",
+                "gen",
+                "gang",
+                "geng",
+                "gong",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "gu",
+                "gua",
+                "guo",
+                "guai",
+                "gui",
+                "guan",
+                "gun",
+                "guang",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "k",
+                "ka",
+                "",
+                "ke",
+                "",
+                "",
+                "",
+                "kai",
+                "",
+                "kao",
+                "kou",
+                "kan",
+                "ken",
+                "kang",
+                "keng",
+                "kong",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "ku",
+                "kua",
+                "kuo",
+                "kuai",
+                "kui",
+                "kuan",
+                "kun",
+                "kuang",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "h",
+                "ha",
+                "",
+                "he",
+                "",
+                "",
+                "",
+                "hai",
+                "hei",
+                "hao",
+                "hou",
+                "han",
+                "hen",
+                "hang",
+                "heng",
+                "hong",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "hu",
+                "hua",
+                "huo",
+                "huai",
+                "hui",
+                "huan",
+                "hun",
+                "huang",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "y",
+                "ya",
+                "",
+                "",
+                "ye",
+                "",
+                "",
+                "",
+                "",
+                "yao",
+                "you",
+                "yan",
+                "",
+                "yang",
+                "",
+                "yong",
+                "yi",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "yin",
+                "",
+                "ying",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "yu",
+                "yue",
+                "yuan",
+                "yun"
+              ],
+              [
+                "w",
+                "wa",
+                "wo",
+                "",
+                "",
+                "",
+                "",
+                "wai",
+                "wei",
+                "",
+                "",
+                "wan",
+                "wen",
+                "wang",
+                "weng",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "wu",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            ]
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          63
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 55,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 56,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 57,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 58,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 59,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 60,
+        "blockIds": [
+          "b06",
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 61,
+        "blockIds": [
+          "b09",
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 62,
+        "blockIds": [
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 63,
+        "blockIds": [
+          "b13"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v1/l5",
+    "sourceSha256": "e4f1e036bb637dc4eaf41eecf3d6aa4c84001a42d5d9a4c5698b009adba85d4f",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 47875,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 11635,
+        "endMs": 16585,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 22525,
+        "endMs": 29700,
+        "tokens": [
+          {
+            "text": "您",
+            "pinyin": "Nín",
+            "startMs": 22525,
+            "endMs": 22680
+          },
+          {
+            "text": "好",
+            "pinyin": "hǎo",
+            "startMs": 22680,
+            "endMs": 23100
+          },
+          {
+            "text": "请",
+            "pinyin": "Qǐng",
+            "startMs": 24120,
+            "endMs": 24600
+          },
+          {
+            "text": "进",
+            "pinyin": "jìn",
+            "startMs": 24600,
+            "endMs": 25140
+          },
+          {
+            "text": "请",
+            "pinyin": "Qǐng",
+            "startMs": 26080,
+            "endMs": 26560
+          },
+          {
+            "text": "坐",
+            "pinyin": "zuò",
+            "startMs": 26560,
+            "endMs": 27000
+          },
+          {
+            "text": "请",
+            "pinyin": "Qǐng",
+            "startMs": 28340,
+            "endMs": 28820
+          },
+          {
+            "text": "喝",
+            "pinyin": "hē",
+            "startMs": 28820,
+            "endMs": 29160
+          },
+          {
+            "text": "茶",
+            "pinyin": "chá",
+            "startMs": 29160,
+            "endMs": 29500
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 30585,
+        "endMs": 31230,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 32445,
+        "endMs": 33230,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 34545,
+        "endMs": 35860,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 36995,
+        "endMs": 37870,
+        "tokens": [
+          {
+            "text": "不",
+            "pinyin": "Bú",
+            "startMs": 36995,
+            "endMs": 37200
+          },
+          {
+            "text": "太",
+            "pinyin": "tài",
+            "startMs": 37200,
+            "endMs": 37480
+          },
+          {
+            "text": "忙",
+            "pinyin": "máng",
+            "startMs": 37480,
+            "endMs": 37760
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 38975,
+        "endMs": 40305,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 41325,
+        "endMs": 42180,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b06-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

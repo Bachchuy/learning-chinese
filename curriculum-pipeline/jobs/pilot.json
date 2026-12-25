@@ -1,0 +1,16 @@
+{
+  "schema": "sfpipe-job-1",
+  "runId": "pilot-20261216-01",
+  "lessons": ["v1-l4", "v1-l7", "v1-l14", "v2-l20", "v5-l3"],
+  "stages": {
+    "catalog": true,
+    "crosscheck": true,
+    "asr": true
+  },
+  "catalog_models": ["qwen3vl8b"],
+  "crosscheck_model": "paddleocr_vl",
+  "asr_primary_model": "whisper_large_v3",
+  "asr_secondary_model": "paraformer_zh",
+  "gpu_strategy": "single",
+  "max_gpu_hours": 6.0
+}

@@ -1,0 +1,1702 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v1/l3",
+    "titleHanzi": "第三课 明天见",
+    "titleVi": "Bài 3: Ngày mai gặp lại",
+    "pdfStart": 37,
+    "pdfEnd": 45,
+    "goals": [
+      "Học các mẫu câu chào hỏi và hẹn gặp",
+      "Làm quen với các thanh mẫu j, q, x và các vận mẫu tương ứng",
+      "Học từ vựng liên quan đến ngôn ngữ, địa điểm và hành động hằng ngày"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "items": [
+          {
+            "page": 37,
+            "speaker": "A",
+            "hanzi": "你学英语吗？",
+            "pinyin": "Nǐ xué Yīngyǔ ma?",
+            "meaning": "Bạn học tiếng Anh không?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 37,
+            "speaker": "B",
+            "hanzi": "不，学汉语。",
+            "pinyin": "Bù, xué Hànyǔ.",
+            "meaning": "Không, học tiếng Hán.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 37,
+            "speaker": "A",
+            "hanzi": "去北京吗？",
+            "pinyin": "Qù Běijīng ma?",
+            "meaning": "Đi Bắc Kinh không?",
+            "id": "b01-i03"
+          },
+          {
+            "page": 37,
+            "speaker": "B",
+            "hanzi": "对。",
+            "pinyin": "Duì.",
+            "meaning": "Đúng.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 37,
+            "speaker": "A",
+            "hanzi": "你去邮局寄信吗？",
+            "pinyin": "Nǐ qù yóujú jì xìn ma?",
+            "meaning": "Bạn đi bưu điện gửi thư à?",
+            "id": "b01-i05"
+          },
+          {
+            "page": 37,
+            "speaker": "B",
+            "hanzi": "不去。去银行取钱。",
+            "pinyin": "Bú qù. Qù yínháng qǔ qián.",
+            "meaning": "Không đi. Đi ngân hàng rút tiền.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 38,
+            "speaker": "A",
+            "hanzi": "明天见！",
+            "pinyin": "Míngtiān jiàn!",
+            "meaning": "Ngày mai gặp lại!",
+            "id": "b01-i07"
+          },
+          {
+            "page": 38,
+            "speaker": "B",
+            "hanzi": "明天见！",
+            "pinyin": "Míngtiān jiàn!",
+            "meaning": "Ngày mai gặp lại!",
+            "id": "b01-i08"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          37,
+          38
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí New Words - Từ mới",
+        "origin": "source",
+        "items": [
+          {
+            "page": 38,
+            "hanzi": "学",
+            "pinyin": "xué",
+            "hanViet": "học",
+            "wordType": "động từ",
+            "meaning": "học",
+            "id": "b02-i01"
+          },
+          {
+            "page": 38,
+            "hanzi": "英语",
+            "pinyin": "Yīngyǔ",
+            "hanViet": "Anh ngữ",
+            "wordType": "danh từ",
+            "meaning": "tiếng Anh",
+            "id": "b02-i02"
+          },
+          {
+            "page": 38,
+            "hanzi": "阿拉伯语",
+            "pinyin": "Ālābóyǔ",
+            "hanViet": "A lạp bá ngữ",
+            "wordType": "danh từ",
+            "meaning": "tiếng Ả Rập",
+            "id": "b02-i03"
+          },
+          {
+            "page": 38,
+            "hanzi": "德语",
+            "pinyin": "Déyǔ",
+            "hanViet": "Đức ngữ",
+            "wordType": "danh từ",
+            "meaning": "tiếng Đức",
+            "id": "b02-i04"
+          },
+          {
+            "page": 38,
+            "hanzi": "俄语",
+            "pinyin": "Éyǔ",
+            "hanViet": "Nga ngữ",
+            "wordType": "danh từ",
+            "meaning": "tiếng Nga",
+            "id": "b02-i05"
+          },
+          {
+            "page": 38,
+            "hanzi": "法语",
+            "pinyin": "Fǎyǔ",
+            "hanViet": "Pháp ngữ",
+            "wordType": "danh từ",
+            "meaning": "tiếng Pháp",
+            "id": "b02-i06"
+          },
+          {
+            "page": 38,
+            "hanzi": "韩国语",
+            "pinyin": "Hánguóyǔ",
+            "hanViet": "Hàn quốc ngữ",
+            "wordType": "danh từ",
+            "meaning": "tiếng Hàn quốc",
+            "id": "b02-i07"
+          },
+          {
+            "page": 38,
+            "hanzi": "日语",
+            "pinyin": "Rìyǔ",
+            "hanViet": "Nhật ngữ",
+            "wordType": "danh từ",
+            "meaning": "tiếng Nhật",
+            "id": "b02-i08"
+          },
+          {
+            "page": 38,
+            "hanzi": "西班牙语",
+            "pinyin": "Xībānyáyǔ",
+            "hanViet": "Tây Ban Nha ngữ",
+            "wordType": "danh từ",
+            "meaning": "tiếng Tây Ban Nha",
+            "id": "b02-i09"
+          },
+          {
+            "page": 38,
+            "hanzi": "对",
+            "pinyin": "duì",
+            "hanViet": "đối",
+            "wordType": "tính từ",
+            "meaning": "đúng, được, chắc rồi",
+            "id": "b02-i10"
+          },
+          {
+            "page": 38,
+            "hanzi": "明天",
+            "pinyin": "míngtiān",
+            "hanViet": "minh thiên",
+            "wordType": "danh từ",
+            "meaning": "ngày mai",
+            "id": "b02-i11"
+          },
+          {
+            "page": 38,
+            "hanzi": "见",
+            "pinyin": "jiàn",
+            "hanViet": "kiến",
+            "wordType": "động từ",
+            "meaning": "gặp, thấy",
+            "id": "b02-i12"
+          },
+          {
+            "page": 38,
+            "hanzi": "去",
+            "pinyin": "qù",
+            "hanViet": "khứ",
+            "wordType": "động từ",
+            "meaning": "đi, đến",
+            "id": "b02-i13"
+          },
+          {
+            "page": 38,
+            "hanzi": "邮局",
+            "pinyin": "yóujú",
+            "hanViet": "bưu cục",
+            "wordType": "danh từ",
+            "meaning": "bưu điện",
+            "id": "b02-i14"
+          },
+          {
+            "page": 38,
+            "hanzi": "寄",
+            "pinyin": "jì",
+            "hanViet": "ký",
+            "wordType": "động từ",
+            "meaning": "gửi",
+            "id": "b02-i15"
+          },
+          {
+            "page": 38,
+            "hanzi": "信",
+            "pinyin": "xìn",
+            "hanViet": "tín",
+            "wordType": "danh từ",
+            "meaning": "thư",
+            "id": "b02-i16"
+          },
+          {
+            "page": 38,
+            "hanzi": "银行",
+            "pinyin": "yínháng",
+            "hanViet": "ngân hàng",
+            "wordType": "danh từ",
+            "meaning": "ngân hàng",
+            "id": "b02-i17"
+          },
+          {
+            "page": 38,
+            "hanzi": "取",
+            "pinyin": "qǔ",
+            "hanViet": "thủ",
+            "wordType": "động từ",
+            "meaning": "rút, cử, nhắc",
+            "id": "b02-i18"
+          },
+          {
+            "page": 38,
+            "hanzi": "钱",
+            "pinyin": "qián",
+            "hanViet": "tiền",
+            "wordType": "danh từ",
+            "meaning": "tiền",
+            "id": "b02-i19"
+          },
+          {
+            "page": 39,
+            "hanzi": "六",
+            "pinyin": "liù",
+            "hanViet": "lục",
+            "wordType": "số từ",
+            "meaning": "sáu",
+            "id": "b02-i20"
+          },
+          {
+            "page": 39,
+            "hanzi": "七",
+            "pinyin": "qī",
+            "hanViet": "thất",
+            "wordType": "số từ",
+            "meaning": "bảy",
+            "id": "b02-i21"
+          },
+          {
+            "page": 39,
+            "hanzi": "九",
+            "pinyin": "jiǔ",
+            "hanViet": "cửu",
+            "wordType": "số từ",
+            "meaning": "chín",
+            "id": "b02-i22"
+          },
+          {
+            "page": 39,
+            "hanzi": "北京",
+            "pinyin": "Běijīng",
+            "hanViet": "Bắc Kinh",
+            "wordType": "danh từ riêng",
+            "meaning": "Bắc Kinh, thủ đô của Trung Quốc",
+            "id": "b02-i23"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          38,
+          39
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "matrix",
+        "title": "Ngữ âm",
+        "sourceHeading": "三 语音 Yǔyīn Phonetics - Ngữ âm",
+        "origin": "source",
+        "items": [
+          {
+            "page": 39,
+            "title": "Thanh mẫu",
+            "columns": [
+              "j",
+              "q",
+              "x"
+            ],
+            "rows": [
+              [
+                "j",
+                "q",
+                "x"
+              ]
+            ],
+            "id": "b03-i01"
+          },
+          {
+            "page": 39,
+            "title": "Vận mẫu",
+            "columns": [
+              "ia",
+              "ie",
+              "iao",
+              "iu (iou)",
+              "ian",
+              "in",
+              "iang",
+              "ing",
+              "iong",
+              "ü",
+              "üe",
+              "üan",
+              "ün"
+            ],
+            "rows": [
+              [
+                "ia",
+                "ie",
+                "iao",
+                "iu (iou)",
+                "ian",
+                "in",
+                "iang",
+                "ing"
+              ],
+              [
+                "ü",
+                "üe",
+                "üan",
+                "ün",
+                "iong"
+              ]
+            ],
+            "id": "b03-i02"
+          },
+          {
+            "page": 39,
+            "title": "Ghép vần",
+            "columns": [
+              "",
+              "i",
+              "ia",
+              "ie",
+              "iao",
+              "iu",
+              "ian",
+              "in",
+              "iang",
+              "ing",
+              "iong"
+            ],
+            "rows": [
+              [
+                "j",
+                "ji",
+                "jia",
+                "jie",
+                "jiao",
+                "jiu",
+                "jian",
+                "jin",
+                "jiang",
+                "jing",
+                "jiong"
+              ],
+              [
+                "q",
+                "qi",
+                "qia",
+                "qie",
+                "qiao",
+                "qiu",
+                "qian",
+                "qin",
+                "qiang",
+                "qing",
+                "qiong"
+              ],
+              [
+                "x",
+                "xi",
+                "xia",
+                "xie",
+                "xiao",
+                "xiu",
+                "xian",
+                "xin",
+                "xiang",
+                "xing",
+                "xiong"
+              ],
+              [
+                "b",
+                "bi",
+                "",
+                "bie",
+                "biao",
+                "",
+                "bian",
+                "bin",
+                "",
+                "bing",
+                ""
+              ],
+              [
+                "p",
+                "pi",
+                "",
+                "pie",
+                "piao",
+                "",
+                "pian",
+                "pin",
+                "",
+                "ping",
+                ""
+              ],
+              [
+                "m",
+                "mi",
+                "",
+                "mie",
+                "miao",
+                "",
+                "mian",
+                "min",
+                "",
+                "ming",
+                ""
+              ],
+              [
+                "d",
+                "di",
+                "",
+                "die",
+                "diao",
+                "diu",
+                "dian",
+                "",
+                "",
+                "ding",
+                ""
+              ],
+              [
+                "t",
+                "ti",
+                "",
+                "tie",
+                "tiao",
+                "",
+                "tian",
+                "",
+                "",
+                "ting",
+                ""
+              ],
+              [
+                "n",
+                "ni",
+                "",
+                "nie",
+                "niao",
+                "niu",
+                "nian",
+                "nin",
+                "niang",
+                "ning",
+                ""
+              ],
+              [
+                "l",
+                "li",
+                "lia",
+                "lie",
+                "liao",
+                "liu",
+                "lian",
+                "lin",
+                "liang",
+                "ling",
+                ""
+              ],
+              [
+                "",
+                "yi",
+                "ya",
+                "ye",
+                "yao",
+                "you",
+                "yan",
+                "yin",
+                "yang",
+                "ying",
+                "yong"
+              ]
+            ],
+            "id": "b03-i03"
+          },
+          {
+            "page": 40,
+            "title": "Ghép vần với ü",
+            "columns": [
+              "",
+              "ü",
+              "üe",
+              "üan",
+              "ün"
+            ],
+            "rows": [
+              [
+                "n",
+                "nü",
+                "nüe",
+                "",
+                ""
+              ],
+              [
+                "l",
+                "lü",
+                "lüe",
+                "",
+                ""
+              ],
+              [
+                "j",
+                "ju",
+                "jue",
+                "juan",
+                "jun"
+              ],
+              [
+                "q",
+                "qu",
+                "que",
+                "quan",
+                "qun"
+              ],
+              [
+                "x",
+                "xu",
+                "xue",
+                "xuan",
+                "xun"
+              ],
+              [
+                "",
+                "yu",
+                "yue",
+                "yuan",
+                "yun"
+              ]
+            ],
+            "id": "b03-i04"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          39,
+          40
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "四 注释 Zhùshì Notes - Chú thích",
+        "origin": "source",
+        "items": [
+          {
+            "page": 40,
+            "title": "Cách phát âm thanh mẫu j, q, x và vận mẫu",
+            "explanation": "j: Âm mặt lưỡi, không bật hơi, xát tắc trong. Khi phát âm, mặt lưỡi áp sát vào ngạc cứng, đầu lưỡi hạ xuống mặt sau răng dưới, luồng hơi từ khoảng giữa mặt lưỡi trên ma sát với ngạc cứng đi ra ngoài. Dây thanh không rung.\nq: Âm mặt lưỡi, bật hơi, tắc xát trong. Vị trí phát âm giống như j, cần bật hơi mạnh ra ngoài.\nx: Âm mặt lưỡi, xát trong. Khi phát âm mặt lưỡi trên gần với ngạc cứng, luồng hơi từ mặt lưỡi trên ma sát với ngạc cứng ra ngoài. Dây thanh không rung.\nVận mẫu (Finals): ia [iᴀ], ie [iɛ], iao [iau], iu [iəu] | ian [iɛn], in [in], iang [iaŋ], ing [iŋ] | ü [y], üe [yɛ], üan [yɛn], ün [yn] | iong [yŋ]",
+            "id": "b04-i01"
+          },
+          {
+            "page": 41,
+            "title": "Quy tắc viết phiên âm",
+            "explanation": "1. Khi đầu âm tiết là i thì viết thành y. (ia — ya, ie — ye, iao — yao, iou — you, ian — yan, in — yin, iang — yang, ing — ying, iong — yong)\n2. Khi đầu âm tiết ü là thì viết thêm y ở trước âm tiết ü, thì phải bỏ dấu hai chấm trên nguyên âm ü (üe — yue, üan — yuan, ün — yun)\n3. Khi ü, üe, üan và ün kết hợp với j, q và x, thì phải bỏ dấu hai chấm trên nguyên âm ü, viết thành: (ju jue juan jun qu que quan qun xu xue xuan xun)\n4. Khi n, l kết hợp với ü vẫn viết là ü. Ví dụ : (lǚ, nǚ)\n5. Khi trước iou có thanh mẫu, thì phải viết thành iu. Ví dụ: (liù)",
+            "id": "b04-i02"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Biến điệu của \"不\"",
+        "sourceHeading": "“不”的变调 The modulation of “不” - Biến điệu của “不”",
+        "origin": "source",
+        "instructions": "“不” 的本调是第四声，但在另一个第四声音节前边时，变为第二声。例如：",
+        "items": [
+          {
+            "page": 42,
+            "hanzi": "bù hē",
+            "pinyin": "bù hē",
+            "meaning": "không uống",
+            "id": "b05-i01"
+          },
+          {
+            "page": 42,
+            "hanzi": "bù nán",
+            "pinyin": "bù nán",
+            "meaning": "không khó",
+            "id": "b05-i02"
+          },
+          {
+            "page": 42,
+            "hanzi": "bù hǎo",
+            "pinyin": "bù hǎo",
+            "meaning": "không tốt",
+            "id": "b05-i03"
+          },
+          {
+            "page": 42,
+            "hanzi": "bú qù",
+            "pinyin": "bú qù",
+            "meaning": "không đi",
+            "id": "b05-i04"
+          },
+          {
+            "page": 42,
+            "hanzi": "bù gāo",
+            "pinyin": "bù gāo",
+            "meaning": "không cao",
+            "id": "b05-i05"
+          },
+          {
+            "page": 42,
+            "hanzi": "bù lái",
+            "pinyin": "bù lái",
+            "meaning": "không đến",
+            "id": "b05-i06"
+          },
+          {
+            "page": 42,
+            "hanzi": "bù xiǎo",
+            "pinyin": "bù xiǎo",
+            "meaning": "không nhỏ",
+            "id": "b05-i07"
+          },
+          {
+            "page": 42,
+            "hanzi": "bú xiè",
+            "pinyin": "bú xiè",
+            "meaning": "không tạ",
+            "id": "b05-i08"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          42
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Bài tập - Thanh điệu",
+        "sourceHeading": "练习 Liànxí - Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "1 声调 - Thanh điệu",
+        "items": [
+          {
+            "page": 42,
+            "hanzi": "学",
+            "pinyin": "xué",
+            "meaning": "học",
+            "id": "b06-i01",
+            "columns": [
+              "Thanh 1",
+              "Thanh 2",
+              "Thanh 3",
+              "Thanh 4"
+            ],
+            "rows": [
+              [
+                "xuē",
+                "xué",
+                "xuě",
+                "xuè"
+              ]
+            ]
+          },
+          {
+            "page": 42,
+            "hanzi": "去",
+            "pinyin": "qù",
+            "meaning": "đi",
+            "id": "b06-i02",
+            "columns": [
+              "Thanh 1",
+              "Thanh 2",
+              "Thanh 3",
+              "Thanh 4"
+            ],
+            "rows": [
+              [
+                "qū",
+                "qú",
+                "qǔ",
+                "qù"
+              ]
+            ]
+          },
+          {
+            "page": 42,
+            "hanzi": "局",
+            "pinyin": "jú",
+            "meaning": "cục",
+            "id": "b06-i03",
+            "columns": [
+              "Thanh 1",
+              "Thanh 2",
+              "Thanh 3",
+              "Thanh 4"
+            ],
+            "rows": [
+              [
+                "jū",
+                "jú",
+                "jǔ",
+                "jù"
+              ]
+            ]
+          },
+          {
+            "page": 42,
+            "hanzi": "取",
+            "pinyin": "qǔ",
+            "meaning": "lấy",
+            "id": "b06-i04",
+            "columns": [
+              "Thanh 1",
+              "Thanh 2",
+              "Thanh 3",
+              "Thanh 4"
+            ],
+            "rows": [
+              [
+                "qū",
+                "qú",
+                "qǔ",
+                "qù"
+              ]
+            ]
+          },
+          {
+            "page": 42,
+            "hanzi": "钱",
+            "pinyin": "qián",
+            "meaning": "tiền",
+            "id": "b06-i05",
+            "columns": [
+              "Thanh 1",
+              "Thanh 2",
+              "Thanh 3",
+              "Thanh 4"
+            ],
+            "rows": [
+              [
+                "qiān",
+                "qián",
+                "qiǎn",
+                "qiàn"
+              ]
+            ]
+          },
+          {
+            "page": 42,
+            "hanzi": "六",
+            "pinyin": "liù",
+            "meaning": "sáu",
+            "id": "b06-i06",
+            "columns": [
+              "Thanh 1",
+              "Thanh 2",
+              "Thanh 3",
+              "Thanh 4"
+            ],
+            "rows": [
+              [
+                "liū",
+                "liú",
+                "liǔ",
+                "liù"
+              ]
+            ]
+          },
+          {
+            "page": 42,
+            "hanzi": "七",
+            "pinyin": "qī",
+            "meaning": "bảy",
+            "id": "b06-i07",
+            "columns": [
+              "Thanh 1",
+              "Thanh 2",
+              "Thanh 3",
+              "Thanh 4"
+            ],
+            "rows": [
+              [
+                "qī",
+                "qí",
+                "qǐ",
+                "qì"
+              ]
+            ]
+          },
+          {
+            "page": 42,
+            "hanzi": "九",
+            "pinyin": "jiǔ",
+            "meaning": "chín",
+            "id": "b06-i08",
+            "columns": [
+              "Thanh 1",
+              "Thanh 2",
+              "Thanh 3",
+              "Thanh 4"
+            ],
+            "rows": [
+              [
+                "jiū",
+                "jiú",
+                "jiǔ",
+                "jiù"
+              ]
+            ]
+          },
+          {
+            "page": 42,
+            "hanzi": "明",
+            "pinyin": "míng",
+            "meaning": "minh",
+            "id": "b06-i09",
+            "columns": [
+              "Thanh 1",
+              "Thanh 2",
+              "Thanh 3",
+              "Thanh 4"
+            ],
+            "rows": [
+              [
+                "mīng",
+                "míng",
+                "mǐng",
+                "mìng"
+              ]
+            ]
+          },
+          {
+            "page": 42,
+            "hanzi": "天",
+            "pinyin": "tiān",
+            "meaning": "thiên",
+            "id": "b06-i10",
+            "columns": [
+              "Thanh 1",
+              "Thanh 2",
+              "Thanh 3",
+              "Thanh 4"
+            ],
+            "rows": [
+              [
+                "tiān",
+                "tián",
+                "tiǎn",
+                "tiàn"
+              ]
+            ]
+          },
+          {
+            "page": 42,
+            "hanzi": "见",
+            "pinyin": "jiàn",
+            "meaning": "kiến",
+            "id": "b06-i11",
+            "columns": [
+              "Thanh 1",
+              "Thanh 2",
+              "Thanh 3",
+              "Thanh 4"
+            ],
+            "rows": [
+              [
+                "jiān",
+                "jián",
+                "jiǎn",
+                "jiàn"
+              ]
+            ]
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          42
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Bài tập - Biến điệu của \"不\"",
+        "sourceHeading": "练习 Liànxí - Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "2 “不”的变调 Modulations of “不” Biến điệu của “不”",
+        "items": [
+          {
+            "page": 42,
+            "hanzi": "bù hē",
+            "pinyin": "bù hē",
+            "meaning": "không uống",
+            "id": "b07-i01"
+          },
+          {
+            "page": 42,
+            "hanzi": "bù máng",
+            "pinyin": "bù máng",
+            "meaning": "không bận",
+            "id": "b07-i02"
+          },
+          {
+            "page": 42,
+            "hanzi": "bù hǎo",
+            "pinyin": "bù hǎo",
+            "meaning": "không tốt",
+            "id": "b07-i03"
+          },
+          {
+            "page": 42,
+            "hanzi": "bú yào",
+            "pinyin": "bú yào",
+            "meaning": "không muốn",
+            "id": "b07-i04"
+          },
+          {
+            "page": 42,
+            "hanzi": "bù tīng",
+            "pinyin": "bù tīng",
+            "meaning": "không nghe",
+            "id": "b07-i05"
+          },
+          {
+            "page": 42,
+            "hanzi": "bù xué",
+            "pinyin": "bù xué",
+            "meaning": "không học",
+            "id": "b07-i06"
+          },
+          {
+            "page": 42,
+            "hanzi": "bù dǒng",
+            "pinyin": "bù dǒng",
+            "meaning": "không hiểu",
+            "id": "b07-i07"
+          },
+          {
+            "page": 42,
+            "hanzi": "bú kàn",
+            "pinyin": "bú kàn",
+            "meaning": "không xem",
+            "id": "b07-i08"
+          },
+          {
+            "page": 43,
+            "hanzi": "bù bān",
+            "pinyin": "bù bān",
+            "meaning": "không chuyển",
+            "id": "b07-i09"
+          },
+          {
+            "page": 43,
+            "hanzi": "bù tián",
+            "pinyin": "bù tián",
+            "meaning": "không điền",
+            "id": "b07-i10"
+          },
+          {
+            "page": 43,
+            "hanzi": "bù jiǎng",
+            "pinyin": "bù jiǎng",
+            "meaning": "không giảng",
+            "id": "b07-i11"
+          },
+          {
+            "page": 43,
+            "hanzi": "bú niàn",
+            "pinyin": "bú niàn",
+            "meaning": "không đọc",
+            "id": "b07-i12"
+          },
+          {
+            "page": 43,
+            "hanzi": "bù xīn",
+            "pinyin": "bù xīn",
+            "meaning": "không tin",
+            "id": "b07-i13"
+          },
+          {
+            "page": 43,
+            "hanzi": "bù xíng",
+            "pinyin": "bù xíng",
+            "meaning": "không được",
+            "id": "b07-i14"
+          },
+          {
+            "page": 43,
+            "hanzi": "bù qǐng",
+            "pinyin": "bù qǐng",
+            "meaning": "không mời",
+            "id": "b07-i15"
+          },
+          {
+            "page": 43,
+            "hanzi": "bú jìn",
+            "pinyin": "bú jìn",
+            "meaning": "không tiến",
+            "id": "b07-i16"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          42,
+          43
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Phân biệt âm, thanh điệu",
+        "sourceHeading": "练习 Liànxí - Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "3 辨音辨调 Pronunciations and tones - Phân biệt âm, thanh điệu",
+        "items": [
+          {
+            "page": 43,
+            "hanzi": "jī qī xī jū qū xū jiān qiān xiān jiāng qiāng xiāng jīn qīn xīn jīng qīng xīng",
+            "pinyin": "jī qī xī jū qū xū jiān qiān xiān jiāng qiāng xiāng jīn qīn xīn jīng qīng xīng",
+            "meaning": "Luyện tập phát âm",
+            "id": "b08-i01"
+          },
+          {
+            "page": 43,
+            "hanzi": "jiàn juàn qián quán xiǎn xuǎn jīn jūn qín qún xīn xūn jí jú qǐ qǔ xī xū",
+            "pinyin": "jiàn juàn qián quán xiǎn xuǎn jīn jūn qín qún xīn xūn jí jú qǐ qǔ xī xū",
+            "meaning": "Luyện tập phát âm",
+            "id": "b08-i02"
+          },
+          {
+            "page": 43,
+            "hanzi": "jiā xià qīng xīng jiǎng qiáng jiào xiào qiú xiū jiè qiè jiě xiě qiáo xiǎo jǐng qǐng",
+            "pinyin": "jiā xià qīng xīng jiǎng qiáng jiào xiào qiú xiū jiè qiè jiě xiě qiáo xiǎo jǐng qǐng",
+            "meaning": "Luyện tập phát âm",
+            "id": "b08-i03"
+          },
+          {
+            "page": 43,
+            "hanzi": "jīqì jǔqí xiūxi xiūlǐ jǔxíng jùxíng xūyào xīyào nǔlì lǚlì qǔ qián tíqián",
+            "pinyin": "jīqì jǔqí xiūxi xiūlǐ jǔxíng jùxíng xūyào xīyào nǔlì lǚlì qǔ qián tíqián",
+            "meaning": "Luyện tập từ vựng",
+            "id": "b08-i04"
+          },
+          {
+            "page": 43,
+            "hanzi": "jīntiān míngtiān jīnnián míngnián dōngbiān xībiān qiánbiān hòubiān quánxiàn quánmiàn xīnxiān xīnnián",
+            "pinyin": "jīntiān míngtiān jīnnián míngnián dōngbiān xībiān qiánbiān hòubiān quánxiàn quánmiàn xīnxiān xīnnián",
+            "meaning": "Luyện tập từ vựng",
+            "id": "b08-i05"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          43
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Nhận mặt chữ Hán và đọc",
+        "sourceHeading": "练习 Liànxí - Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "4 认读 Read and learn Nhận mặt chữ Hán và đọc",
+        "items": [
+          {
+            "page": 43,
+            "hanzi": "对 取 钱 去",
+            "pinyin": "duì qǔ qián qù",
+            "meaning": "Đúng, lấy, tiền, đi",
+            "id": "b09-i01"
+          },
+          {
+            "page": 43,
+            "hanzi": "银行 邮局 明天 英语",
+            "pinyin": "yínháng yóujú míngtiān Yīngyǔ",
+            "meaning": "Ngân hàng, bưu điện, ngày mai, tiếng Anh",
+            "id": "b09-i02"
+          },
+          {
+            "page": 43,
+            "hanzi": "去邮局 去银行 去取钱 去寄信",
+            "pinyin": "qù yóujú qù yínháng qù qǔqián qù jìxìn",
+            "meaning": "Đi bưu điện, đi ngân hàng, đi rút tiền, đi gửi thư",
+            "id": "b09-i03"
+          },
+          {
+            "page": 43,
+            "hanzi": "学英语 学汉语 去北京 明天见",
+            "pinyin": "xué Yīngyǔ xué Hànyǔ qù Běijīng míngtiān jiàn",
+            "meaning": "Học tiếng Anh, học tiếng Trung, đi Bắc Kinh, ngày mai gặp lại",
+            "id": "b09-i04"
+          },
+          {
+            "page": 44,
+            "speaker": "A",
+            "hanzi": "你学英语吗？",
+            "pinyin": "Nǐ xué Yīngyǔ ma?",
+            "meaning": "Bạn học tiếng Anh không?",
+            "id": "b09-i05"
+          },
+          {
+            "page": 44,
+            "speaker": "B",
+            "hanzi": "不，学汉语。",
+            "pinyin": "Bù, xué Hànyǔ.",
+            "meaning": "Không, học tiếng Trung.",
+            "id": "b09-i06"
+          },
+          {
+            "page": 44,
+            "speaker": "A",
+            "hanzi": "去北京吗？",
+            "pinyin": "Qù Běijīng ma?",
+            "meaning": "Đi Bắc Kinh không?",
+            "id": "b09-i07"
+          },
+          {
+            "page": 44,
+            "speaker": "B",
+            "hanzi": "对！",
+            "pinyin": "Duì!",
+            "meaning": "Đúng!",
+            "id": "b09-i08"
+          },
+          {
+            "page": 44,
+            "speaker": "A",
+            "hanzi": "你去邮局吗？",
+            "pinyin": "Nǐ qù yóujú ma?",
+            "meaning": "Bạn đi bưu điện không?",
+            "id": "b09-i09"
+          },
+          {
+            "page": 44,
+            "speaker": "B",
+            "hanzi": "不去，去银行取钱。",
+            "pinyin": "Bú qù, qù yínháng qǔ qián.",
+            "meaning": "Không đi, đi ngân hàng rút tiền.",
+            "id": "b09-i10"
+          },
+          {
+            "page": 44,
+            "speaker": "A",
+            "hanzi": "明天见！",
+            "pinyin": "Míngtiān jiàn!",
+            "meaning": "Ngày mai gặp lại!",
+            "id": "b09-i11"
+          },
+          {
+            "page": 44,
+            "speaker": "B",
+            "hanzi": "明天见！",
+            "pinyin": "Míngtiān jiàn!",
+            "meaning": "Ngày mai gặp lại!",
+            "id": "b09-i12"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          43,
+          44
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "练习 Liànxí - Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "5 完成会话 Complete the dialogues Hoàn thành hội thoại",
+        "items": [
+          {
+            "page": 44,
+            "prompt": "(1) A: Nǐ xué Yīngyǔ ma?\nB: Bù, ________.\nA: Qù Běijīng ma?\nB: ________!",
+            "answerSource": "model-suggested",
+            "id": "b10-i01",
+            "answer": [
+              "xué Hànyǔ",
+              "duì"
+            ]
+          },
+          {
+            "page": 44,
+            "prompt": "(2) A: ________?\nB: Bù, xué Hànyǔ.\nA: ________?\nB: Duì.",
+            "answerSource": "model-suggested",
+            "id": "b10-i02",
+            "answer": [
+              "Nǐ xué Yīngyǔ ma",
+              "Qù Běijīng ma"
+            ]
+          },
+          {
+            "page": 44,
+            "prompt": "(3) A: Nǐ qù yóujú ma?\nB: ________, qù ________.\nB: ________!\nA: Míngtiān jiàn!",
+            "answerSource": "model-suggested",
+            "id": "b10-i03",
+            "answer": [
+              "bú qù",
+              "yínháng qǔ qián",
+              "Míngtiān jiàn"
+            ]
+          },
+          {
+            "page": 44,
+            "prompt": "(4) A: _______________?\nB: Bú qù. Qù yínháng.\nA: Míngtiān jiàn!\nB: _______________!",
+            "answerSource": "model-suggested",
+            "id": "b10-i04",
+            "answer": [
+              "Nǐ qù yóujú ma",
+              "Míngtiān jiàn"
+            ]
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          44
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "写汉字 Learn to write Tập viết chữ Hán",
+        "origin": "source",
+        "instructions": "Tập viết chữ Hán",
+        "items": [
+          {
+            "page": 45,
+            "hanzi": "六",
+            "pinyin": "liù",
+            "meaning": "sáu",
+            "id": "b11-i01"
+          },
+          {
+            "page": 45,
+            "hanzi": "七",
+            "pinyin": "qī",
+            "meaning": "bảy",
+            "id": "b11-i02"
+          },
+          {
+            "page": 45,
+            "hanzi": "九",
+            "pinyin": "jiǔ",
+            "meaning": "chín",
+            "id": "b11-i03"
+          },
+          {
+            "page": 45,
+            "hanzi": "学",
+            "pinyin": "xué",
+            "meaning": "học",
+            "id": "b11-i04"
+          },
+          {
+            "page": 45,
+            "hanzi": "去",
+            "pinyin": "qù",
+            "meaning": "đi",
+            "id": "b11-i05"
+          },
+          {
+            "page": 45,
+            "hanzi": "北",
+            "pinyin": "běi",
+            "meaning": "bắc",
+            "id": "b11-i06"
+          },
+          {
+            "page": 45,
+            "hanzi": "京",
+            "pinyin": "jīng",
+            "meaning": "kinh",
+            "id": "b11-i07"
+          },
+          {
+            "page": 45,
+            "hanzi": "对",
+            "pinyin": "duì",
+            "meaning": "đúng",
+            "id": "b11-i08"
+          },
+          {
+            "page": 45,
+            "hanzi": "明",
+            "pinyin": "míng",
+            "meaning": "minh",
+            "id": "b11-i09"
+          },
+          {
+            "page": 45,
+            "hanzi": "天",
+            "pinyin": "tiān",
+            "meaning": "thiên",
+            "id": "b11-i10"
+          },
+          {
+            "page": 45,
+            "hanzi": "见",
+            "pinyin": "jiàn",
+            "meaning": "kiến",
+            "id": "b11-i11"
+          },
+          {
+            "page": 45,
+            "hanzi": "银",
+            "pinyin": "yín",
+            "meaning": "ngân",
+            "id": "b11-i12"
+          },
+          {
+            "page": 45,
+            "hanzi": "行",
+            "pinyin": "háng",
+            "meaning": "hàng",
+            "id": "b11-i13"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          45
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 37,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 38,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 39,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 40,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 41,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 42,
+        "blockIds": [
+          "b04",
+          "b05",
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 43,
+        "blockIds": [
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 44,
+        "blockIds": [
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 45,
+        "blockIds": [
+          "b11"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v1/l3",
+    "sourceSha256": "ef13f7db09ccdd5112482b657dfc0ba866802315125778b852898505eb59c29a",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 50695,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 14265,
+        "endMs": 15940,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 17075,
+        "endMs": 19400,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 20905,
+        "endMs": 22370,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 23975,
+        "endMs": 24340,
+        "tokens": [
+          {
+            "text": "对",
+            "pinyin": "Duì",
+            "startMs": 23975,
+            "endMs": 24200
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 30265,
+        "endMs": 33535,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 34545,
+        "endMs": 39655,
+        "tokens": []
+      },
+      {
+        "itemId": "b09-i10",
+        "startMs": 35085,
+        "endMs": 39650,
+        "tokens": []
+      },
+      {
+        "itemId": "b09-i11",
+        "startMs": 41185,
+        "endMs": 42250,
+        "tokens": []
+      },
+      {
+        "itemId": "b09-i12",
+        "startMs": 43655,
+        "endMs": 44820,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b06-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i03": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i04": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i05": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i06": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i07": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i08": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i09": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i10": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b06-i11": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i03": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i04": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i05": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i06": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i07": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i08": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i09": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i10": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i11": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i12": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i13": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i14": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i15": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b07-i16": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b08-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b08-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b08-i03": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b08-i04": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b08-i05": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

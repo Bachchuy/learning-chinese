@@ -1,0 +1,2743 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v2/l27",
+    "titleHanzi": "第二十七课 玛丽哭了",
+    "titleVi": "Bài 27: Mari khóc rồi",
+    "pdfStart": 172,
+    "pdfEnd": 188,
+    "goals": [
+      "Học các từ vựng và mẫu câu liên quan đến khám bệnh và cảm xúc"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1: Bạn bị làm sao thế",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Text Bài đọc",
+        "items": [
+          {
+            "page": 172,
+            "speaker": "大夫",
+            "hanzi": "你怎么了？",
+            "pinyin": "Nǐ zěnme le?",
+            "meaning": "Bạn bị làm sao thế?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 172,
+            "speaker": "病人",
+            "hanzi": "肚子疼得厉害，在家吃了两片药，还不行。",
+            "pinyin": "Dùzi téng de lìhai, zài jiā chī le liǎng piàn yào, hái bù xíng.",
+            "meaning": "Bụng đau dữ dội, ở nhà uống hai viên thuốc rồi mà vẫn không đỡ.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 172,
+            "speaker": "大夫",
+            "hanzi": "拉肚子了吗？",
+            "pinyin": "Lā dùzi le ma?",
+            "meaning": "Có bị tiêu chảy không?",
+            "id": "b01-i03"
+          },
+          {
+            "page": 172,
+            "speaker": "病人",
+            "hanzi": "拉了。",
+            "pinyin": "Lā le.",
+            "meaning": "Có bị.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 172,
+            "speaker": "大夫",
+            "hanzi": "昨天吃什么了？",
+            "pinyin": "Zuótiān chī shénme le?",
+            "meaning": "Hôm qua đã ăn những gì?",
+            "id": "b01-i05"
+          },
+          {
+            "page": 172,
+            "speaker": "病人",
+            "hanzi": "就吃了一些鱼和牛肉。",
+            "pinyin": "Jiù chī le yìxiē yú hé niúròu.",
+            "meaning": "Chỉ ăn một ít cá và thịt bò.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 173,
+            "speaker": "大夫",
+            "hanzi": "喝什么了？",
+            "pinyin": "Hē shénme le?",
+            "meaning": "Đã uống gì thế?",
+            "id": "b01-i07"
+          },
+          {
+            "page": 173,
+            "speaker": "病人",
+            "hanzi": "喝了一瓶啤酒。",
+            "pinyin": "Hē le yì píng píjiǔ.",
+            "meaning": "Uống một chai bia.",
+            "id": "b01-i08"
+          },
+          {
+            "page": 173,
+            "speaker": "大夫",
+            "hanzi": "发烧吗？",
+            "pinyin": "Fā shāo ma?",
+            "meaning": "Có sốt không?",
+            "id": "b01-i09"
+          },
+          {
+            "page": 173,
+            "speaker": "病人",
+            "hanzi": "不发烧。",
+            "pinyin": "Bù fā shāo.",
+            "meaning": "Không sốt.",
+            "id": "b01-i10"
+          },
+          {
+            "page": 173,
+            "speaker": "大夫",
+            "hanzi": "你先去化验一下大便，然后我再给你检查检查。",
+            "pinyin": "Nǐ xiān qù huàyàn yíxià dàbiàn, ránhòu wǒ zài gěi nǐ jiǎnchá jiǎnchá.",
+            "meaning": "Em đi xét nghiệm phân trước, sau đó tôi sẽ khám lại cho em.",
+            "id": "b01-i11"
+          },
+          {
+            "page": 173,
+            "speaker": "病人",
+            "hanzi": "好吧。",
+            "pinyin": "Hǎo ba.",
+            "meaning": "Vâng ạ.",
+            "id": "b01-i12"
+          },
+          {
+            "page": 173,
+            "speaker": "大夫",
+            "hanzi": "化验结果出来了吗？",
+            "pinyin": "Huàyàn jiéguǒ chūlai le ma?",
+            "meaning": "Kết quả xét nghiệm đã có chưa?",
+            "id": "b01-i13"
+          },
+          {
+            "page": 173,
+            "speaker": "病人",
+            "hanzi": "出来了。",
+            "pinyin": "Chūlai le.",
+            "meaning": "Có rồi ạ.",
+            "id": "b01-i14"
+          },
+          {
+            "page": 173,
+            "speaker": "病人",
+            "hanzi": "大夫，我是不是得了肠炎？",
+            "pinyin": "Dàifū, wǒ shì bu shì dé le chángyán?",
+            "meaning": "Bác sĩ, em có phải bị viêm ruột không?",
+            "id": "b01-i15"
+          },
+          {
+            "page": 173,
+            "speaker": "大夫",
+            "hanzi": "我看了化验结果。不是肠炎，只是消化不好。先给你开一些药。再给你打一针。",
+            "pinyin": "Wǒ kàn le huàyàn jiéguǒ. Bú shì chángyán, zhǐ shì xiāohuà bù hǎo. Xiān gěi nǐ kāi yìxiē yào. Zài gěi nǐ dǎ yì zhēn.",
+            "meaning": "Tôi đã xem kết quả xét nghiệm. Không phải viêm ruột, chỉ là tiêu hóa không tốt. Trước tiên cho anh ít thuốc. Lại tiêm cho anh một mũi.",
+            "id": "b01-i16"
+          },
+          {
+            "page": 174,
+            "speaker": "病人",
+            "hanzi": "这药怎么吃？",
+            "pinyin": "Zhè yào zěnme chī?",
+            "meaning": "Thuốc này uống thế nào?",
+            "id": "b01-i17"
+          },
+          {
+            "page": 174,
+            "speaker": "护士",
+            "hanzi": "一天三次，一次两片，饭后吃。",
+            "pinyin": "Yì tiān sān cì, yí cì liǎng piàn, fàn hòu chī.",
+            "meaning": "Một ngày ba lần, mỗi lần hai viên, uống sau bữa ăn.",
+            "id": "b01-i18"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          172,
+          173,
+          174
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2: Mari khóc rồi",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Text Bài đọc",
+        "items": [
+          {
+            "page": 174,
+            "speaker": "罗兰",
+            "hanzi": "玛丽，你怎么哭了？病了吗？",
+            "pinyin": "Mǎlì, nǐ zěnme kū le? Bìng le ma?",
+            "meaning": "Mari, sao bạn khóc vậy? Bị ốm à?",
+            "id": "b02-i01"
+          },
+          {
+            "page": 174,
+            "speaker": "玛丽",
+            "hanzi": "不是。想家了。因为感到寂寞，心情不好，所以很难过。",
+            "pinyin": "Bú shì. Xiǎng jiā le. Yīnwèi gǎndào jìmò, xīnqíng bù hǎo, suǒyǐ hěn nánguò.",
+            "meaning": "Không phải. Nhớ nhà. Vì cảm thấy cô đơn, tâm trạng không tốt, cho nên rất buồn.",
+            "id": "b02-i02"
+          },
+          {
+            "page": 174,
+            "speaker": "罗兰",
+            "hanzi": "别难过了。",
+            "pinyin": "Bié nánguò le.",
+            "meaning": "Đừng buồn nữa.",
+            "id": "b02-i03"
+          },
+          {
+            "page": 174,
+            "speaker": "玛丽",
+            "hanzi": "你不想家吗？",
+            "pinyin": "Nǐ bù xiǎng jiā ma?",
+            "meaning": "Bạn không nhớ nhà à?",
+            "id": "b02-i04"
+          },
+          {
+            "page": 174,
+            "speaker": "罗兰",
+            "hanzi": "我也常想家，但是不感到寂寞。",
+            "pinyin": "Wǒ yě cháng xiǎng jiā, dànshì bù gǎndào jìmò.",
+            "meaning": "Tôi cũng thường nhớ nhà, nhưng không cảm thấy cô đơn.",
+            "id": "b02-i05"
+          },
+          {
+            "page": 174,
+            "speaker": "玛丽",
+            "hanzi": "我有姐姐，还有弟弟。在家时，我们常常一起玩儿，所以感到寂寞时总想他们。",
+            "pinyin": "Wǒ yǒu jiějie, hái yǒu dìdi. Zài jiā shí, wǒmen chángcháng yìqǐ wánr, suǒyǐ gǎndào jìmò shí zǒng xiǎng tāmen.",
+            "meaning": "Tôi có chị gái, lại có em trai. Lúc ở nhà, chúng tôi thường chơi cùng nhau, cho nên khi cảm thấy cô đơn luôn nhớ họ.",
+            "id": "b02-i06"
+          },
+          {
+            "page": 175,
+            "speaker": "罗兰",
+            "hanzi": "今天晚上 礼堂有舞会，我们一起去跳跳舞吧。玩玩儿就好了。",
+            "pinyin": "Jīntiān wǎnshang lǐtáng yǒu wǔhuì, wǒmen yìqǐ qù tiàotiao wǔ ba. Wánwanr jiù hǎo le.",
+            "meaning": "Tối nay hội trường có khiêu vũ, chúng ta cùng đi khiêu vũ đi. Chơi một chút là sẽ thấy khỏe ngay.",
+            "id": "b02-i07"
+          },
+          {
+            "page": 175,
+            "speaker": "玛丽",
+            "hanzi": "什么时候去？",
+            "pinyin": "Shénme shíhou qù?",
+            "meaning": "Mấy giờ đi?",
+            "id": "b02-i08"
+          },
+          {
+            "page": 175,
+            "speaker": "罗兰",
+            "hanzi": "吃了晚饭就去吧。你在宿舍等我，我来叫你。",
+            "pinyin": "Chī le wǎnfàn jiù qù ba. Nǐ zài sùshè děng wǒ, wǒ lái jiào nǐ.",
+            "meaning": "Ăn tối xong thì đi nhé. Bạn ở ký túc xá đợi tôi, tôi đến gọi bạn.",
+            "id": "b02-i09"
+          },
+          {
+            "page": 175,
+            "speaker": "玛丽",
+            "hanzi": "好吧。",
+            "pinyin": "Hǎo ba.",
+            "meaning": "Được thôi.",
+            "id": "b02-i10"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          174,
+          175
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "instructions": "Từ mới",
+        "items": [
+          {
+            "page": 175,
+            "hanzi": "了",
+            "pinyin": "le",
+            "hanViet": "liễu",
+            "wordType": "trợ từ",
+            "meaning": "rồi (xong rồi) trợ từ động thái biểu thị hành động đã hoàn thành",
+            "id": "b03-i01"
+          },
+          {
+            "page": 175,
+            "hanzi": "病人",
+            "pinyin": "bìngrén",
+            "hanViet": "bệnh nhân",
+            "wordType": "danh từ",
+            "meaning": "bệnh nhân",
+            "id": "b03-i02"
+          },
+          {
+            "page": 175,
+            "hanzi": "肚子",
+            "pinyin": "dùzi",
+            "hanViet": "đỗ tử",
+            "wordType": "danh từ",
+            "meaning": "bụng",
+            "id": "b03-i03"
+          },
+          {
+            "page": 175,
+            "hanzi": "厉害",
+            "pinyin": "lìhai",
+            "hanViet": "lệ hại",
+            "wordType": "tính từ",
+            "meaning": "kinh khủng",
+            "id": "b03-i04"
+          },
+          {
+            "page": 175,
+            "hanzi": "片",
+            "pinyin": "piàn",
+            "hanViet": "phiến",
+            "wordType": "lượng từ",
+            "meaning": "viên (thuốc), mảnh, tấm",
+            "id": "b03-i05"
+          },
+          {
+            "page": 176,
+            "hanzi": "拉肚子",
+            "pinyin": "lā dùzi",
+            "hanViet": "lạp đỗ tử",
+            "wordType": "động từ",
+            "meaning": "đau bụng, tiêu chảy",
+            "id": "b03-i06"
+          },
+          {
+            "page": 176,
+            "hanzi": "鱼",
+            "pinyin": "yú",
+            "hanViet": "ngư",
+            "wordType": "danh từ",
+            "meaning": "cá",
+            "id": "b03-i07"
+          },
+          {
+            "page": 176,
+            "hanzi": "牛肉",
+            "pinyin": "niúròu",
+            "hanViet": "ngưu nhục",
+            "wordType": "danh từ",
+            "meaning": "thịt bò",
+            "id": "b03-i08"
+          },
+          {
+            "page": 176,
+            "hanzi": "化验",
+            "pinyin": "huàyàn",
+            "hanViet": "hóa nghiệm",
+            "wordType": "động từ",
+            "meaning": "xét nghiệm",
+            "id": "b03-i09"
+          },
+          {
+            "page": 176,
+            "hanzi": "大便",
+            "pinyin": "dàbiàn",
+            "hanViet": "đại tiện",
+            "wordType": "danh từ, động từ",
+            "meaning": "đại tiện, phân",
+            "id": "b03-i10"
+          },
+          {
+            "page": 176,
+            "hanzi": "小便",
+            "pinyin": "xiǎobiàn",
+            "hanViet": "tiểu tiện",
+            "wordType": "danh từ, động từ",
+            "meaning": "tiểu tiện",
+            "id": "b03-i11"
+          },
+          {
+            "page": 176,
+            "hanzi": "检查",
+            "pinyin": "jiǎnchá",
+            "hanViet": "kiểm tra",
+            "wordType": "động từ",
+            "meaning": "kiểm tra",
+            "id": "b03-i12"
+          },
+          {
+            "page": 176,
+            "hanzi": "结果",
+            "pinyin": "jiéguǒ",
+            "hanViet": "kết quả",
+            "wordType": "danh từ",
+            "meaning": "kết quả",
+            "id": "b03-i13"
+          },
+          {
+            "page": 176,
+            "hanzi": "出来",
+            "pinyin": "chūlai",
+            "hanViet": "xuất lai",
+            "wordType": "động từ",
+            "meaning": "ra",
+            "id": "b03-i14"
+          },
+          {
+            "page": 176,
+            "hanzi": "得",
+            "pinyin": "dé",
+            "hanViet": "đắc",
+            "wordType": "động từ",
+            "meaning": "mắc (bệnh)",
+            "id": "b03-i15"
+          },
+          {
+            "page": 176,
+            "hanzi": "肠炎",
+            "pinyin": "chángyán",
+            "hanViet": "trường viêm",
+            "wordType": "danh từ",
+            "meaning": "viêm ruột",
+            "id": "b03-i16"
+          },
+          {
+            "page": 176,
+            "hanzi": "消化",
+            "pinyin": "xiāohuà",
+            "hanViet": "tiêu hóa",
+            "wordType": "động từ",
+            "meaning": "tiêu hóa",
+            "id": "b03-i17"
+          },
+          {
+            "page": 176,
+            "hanzi": "开（药）",
+            "pinyin": "kāi (yào)",
+            "hanViet": "khai dược",
+            "wordType": "động từ",
+            "meaning": "kê (đơn thuốc)",
+            "id": "b03-i18"
+          },
+          {
+            "page": 176,
+            "hanzi": "打针",
+            "pinyin": "dǎ zhēn",
+            "hanViet": "đả châm",
+            "wordType": "động từ",
+            "meaning": "tiêm",
+            "id": "b03-i19"
+          },
+          {
+            "page": 176,
+            "hanzi": "后",
+            "pinyin": "hòu",
+            "hanViet": "hậu",
+            "wordType": "danh từ",
+            "meaning": "sau",
+            "id": "b03-i20"
+          },
+          {
+            "page": 176,
+            "hanzi": "哭",
+            "pinyin": "kū",
+            "hanViet": "khóc",
+            "wordType": "động từ",
+            "meaning": "khóc",
+            "id": "b03-i21"
+          },
+          {
+            "page": 176,
+            "hanzi": "寂寞",
+            "pinyin": "jìmò",
+            "hanViet": "tịch mịch",
+            "wordType": "tính từ",
+            "meaning": "cô đơn",
+            "id": "b03-i22"
+          },
+          {
+            "page": 176,
+            "hanzi": "所以",
+            "pinyin": "suǒyǐ",
+            "hanViet": "sở dĩ",
+            "wordType": "liên từ",
+            "meaning": "cho nên",
+            "id": "b03-i23"
+          },
+          {
+            "page": 176,
+            "hanzi": "别",
+            "pinyin": "bié",
+            "hanViet": "biệt",
+            "wordType": "phó từ",
+            "meaning": "đừng",
+            "id": "b03-i24"
+          },
+          {
+            "page": 176,
+            "hanzi": "难过",
+            "pinyin": "nánguò",
+            "hanViet": "nan quá",
+            "wordType": "tính từ",
+            "meaning": "buồn",
+            "id": "b03-i25"
+          },
+          {
+            "page": 176,
+            "hanzi": "礼堂",
+            "pinyin": "lǐtáng",
+            "hanViet": "lễ đường",
+            "wordType": "danh từ",
+            "meaning": "hội trường",
+            "id": "b03-i26"
+          },
+          {
+            "page": 176,
+            "hanzi": "舞会",
+            "pinyin": "wǔhuì",
+            "hanViet": "vũ hội",
+            "wordType": "danh từ",
+            "meaning": "vũ hội",
+            "id": "b03-i27"
+          },
+          {
+            "page": 176,
+            "hanzi": "跳舞",
+            "pinyin": "tiào wǔ",
+            "hanViet": "khiêu vũ",
+            "wordType": "động từ",
+            "meaning": "khiêu vũ",
+            "id": "b03-i28"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          175,
+          176
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì Notes",
+        "origin": "source",
+        "instructions": "",
+        "items": [
+          {
+            "page": 177,
+            "title": "怎么了？",
+            "explanation": "询问已发生的情况及其过程、原因、理由时用“怎么了”。",
+            "examples": [
+              {
+                "hanzi": "A：你怎么了？\nB：我感冒了。",
+                "pinyin": "A: Nǐ zěnme le?\nB: Wǒ gǎnmào le.",
+                "meaning": "A: Bạn sao thế?\nB: Tôi bị cảm rồi.",
+                "segments": [
+                  {
+                    "text": "A：你怎么了？\nB：我感冒了。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A：玛丽怎么了？\nB：她肚子疼。",
+                "pinyin": "A: Mǎlì zěnme le?\nB: Tā dùzi téng.",
+                "meaning": "A: Mary sao thế?\nB: Cô ấy đau bụng.",
+                "segments": [
+                  {
+                    "text": "A：玛丽怎么了？\nB：她肚子疼。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A：你的电脑怎么了？\nB：不能上网了。",
+                "pinyin": "A: Nǐ de diànnǎo zěnme le?\nB: Bù néng shàngwǎng le.",
+                "meaning": "A: Máy tính của bạn sao thế?\nB: Không vào được mạng rồi.",
+                "segments": [
+                  {
+                    "text": "A：你的电脑怎么了？\nB：不能上网了。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i01"
+          },
+          {
+            "page": 177,
+            "title": "就吃了一些鱼和牛肉",
+            "explanation": "“就”用在动宾词组前，表示动作涉及的范围小、数量少。",
+            "examples": [
+              {
+                "hanzi": "我就喝了一杯啤酒。",
+                "pinyin": "Wǒ jiù hē le yì bēi píjiǔ.",
+                "meaning": "Tôi chỉ uống một cốc bia.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "喝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一杯啤酒",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我就有一本词典。",
+                "pinyin": "Wǒ jiù yǒu yì běn cídiǎn.",
+                "meaning": "Tôi chỉ có một quyển từ điển.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "就",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "有",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一本词典",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i02"
+          },
+          {
+            "page": 177,
+            "title": "别难过了",
+            "explanation": "“别……”用于口语，表示安慰或劝告。",
+            "examples": [
+              {
+                "hanzi": "别哭了。",
+                "pinyin": "Bié kū le.",
+                "meaning": "Đừng khóc nữa.",
+                "segments": [
+                  {
+                    "text": "别",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "哭",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "上课了，请大家别说话了。",
+                "pinyin": "Shàngkè le, qǐng dàjiā bié shuōhuà le.",
+                "meaning": "Vào lớp rồi, xin mọi người đừng nói chuyện nữa.",
+                "segments": [
+                  {
+                    "text": "上课了，请大家别说话了。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i03"
+          },
+          {
+            "page": 177,
+            "title": "跳跳舞",
+            "explanation": "“跳跳舞”是离合动词“跳舞”的重叠形式。",
+            "examples": [],
+            "constraints": [],
+            "id": "b04-i04"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          177
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp: Sự hoàn thành của hành động: Động từ + 了",
+        "sourceHeading": "语法 Yǔfǎ Grammar Ngữ pháp",
+        "origin": "source",
+        "instructions": "动词后边加上动态助词“了”表示动作完成。",
+        "items": [
+          {
+            "page": 178,
+            "title": "动词 + 了",
+            "explanation": "When a verb is followed by “了”, it indicates an act is completed.",
+            "examples": [
+              {
+                "hanzi": "A：你喝吗？ B：喝。",
+                "pinyin": "A: Nǐ hē ma? B: Hē.",
+                "meaning": "A: Bạn uống không? B: Uống.",
+                "segments": []
+              },
+              {
+                "hanzi": "A：你喝了吗？ B：喝了。",
+                "pinyin": "A: Nǐ hē le ma? B: Hē le.",
+                "meaning": "A: Bạn đã uống chưa? B: Uống rồi.",
+                "segments": []
+              },
+              {
+                "hanzi": "A：他喝吗？ B：他不喝。",
+                "pinyin": "A: Tā hē ma? B: Tā bù hē.",
+                "meaning": "A: Anh ấy uống không? B: Anh ấy không uống.",
+                "segments": []
+              },
+              {
+                "hanzi": "A：他喝了吗？ B：他没（有）喝。",
+                "pinyin": "A: Tā hē le ma? B: Tā méi(yǒu) hē.",
+                "meaning": "A: Anh ấy đã uống chưa? B: Anh ấy chưa uống.",
+                "segments": []
+              },
+              {
+                "hanzi": "我买了一本书。",
+                "pinyin": "Wǒ mǎi le yì běn shū.",
+                "meaning": "Tôi đã mua một quyển sách.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "买",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一本书",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他喝了一瓶啤酒。",
+                "pinyin": "Tā hē le yì píng píjiǔ.",
+                "meaning": "Anh ấy đã uống một chai bia.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "喝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一瓶啤酒",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我吃了一些鱼和牛肉。",
+                "pinyin": "Wǒ chī le yìxiē yú hé niúròu.",
+                "meaning": "Tôi đã ăn một ít cá và thịt bò.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "吃",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "一些鱼和牛肉",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "昨天，我买了书就回学校了。",
+                "pinyin": "Zuótiān, wǒ mǎi le shū jiù huí xuéxiào le.",
+                "meaning": "Hôm qua, tôi mua sách xong là về trường ngay.",
+                "segments": [
+                  {
+                    "text": "昨天，我买了书就回学校了。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "晚上我们吃了饭就去跳舞。（说话的时间是下午）",
+                "pinyin": "Wǎnshang wǒmen chī le fàn jiù qù tiàowǔ.",
+                "meaning": "Tối chúng tôi ăn cơm xong thì đi khiêu vũ.",
+                "segments": [
+                  {
+                    "text": "晚上我们吃了饭就去跳舞。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          },
+          {
+            "page": 179,
+            "title": "正反疑问句形式 (Hình thức câu hỏi chính phản)",
+            "explanation": "……了没有？ or Verb + 没（有） + Verb\n否定式是在动词前面加“没（有）”，动词后不再用“了”。(Hình thức phủ định: trước động từ thêm “没有”，sau động từ không dùng “了”。)",
+            "examples": [
+              {
+                "hanzi": "A：你给妈妈打电话了没有？\nB：打了。",
+                "pinyin": "A: Nǐ gěi māma dǎ diànhuà le méiyǒu?\nB: Dǎ le.",
+                "meaning": "A: Bạn đã gọi điện cho mẹ chưa?\nB: Gọi rồi.",
+                "segments": [
+                  {
+                    "text": "A：你给妈妈打电话了没有？\nB：打 了。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A：你吃药了没有？\nB：没有吃。",
+                "pinyin": "A: Nǐ chī yào le méiyǒu?\nB: Méiyǒu chī.",
+                "meaning": "A: Bạn đã uống thuốc chưa?\nB: Chưa uống.",
+                "segments": [
+                  {
+                    "text": "A：你吃药了没有？\nB：没有吃。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A：她来了没有？\nB：她没来。",
+                "pinyin": "A: Tā lái le méiyǒu?\nB: Tā méi lái.",
+                "meaning": "A: Cô ấy đến chưa?\nB: Cô ấy chưa đến.",
+                "segments": [
+                  {
+                    "text": "A：她来了没有？\nB：她没来。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A：你看电影了没有？\nB：看了。",
+                "pinyin": "A: Nǐ kàn diànyǐng le méiyǒu?\nB: Kàn le.",
+                "meaning": "A: Bạn xem phim chưa?\nB: Xem rồi.",
+                "segments": [
+                  {
+                    "text": "A：你",
+                    "role": "other"
+                  },
+                  {
+                    "text": "看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "电影",
+                    "role": "object"
+                  },
+                  {
+                    "text": "了没有",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？\nB：",
+                    "role": "other"
+                  },
+                  {
+                    "text": "看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "（1）A：你吃了几片药？ B：我没有吃药。",
+                "pinyin": "A: Nǐ chī le jǐ piàn yào? B: Wǒ méiyǒu chī yào.",
+                "meaning": "A: Bạn uống mấy viên thuốc? B: Tôi không uống thuốc.",
+                "segments": []
+              },
+              {
+                "hanzi": "（2）A：你买了几张地图？ B：我没有买地图。",
+                "pinyin": "A: Nǐ mǎi le jǐ zhāng dìtú? B: Wǒ méiyǒu mǎi dìtú.",
+                "meaning": "A: Bạn mua mấy tấm bản đồ? B: Tôi không mua bản đồ.",
+                "segments": []
+              }
+            ],
+            "id": "b05-i02"
+          },
+          {
+            "page": 180,
+            "title": "因为……所以…… because... (so/therefore...)",
+            "explanation": "“因为……所以……”连接一个因果复句。表达事物的原因和结果。\n“因为”和“所以”都可以单独使用，“因为”表示原因；“所以”表示结果。(“因为” và “所以” đều có thể sử dụng riêng lẻ.)",
+            "examples": [
+              {
+                "hanzi": "他因为病了，所以没有来上课。",
+                "pinyin": "Tā yīnwèi bìng le, suǒyǐ méiyǒu lái shàngkè.",
+                "meaning": "Anh ấy vì bị bệnh cho nên không đến lớp.",
+                "segments": [
+                  {
+                    "text": "他因为病了，所以没有来上课。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他因为要去中国工作，所以学习汉语。",
+                "pinyin": "Tā yīnwèi yào qù Zhōngguó gōngzuò, suǒyǐ xuéxí Hànyǔ.",
+                "meaning": "Anh ấy vì muốn đi Trung Quốc làm việc cho nên học tiếng Hán.",
+                "segments": [
+                  {
+                    "text": "他因为要去中国工作，所以学习汉语。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "因为她学习很努力，所以学得很好。",
+                "pinyin": "Yīnwèi tā xuéxí hěn nǔlì, suǒyǐ xué de hěn hǎo.",
+                "meaning": "Vì cô ấy học tập rất chăm chỉ cho nên học rất tốt.",
+                "segments": [
+                  {
+                    "text": "因为她学习很努力，所以学得很好。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "因为下雨，下午我们不去公园了。",
+                "pinyin": "Yīnwèi xià yǔ, xiàwǔ wǒmen bú qù gōngyuán le.",
+                "meaning": "Vì trời mưa, buổi chiều chúng tôi không đi công viên nữa.",
+                "segments": [
+                  {
+                    "text": "因为",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "下雨，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "下午",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "公园",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我觉得很寂寞，所以常常想家。",
+                "pinyin": "Wǒ juéde hěn jìmò, suǒyǐ chángcháng xiǎng jiā.",
+                "meaning": "Tôi cảm thấy rất cô đơn, cho nên thường xuyên nhớ nhà.",
+                "segments": [
+                  {
+                    "text": "我觉得很寂寞，所以常常想家。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i03"
+          },
+          {
+            "id": "b05-i04",
+            "page": 179,
+            "title": "宾语前无定语时加“了” & 连动句注意",
+            "explanation": "1. 如果宾语前没有数量词或其他定语时，句末要有语气助词“了”才能成句。这种句子的功能是传达某种信息，以期引起注意。\n2. 注意：在连动句中，第一动词后边不能有“了”。(Chú ý: Trong câu liên động, phía sau động từ thứ nhất không có “了”)",
+            "examples": [
+              {
+                "hanzi": "（1）我买了书了。（我不买了。/你不要给我买了。）",
+                "pinyin": "Wǒ mǎi le shū le.",
+                "meaning": "Tôi mua sách rồi.",
+                "segments": []
+              },
+              {
+                "hanzi": "（2）我们吃了晚饭了。（不吃了。/你不用给我们做了。）",
+                "pinyin": "Wǒmen chī le wǎnfàn le.",
+                "meaning": "Chúng tôi ăn cơm tối rồi.",
+                "segments": []
+              },
+              {
+                "hanzi": "（3）我喝了药了。（不喝了。/你放心吧。）",
+                "pinyin": "Wǒ hē le yào le.",
+                "meaning": "Tôi uống thuốc rồi.",
+                "segments": []
+              },
+              {
+                "hanzi": "不能说：* 他去了上海参观。 / 应该说：他去上海参观了。",
+                "pinyin": "Bù néng shuō: * Tā qù le Shànghǎi cānguān. / Tā qù Shànghǎi cānguān le.",
+                "meaning": "Không nói: * 他去了上海参观。 Nên nói: 他去上海参观了。",
+                "segments": []
+              },
+              {
+                "hanzi": "不能说：* 她们坐了飞机去香港。 / 应该说：她们坐飞机去香港了。",
+                "pinyin": "Bù néng shuō: * Tāmen zuò le fēijī qù Xiānggǎng. / Tāmen zuò fēijī qù Xiānggǎng le.",
+                "meaning": "Không nói: * 她们坐了飞机去香港。 Nên nói: 她们坐飞机去香港了。",
+                "segments": []
+              }
+            ]
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          178,
+          179,
+          180
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm - Phân biệt âm, thanh điệu",
+        "sourceHeading": "语音 Phonetics Ngữ âm",
+        "origin": "source",
+        "instructions": "辨音辨调 Pronunciations and tones",
+        "items": [
+          {
+            "page": 181,
+            "prompt": "dùzi - tùzi, dàbiàn - dábiàn",
+            "answerSource": "none",
+            "id": "b06-i01"
+          },
+          {
+            "page": 181,
+            "prompt": "jiéguǒ - jiēzhe, xiāohuà - xiàohua",
+            "answerSource": "none",
+            "id": "b06-i02"
+          },
+          {
+            "page": 181,
+            "prompt": "gǎndào - kàn dào, dànshì - dāngshí",
+            "answerSource": "none",
+            "id": "b06-i03"
+          },
+          {
+            "page": 181,
+            "prompt": "wǔhuì - wùhuì, lìhai - lìhài",
+            "answerSource": "none",
+            "id": "b06-i04"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          181
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "other",
+        "title": "Đọc thành tiếng các cụm từ",
+        "sourceHeading": "语音 Phonetics Ngữ âm",
+        "origin": "source",
+        "instructions": "朗读 Read out the following phrases",
+        "items": [
+          {
+            "page": 181,
+            "hanzi": "头疼 牙疼 肚子疼",
+            "pinyin": "tóuténg, yáténg, dùzi téng",
+            "meaning": "đau đầu, đau răng, đau bụng",
+            "answerSource": "none",
+            "id": "b07-i01"
+          },
+          {
+            "page": 181,
+            "hanzi": "头疼得很厉害 牙疼得很厉害 肚子疼得很厉害",
+            "pinyin": "tóuténg de hěn lìhai, yáténg de hěn lìhai, dùzi téng de hěn lìhai",
+            "meaning": "đau đầu rất dữ dội, đau răng rất dữ dội, đau bụng rất dữ dội",
+            "answerSource": "none",
+            "id": "b07-i02"
+          },
+          {
+            "page": 181,
+            "hanzi": "别说了 别哭了 别喝了",
+            "pinyin": "bié shuō le, bié kū le, bié hē le",
+            "meaning": "đừng nói nữa, đừng khóc nữa, đừng uống nữa",
+            "answerSource": "none",
+            "id": "b07-i03"
+          },
+          {
+            "page": 181,
+            "hanzi": "别睡了 别看了 别去了",
+            "pinyin": "bié shuì le, bié kàn le, bié qù le",
+            "meaning": "đừng ngủ nữa, đừng xem nữa, đừng đi nữa",
+            "answerSource": "none",
+            "id": "b07-i04"
+          },
+          {
+            "page": 181,
+            "hanzi": "检查身体 检查一下 检查了一下",
+            "pinyin": "jiǎnchá shēntǐ, jiǎnchá yīxià, jiǎnchá le yīxià",
+            "meaning": "kiểm tra sức khỏe, kiểm tra một chút, đã kiểm tra một chút",
+            "answerSource": "none",
+            "id": "b07-i05"
+          },
+          {
+            "page": 181,
+            "hanzi": "感到寂寞 感到高兴 感到不舒服",
+            "pinyin": "gǎndào jìmò, gǎndào gāoxìng, gǎndào bù shūfu",
+            "meaning": "cảm thấy cô đơn, cảm thấy vui mừng, cảm thấy không thoải mái",
+            "answerSource": "none",
+            "id": "b07-i06"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          181
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Thay thế từ, ngữ",
+        "sourceHeading": "替换 Substitutions Thay thế từ, ngữ",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "哭"
+          },
+          {
+            "id": "2",
+            "text": "病"
+          },
+          {
+            "id": "3",
+            "text": "想家"
+          },
+          {
+            "id": "4",
+            "text": "感冒"
+          },
+          {
+            "id": "5",
+            "text": "发烧"
+          },
+          {
+            "id": "6",
+            "text": "喝酒喝多"
+          },
+          {
+            "id": "7",
+            "text": "一瓶啤酒"
+          },
+          {
+            "id": "8",
+            "text": "一本词典"
+          },
+          {
+            "id": "9",
+            "text": "两封信"
+          },
+          {
+            "id": "10",
+            "text": "一个电影"
+          },
+          {
+            "id": "11",
+            "text": "一张光盘"
+          },
+          {
+            "id": "12",
+            "text": "新课的录音"
+          },
+          {
+            "id": "13",
+            "text": "药"
+          },
+          {
+            "id": "14",
+            "text": "信"
+          },
+          {
+            "id": "15",
+            "text": "换"
+          },
+          {
+            "id": "16",
+            "text": "钱"
+          },
+          {
+            "id": "17",
+            "text": "喝"
+          },
+          {
+            "id": "18",
+            "text": "酒"
+          },
+          {
+            "id": "19",
+            "text": "买"
+          },
+          {
+            "id": "20",
+            "text": "报纸"
+          },
+          {
+            "id": "21",
+            "text": "去"
+          },
+          {
+            "id": "22",
+            "text": "礼堂"
+          },
+          {
+            "id": "23",
+            "text": "带 药 1 瓶"
+          },
+          {
+            "id": "24",
+            "text": "要 啤酒 2 瓶"
+          },
+          {
+            "id": "25",
+            "text": "买 铅笔 2 支"
+          },
+          {
+            "id": "26",
+            "text": "写 信 1 封"
+          },
+          {
+            "id": "27",
+            "text": "换 人民币 500 元"
+          },
+          {
+            "id": "28",
+            "text": "下了课 买了书"
+          },
+          {
+            "id": "29",
+            "text": "换了衣服 做了练习"
+          },
+          {
+            "id": "30",
+            "text": "打了球 看了电影"
+          }
+        ],
+        "items": [
+          {
+            "page": 181,
+            "speaker": "A",
+            "hanzi": "他怎么了？",
+            "pinyin": "Tā zěnme le?",
+            "meaning": "Anh ấy làm sao thế?",
+            "answerSource": "model-suggested",
+            "id": "b08-i01",
+            "prompt": "Mẫu:\nA: 他怎么了？\nB: 他拉肚子了。\nTừ/cụm từ thay thế (lần lượt): 哭；病；想家；感冒；发烧；喝酒喝多",
+            "answer": [
+              "A: 他怎么了？\nB: 他哭了。",
+              "A: 他怎么了？\nB: 他病了。",
+              "A: 他怎么了？\nB: 他想家了。",
+              "A: 他怎么了？\nB: 他感冒了。",
+              "A: 他怎么了？\nB: 他发烧了。",
+              "A: 他怎么了？\nB: 他喝酒喝多了。"
+            ]
+          },
+          {
+            "page": 181,
+            "speaker": "B",
+            "hanzi": "他拉肚子了。",
+            "pinyin": "Tā lādùzi le.",
+            "meaning": "Anh ấy bị tiêu chảy rồi.",
+            "answerSource": "none",
+            "id": "b08-i02"
+          },
+          {
+            "page": 181,
+            "speaker": "A",
+            "hanzi": "你吃什么了？",
+            "pinyin": "Nǐ chī shénme le?",
+            "meaning": "Bạn đã ăn cái gì thế?",
+            "answerSource": "model-suggested",
+            "id": "b08-i03",
+            "prompt": "Mẫu:\nA: 你吃什么了？\nB: 吃了一些鱼和牛肉。\nTừ/cụm từ thay thế (lần lượt): 喝/一瓶啤酒；买/一本词典；写/两封信；看/一个电影；借/一张光盘；听/新课的录音",
+            "answer": [
+              "A: 你喝什么了？\nB: 喝了一瓶啤酒。",
+              "A: 你买什么了？\nB: 买了一本词典。",
+              "A: 你写什么了？\nB: 写了两封信。",
+              "A: 你看什么了？\nB: 看了一个电影。",
+              "A: 你借什么了？\nB: 借了一张光盘。",
+              "A: 你听什么了？\nB: 听了新课的录音。"
+            ]
+          },
+          {
+            "page": 181,
+            "speaker": "B",
+            "hanzi": "吃了一些鱼和牛肉。",
+            "pinyin": "Chī le yīxiē yú hé niúròu.",
+            "meaning": "Đã ăn một ít cá và thịt bò.",
+            "answerSource": "none",
+            "id": "b08-i04"
+          },
+          {
+            "page": 182,
+            "speaker": "A",
+            "hanzi": "你吃饭了没有？",
+            "pinyin": "Nǐ chī fàn le méiyǒu?",
+            "meaning": "Bạn đã ăn cơm chưa?",
+            "answerSource": "model-suggested",
+            "id": "b08-i05",
+            "prompt": "Mẫu:\nA: 你吃饭了没有？\nB: 吃了。\nTừ/cụm từ thay thế (lần lượt): 吃/药；写/信；换/钱；喝/酒；买/报纸；去/礼堂",
+            "answer": [
+              "A: 你吃药了没有？\nB: 吃了。",
+              "A: 你写信了没有？\nB: 写了。",
+              "A: 你换钱了没有？\nB: 换了。",
+              "A: 你喝酒了没有？\nB: 喝了。",
+              "A: 你买报纸了没有？\nB: 买了。",
+              "A: 你去礼堂了没有？\nB: 去了。"
+            ]
+          },
+          {
+            "page": 182,
+            "speaker": "B",
+            "hanzi": "吃了。",
+            "pinyin": "Chī le.",
+            "meaning": "Ăn rồi.",
+            "answerSource": "none",
+            "id": "b08-i06"
+          },
+          {
+            "page": 182,
+            "speaker": "A",
+            "hanzi": "你买什么了？",
+            "pinyin": "Nǐ mǎi shénme le?",
+            "meaning": "Bạn đã mua cái gì thế?",
+            "answerSource": "model-suggested",
+            "id": "b08-i07",
+            "prompt": "Mẫu:\nA: 你买什么了？\nB: 我买光盘了。\nA: 买了多少？\nB: 我只买了两张。\nTừ/cụm từ thay thế (lần lượt): 带/药/一瓶；要/啤酒/两瓶；买/铅笔/两支；写/信/一封；换/人民币/五百元",
+            "answer": [
+              "A: 你带什么了？\nB: 我带药了。\nA: 带了多少？\nB: 我只带了一瓶。",
+              "A: 你要什么了？\nB: 我要啤酒了。\nA: 要了多少？\nB: 我只要了两瓶。",
+              "A: 你买什么了？\nB: 我买铅笔了。\nA: 买了多少？\nB: 我只买了两支。",
+              "A: 你写什么了？\nB: 我写信了。\nA: 写了多少？\nB: 我只写了一封。",
+              "A: 你换什么了？\nB: 我换人民币了。\nA: 换了多少？\nB: 我只换了五百元。"
+            ]
+          },
+          {
+            "page": 182,
+            "speaker": "B",
+            "hanzi": "我买光盘了。",
+            "pinyin": "Wǒ mǎi guāngpán le.",
+            "meaning": "Tôi đã mua đĩa CD rồi.",
+            "answerSource": "none",
+            "id": "b08-i08"
+          },
+          {
+            "page": 182,
+            "speaker": "A",
+            "hanzi": "买 了 多 少？",
+            "pinyin": "Mǎi le duōshǎo?",
+            "meaning": "Đã mua bao nhiêu?",
+            "answerSource": "none",
+            "id": "b08-i09"
+          },
+          {
+            "page": 182,
+            "speaker": "B",
+            "hanzi": "我只买了两张。",
+            "pinyin": "Wǒ zhǐ mǎi le liǎng zhāng.",
+            "meaning": "Tôi chỉ mua hai chiếc.",
+            "answerSource": "none",
+            "id": "b08-i10"
+          },
+          {
+            "page": 183,
+            "speaker": "A",
+            "hanzi": "你什么时候去？",
+            "pinyin": "Nǐ shénme shíhou qù?",
+            "meaning": "Khi nào bạn đi?",
+            "answerSource": "model-suggested",
+            "id": "b08-i11",
+            "prompt": "Mẫu:\nA: 你什么时候去？\nB: 我吃了饭就去。\nTừ/cụm từ thay thế (lần lượt): 下了课；买了书；换了衣服；做了练习；打了球；看了电影",
+            "answer": [
+              "A: 你什么时候去？\nB: 我下了课就去。",
+              "A: 你什么时候去？\nB: 我买了书就去。",
+              "A: 你什么时候去？\nB: 我换了衣服就去。",
+              "A: 你什么时候去？\nB: 我做了练习就去。",
+              "A: 你什么时候去？\nB: 我打了球就去。",
+              "A: 你什么时候去？\nB: 我看了电影就去。"
+            ]
+          },
+          {
+            "page": 183,
+            "speaker": "B",
+            "hanzi": "我吃了饭就去。",
+            "pinyin": "Wǒ chī le fàn jiù qù.",
+            "meaning": "Tôi ăn cơm xong là đi ngay.",
+            "answerSource": "none",
+            "id": "b08-i12"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          181,
+          182,
+          183
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền vào chỗ trống",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in blanks",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "感到"
+          },
+          {
+            "id": "2",
+            "text": "难过"
+          },
+          {
+            "id": "3",
+            "text": "所以"
+          },
+          {
+            "id": "4",
+            "text": "又"
+          },
+          {
+            "id": "5",
+            "text": "疼"
+          },
+          {
+            "id": "6",
+            "text": "总"
+          },
+          {
+            "id": "7",
+            "text": "拉"
+          },
+          {
+            "id": "8",
+            "text": "检查"
+          }
+        ],
+        "items": [
+          {
+            "page": 183,
+            "prompt": "昨天晚上我________肚子了。",
+            "answerSource": "model-suggested",
+            "id": "b09-i01",
+            "answer": [
+              "拉"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "我的肚子________得很厉害。",
+            "answerSource": "model-suggested",
+            "id": "b09-i02",
+            "answer": [
+              "疼"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "刚来中国的时候，我________想家。",
+            "answerSource": "model-suggested",
+            "id": "b09-i03",
+            "answer": [
+              "总"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "大夫________以后说我不是得了肠炎，只是消化不良。",
+            "answerSource": "model-suggested",
+            "id": "b09-i04",
+            "answer": [
+              "检查"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "她________发烧了。",
+            "answerSource": "model-suggested",
+            "id": "b09-i05",
+            "answer": [
+              "又"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "别________了，我们一起去跳跳舞吧。",
+            "answerSource": "model-suggested",
+            "id": "b09-i06",
+            "answer": [
+              "难过"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "因为我爸爸在中国工作，________要我来中国留学。",
+            "answerSource": "model-suggested",
+            "id": "b09-i07",
+            "answer": [
+              "所以"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "有时候我也________寂寞，但是过一会儿就好了。",
+            "answerSource": "model-suggested",
+            "id": "b09-i08",
+            "answer": [
+              "感到"
+            ]
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          183
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Chọn các từ trong ngoặc điền vào vị trí thích hợp",
+        "sourceHeading": "4 为括号里的词选择适当的位置",
+        "origin": "source",
+        "items": [
+          {
+            "page": 183,
+            "prompt": "我想 A 下 B 课就去 C 买飞机票 D。（了）",
+            "answerSource": "model-suggested",
+            "id": "b10-i01",
+            "answer": [
+              "我想下了课就去买飞机票。"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "A 来中国以前 B 我 C 看了 D 一个中国电影。（只）",
+            "answerSource": "model-suggested",
+            "id": "b10-i02",
+            "answer": [
+              "来中国以前我只看了一个中国电影。"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "昨天我给 A 妈妈 B 发 C 一个伊妹儿 D。（了）",
+            "answerSource": "model-suggested",
+            "id": "b10-i03",
+            "answer": [
+              "昨天我给妈妈发了一个伊妹儿。"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "上午你去 A 哪儿 B，玛丽来 C 找你，你不在 D。（了）",
+            "answerSource": "model-suggested",
+            "id": "b10-i04",
+            "answer": [
+              "上午你去哪儿了，玛丽来找你，你不在。"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "A 爸爸 B 给 C 我 D 买了一辆新车。（又）",
+            "answerSource": "model-suggested",
+            "id": "b10-i05",
+            "answer": [
+              "爸爸又给我买了一辆新车。"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "明天晚上我们吃 A 晚饭 B 就去 C 看电影 D。（了）",
+            "answerSource": "model-suggested",
+            "id": "b10-i06",
+            "answer": [
+              "明天晚上我们吃了晚饭就去看电影。"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "你 A 先 B 化验一下我 C 给你 D 检查。（再）",
+            "answerSource": "model-suggested",
+            "id": "b10-i07",
+            "answer": [
+              "你先化验一下，我再给你检查。"
+            ]
+          },
+          {
+            "page": 183,
+            "prompt": "我 A 昨天 B 去 C 看他 D 了。（又）",
+            "answerSource": "model-suggested",
+            "id": "b10-i08",
+            "answer": [
+              "我昨天又去看他了。"
+            ]
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          183
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Dùng '就' hoàn thành câu",
+        "sourceHeading": "5 用“就”完成句子",
+        "origin": "source",
+        "items": [
+          {
+            "page": 184,
+            "prompt": "明天我吃了早饭____________________________________________________。",
+            "answerSource": "model-suggested",
+            "id": "b11-i01",
+            "answer": [
+              "就去学校"
+            ]
+          },
+          {
+            "page": 184,
+            "prompt": "昨天上午我下了课__________________________________________________。",
+            "answerSource": "model-suggested",
+            "id": "b11-i02",
+            "answer": [
+              "就去图书馆了"
+            ]
+          },
+          {
+            "page": 184,
+            "prompt": "上午我觉得有点儿发烧，下了课______________________________________。",
+            "answerSource": "model-suggested",
+            "id": "b11-i03",
+            "answer": [
+              "就去医院了"
+            ]
+          },
+          {
+            "page": 184,
+            "prompt": "我去银行换了钱____________________________________________________。",
+            "answerSource": "model-suggested",
+            "id": "b11-i04",
+            "answer": [
+              "就去买书"
+            ]
+          },
+          {
+            "page": 184,
+            "prompt": "我们看了电影______________________________________________________。",
+            "answerSource": "model-suggested",
+            "id": "b11-i05",
+            "answer": [
+              "就回宿舍"
+            ]
+          },
+          {
+            "page": 184,
+            "prompt": "她吃了药__________________________________________________________。",
+            "answerSource": "model-suggested",
+            "id": "b11-i06",
+            "answer": [
+              "就休息了"
+            ]
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          184
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành hội thoại",
+        "sourceHeading": "6 完成会话",
+        "origin": "source",
+        "items": [
+          {
+            "page": 184,
+            "speaker": "A",
+            "hanzi": "昨天晚上你做什么了？",
+            "pinyin": "Zuótiān wǎnshang nǐ zuò shénme le?",
+            "meaning": "Tối qua bạn làm gì thế?",
+            "answerSource": "none",
+            "id": "b12-i01"
+          },
+          {
+            "page": 184,
+            "speaker": "B",
+            "prompt": "A: 昨天晚上你做什么了？\nB: ________。",
+            "answerSource": "model-suggested",
+            "id": "b12-i02",
+            "answer": [
+              "我复习课文了"
+            ]
+          },
+          {
+            "page": 184,
+            "speaker": "A",
+            "hanzi": "你给妈妈打电话了吗？",
+            "pinyin": "Nǐ gěi māma dǎ diànhuà le ma?",
+            "meaning": "Bạn đã gọi điện cho mẹ chưa?",
+            "answerSource": "none",
+            "id": "b12-i03"
+          },
+          {
+            "page": 184,
+            "speaker": "B",
+            "prompt": "A: 你给妈妈打电话了吗？\nB: ________。",
+            "answerSource": "model-suggested",
+            "id": "b12-i04",
+            "answer": [
+              "打了"
+            ]
+          },
+          {
+            "page": 184,
+            "speaker": "A",
+            "hanzi": "你去书店了没有？",
+            "pinyin": "Nǐ qù shūdiàn le méiyǒu?",
+            "meaning": "Bạn đã đi hiệu sách chưa?",
+            "answerSource": "none",
+            "id": "b12-i05"
+          },
+          {
+            "page": 184,
+            "speaker": "B",
+            "prompt": "A: 你去书店了没有？\nB: ________。",
+            "answerSource": "model-suggested",
+            "id": "b12-i06",
+            "answer": [
+              "去了"
+            ]
+          },
+          {
+            "page": 184,
+            "speaker": "A",
+            "hanzi": "买光盘了吗？",
+            "pinyin": "Mǎi guāngpán le ma?",
+            "meaning": "Đã mua đĩa CD chưa?",
+            "answerSource": "none",
+            "id": "b12-i07"
+          },
+          {
+            "page": 184,
+            "speaker": "B",
+            "prompt": "A: 买光盘了吗？\nB: ________。",
+            "answerSource": "model-suggested",
+            "id": "b12-i08",
+            "answer": [
+              "买了"
+            ]
+          },
+          {
+            "page": 184,
+            "speaker": "A",
+            "hanzi": "买了多少？",
+            "pinyin": "Mǎi le duōshǎo?",
+            "meaning": "Mua bao nhiêu?",
+            "answerSource": "none",
+            "id": "b12-i09"
+          },
+          {
+            "page": 184,
+            "speaker": "B",
+            "prompt": "A: 买了多少？\nB: ________。",
+            "answerSource": "model-suggested",
+            "id": "b12-i10",
+            "answer": [
+              "买了两张"
+            ]
+          },
+          {
+            "page": 184,
+            "speaker": "A",
+            "hanzi": "这本书你学了没有？",
+            "pinyin": "Zhè běn shū nǐ xué le méiyǒu?",
+            "meaning": "Cuốn sách này bạn đã học chưa?",
+            "answerSource": "none",
+            "id": "b12-i11"
+          },
+          {
+            "page": 184,
+            "speaker": "B",
+            "prompt": "A: 这本书你学了没有？\nB: ________。",
+            "answerSource": "model-suggested",
+            "id": "b12-i12",
+            "answer": [
+              "学了"
+            ]
+          },
+          {
+            "page": 184,
+            "speaker": "A",
+            "hanzi": "学了几课了？",
+            "pinyin": "Xué le jǐ kè le?",
+            "meaning": "Học được mấy bài rồi?",
+            "answerSource": "none",
+            "id": "b12-i13"
+          },
+          {
+            "page": 184,
+            "speaker": "B",
+            "prompt": "A: 学了几课了？\nB: ________。",
+            "answerSource": "model-suggested",
+            "id": "b12-i14",
+            "answer": [
+              "学了三课"
+            ]
+          },
+          {
+            "page": 184,
+            "speaker": "A",
+            "prompt": "A: ________？\nB: 我买药了。",
+            "answerSource": "model-suggested",
+            "id": "b12-i15",
+            "answer": [
+              "你买什么了"
+            ]
+          },
+          {
+            "page": 184,
+            "speaker": "B",
+            "hanzi": "我买药了。",
+            "pinyin": "Wǒ mǎi yào le.",
+            "meaning": "Tôi đã mua thuốc.",
+            "answerSource": "none",
+            "id": "b12-i16"
+          },
+          {
+            "page": 184,
+            "speaker": "A",
+            "prompt": "A: ________？\nB: 我买了一瓶。",
+            "answerSource": "model-suggested",
+            "id": "b12-i17",
+            "answer": [
+              "你买了多少药"
+            ]
+          },
+          {
+            "page": 184,
+            "speaker": "B",
+            "hanzi": "我买了一瓶。",
+            "pinyin": "Wǒ mǎi le yī píng.",
+            "meaning": "Tôi mua một lọ.",
+            "answerSource": "none",
+            "id": "b12-i18"
+          },
+          {
+            "page": 185,
+            "speaker": "A",
+            "prompt": "A: ________？\nB: 我去看电影了。",
+            "id": "b12-i19",
+            "answer": [
+              "你昨天晚上做什么了"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 185,
+            "speaker": "B",
+            "hanzi": "我去看电影了。",
+            "pinyin": "Wǒ qù kàn diànyǐng le.",
+            "meaning": "Tôi đi xem phim rồi.",
+            "id": "b12-i20"
+          },
+          {
+            "page": 185,
+            "speaker": "A",
+            "prompt": "A: ________？\nB: 我看了一个中国电影。",
+            "id": "b12-i21",
+            "answer": [
+              "你看了什么电影"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 185,
+            "speaker": "B",
+            "hanzi": "我看了一个中国电影。",
+            "pinyin": "Wǒ kàn le yī gè Zhōngguó diànyǐng.",
+            "meaning": "Tôi đã xem một bộ phim Trung Quốc.",
+            "id": "b12-i22"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          184,
+          185
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "7 改错句",
+        "origin": "source",
+        "instructions": "Correct the sentences Sửa câu sai",
+        "items": [
+          {
+            "page": 185,
+            "prompt": "(1) 她感冒了，昨天我去了看她。",
+            "answer": [
+              "她感冒了，昨天我去看了她。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i01"
+          },
+          {
+            "page": 185,
+            "prompt": "(2) 昨天的作业我还没有做了。",
+            "answer": [
+              "昨天的作业我还没有做。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i02"
+          },
+          {
+            "page": 185,
+            "prompt": "(3) 玛丽常常去了操场锻炼身体。",
+            "answer": [
+              "玛丽常常去操场锻炼身体。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i03"
+          },
+          {
+            "page": 185,
+            "prompt": "(4) 昨天晚上我没做了作业就睡觉了。",
+            "answer": [
+              "昨天晚上我没做作业就睡觉了。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i04"
+          },
+          {
+            "page": 185,
+            "prompt": "(5) 昨天我吃了早饭就去教室。",
+            "answer": [
+              "昨天我吃了早饭就去教室了。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i05"
+          },
+          {
+            "page": 185,
+            "prompt": "(6) 那天他下了课就来我这儿。",
+            "answer": [
+              "那天他下了课就来我这儿了。"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b14-i06"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          185
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "open-writing",
+        "title": "Trả lời câu hỏi theo tình hình thực tế",
+        "sourceHeading": "8 根据实际情况回答下列问题",
+        "origin": "source",
+        "instructions": "Answer the questions according to actual situations Căn cứ tình hình thực tế trả lời câu hỏi",
+        "items": [
+          {
+            "page": 185,
+            "prompt": "(1) 今天早上起了床做什么了？",
+            "id": "b15-i01",
+            "answer": [
+              "今天早上我起了床就洗脸了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 185,
+            "prompt": "(2) 你吃了早饭去哪儿了？",
+            "id": "b15-i02",
+            "answer": [
+              "我吃了早饭就去学校了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 185,
+            "prompt": "(3) 中午下了课去哪儿吃饭？",
+            "id": "b15-i03",
+            "answer": [
+              "中午下了课，我在食堂吃饭。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 186,
+            "prompt": "(4) 中午你吃了饭做什么了？",
+            "id": "b15-i04",
+            "answer": [
+              "中午我吃了饭就休息了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 186,
+            "prompt": "(5) 你什么时候做练习？",
+            "id": "b15-i05",
+            "answer": [
+              "我吃了晚饭就做练习。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 186,
+            "prompt": "(6) 今天晚上你看电影吗？",
+            "id": "b15-i06",
+            "answer": [
+              "今天晚上我不看电影。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 186,
+            "prompt": "(7) 昨天晚上你看电影了没有？",
+            "id": "b15-i07",
+            "answer": [
+              "昨天晚上我没看电影。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 186,
+            "prompt": "(8) 昨天晚上你做练习了没有？",
+            "id": "b15-i08",
+            "answer": [
+              "昨天晚上我做练习了。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          185,
+          186
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Đọc xong rồi nói lại",
+        "sourceHeading": "9 读后说",
+        "origin": "source",
+        "instructions": "Read and express Đọc xong rồi nói lại",
+        "items": [
+          {
+            "page": 186,
+            "title": "我病了",
+            "hanzi": "我病了。头疼、发烧、嗓子也疼，不想吃东西，晚上咳嗽得很厉害。",
+            "pinyin": "Wǒ bìng le. Tóu téng, fāshāo, sǎngzi yě téng, bù xiǎng chī dōngxi, wǎnshang késou de hěn lìhai.",
+            "meaning": "Tôi bị ốm rồi. Đau đầu, sốt, họng cũng đau, không muốn ăn đồ ăn, buổi tối ho rất dữ dội.",
+            "id": "b16-i01"
+          },
+          {
+            "page": 186,
+            "hanzi": "上午同学们都去上课了，我一个人在宿舍里，感到很寂寞，很想家。我家里人很多，有哥哥、姐姐，还有一个弟弟。在家的时候，我们常一起玩儿。现在，我在中国学习汉语，寂寞的时候就常常想想他们。",
+            "pinyin": "Shàngwǔ tóngxuémen dōu qù shàngkè le, wǒ yīgè rén zài sùshè lǐ, gǎndào hěn jìmò, hěn xiǎng jiā. Wǒ jiālǐ rén hěnduō, yǒu gēgē, jiějie, hái yǒu yīgè dìdì. Zài jiā de shíhòu, wǒmen cháng yīqǐ wánr. Xiànzài, wǒ zài Zhōngguó xuéxí Hànyǔ, jìmò de shíhòu jiù chángcháng xiǎngxiang tāmen.",
+            "meaning": "Buổi sáng các bạn học đều đi lên lớp, tôi một mình ở trong ký túc xá, cảm thấy rất cô đơn, rất nhớ nhà. Nhà tôi rất đông người, có anh trai, chị gái, lại có cả một em trai. Lúc ở nhà, chúng tôi thường chơi cùng nhau. Bây giờ, tôi đang học tiếng Trung ở Trung Quốc, những lúc cô đơn lại thường hay nghĩ về họ.",
+            "id": "b16-i02"
+          },
+          {
+            "page": 186,
+            "hanzi": "因为不舒服，所以我今天起得很晚。起了床就去医院了。大夫给我检查了一下儿，说我感冒了。给我打了一针，还开了一些药。他说，没关系，吃了药，病就好了。",
+            "pinyin": "Yīnwèi bù shūfu, suǒyǐ wǒ jīntiān qǐ de hěn wǎn. Qǐ le chuáng jiù qù yīyuàn le. Dàifū gěi wǒ jiǎnchá le yíxiàr, shuō wǒ gǎnmào le. Gěi wǒ dǎ le yī zhēn, hái kāi le yīxiē yào. Tā shuō, méiguānxi, chī le yào, bìng jiù hǎo le.",
+            "meaning": "Vì không thoải mái, cho nên hôm nay tôi dậy rất muộn. Dậy xong liền đi bệnh viện. Bác sĩ khám cho tôi một chút, nói tôi bị cảm rồi. Tiêm cho tôi một mũi, lại kê một ít thuốc. Ông ấy nói, không sao đâu, uống thuốc xong, bệnh sẽ khỏi.",
+            "id": "b16-i03"
+          },
+          {
+            "page": 186,
+            "hanzi": "老师和同学们知道我病了，都来看我。林老师听说我不想吃东西，还给我做了一碗面条。吃了面条，身上出了很多汗，老师说，出了汗可能就不发烧了。",
+            "pinyin": "Lǎoshī hé tóngxuémen zhīdào wǒ bìng le, dōu lái kàn wǒ. Lín lǎoshī tīngshuō wǒ bù xiǎng chī dōngxī, hái gěi wǒ zuò le yī wǎn miàntiáo. Chī le miàntiáo, shēnshang chū le hěnduō hàn, lǎoshī shuō, chū le hàn kěnéng jiù bù fāshāo le.",
+            "meaning": "Thầy cô và các bạn biết tôi bị ốm, đều đến thăm tôi. Thầy Lâm nghe nói tôi không muốn ăn đồ ăn, còn làm cho tôi một bát mỳ. Ăn mỳ xong, trên người ra rất nhiều mồ hôi, thầy nói, ra mồ hôi có lẽ sẽ không sốt nữa.",
+            "id": "b16-i04"
+          },
+          {
+            "page": 186,
+            "hanzi": "下午，不发烧了，心情也好了。我上网给姐姐发了一封伊妹儿。",
+            "pinyin": "Xiàwǔ, bù fāshāo le, xīnqíng yě hǎo le. Wǒ shàngwǎng gěi jiějie fā le yī fēng yīmèir.",
+            "meaning": "Buổi chiều, không sốt nữa, tâm trạng cũng tốt hơn. Tôi lên mạng gửi cho chị gái một bức thư điện tử.",
+            "id": "b16-i05"
+          },
+          {
+            "page": 187,
+            "hanzi": "我说，我在这儿生活得很好，我们老师也很好，还有很多好朋友，和他们在一起，我感到很愉快。",
+            "pinyin": "Wǒ shuō, wǒ zài zhèr shēnghuó de hěn hǎo, wǒmen lǎoshī yě hěn hǎo, hái yǒu hěnduō hǎo péngyou, hé tāmen zài yìqǐ, wǒ gǎndào hěn yúkuài.",
+            "meaning": "Tôi nói, tôi sống ở đây rất tốt, thầy cô của chúng tôi cũng rất tốt, lại có rất nhiều bạn tốt, ở cùng một chỗ với họ, tôi cảm thấy rất vui vẻ.",
+            "id": "b16-i06"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          186,
+          187
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词 Supplementary words",
+        "origin": "source",
+        "items": [
+          {
+            "page": 187,
+            "hanzi": "嗓子",
+            "pinyin": "sǎngzi",
+            "meaning": "họng",
+            "id": "b17-i01"
+          },
+          {
+            "page": 187,
+            "hanzi": "出汗",
+            "pinyin": "chū hàn",
+            "meaning": "đổ mồ hôi.",
+            "id": "b17-i02"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          187
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "10 写汉字 Learn to write",
+        "origin": "source",
+        "items": [
+          {
+            "page": 187,
+            "hanzi": "拉",
+            "id": "b18-i01"
+          },
+          {
+            "page": 187,
+            "hanzi": "肚",
+            "id": "b18-i02"
+          },
+          {
+            "page": 187,
+            "hanzi": "历",
+            "id": "b18-i03"
+          },
+          {
+            "page": 187,
+            "hanzi": "害",
+            "id": "b18-i04"
+          },
+          {
+            "page": 187,
+            "hanzi": "鱼",
+            "id": "b18-i05"
+          },
+          {
+            "page": 187,
+            "hanzi": "肉",
+            "id": "b18-i06"
+          },
+          {
+            "page": 187,
+            "hanzi": "检",
+            "id": "b18-i07"
+          },
+          {
+            "page": 187,
+            "hanzi": "查",
+            "id": "b18-i08"
+          },
+          {
+            "page": 187,
+            "hanzi": "消",
+            "id": "b18-i09"
+          },
+          {
+            "page": 187,
+            "hanzi": "牛",
+            "id": "b18-i10"
+          },
+          {
+            "page": 188,
+            "hanzi": "等",
+            "id": "b18-i11"
+          },
+          {
+            "page": 188,
+            "hanzi": "炎",
+            "id": "b18-i12"
+          },
+          {
+            "page": 188,
+            "hanzi": "结",
+            "id": "b18-i13"
+          },
+          {
+            "page": 188,
+            "hanzi": "跳",
+            "id": "b18-i14"
+          },
+          {
+            "page": 188,
+            "hanzi": "药",
+            "id": "b18-i15"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          187,
+          188
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 172,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 173,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 174,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 175,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 176,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 177,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 178,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 179,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 180,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 181,
+        "blockIds": [
+          "b06",
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 182,
+        "blockIds": [
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 183,
+        "blockIds": [
+          "b08",
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 184,
+        "blockIds": [
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 185,
+        "blockIds": [
+          "b12",
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 186,
+        "blockIds": [
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 187,
+        "blockIds": [
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 188,
+        "blockIds": [
+          "b18"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v2/l27",
+    "sourceSha256": "6cf18f690def47cd2d7ec843e64b2c060553715e8980b0e83785089370c55895",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 153305,
+    "cues": [
+      {
+        "itemId": "b01-i02",
+        "startMs": 15395,
+        "endMs": 21600,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 22485,
+        "endMs": 23770,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 24645,
+        "endMs": 25260,
+        "tokens": [
+          {
+            "text": "拉",
+            "pinyin": "Lā",
+            "startMs": 24645,
+            "endMs": 24960
+          },
+          {
+            "text": "了",
+            "pinyin": "le",
+            "startMs": 24960,
+            "endMs": 25260
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 25985,
+        "endMs": 27720,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 28595,
+        "endMs": 31205,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 32045,
+        "endMs": 33130,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 33875,
+        "endMs": 35970,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 37055,
+        "endMs": 38040,
+        "tokens": [
+          {
+            "text": "发",
+            "pinyin": "Fā",
+            "startMs": 37060,
+            "endMs": 37260
+          },
+          {
+            "text": "烧",
+            "pinyin": "shāo",
+            "startMs": 37260,
+            "endMs": 37560
+          },
+          {
+            "text": "吗",
+            "pinyin": "ma",
+            "startMs": 37560,
+            "endMs": 37860
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 38905,
+        "endMs": 39870,
+        "tokens": [
+          {
+            "text": "不",
+            "pinyin": "Bù",
+            "startMs": 38905,
+            "endMs": 39160
+          },
+          {
+            "text": "发",
+            "pinyin": "fā",
+            "startMs": 39160,
+            "endMs": 39460
+          },
+          {
+            "text": "烧",
+            "pinyin": "shāo",
+            "startMs": 39460,
+            "endMs": 39760
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 40905,
+        "endMs": 47150,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i12",
+        "startMs": 47815,
+        "endMs": 48420,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i13",
+        "startMs": 49925,
+        "endMs": 52110,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i14",
+        "startMs": 52795,
+        "endMs": 53545,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i15",
+        "startMs": 54485,
+        "endMs": 58225,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i16",
+        "startMs": 59015,
+        "endMs": 70880,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i17",
+        "startMs": 71805,
+        "endMs": 73430,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i18",
+        "startMs": 74215,
+        "endMs": 79840,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 85945,
+        "endMs": 90060,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 90995,
+        "endMs": 99460,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 100365,
+        "endMs": 101520,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 102355,
+        "endMs": 104090,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 104835,
+        "endMs": 109250,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 109255,
+        "endMs": 123235,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 124455,
+        "endMs": 134120,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 135025,
+        "endMs": 136350,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 137169,
+        "endMs": 144866,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 145685,
+        "endMs": 146310,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b08-i02": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b08-i01"
+    },
+    "b08-i04": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b08-i03"
+    },
+    "b08-i06": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b08-i05"
+    },
+    "b08-i08": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b08-i07"
+    },
+    "b08-i09": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b08-i07"
+    },
+    "b08-i10": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b08-i07"
+    },
+    "b08-i12": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b08-i11"
+    },
+    "b12-i01": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b12-i03": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b12-i05": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b12-i07": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b12-i09": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b12-i11": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b12-i13": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b12-i16": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b12-i18": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b12-i20": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    },
+    "b12-i22": {
+      "role": "context",
+      "category": "dialogue-context",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

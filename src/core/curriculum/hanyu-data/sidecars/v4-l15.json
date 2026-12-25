@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v4/l15",
+  "sourceSha256": "0bdd804408ae60247e44752cbe791fe807d300628cb46a7816a77aa1c598adcf",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 256365,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 20275,
+      "endMs": 22110,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 23365,
+      "endMs": 24550,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 25965,
+      "endMs": 27060,
+      "tokens": [
+        {
+          "text": "看",
+          "pinyin": "Kàn",
+          "startMs": 25965,
+          "endMs": 26260
+        },
+        {
+          "text": "得",
+          "pinyin": "de",
+          "startMs": 26260,
+          "endMs": 26420
+        },
+        {
+          "text": "懂",
+          "pinyin": "dǒng",
+          "startMs": 26420,
+          "endMs": 26660
+        },
+        {
+          "text": "吗",
+          "pinyin": "ma",
+          "startMs": 26660,
+          "endMs": 26940
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 28365,
+      "endMs": 36755,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 38245,
+      "endMs": 45690,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 47555,
+      "endMs": 66625,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 68015,
+      "endMs": 73590,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 75005,
+      "endMs": 78025,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 79075,
+      "endMs": 95865,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i10",
+      "startMs": 97195,
+      "endMs": 102490,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i11",
+      "startMs": 103215,
+      "endMs": 103880,
+      "tokens": [
+        {
+          "text": "好",
+          "pinyin": "Hǎo",
+          "startMs": 103215,
+          "endMs": 103500
+        },
+        {
+          "text": "啊",
+          "pinyin": "a",
+          "startMs": 103500,
+          "endMs": 103820
+        }
+      ]
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 110775,
+      "endMs": 127125,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 129205,
+      "endMs": 153760,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 155235,
+      "endMs": 176240,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 177775,
+      "endMs": 190130,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 191275,
+      "endMs": 234285,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 235495,
+      "endMs": 250525,
+      "tokens": []
+    }
+  ]
+}

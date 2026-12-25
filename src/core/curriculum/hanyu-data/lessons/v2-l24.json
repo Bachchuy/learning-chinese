@@ -1,0 +1,2832 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v2/l24",
+    "titleHanzi": "我想学太极拳",
+    "titleVi": "Tôi muốn học Thái cực quyền",
+    "pdfStart": 126,
+    "pdfEnd": 140,
+    "goals": [
+      "Học các từ vựng và mẫu câu liên quan đến việc đăng ký học Thái cực quyền",
+      "Cách hỏi thời gian, lịch học và xin phép nghỉ học"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc - Tôi muốn học Thái cực quyền",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "Text - Bài đọc",
+        "items": [
+          {
+            "page": 126,
+            "speaker": "玛丽",
+            "hanzi": "你会打太极拳吗？",
+            "pinyin": "Nǐ huì dǎ tàijíquán ma?",
+            "id": "b01-i01",
+            "meaning": "Bạn có biết đánh Thái cực quyền không?"
+          },
+          {
+            "page": 126,
+            "speaker": "罗兰",
+            "hanzi": "不会。你呢？",
+            "pinyin": "Bú huì. Nǐ ne?",
+            "id": "b01-i02",
+            "meaning": "Không biết. Còn bạn?"
+          },
+          {
+            "page": 126,
+            "speaker": "玛丽",
+            "hanzi": "我也不会。你想不想学？",
+            "pinyin": "Wǒ yě bú huì. Nǐ xiǎng bu xiǎng xué?",
+            "id": "b01-i03",
+            "meaning": "Tôi cũng không biết. Bạn có muốn học không?"
+          },
+          {
+            "page": 126,
+            "speaker": "罗兰",
+            "hanzi": "想学。",
+            "pinyin": "Xiǎng xué.",
+            "id": "b01-i04",
+            "meaning": "Muốn học."
+          },
+          {
+            "page": 126,
+            "speaker": "玛丽",
+            "hanzi": "我也想学。",
+            "pinyin": "Wǒ yě xiǎng xué.",
+            "id": "b01-i05",
+            "meaning": "Tôi cũng muốn học."
+          },
+          {
+            "page": 126,
+            "speaker": "玛丽",
+            "hanzi": "听说 体育 老师 下星期教太极拳，我们去报名吧。",
+            "pinyin": "Tīngshuō tǐyù lǎoshī xià xīngqī jiāo tàijíquán, wǒmen qù bàomíng ba.",
+            "id": "b01-i06",
+            "meaning": "Nghe nói thầy giáo thể dục tuần sau dạy Thái cực quyền, chúng ta đi đăng ký đi."
+          },
+          {
+            "page": 127,
+            "speaker": "罗兰",
+            "hanzi": "好。",
+            "pinyin": "Hǎo.",
+            "id": "b01-i07",
+            "meaning": "Được."
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          126,
+          127
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2 - Bạn có thể nói lại một lần nữa không?",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "items": [
+          {
+            "page": 127,
+            "speaker": "玛丽",
+            "hanzi": "老师，我们想学太极拳，现在可以报名吗？",
+            "pinyin": "Lǎoshī, wǒmen xiǎng xué tàijíquán, xiànzài kěyǐ bào míng ma?",
+            "id": "b02-i01",
+            "meaning": "Thưa thầy, chúng em muốn học Thái cực quyền, bây giờ có thể đăng ký không ạ?"
+          },
+          {
+            "page": 127,
+            "speaker": "老师",
+            "hanzi": "可以。",
+            "pinyin": "Kěyǐ.",
+            "id": "b02-i02",
+            "meaning": "Được."
+          },
+          {
+            "page": 127,
+            "speaker": "玛丽",
+            "hanzi": "什么时候开始上课？",
+            "pinyin": "Shénme shíhou kāishǐ shàng kè?",
+            "id": "b02-i03",
+            "meaning": "Khi nào thì bắt đầu học ạ?"
+          },
+          {
+            "page": 127,
+            "speaker": "老师",
+            "hanzi": "下星期一。",
+            "pinyin": "Xià xīngqīyī.",
+            "id": "b02-i04",
+            "meaning": "Thứ Hai tuần sau."
+          },
+          {
+            "page": 127,
+            "speaker": "玛丽",
+            "hanzi": "每天下午都有课吗？",
+            "pinyin": "Měitiān xiàwǔ dōu yǒu kè ma?",
+            "id": "b02-i05",
+            "meaning": "Chiều nào cũng có lớp phải không ạ?"
+          },
+          {
+            "page": 127,
+            "speaker": "老师",
+            "hanzi": "不，只一三五下午。",
+            "pinyin": "Bù, zhǐ yī sān wǔ xiàwǔ.",
+            "id": "b02-i06",
+            "meaning": "Không, chỉ chiều thứ Hai, thứ Tư, thứ Sáu thôi."
+          },
+          {
+            "page": 127,
+            "speaker": "玛丽",
+            "hanzi": "对不起，您能不能再说一遍？我不懂“一三五”是什么意思。",
+            "pinyin": "Duì bu qǐ, nín néng bu néng zài shuō yí biàn? Wǒ bù dǒng \"yī sān wǔ\" shì shénme yìsi.",
+            "id": "b02-i07",
+            "meaning": "Xin lỗi thầy, thầy có thể nói lại một lần nữa được không ạ? Em không hiểu “nhất tam ngũ” nghĩa là gì ạ."
+          },
+          {
+            "page": 127,
+            "speaker": "老师",
+            "hanzi": "就是星期一、星期三、星期五。",
+            "pinyin": "Jiù shì xīngqīyī, xīngqīsān, xīngqīwǔ.",
+            "id": "b02-i08",
+            "meaning": "Chính là thứ Hai, thứ Tư, thứ Sáu."
+          },
+          {
+            "page": 128,
+            "speaker": "玛丽",
+            "hanzi": "从几点到几点上课？",
+            "pinyin": "Cóng jǐ diǎn dào jǐ diǎn shàng kè?",
+            "id": "b02-i09",
+            "meaning": "Học từ mấy giờ đến mấy giờ ạ?"
+          },
+          {
+            "page": 128,
+            "speaker": "老师",
+            "hanzi": "四点半到五点半。一次一个小时。",
+            "pinyin": "Sì diǎn bàn dào wǔ diǎn bàn. Yí cì yí gè xiǎoshí.",
+            "id": "b02-i10",
+            "meaning": "Từ 4 giờ rưỡi đến 5 giờ rưỡi. Mỗi buổi một tiếng."
+          },
+          {
+            "id": "b02-i13",
+            "page": 128,
+            "hanzi": "（星期一下午……）",
+            "meaning": "(Chiều thứ Hai……)"
+          },
+          {
+            "page": 128,
+            "speaker": "老师",
+            "hanzi": "玛丽！…… 玛丽怎么没来？",
+            "pinyin": "Mǎlì! ...... Mǎlì zěnme méi lái?",
+            "id": "b02-i11",
+            "meaning": "Mary! …… Sao Mary không đến?"
+          },
+          {
+            "page": 128,
+            "speaker": "罗兰",
+            "hanzi": "老师，玛丽让我给她请个假。她今天有点儿不舒服，头疼，发烧，咳嗽，可能感冒了。她要去医院看病，不能来上课。",
+            "pinyin": "Lǎoshī, Mǎlì ràng wǒ gěi tā qǐng ge jià. Tā jīntiān yǒudiǎnr bù shūfu, tóu téng, fā shāo, késou, kěnéng gǎnmào le. Tā yào qù yīyuàn kàn bìng, bù néng lái shàng kè.",
+            "id": "b02-i12",
+            "meaning": "Thưa thầy, Mary nhờ em xin nghỉ phép giúp bạn ấy. Hôm nay bạn ấy hơi không khỏe, đau đầu, sốt, ho, có thể bị cảm rồi. Bạn ấy phải đi bệnh viện khám bệnh nên không thể đến lớp được ạ."
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          127,
+          128
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 128,
+            "hanzi": "会",
+            "pinyin": "huì",
+            "hanViet": "hội",
+            "wordType": "能愿、动",
+            "meaning": "biết",
+            "id": "b03-i01"
+          },
+          {
+            "page": 128,
+            "hanzi": "打",
+            "pinyin": "dǎ",
+            "hanViet": "đả",
+            "wordType": "动",
+            "meaning": "đánh",
+            "id": "b03-i02"
+          },
+          {
+            "page": 128,
+            "hanzi": "太极拳",
+            "pinyin": "tàijíquán",
+            "hanViet": "thái cực quyền",
+            "wordType": "名",
+            "meaning": "thái cực quyền",
+            "id": "b03-i03"
+          },
+          {
+            "page": 128,
+            "hanzi": "听说",
+            "pinyin": "tīngshuō",
+            "hanViet": "thính thuyết",
+            "wordType": "动",
+            "meaning": "nghe nói",
+            "id": "b03-i04"
+          },
+          {
+            "page": 128,
+            "hanzi": "下",
+            "pinyin": "xià",
+            "hanViet": "hạ",
+            "wordType": "名",
+            "meaning": "dưới, tiếp theo",
+            "id": "b03-i05"
+          },
+          {
+            "page": 128,
+            "hanzi": "报名",
+            "pinyin": "bào míng",
+            "hanViet": "báo danh",
+            "wordType": "",
+            "meaning": "ghi tên, báo danh",
+            "id": "b03-i06"
+          },
+          {
+            "page": 128,
+            "hanzi": "开始",
+            "pinyin": "kāishǐ",
+            "hanViet": "khai thủy",
+            "wordType": "动",
+            "meaning": "bắt đầu",
+            "id": "b03-i07"
+          },
+          {
+            "page": 129,
+            "hanzi": "能",
+            "pinyin": "néng",
+            "hanViet": "năng",
+            "wordType": "能愿",
+            "meaning": "có thể",
+            "id": "b03-i08"
+          },
+          {
+            "page": 129,
+            "hanzi": "再",
+            "pinyin": "zài",
+            "hanViet": "tái",
+            "wordType": "副",
+            "meaning": "lại, lại một lần nữa",
+            "id": "b03-i09"
+          },
+          {
+            "page": 129,
+            "hanzi": "遍",
+            "pinyin": "biàn",
+            "hanViet": "biến",
+            "wordType": "量",
+            "meaning": "lần, lượt",
+            "id": "b03-i10"
+          },
+          {
+            "page": 129,
+            "hanzi": "懂",
+            "pinyin": "dǒng",
+            "hanViet": "đổng",
+            "wordType": "动",
+            "meaning": "hiểu",
+            "id": "b03-i11"
+          },
+          {
+            "page": 129,
+            "hanzi": "舒服",
+            "pinyin": "shūfu",
+            "hanViet": "thư phục",
+            "wordType": "形",
+            "meaning": "dễ chịu",
+            "id": "b03-i12"
+          },
+          {
+            "page": 129,
+            "hanzi": "意思",
+            "pinyin": "yìsi",
+            "hanViet": "ý tư",
+            "wordType": "名",
+            "meaning": "ý nghĩa",
+            "id": "b03-i13"
+          },
+          {
+            "page": 129,
+            "hanzi": "次",
+            "pinyin": "cì",
+            "hanViet": "thứ",
+            "wordType": "量",
+            "meaning": "lần, lượt",
+            "id": "b03-i14"
+          },
+          {
+            "page": 129,
+            "hanzi": "小时",
+            "pinyin": "xiǎoshí",
+            "hanViet": "tiểu thời",
+            "wordType": "名",
+            "meaning": "giờ, tiếng đồng hồ",
+            "id": "b03-i15"
+          },
+          {
+            "page": 129,
+            "hanzi": "请假",
+            "pinyin": "qǐng jià",
+            "hanViet": "thỉnh giả",
+            "wordType": "",
+            "meaning": "xin nghỉ",
+            "id": "b03-i16"
+          },
+          {
+            "page": 129,
+            "hanzi": "头疼",
+            "pinyin": "tóu téng",
+            "hanViet": "đầu đồng",
+            "wordType": "",
+            "meaning": "đau đầu",
+            "id": "b03-i17"
+          },
+          {
+            "id": "b03-i24",
+            "page": 129,
+            "hanzi": "头",
+            "pinyin": "tóu",
+            "hanViet": "đầu",
+            "wordType": "名",
+            "meaning": "đầu"
+          },
+          {
+            "id": "b03-i25",
+            "page": 129,
+            "hanzi": "疼",
+            "pinyin": "téng",
+            "hanViet": "đông",
+            "wordType": "动",
+            "meaning": "đau"
+          },
+          {
+            "page": 129,
+            "hanzi": "发烧",
+            "pinyin": "fā shāo",
+            "hanViet": "phát thiêu",
+            "wordType": "",
+            "meaning": "phát sốt, sốt",
+            "id": "b03-i18"
+          },
+          {
+            "page": 129,
+            "hanzi": "可能",
+            "pinyin": "kěnéng",
+            "hanViet": "khả năng",
+            "wordType": "副",
+            "meaning": "có thể",
+            "id": "b03-i19"
+          },
+          {
+            "page": 129,
+            "hanzi": "咳嗽",
+            "pinyin": "késou",
+            "hanViet": "khái thấu",
+            "wordType": "动",
+            "meaning": "ho",
+            "id": "b03-i20"
+          },
+          {
+            "page": 129,
+            "hanzi": "感冒",
+            "pinyin": "gǎnmào",
+            "hanViet": "cảm mạo",
+            "wordType": "动、名",
+            "meaning": "cảm, cảm cúm",
+            "id": "b03-i21"
+          },
+          {
+            "page": 129,
+            "hanzi": "了",
+            "pinyin": "le",
+            "hanViet": "liễu",
+            "wordType": "助",
+            "meaning": "trợ từ (đã, rồi)",
+            "id": "b03-i22"
+          },
+          {
+            "page": 129,
+            "hanzi": "看病",
+            "pinyin": "kàn bìng",
+            "hanViet": "khán bệnh",
+            "wordType": "",
+            "meaning": "khám bệnh",
+            "id": "b03-i23"
+          },
+          {
+            "id": "b03-i26",
+            "page": 129,
+            "hanzi": "病",
+            "pinyin": "bìng",
+            "hanViet": "bệnh",
+            "wordType": "名、动",
+            "meaning": "ốm, bệnh"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          128,
+          129
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích 1",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 129,
+            "title": "您能不能再说一遍？",
+            "explanation": "副词“再”用在动词前面作状语，表示动作（状态）的重复或继续。而这种重复或继续是尚未实现的。",
+            "examples": [
+              {
+                "hanzi": "您再说一遍，好吗？",
+                "pinyin": "Nín zài shuō yí biàn, hǎo ma?",
+                "meaning": "Ngài nói lại một lần nữa được không?",
+                "segments": [
+                  {
+                    "text": "您",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "再",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一遍",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "吗",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "明天我再来。",
+                "pinyin": "Míngtiān wǒ zài lái.",
+                "meaning": "Ngày mai tôi lại đến.",
+                "segments": []
+              }
+            ],
+            "id": "b04-i01"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          129
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp 2 - 从几点到几点上课？",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 130,
+            "title": "从……到……",
+            "explanation": "“从……到……”格式在句中作状语，表示时间的起点和终点。",
+            "examples": [
+              {
+                "hanzi": "我们上午从八点到十二点上课。",
+                "pinyin": "Wǒmen shàngwǔ cóng bā diǎn dào shí'èr diǎn shàng kè.",
+                "meaning": "Chúng tôi học buổi sáng từ 8 giờ đến 12 giờ.",
+                "segments": [
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "上午",
+                    "role": "other"
+                  },
+                  {
+                    "text": "从八点到十二点",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "上课",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "从七月十号到八月三十一号放假。",
+                "pinyin": "Cóng qī yuè shí hào dào bā yuè sānshíyī hào fàngjià.",
+                "meaning": "Nghỉ từ ngày 10 tháng 7 đến ngày 31 tháng 8.",
+                "segments": [
+                  {
+                    "text": "从七月十号到八月三十一号",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "放假",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          130
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp - Động từ năng nguyện",
+        "sourceHeading": "语法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 130,
+            "title": "能愿动词",
+            "explanation": "能愿动词表达能力、要求、愿望和可能等。如“会”、“要”、“想”、“能”、“可以”等。能愿动词放在动词前边。否定时要用“不”。带能愿动词的句子的正反问句形式，是并列能愿动词的肯定式和否定式，而不是动词。能愿动词不能重叠使用。词尾也不加“了”。\nĐộng từ năng nguyện biểu thị năng lực, yêu cầu, mong muốn và khả năng. Ví dụ: “会, 要, 想, 能, 可以”. Động từ năng nguyện đứng trước động từ. Khi phủ định thêm “不”. Hình thức câu hỏi chính phản của câu mang động từ năng nguyện là kết hợp đồng thời giữa hình thức khẳng định và hình thức phủ định của động từ năng nguyện chứ không phải của động từ. Động từ năng nguyện không thể dùng lặp lại, không kết hợp với trợ từ động thái“了”.",
+            "examples": [],
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          130
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Cách dùng các động từ năng nguyện (tiếp theo)",
+        "sourceHeading": "以下分别介绍一下几个能愿动词的用法。",
+        "origin": "source",
+        "instructions": "Dưới đây giới thiệu cách dùng của một số động từ năng nguyện:",
+        "items": [
+          {
+            "page": 131,
+            "title": "会 can, may biết",
+            "explanation": "表示能力做某事，否定时用“不会 + 动 + 名”。例句：Denoting \"capable of doing something\". The negative form is \"not + verb + noun\". Biểu thị có năng lực làm một việc gì đó, khi phủ định dùng \"不会 + động từ + danh từ\".",
+            "examples": [
+              {
+                "hanzi": "我不会游泳。",
+                "pinyin": "Wǒ bú huì yóu yǒng.",
+                "meaning": "Tôi không biết bơi.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "会",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "游泳",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她会说汉语。",
+                "pinyin": "Tā huì shuō Hànyǔ.",
+                "meaning": "Cô ấy biết nói tiếng Trung.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "会",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你会不会打太极拳？",
+                "pinyin": "Nǐ huì bu huì dǎ tàijíquán?",
+                "meaning": "Bạn có biết đánh Thái Cực Quyền không?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "会不会",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "打",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "太极拳",
+                    "role": "object"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我不会打太极拳。",
+                "pinyin": "Wǒ bú huì dǎ tàijíquán.",
+                "meaning": "Tôi không biết đánh Thái Cực Quyền.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "会",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "打",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "太极拳",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "（不能说：* 你会打不打太极拳？）",
+                "pinyin": "(Bù néng shuō: * Nǐ huì dǎ bu dǎ tàijíquán?)",
+                "meaning": "(Không thể nói: * 你会打不打太极拳？)",
+                "segments": []
+              },
+              {
+                "hanzi": "你会不会游泳？ / 我不会游泳。 / 快来啊！",
+                "pinyin": "Nǐ huì bu huì yóuyǒng? / Wǒ bú huì yóuyǒng. / Kuài lái a!",
+                "meaning": "Tranh minh họa: Bạn có biết bơi không? / Tôi không biết bơi. / Mau lại đây!",
+                "segments": []
+              }
+            ],
+            "id": "b07-i01"
+          },
+          {
+            "page": 131,
+            "title": "想 want to, would like to muốn",
+            "explanation": "表示愿望、打算和要求。例句：Used to express wishes, desires and demands, e.g. Biểu thị mong muốn, dự định và yêu cầu. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "很多外国学生想来中国留学。",
+                "pinyin": "Hěn duō wàiguó xuéshēng xiǎng lái Zhōngguó liúxué.",
+                "meaning": "Rất nhiều học sinh nước ngoài muốn đến Trung Quốc du học.",
+                "segments": [
+                  {
+                    "text": "很多",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "外国学生",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "中国",
+                    "role": "object"
+                  },
+                  {
+                    "text": "留学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你想不想学太极拳？",
+                "pinyin": "Nǐ xiǎng bu xiǎng xué tàijíquán?",
+                "meaning": "Bạn có muốn học Thái Cực Quyền không?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "想不想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "太极拳",
+                    "role": "object"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "不能说：* 你想学不学太极拳？",
+                "pinyin": "Bù néng shuō: * Nǐ xiǎng xué bu xué tàijíquán?",
+                "meaning": "Không thể nói: * 你想学不学太极拳？",
+                "segments": []
+              }
+            ],
+            "id": "b07-i02"
+          },
+          {
+            "page": 131,
+            "title": "要 want to, wish to, must muốn, cần phải",
+            "explanation": "表示要求作某事。否定时用“不想”或“不愿意”；不说“不要”。Used to express a desire for doing something. The negative form is \"不想\" or \"不愿意\", not \"不要\". Biểu thị yêu cầu làm một việc gì đó. Khi phủ định dùng \"不想\" hoặc \"不愿意\" không nói \"不要\". Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "今天下午你想不想去商店？",
+                "pinyin": "Jīntiān xiàwǔ nǐ xiǎng bu xiǎng qù shāngdiàn?",
+                "meaning": "Chiều nay bạn có muốn đi cửa hàng không?",
+                "segments": [
+                  {
+                    "text": "今天下午",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "想不想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "商店",
+                    "role": "object"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我要学太极拳，不想去商店。",
+                "pinyin": "Wǒ yào xué tàijíquán, bù xiǎng qù shāngdiàn.",
+                "meaning": "Tôi muốn học Thái Cực Quyền, không muốn đi cửa hàng.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "太极拳",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "商店",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "不能说：* 我要学太极拳，不要去商店。",
+                "pinyin": "Bù néng shuō: * Wǒ yào xué tàijíquán, bú yào qù shāngdiàn.",
+                "meaning": "Không thể nói: * 我要学太极拳，不要去商店。",
+                "segments": []
+              }
+            ],
+            "id": "b07-i03"
+          },
+          {
+            "page": 132,
+            "title": "要 (tiếp theo)",
+            "explanation": "“不要”或“别”，表示劝阻。例句：“不要” and “别” indicate dissuasion. e.g. \"不要\" và \"别\" biểu thị ý nghĩa ngăn cản. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "请大家不要说话。（请大家别说话。）",
+                "pinyin": "Qǐng dàjiā bú yào shuōhuà. (Qǐng dàjiā bié shuōhuà.)",
+                "meaning": "Mọi người xin đừng nói chuyện.",
+                "segments": [
+                  {
+                    "text": "请",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "大家",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不要",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "说话",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  },
+                  {
+                    "text": "（",
+                    "role": "other"
+                  },
+                  {
+                    "text": "请",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "大家",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "别",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "说话",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  },
+                  {
+                    "text": "）",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i04"
+          },
+          {
+            "page": 132,
+            "title": "能/可以 can, may Có thể",
+            "explanation": "表示有能力或有条件做某事。否定用“不能”。These two words mean \"to have the ability to do something\". Their negative form is: 不能. Biểu thị có năng lực hoặc có điều kiện làm một việc gì đó. Khi phủ định dùng \"不能\". Ví dụ:\n表示情理上允许或环境许可。They also mean it is reasonable to do something or that circumstances permit one to do something, e.g. Biểu thị tình lý hoặc hoàn cảnh cho phép.",
+            "examples": [
+              {
+                "hanzi": "她不能说汉语。",
+                "pinyin": "Tā bù néng shuō Hànyǔ.",
+                "meaning": "Cô ấy không thể nói tiếng Trung.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不能",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "汉语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你可以用英语说。",
+                "pinyin": "Nǐ kěyǐ yòng yīngyǔ shuō.",
+                "meaning": "Bạn có thể dùng tiếng Anh để nói.",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "other"
+                  },
+                  {
+                    "text": "可以",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "用英语",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这儿可以抽烟吗？",
+                "pinyin": "Zhèr kěyǐ chōuyān ma?",
+                "meaning": "Ở đây có thể hút thuốc không?",
+                "segments": [
+                  {
+                    "text": "这儿",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "可以",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "抽烟",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "吗",
+                    "role": "other"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "对不起，这儿不能抽烟。",
+                "pinyin": "Duìbuqǐ, zhèr bù néng chōuyān.",
+                "meaning": "Xin lỗi, ở đây không được hút thuốc.",
+                "segments": [
+                  {
+                    "text": "对不起",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "这儿",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不能",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "抽烟",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "下午你能不能跟我一起去？",
+                "pinyin": "Xiàwǔ nǐ néng bu néng gēn wǒ yìqǐ qù?",
+                "meaning": "Chiều nay bạn có thể cùng đi với tôi không?",
+                "segments": [
+                  {
+                    "text": "下午",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "能不能",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "跟",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "object"
+                  },
+                  {
+                    "text": "一起",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "对不起，我有事，不能跟你一起去。",
+                "pinyin": "Duìbuqǐ, wǒ yǒushì, bù néng gēn nǐ yìqǐ qù.",
+                "meaning": "Xin lỗi, tôi có việc, không thể cùng đi với bạn được.",
+                "segments": [
+                  {
+                    "text": "对不起",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有事",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不能",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "跟",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "object"
+                  },
+                  {
+                    "text": "一起",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "玛丽感冒了，不能来上课。",
+                "pinyin": "Mǎlì gǎnmào le, bù néng lái shàngkè.",
+                "meaning": "Mary bị cảm rồi, không thể đến lên lớp được.",
+                "segments": [
+                  {
+                    "text": "玛丽",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "感冒",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不能",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上课",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "不能说：* 对不起，我有事，不会跟你一起去。",
+                "pinyin": "Bù néng shuō: * Duìbuqǐ, wǒ yǒushì, bú huì gēn nǐ yìqǐ qù.",
+                "meaning": "Không thể nói: * 对不起，我有事，不会跟你一起去。",
+                "segments": []
+              },
+              {
+                "hanzi": "不能说：* 玛丽感冒了，不会来上课",
+                "pinyin": "Bù néng shuō: * Mǎlì gǎnmào le, bú huì lái shàng kè.",
+                "meaning": "Không thể nói: * 玛丽感冒了，不会来上课",
+                "segments": []
+              },
+              {
+                "hanzi": "他会开车，但他现在不能开。",
+                "pinyin": "Tā huì kāichē, dàn tā xiànzài bù néng kāi.",
+                "meaning": "Tranh minh họa: Anh ấy biết lái xe, nhưng hiện tại anh ấy không thể lái.",
+                "segments": []
+              }
+            ],
+            "id": "b07-i05"
+          },
+          {
+            "page": 133,
+            "title": "注：“会”，“想”，“要” 还是动词。",
+            "explanation": "Notes: \"会\", \"想\", and \"要\" are still verbs. Chú ý: \"会\" \"想\" \"要\" còn là động từ. \"会\"作动词用，表示熟悉某种技能。\"denotes the familiarity with certain skills. Khi \"会\" làm động từ biểu thị sự thành thục một kỹ năng nào đó.",
+            "examples": [
+              {
+                "hanzi": "她会英语，不会法语。",
+                "pinyin": "Tā huì Yīngyǔ, bú huì Fǎyǔ.",
+                "meaning": "Cô ấy biết tiếng Anh, không biết tiếng Pháp.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "会",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "英语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "会",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "法语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她会电脑。",
+                "pinyin": "Tā huì diànnǎo.",
+                "meaning": "Cô ấy biết máy tính.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "会",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "电脑",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i06"
+          },
+          {
+            "page": 133,
+            "title": "“想”作动词",
+            "explanation": "“想”作动词时表示“思考”、“考虑”、“想念”的意思。\"想\" means \"think\", \"consider\", \"think of\". Khi \"想\" làm động từ biểu thị ý nghĩa \"ngẫm nghĩ, suy nghĩ, nhớ nhung\". Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "你们想想这个问题怎么回答。",
+                "pinyin": "Nǐmen xiǎng xiǎng zhège wèntí zěnme huídá.",
+                "meaning": "Các bạn suy nghĩ xem vấn đề này trả lời thế nào.",
+                "segments": [
+                  {
+                    "text": "你们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "想想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "这个问题",
+                    "role": "object"
+                  },
+                  {
+                    "text": "怎么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "回答",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我有点儿想家。",
+                "pinyin": "Wǒ yǒudiǎnr xiǎng jiā.",
+                "meaning": "Tôi hơi nhớ nhà.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "家",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i07"
+          },
+          {
+            "page": 133,
+            "title": "“要”作动词",
+            "explanation": "“要”，动词。表示“希望得到”。\"要\" as a verb denotes \"would like to have\". \"要\" làm động từ biểu thị ý hi vọng đạt được. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "你要什么？",
+                "pinyin": "Nǐ yào shénme?",
+                "meaning": "Bạn muốn gì?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "什么",
+                    "role": "object"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我要一斤苹果。",
+                "pinyin": "Wǒ yào yì jīn píngguǒ.",
+                "meaning": "Tôi muốn một cân táo.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一斤",
+                    "role": "object"
+                  },
+                  {
+                    "text": "苹果",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你要点儿什么？",
+                "pinyin": "Nǐ yào diǎnr shénme?",
+                "meaning": "Bạn muốn gọi chút gì?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "点儿",
+                    "role": "object"
+                  },
+                  {
+                    "text": "什么",
+                    "role": "object"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我要一杯咖啡。",
+                "pinyin": "Wǒ yào yì bēi kāfēi.",
+                "meaning": "Tôi muốn một cốc cà phê.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一杯",
+                    "role": "object"
+                  },
+                  {
+                    "text": "咖啡",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i08"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          131,
+          132,
+          133
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "询问原因 Inquiring about the reasons Hỏi nguyên nhân",
+        "sourceHeading": "(二) 询问原因 Inquiring about the reasons Hỏi nguyên nhân",
+        "origin": "source",
+        "instructions": "“怎么” 加上动词的否定形式询问原因。When used with the negative form of a verb, “怎么” inquires about the reasons, e.g. “怎么” thêm vào trước hình thức phủ định của động từ để hỏi nguyên nhân. Ví dụ:",
+        "items": [
+          {
+            "page": 133,
+            "title": "怎么 + động từ phủ định",
+            "explanation": "Dùng “怎么” để hỏi nguyên nhân.",
+            "examples": [
+              {
+                "hanzi": "玛丽怎么没来？",
+                "pinyin": "Mǎlì zěnme méi lái?",
+                "meaning": "Sao Mary không đến?",
+                "segments": [
+                  {
+                    "text": "玛丽",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "怎么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "老师，她今天有点儿不舒服，要去医院，不能来上课。",
+                "pinyin": "Lǎoshī, tā jīntiān yǒudiǎnr bù shūfu, yào qù yīyuàn, bù néng lái shàngkè.",
+                "meaning": "Thưa cô, hôm nay cô ấy hơi khó chịu, phải đi viện, không thể đến lớp.",
+                "segments": [
+                  {
+                    "text": "老师",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "今天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "有点儿",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不舒服",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "要",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "医院",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不能",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "上课",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "昨天你怎么没去学太极拳？",
+                "pinyin": "Zuótiān nǐ zěnme méi qù xué tàijíquán?",
+                "meaning": "Hôm qua sao bạn không đi học Thái Cực Quyền?",
+                "segments": [
+                  {
+                    "text": "昨天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "怎么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "没",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "太极拳",
+                    "role": "object"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "昨天我有事。",
+                "pinyin": "Zuótiān wǒ yǒushì.",
+                "meaning": "Hôm qua tôi có việc.",
+                "segments": [
+                  {
+                    "text": "昨天",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "有事",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你怎么不喝啤酒？",
+                "pinyin": "Nǐ zěnme bù hē píjiǔ?",
+                "meaning": "Sao bạn không uống bia?",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "怎么",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "喝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "酒",
+                    "role": "object"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我不喜欢喝啤酒。",
+                "pinyin": "Wǒ bù xǐhuan hē píjiǔ.",
+                "meaning": "Tôi không thích uống bia.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "喜欢",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "喝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "酒",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          133
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "intonation",
+        "title": "Ngữ âm",
+        "sourceHeading": "五 语音 Yǔyīn Phonetics - Ngữ âm",
+        "origin": "source",
+        "instructions": "读有能愿动词的正反问句时，肯定要重读，否定要轻读，句尾是下降语调。在答问时能愿动词要重读。\nIn an affirmative-negative question with the modal verbs, the affirmative is stressed, and the negative is unstressed. In reply the modal verbs are stressed.\nKhi đọc câu hỏi chính phản có động từ năng nguyện, hình thức khẳng định đọc nhấn mạnh, hình thức phủ định đọc nhẹ, cuối câu ngữ điệu xuống giọng. Khi trả lời đọc nhấn mạnh động từ năng nguyện. Ví dụ:",
+        "items": [
+          {
+            "page": 134,
+            "hanzi": "你'想不想学？↑\nB：'想学。↓",
+            "pinyin": "Nǐ 'xiǎng bu xiǎng xué? ↑\nB: 'Xiǎng xué. ↓",
+            "meaning": "Bạn có muốn học không? - Muốn học.",
+            "id": "b09-i01"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          134
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Bài tập phát âm",
+        "sourceHeading": "六 练习 Liànxí Exercises - Bài tập\n(1) 语音 Yǔyīn",
+        "origin": "source",
+        "instructions": "Phát âm và thanh điệu",
+        "items": [
+          {
+            "page": 134,
+            "title": "辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu",
+            "columns": [
+              "shūfu",
+              "shūshu",
+              "kěyǐ",
+              "kěyí",
+              "kāishǐ",
+              "háishi",
+              "yìsi",
+              "yìshí",
+              "xiǎoshí",
+              "xiāoshī",
+              "fā shāo",
+              "huāzhāo"
+            ],
+            "rows": [
+              [
+                "shūfu",
+                "shūshu",
+                "kěyǐ",
+                "kěyí"
+              ],
+              [
+                "kāishǐ",
+                "háishi",
+                "yìsi",
+                "yìshí"
+              ],
+              [
+                "xiǎoshí",
+                "xiāoshī",
+                "fā shāo",
+                "huāzhāo"
+              ]
+            ],
+            "id": "b10-i01"
+          },
+          {
+            "page": 134,
+            "title": "多音节连读 Multisyllabic liaison Đọc liền nhiều âm tiết",
+            "columns": [
+              "yǔmáoqiú",
+              "bǎolíngqiú",
+              "pīngpāngqiú",
+              "yùndòngyuán",
+              "cáipànyuán",
+              "jiàoliànyuán"
+            ],
+            "rows": [
+              [
+                "yǔmáoqiú",
+                "bǎolíngqiú",
+                "pīngpāngqiú"
+              ],
+              [
+                "yùndòngyuán",
+                "cáipànyuán",
+                "jiàoliànyuán"
+              ]
+            ],
+            "id": "b10-i02"
+          },
+          {
+            "page": 134,
+            "title": "朗读 Read out the following phrases Đọc thành tiếng",
+            "prompt": "想不想学 会不会说 要不要来 能不能来\n不想学 不会说 不想买 不能来\n会不会说汉语 会不会说英语 会不会打网球 会不会游泳\n会说汉语 会说英语 会打网球 会游泳\n不会打太极拳 不会开汽车 不会画画儿 不会唱歌\n要去医院 要回国 要看电视 要复习语法\n怎么没去 怎么没来 怎么不看 怎么不说",
+            "id": "b10-i03"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          134
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "2 替换 Substitution exercises Bài tập thay thế\n补充生词 Supplementary words Từ bổ sung",
+        "origin": "source",
+        "instructions": "Từ bổ sung cho bài tập thay thế",
+        "items": [
+          {
+            "page": 135,
+            "hanzi": "开车",
+            "pinyin": "kāi chē",
+            "meaning": "lái xe",
+            "collocations": [
+              "(a car, truck, etc.)"
+            ],
+            "id": "b11-i01",
+            "hanViet": "khai xa"
+          },
+          {
+            "page": 135,
+            "hanzi": "游泳",
+            "pinyin": "yóu yǒng",
+            "meaning": "bơi",
+            "id": "b11-i02",
+            "hanViet": "du vịnh"
+          },
+          {
+            "page": 135,
+            "hanzi": "钓鱼",
+            "pinyin": "diào yú",
+            "meaning": "câu cá",
+            "id": "b11-i03",
+            "hanViet": "điếu ngư"
+          },
+          {
+            "page": 135,
+            "hanzi": "停车",
+            "pinyin": "tíng chē",
+            "meaning": "dừng xe",
+            "id": "b11-i04",
+            "hanViet": "đình xa"
+          },
+          {
+            "page": 135,
+            "hanzi": "滑冰",
+            "pinyin": "huá bīng",
+            "meaning": "trượt băng",
+            "id": "b11-i05",
+            "hanViet": "hoạt băng"
+          },
+          {
+            "page": 135,
+            "hanzi": "拍照",
+            "pinyin": "pāi zhào",
+            "meaning": "chụp ảnh",
+            "id": "b11-i06",
+            "hanViet": "phách chiếu"
+          },
+          {
+            "page": 135,
+            "hanzi": "抽/吸烟",
+            "pinyin": "chōu/xī yān",
+            "meaning": "hút thuốc",
+            "id": "b11-i07",
+            "hanViet": "trừu / hấp yên"
+          },
+          {
+            "page": 135,
+            "hanzi": "唱歌",
+            "pinyin": "chàng gē",
+            "meaning": "ca hát",
+            "id": "b11-i08",
+            "hanViet": "xướng ca"
+          },
+          {
+            "page": 135,
+            "hanzi": "跳舞",
+            "pinyin": "tiào wǔ",
+            "meaning": "nhảy múa",
+            "id": "b11-i09",
+            "hanViet": "khiêu vũ"
+          },
+          {
+            "page": 135,
+            "hanzi": "打篮球",
+            "pinyin": "dǎ lánqiú",
+            "meaning": "chơi bóng rổ",
+            "id": "b11-i10",
+            "hanViet": "đả lam cầu"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          135
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitution exercises Bài tập thay thế",
+        "origin": "source",
+        "instructions": "Dùng từ trong bảng để thay thế vào hội thoại",
+        "items": [
+          {
+            "page": 135,
+            "prompt": "Mẫu:\nA: 你会打太极拳吗？\nB: 不会。\nA: 你想不想学？\nB: 想学。\nTừ/cụm từ thay thế (lần lượt): 开车；滑冰；跳舞；唱中文歌；游泳；画画儿",
+            "answerSource": "model-suggested",
+            "id": "b12-i01",
+            "answer": [
+              "A: 你会开车吗？\nB: 不会。\nA: 你想不想学？\nB: 想学。",
+              "A: 你会滑冰吗？\nB: 不会。\nA: 你想不想学？\nB: 想学。",
+              "A: 你会跳舞吗？\nB: 不会。\nA: 你想不想学？\nB: 想学。",
+              "A: 你会唱中文歌吗？\nB: 不会。\nA: 你想不想学？\nB: 想学。",
+              "A: 你会游泳吗？\nB: 不会。\nA: 你想不想学？\nB: 想学。",
+              "A: 你会画画儿吗？\nB: 不会。\nA: 你想不想学？\nB: 想学。"
+            ]
+          },
+          {
+            "page": 135,
+            "prompt": "Mẫu:\nA: 这儿可以抽烟吗？\nB: 不能。\nTừ/cụm từ thay thế (lần lượt): 滑冰；打篮球；拍照；停车；游泳；钓鱼",
+            "answerSource": "model-suggested",
+            "id": "b12-i02",
+            "answer": [
+              "A: 这儿可以滑冰吗？\nB: 不能。",
+              "A: 这儿可以打篮球吗？\nB: 不能。",
+              "A: 这儿可以拍照吗？\nB: 不能。",
+              "A: 这儿可以停车吗？\nB: 不能。",
+              "A: 这儿可以游泳吗？\nB: 不能。",
+              "A: 这儿可以钓鱼吗？\nB: 不能。"
+            ]
+          },
+          {
+            "id": "b12-i03",
+            "page": 136,
+            "prompt": "Mẫu (3):\nA: 今天他能不能来？\nB: 他要上课，不能来。\nTừ/cụm từ thay thế (lần lượt): 去医院；学太极拳；看朋友；去老师那儿；看病；去银行",
+            "answer": [
+              "A: 今天他能不能来？\nB: 他要去医院，不能来。",
+              "A: 今天他能不能来？\nB: 他要学太极拳，不能来。",
+              "A: 今天他能不能来？\nB: 他要看朋友，不能来。",
+              "A: 今天他能不能来？\nB: 他要去老师那儿，不能来。",
+              "A: 今天他能不能来？\nB: 他要看病，不能来。",
+              "A: 今天他能不能来？\nB: 他要去银行，不能来。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "id": "b12-i04",
+            "page": 136,
+            "prompt": "Mẫu (4):\nA: 你要不要看 DVD?\nB: 我不想看 DVD，我想看电影。\nTừ/cụm từ thay thế (lần lượt): 喝咖啡/喝茶；爬山/游泳；学太极拳/学书法；吃包子/吃饺子；去图书馆/去公园；跳舞/唱歌",
+            "answer": [
+              "A: 你要不要喝咖啡?\nB: 我不想喝咖啡，我想喝茶。",
+              "A: 你要不要爬山?\nB: 我不想爬山，我想游泳。",
+              "A: 你要不要学太极拳?\nB: 我不想学太极拳，我想学书法。",
+              "A: 你要不要吃包子?\nB: 我不想吃包子，我想吃饺子。",
+              "A: 你要不要去图书馆?\nB: 我不想去图书馆，我想去公园。",
+              "A: 你要不要跳舞?\nB: 我不想跳舞，我想唱歌。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          135,
+          136
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "选词填空 Choose the right words to fill in the blanks",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống.",
+        "wordBank": [
+          {
+            "id": "A",
+            "text": "能"
+          },
+          {
+            "id": "B",
+            "text": "要"
+          },
+          {
+            "id": "C",
+            "text": "想"
+          },
+          {
+            "id": "D",
+            "text": "可以"
+          },
+          {
+            "id": "E",
+            "text": "意思"
+          },
+          {
+            "id": "F",
+            "text": "会"
+          }
+        ],
+        "items": [
+          {
+            "page": 136,
+            "prompt": "我不____说法语，只会说一点儿英语。",
+            "answer": [
+              "会"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i01"
+          },
+          {
+            "page": 136,
+            "prompt": "玛丽____学太极拳。",
+            "answer": [
+              "想"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i02"
+          },
+          {
+            "page": 136,
+            "prompt": "他感冒了，今天下午不____来。",
+            "answer": [
+              "能"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i03"
+          },
+          {
+            "page": 136,
+            "prompt": "我很____学唱京剧。",
+            "answer": [
+              "想"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i04"
+          },
+          {
+            "page": 136,
+            "prompt": "我现在还不____看中文报。",
+            "answer": [
+              "会"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i05"
+          },
+          {
+            "page": 136,
+            "prompt": "老师，我妈妈今天来中国，我____请假去接她。",
+            "answer": [
+              "要"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i06"
+          },
+          {
+            "page": 136,
+            "prompt": "这个词是什么____?",
+            "answer": [
+              "意思"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i07"
+          },
+          {
+            "page": 136,
+            "prompt": "我____用用你的车吗?",
+            "answer": [
+              "可以"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i08"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          136
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ — phần B",
+        "sourceHeading": "B. 会 能 要 想",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống.",
+        "wordBank": [
+          {
+            "id": "1",
+            "text": "会"
+          },
+          {
+            "id": "2",
+            "text": "能"
+          },
+          {
+            "id": "3",
+            "text": "要"
+          },
+          {
+            "id": "4",
+            "text": "想"
+          }
+        ],
+        "items": [
+          {
+            "page": 137,
+            "prompt": "今天下午你____来吗?",
+            "answer": [
+              "能"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i09"
+          },
+          {
+            "page": 137,
+            "prompt": "老师，玛丽不舒服，今天她不____来上课。",
+            "answer": [
+              "能"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i10"
+          },
+          {
+            "page": 137,
+            "prompt": "我不____学太极拳。",
+            "answer": [
+              "想"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i11"
+          },
+          {
+            "page": 137,
+            "prompt": "他不想学法语，____学英语。",
+            "answer": [
+              "要"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i12"
+          },
+          {
+            "page": 137,
+            "prompt": "你一分钟____写多少汉字?",
+            "answer": [
+              "能"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i13"
+          },
+          {
+            "page": 137,
+            "prompt": "他喝酒了，不____开车，你开吧。",
+            "answer": [
+              "能"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i14"
+          },
+          {
+            "page": 137,
+            "prompt": "这儿不____停车。",
+            "answer": [
+              "能"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i15"
+          },
+          {
+            "page": 137,
+            "prompt": "今天晚上我____去看电影。",
+            "answer": [
+              "要"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i16"
+          }
+        ],
+        "id": "b13-part-b",
+        "pages": [
+          137
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành các hội thoại sau",
+        "sourceHeading": "完成会话 Complete the following dialogues",
+        "origin": "source",
+        "instructions": "Hoàn thành các hội thoại sau",
+        "items": [
+          {
+            "page": 137,
+            "prompt": "(1) A: 你会电脑吗？ B: ____。你呢？ A: ____。你想不想学？ B: ____。 A: 我们一起学，好吗？ B: ____。",
+            "answerSource": "open-ended",
+            "id": "b14-i01",
+            "answer": [
+              "不会",
+              "我也不会",
+              "想学",
+              "好啊"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(2) A: ____? B: 不能。 A: ____? B: 前边儿有停车场，那儿可以停车。",
+            "answerSource": "open-ended",
+            "id": "b14-i02",
+            "answer": [
+              "这儿能停车吗",
+              "哪儿可以停车"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(3) A: ____? B: 我不会做中国菜。____? A: 我也不会。",
+            "answerSource": "open-ended",
+            "id": "b14-i03",
+            "answer": [
+              "你会做中国菜吗",
+              "你呢"
+            ]
+          },
+          {
+            "page": 137,
+            "prompt": "(4) A: ____? B: 今天我不想去，我们明天去吧。",
+            "answerSource": "open-ended",
+            "id": "b14-i04",
+            "answer": [
+              "今天你想不想去看电影"
+            ]
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          137
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句 Correct the sentences",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 138,
+            "prompt": "(1) 你想买不买词典?",
+            "answerSource": "model-suggested",
+            "id": "b15-i01",
+            "answer": [
+              "你想不想买词典？"
+            ]
+          },
+          {
+            "page": 138,
+            "prompt": "(2) 我去图书馆要看书。",
+            "answerSource": "model-suggested",
+            "id": "b15-i02",
+            "answer": [
+              "我要去图书馆看书。"
+            ]
+          },
+          {
+            "page": 138,
+            "prompt": "(3) 晚上她能去跟我一起。",
+            "answerSource": "model-suggested",
+            "id": "b15-i03",
+            "answer": [
+              "晚上她能跟我一起去。"
+            ]
+          },
+          {
+            "page": 138,
+            "prompt": "(4) 这件大衣太贵了，我不可以买。",
+            "answerSource": "model-suggested",
+            "id": "b15-i04",
+            "answer": [
+              "这件大衣太贵了，我不能买。"
+            ]
+          },
+          {
+            "page": 138,
+            "prompt": "(5) 她头疼，发烧，不会来上课。",
+            "answerSource": "model-suggested",
+            "id": "b15-i05",
+            "answer": [
+              "她头疼，发烧，不能来上课。"
+            ]
+          },
+          {
+            "page": 138,
+            "prompt": "(6) 你能去不去旅行?",
+            "answerSource": "model-suggested",
+            "id": "b15-i06",
+            "answer": [
+              "你能不能去旅行？"
+            ]
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          138
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Diễn đạt thành đoạn văn",
+        "sourceHeading": "成段表达 Express yourself",
+        "origin": "source",
+        "instructions": "Diễn đạt thành đoạn văn",
+        "items": [
+          {
+            "page": 138,
+            "prompt": "(1) 我不会打太极拳，很想学，玛丽也不会，她也想学。听说体育老师下星期教太极拳，我们就去报名。老师说从下星期一开始上课。我问老师是不是每天下午都上课。他说不是每天下午，只一三五下午。我不懂“一三五”是什么意思。老师说，一三五就是星期一、星期三、星期五。今天下午我们有太极拳课，玛丽有点儿不舒服，发烧，头疼，可能感冒了，她要去医院看病，让我给她请假。上课的时候，老师问玛丽怎么没来，我告诉老师，她病了，今天不能来上课。",
+            "answerSource": "model-suggested",
+            "id": "b16-i01",
+            "answer": [
+              "我不会游泳，很想学。听说体育老师下星期教游泳，我就去报名。老师说星期二和星期四下午上课。今天我的朋友感冒了，不能来上课，他让我给他请假。"
+            ]
+          },
+          {
+            "page": 138,
+            "prompt": "(2) 一天，我问麦克会不会开车，他说当然会。我说，我朋友有一辆车，我可以借来，星期天我们开他的车去玩儿怎么样。 麦克说，不行，我在中国不能开车。我问他：“为什么？”他说，没有开车的护照。我说，那不叫护照，叫驾照。他说：“对，是驾照。我常常错了。”我说：“要说‘常常错’；不能说‘常常错了’，‘常常’后边不能用‘了’。”他说：“是吗？我还没学这个语法呢。”",
+            "answerSource": "model-suggested",
+            "id": "b16-i02",
+            "answer": [
+              "一天，我问朋友会不会开车，他说会。我想请他开车带我去玩儿，可是他说在这儿没有驾照，不能开车。于是我们决定坐公共汽车去。"
+            ]
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          138
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词 Supplementary words",
+        "origin": "source",
+        "instructions": "Từ bổ sung",
+        "items": [
+          {
+            "page": 139,
+            "hanzi": "护照",
+            "pinyin": "hùzhào",
+            "wordType": "Danh từ",
+            "meaning": "hộ chiếu",
+            "id": "b17-i01",
+            "hanViet": "hộ chiếu"
+          },
+          {
+            "page": 139,
+            "hanzi": "驾照",
+            "pinyin": "jiàzhào",
+            "wordType": "Danh từ",
+            "meaning": "bằng lái xe",
+            "id": "b17-i02",
+            "hanViet": "giá chiếu"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          139
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "写汉字 Learn to write",
+        "origin": "source",
+        "instructions": "Viết chữ Hán",
+        "items": [
+          {
+            "page": 139,
+            "hanzi": "会",
+            "id": "b18-i01"
+          },
+          {
+            "page": 139,
+            "hanzi": "次",
+            "id": "b18-i02"
+          },
+          {
+            "page": 139,
+            "hanzi": "极",
+            "id": "b18-i03"
+          },
+          {
+            "page": 139,
+            "hanzi": "能",
+            "id": "b18-i04"
+          },
+          {
+            "page": 139,
+            "hanzi": "舒",
+            "id": "b18-i05"
+          },
+          {
+            "page": 139,
+            "hanzi": "育",
+            "id": "b18-i06"
+          },
+          {
+            "page": 139,
+            "hanzi": "报",
+            "id": "b18-i07"
+          },
+          {
+            "page": 139,
+            "hanzi": "懂",
+            "id": "b18-i08"
+          },
+          {
+            "page": 140,
+            "hanzi": "请",
+            "id": "b18-i09"
+          },
+          {
+            "page": 140,
+            "hanzi": "始",
+            "id": "b18-i10"
+          },
+          {
+            "page": 140,
+            "hanzi": "疼",
+            "id": "b18-i11"
+          },
+          {
+            "page": 140,
+            "hanzi": "病",
+            "id": "b18-i12"
+          },
+          {
+            "page": 140,
+            "hanzi": "意",
+            "id": "b18-i13"
+          },
+          {
+            "page": 140,
+            "hanzi": "思",
+            "id": "b18-i14"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          139,
+          140
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 126,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 127,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 128,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 129,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 130,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 131,
+        "blockIds": [
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 132,
+        "blockIds": [
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 133,
+        "blockIds": [
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 134,
+        "blockIds": [
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 135,
+        "blockIds": [
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 136,
+        "blockIds": [
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 137,
+        "blockIds": [
+          "b13-part-b",
+          "b14"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 138,
+        "blockIds": [
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 139,
+        "blockIds": [
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 140,
+        "blockIds": [
+          "b18"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v2/l24",
+    "sourceSha256": "003c068704a420ef66366d219568cee3192ee3659878500c27c84053ba0f8d18",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 131145,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 17955,
+        "endMs": 20200,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 21295,
+        "endMs": 23550,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 24685,
+        "endMs": 28650,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 29595,
+        "endMs": 30590,
+        "tokens": [
+          {
+            "text": "想",
+            "pinyin": "Xiǎng",
+            "startMs": 29595,
+            "endMs": 29930
+          },
+          {
+            "text": "学",
+            "pinyin": "xué",
+            "startMs": 29930,
+            "endMs": 30290
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 31775,
+        "endMs": 33285,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 34345,
+        "endMs": 41130,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 42145,
+        "endMs": 42880,
+        "tokens": [
+          {
+            "text": "好",
+            "pinyin": "Hǎo",
+            "startMs": 42145,
+            "endMs": 42570
+          }
+        ]
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 51135,
+        "endMs": 57630,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 58655,
+        "endMs": 59430,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 61175,
+        "endMs": 63685,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 64555,
+        "endMs": 65840,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 66665,
+        "endMs": 69210,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 70185,
+        "endMs": 73655,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 74705,
+        "endMs": 83185,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 84265,
+        "endMs": 89060,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 90695,
+        "endMs": 93695,
+        "tokens": [
+          {
+            "text": "从",
+            "pinyin": "Cóng",
+            "startMs": 90695,
+            "endMs": 91010
+          },
+          {
+            "text": "几",
+            "pinyin": "jǐ",
+            "startMs": 91010,
+            "endMs": 91390
+          },
+          {
+            "text": "点",
+            "pinyin": "diǎn",
+            "startMs": 91390,
+            "endMs": 91830
+          },
+          {
+            "text": "到",
+            "pinyin": "dào",
+            "startMs": 91830,
+            "endMs": 92210
+          },
+          {
+            "text": "几",
+            "pinyin": "jǐ",
+            "startMs": 92210,
+            "endMs": 92530
+          },
+          {
+            "text": "点",
+            "pinyin": "diǎn",
+            "startMs": 92530,
+            "endMs": 92930
+          },
+          {
+            "text": "上",
+            "pinyin": "shàng",
+            "startMs": 92930,
+            "endMs": 93190
+          },
+          {
+            "text": "课",
+            "pinyin": "kè",
+            "startMs": 93190,
+            "endMs": 93530
+          }
+        ]
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 95145,
+        "endMs": 100730,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i11",
+        "startMs": 102265,
+        "endMs": 105190,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i12",
+        "startMs": 106915,
+        "endMs": 126090,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b10-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b10-i02": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    },
+    "b10-i03": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

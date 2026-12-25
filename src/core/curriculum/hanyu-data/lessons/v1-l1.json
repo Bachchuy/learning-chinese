@@ -1,0 +1,1389 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v1/l1",
+    "titleHanzi": "第一课 你好",
+    "titleVi": "Bài 1: Xin chào",
+    "pdfStart": 19,
+    "pdfEnd": 30,
+    "goals": [
+      "Nắm vững lời chào 你好！",
+      "Phân biệt 11 thanh mẫu đầu và 10 vận mẫu cơ bản",
+      "Nhận biết 4 thanh điệu và quy tắc biến điệu thanh 3"
+    ],
+    "blocks": [
+      {
+        "id": "b01",
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc",
+        "sourceHeading": "一 课文 Kèwén Text Bài đọc",
+        "pages": [
+          19
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b01-i01",
+            "page": 19,
+            "speaker": "A",
+            "hanzi": "你好！"
+          },
+          {
+            "id": "b01-i02",
+            "page": 19,
+            "speaker": "B",
+            "hanzi": "你好！",
+            "pinyin": "Nǐ hǎo!"
+          }
+        ]
+      },
+      {
+        "id": "b02",
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "二 生词 Shēngcí New Words Từ mới",
+        "pages": [
+          19,
+          20
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b02-i01",
+            "page": 19,
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "hanViet": "nhĩ",
+            "wordType": "代",
+            "meaning": "anh, chị, bạn, ông, bà..."
+          },
+          {
+            "id": "b02-i02",
+            "page": 19,
+            "hanzi": "好",
+            "pinyin": "hǎo",
+            "hanViet": "hảo",
+            "wordType": "形",
+            "meaning": "tốt, đẹp, hay, ngon...."
+          },
+          {
+            "id": "b02-i03",
+            "page": 19,
+            "hanzi": "你好",
+            "pinyin": "nǐ hǎo",
+            "meaning": "xin chào"
+          },
+          {
+            "id": "b02-i04",
+            "page": 19,
+            "hanzi": "一",
+            "pinyin": "yī",
+            "hanViet": "nhất",
+            "wordType": "数",
+            "meaning": "một"
+          },
+          {
+            "id": "b02-i05",
+            "page": 19,
+            "hanzi": "五",
+            "pinyin": "wǔ",
+            "hanViet": "ngũ",
+            "wordType": "数",
+            "meaning": "năm"
+          },
+          {
+            "id": "b02-i06",
+            "page": 19,
+            "hanzi": "八",
+            "pinyin": "bā",
+            "hanViet": "bát",
+            "wordType": "数",
+            "meaning": "tám"
+          },
+          {
+            "id": "b02-i07",
+            "page": 19,
+            "hanzi": "大",
+            "pinyin": "dà",
+            "hanViet": "đại",
+            "wordType": "形",
+            "meaning": "to, lớn"
+          },
+          {
+            "id": "b02-i08",
+            "page": 19,
+            "hanzi": "不",
+            "pinyin": "bù",
+            "hanViet": "bất",
+            "wordType": "副",
+            "meaning": "không, chẳng"
+          },
+          {
+            "id": "b02-i09",
+            "page": 20,
+            "hanzi": "口",
+            "pinyin": "kǒu",
+            "hanViet": "khẩu",
+            "wordType": "名、量",
+            "meaning": "miệng, nhân khẩu"
+          },
+          {
+            "id": "b02-i10",
+            "page": 20,
+            "hanzi": "白",
+            "pinyin": "bái",
+            "hanViet": "bạch",
+            "wordType": "形",
+            "meaning": "trắng"
+          },
+          {
+            "id": "b02-i11",
+            "page": 20,
+            "hanzi": "女",
+            "pinyin": "nǚ",
+            "hanViet": "nữ",
+            "wordType": "形",
+            "meaning": "nữ, phụ nữ"
+          },
+          {
+            "id": "b02-i12",
+            "page": 20,
+            "hanzi": "马",
+            "pinyin": "mǎ",
+            "hanViet": "mã",
+            "wordType": "名",
+            "meaning": "con ngựa"
+          }
+        ]
+      },
+      {
+        "id": "b03",
+        "kind": "phonetics",
+        "format": "matrix",
+        "title": "Ngữ âm",
+        "sourceHeading": "三 语音 Yǔyīn Phonetics - Ngữ âm",
+        "pages": [
+          20,
+          21
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b03-i01",
+            "page": 20,
+            "hanzi": "声母",
+            "meaning": "Thanh mẫu",
+            "title": "声母"
+          },
+          {
+            "id": "b03-i02",
+            "page": 20,
+            "rows": [
+              [
+                "b",
+                "p",
+                "m",
+                "f"
+              ],
+              [
+                "d",
+                "t",
+                "n",
+                "l"
+              ],
+              [
+                "g",
+                "k",
+                "h",
+                ""
+              ]
+            ]
+          },
+          {
+            "id": "b03-i03",
+            "page": 20,
+            "hanzi": "韵母",
+            "meaning": "Vận mẫu (vần)",
+            "title": "韵母"
+          },
+          {
+            "id": "b03-i04",
+            "page": 20,
+            "rows": [
+              [
+                "a",
+                "o",
+                "e",
+                "i",
+                "u",
+                "ü"
+              ],
+              [
+                "ai",
+                "ei",
+                "ao",
+                "ou",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "id": "b03-i05",
+            "page": 20,
+            "hanzi": "拼音",
+            "meaning": "Ghép âm",
+            "title": "拼音"
+          },
+          {
+            "id": "b03-i06",
+            "page": 20,
+            "rows": [
+              [
+                "",
+                "a",
+                "o",
+                "e",
+                "i",
+                "u",
+                "ü",
+                "ai",
+                "ei",
+                "ao",
+                "ou"
+              ],
+              [
+                "b",
+                "ba",
+                "bo",
+                "",
+                "bi",
+                "bu",
+                "",
+                "bai",
+                "bei",
+                "bao",
+                ""
+              ],
+              [
+                "p",
+                "pa",
+                "po",
+                "",
+                "pi",
+                "pu",
+                "",
+                "pai",
+                "pei",
+                "pao",
+                "pou"
+              ],
+              [
+                "m",
+                "ma",
+                "mo",
+                "me",
+                "mi",
+                "mu",
+                "",
+                "mai",
+                "mei",
+                "mao",
+                "mou"
+              ],
+              [
+                "f",
+                "fa",
+                "fo",
+                "",
+                "",
+                "fu",
+                "",
+                "",
+                "fei",
+                "",
+                "fou"
+              ],
+              [
+                "d",
+                "da",
+                "",
+                "de",
+                "di",
+                "du",
+                "",
+                "dai",
+                "dei",
+                "dao",
+                "dou"
+              ],
+              [
+                "t",
+                "ta",
+                "",
+                "te",
+                "ti",
+                "tu",
+                "",
+                "tai",
+                "",
+                "tao",
+                "tou"
+              ],
+              [
+                "n",
+                "na",
+                "",
+                "ne",
+                "ni",
+                "nu",
+                "nü",
+                "nai",
+                "nei",
+                "nao",
+                "nou"
+              ],
+              [
+                "",
+                "a",
+                "o",
+                "e",
+                "i",
+                "u",
+                "ü",
+                "ai",
+                "ei",
+                "ao",
+                "ou"
+              ],
+              [
+                "l",
+                "la",
+                "",
+                "le",
+                "li",
+                "lu",
+                "lü",
+                "lai",
+                "lei",
+                "lao",
+                "lou"
+              ],
+              [
+                "g",
+                "ga",
+                "",
+                "ge",
+                "",
+                "gu",
+                "",
+                "gai",
+                "gei",
+                "gao",
+                "gou"
+              ],
+              [
+                "k",
+                "ka",
+                "",
+                "ke",
+                "",
+                "ku",
+                "",
+                "kai",
+                "kei",
+                "kao",
+                "kou"
+              ],
+              [
+                "h",
+                "ha",
+                "",
+                "he",
+                "",
+                "hu",
+                "",
+                "hai",
+                "hei",
+                "hao",
+                "hou"
+              ],
+              [
+                "",
+                "",
+                "",
+                "",
+                "yi",
+                "wu",
+                "yu",
+                "",
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "id": "b03-i07",
+            "page": 21,
+            "hanzi": "声调",
+            "meaning": "Thanh điệu",
+            "title": "声调"
+          },
+          {
+            "id": "b03-i08",
+            "page": 21,
+            "rows": [
+              [
+                "第一声",
+                "the 1st tone",
+                "55",
+                "Thanh 1",
+                "ā",
+                "ī",
+                "ū"
+              ],
+              [
+                "第二声",
+                "the 2nd tone",
+                "35",
+                "Thanh 2",
+                "á",
+                "í",
+                "ú"
+              ],
+              [
+                "第三声",
+                "the 3rd tone",
+                "214",
+                "Thanh 3",
+                "ǎ",
+                "ǐ",
+                "ǔ"
+              ],
+              [
+                "第四声",
+                "the 4th tone",
+                "51",
+                "Thanh 4",
+                "à",
+                "ì",
+                "ù"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b04",
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "四 注释 Zhùshì Notes - Chú thích",
+        "pages": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b04-i01",
+            "page": 21,
+            "hanzi": "汉语音节的组成",
+            "explanation": "Cấu tạo của âm tiết trong tiếng Hán.",
+            "title": "汉语音节的组成"
+          },
+          {
+            "id": "b04-i02",
+            "page": 21,
+            "hanzi": "汉语的音节大多数由声母、韵母和声调组成。例如：bà、mā、hǎo 都是音节。音节开头的辅音叫声母。例如：b、m、h。其余的部分是韵母。例如：à、ā、ǎo。现代汉语普通话有 400 多个音节。",
+            "explanation": "Phần lớn âm tiết trong tiếng Hán do thanh mẫu, vận mẫu và thanh điệu tạo thành. Ví dụ: bà, mā, hǎo đều là âm tiết. Phụ âm mở đầu của âm tiết gọi là thanh mẫu. Ví dụ: (b, m, h). Phần còn lại là vận mẫu. Ví dụ: (à, ā, ǎo). Tiếng phổ thông Hán ngữ hiện đại có hơn 400 âm tiết."
+          },
+          {
+            "id": "b04-i03",
+            "page": 21,
+            "hanzi": "发音要领",
+            "explanation": "Cách phát âm",
+            "title": "发音要领"
+          },
+          {
+            "id": "b04-i04",
+            "page": 21,
+            "hanzi": "声母",
+            "explanation": "Thanh mẫu：b p m f d t n l g k h",
+            "title": "声母"
+          },
+          {
+            "id": "b04-i05",
+            "page": 21,
+            "hanzi": "双唇阻，不送气，清塞音。双唇紧闭，口腔充满气息，猛开双唇，使气流爆发而出，通称“不送气”。声带不振动。",
+            "pinyin": "b [p] b [p]",
+            "explanation": "Âm 2 môi tắc, trong, không bật hơi, hai môi khép chặt, khoang miệng chứa đầy hơi, hai môi bật mở nhanh khiến luồng hơi bên trong bật ra ngoài, thường gọi là âm \"không bật hơi\". Dây thanh không rung."
+          },
+          {
+            "id": "b04-i06",
+            "page": 22,
+            "hanzi": "双唇阻，送气，清塞音。发音部位和 b 一样，气流用力喷出，通称“送气”。声带不振动。",
+            "pinyin": "p [p‘]",
+            "explanation": "Âm 2 môi, tắc trong, bật hơi. Vị trí phát âm giống như b, luồng hơi bị lực ép đẩy ra ngoài, thường gọi là \"bật hơi\". Dây thanh không rung."
+          },
+          {
+            "id": "b04-i07",
+            "page": 22,
+            "hanzi": "双唇阻，不送气，鼻音，双唇紧闭，软腭、小舌下垂，气流从鼻腔出来。声带振动。",
+            "pinyin": "m [m]",
+            "explanation": "Âm 2 môi mũi, không bật hơi, hai môi khép. Khi phát âm, hai môi khép, ngạc mềm và lưỡi con hạ xuống, luồng khí theo khoang mũi ra ngoài. Dây thanh rung."
+          },
+          {
+            "id": "b04-i08",
+            "page": 22,
+            "hanzi": "唇齿音，清擦音。上齿接触下唇，气流从中间摩擦而出。声带不振动。",
+            "pinyin": "f [f]",
+            "explanation": "Âm môi răng, xát trong. Răng trên tiếp xúc với môi dưới, luồng hơi ma sát thoát ra ngoài. Dây thanh không rung."
+          },
+          {
+            "id": "b04-i09",
+            "page": 23,
+            "hanzi": "舌尖阻，不送气，清塞音。舌尖顶上齿龈，口腔充满气息，猛把舌尖移下，使气流爆发而出。声带不振动。",
+            "pinyin": "d [t]",
+            "explanation": "Âm đầu lưỡi, tắc trong, không bật hơi. Khi phát âm, đầu lưỡi chạm vào chân răng trên, khoang miệng trữ hơi rồi đầu lưỡi hạ xuống thật nhanh khiến luồng hơi đột ngột ra ngoài. Dây thanh không rung."
+          },
+          {
+            "id": "b04-i10",
+            "page": 23,
+            "hanzi": "舌尖阻，送气，清塞音。发音部位和 d 一样，气流从口腔爆发而出时要送气。声带不振动。",
+            "pinyin": "t [t‘]",
+            "explanation": "Âm đầu lưỡi, tắc trong, bật hơi. Vị trí phát âm giống như âm d, khi luồng hơi từ miệng đột ngột bật ra, cần đẩy mạnh hơi ra. Dây thanh không rung."
+          },
+          {
+            "id": "b04-i11",
+            "page": 23,
+            "hanzi": "舌尖阻，鼻音。舌尖顶上齿龈、软腭，小舌下垂，鼻腔打开，声带振动。",
+            "pinyin": "n [n]",
+            "explanation": "Âm đầu lưỡi, mũi. Khi phát âm đầu lưỡi chạm vào lợi trên, ngạc mềm và lưỡi con hạ xuống, khoang mũi mở. Dây thanh rung."
+          },
+          {
+            "id": "b04-i12",
+            "page": 23,
+            "hanzi": "舌尖阻，边音。舌尖顶上齿龈，比 n 稍后，气流从舌前部两边出来。声带振动。",
+            "pinyin": "l [l]",
+            "explanation": "Âm bên, đầu lưỡi, mũi. Khi phát âm đầu lưỡi chạm vào lợi trên, so với âm n lùi về phía sau nhiều hơn, luồng hơi theo hai bên đầu lưỡi ra ngoài. Dây thanh rung."
+          },
+          {
+            "id": "b04-i13",
+            "page": 24,
+            "hanzi": "舌根音，不送气，清塞音。舌根顶住软腭，猛使舌根离开软腭，使气流爆发而出。声带不振动。",
+            "pinyin": "g [k]",
+            "explanation": "Âm cuống lưỡi, trong tắc, không bật hơi. Khi phát âm, phần cuống lưỡi nâng cao sát ngạc mềm. Sau khi trữ hơi, hạ nhanh phần cuống lưỡi xuống để cho hơi bật ra ngoài một cách đột ngột. Dây thanh không rung."
+          },
+          {
+            "id": "b04-i14",
+            "page": 24,
+            "hanzi": "舌根阻，送气，清塞音。发音部位和 g 一样，气流从口腔中爆发而出时要送气。声带不振动。",
+            "pinyin": "k [k‘]",
+            "explanation": "Âm cuống lưỡi, tắc trong, bật hơi. Khi phát âm, bộ vị cấu âm giống như âm g. Khi luồng hơi từ trong khoang miệng bật ra đột ngột, cần đưa hơi mạnh. Dây thanh không rung."
+          },
+          {
+            "id": "b04-i15",
+            "page": 24,
+            "hanzi": "舌根阻，清擦音。舌根接近软腭，气流从中间摩擦而出。声带不振动。",
+            "pinyin": "h [x]",
+            "explanation": "Âm cuống lưỡi, xát trong. Khi phát âm, cuống lưỡi tiếp cận với ngạc mềm, luồng hơi từ khoang giữa ma sát đi ra. Dây thanh không rung."
+          },
+          {
+            "id": "b04-i16",
+            "page": 24,
+            "hanzi": "单韵母",
+            "explanation": "Vận mẫu đơn: a o e i u ü",
+            "title": "单韵母"
+          },
+          {
+            "id": "b04-i17",
+            "page": 24,
+            "hanzi": "开口度最大，舌位最低，唇不圆。",
+            "pinyin": "a [A]",
+            "explanation": "Miệng mở rộng, lưỡi ở vị trí thấp nhất, môi không tròn."
+          },
+          {
+            "id": "b04-i18",
+            "page": 24,
+            "hanzi": "开口度中等，舌位半高、偏后，圆唇。",
+            "pinyin": "o [o] o [o]",
+            "explanation": "Độ mở miệng vừa phải, lưỡi hơi cao, lùi về phía sau, môi tròn."
+          },
+          {
+            "id": "b04-i19",
+            "page": 25,
+            "hanzi": "开口度中等，舌位半高、偏后，唇不圆。",
+            "pinyin": "e [ɤ]",
+            "explanation": "Độ mở miệng vừa phải, lưỡi hơi cao, lùi về phía sau, môi không tròn."
+          },
+          {
+            "id": "b04-i20",
+            "page": 25,
+            "hanzi": "开口度最小，唇扁平，舌位高、偏前。",
+            "pinyin": "i [i]",
+            "explanation": "Miệng hé, môi dẹt, lưỡi ở vị trí cao, tiến về phía trước."
+          },
+          {
+            "id": "b04-i21",
+            "page": 25,
+            "hanzi": "开口度最小，唇最圆，舌位高、偏后。",
+            "pinyin": "u [u]",
+            "explanation": "Miệng hé, môi tròn, lưỡi ở vị trí cao, nghiêng về phía sau."
+          },
+          {
+            "id": "b04-i22",
+            "page": 25,
+            "hanzi": "舌位与 i 相同，但要圆唇，口形与发 u 相近。",
+            "pinyin": "ü [y]",
+            "explanation": "Vị trí lưỡi cũng giống như i, nhưng cần môi tròn, độ mở của miệng gần giống như khi phát âm u."
+          },
+          {
+            "id": "b04-i23",
+            "page": 25,
+            "hanzi": "复韵母",
+            "explanation": "Vận mẫu ghép: ai ei ao ou",
+            "title": "复韵母"
+          },
+          {
+            "id": "b04-i24",
+            "page": 25,
+            "rows": [
+              [
+                "ai[ai]",
+                "ei[ei]",
+                "ao[ɑo]",
+                "ou[ou]"
+              ]
+            ]
+          },
+          {
+            "id": "b04-i25",
+            "page": 25,
+            "hanzi": "复合韵母 ai 中的 a 受后面的 i 的影响，读作 [a]，舌位比 [A] 偏前，其它与 [A] 相同。 ei 中的 e 读作 [e]。\nao 中的 a 受后面的 o 的影响，读作 [ɑ]。",
+            "pinyin": "ai ei, ao",
+            "explanation": "Vì có i nên a trong vận mẫu ghép ai đọc là [a], vị trí lưỡi so với [A] hơi lệch về phía trước, các trường hợp còn lại đọc là [A]. e trong ei đọc thành [e]\nVì có o nên a trong ao đọc thành [ɑ]."
+          },
+          {
+            "id": "b04-i26",
+            "page": 26,
+            "hanzi": "书写规则",
+            "explanation": "Quy tắc viết",
+            "title": "书写规则"
+          },
+          {
+            "id": "b04-i27",
+            "page": 26,
+            "hanzi": "i、u、ü 都可自成音节。自成音节时分别写成 yi、wu、yu。",
+            "explanation": "i, u, ü có thể tự biến thành âm tiết. Khi đó chúng lần lượt viết thành yi、wu và yu."
+          },
+          {
+            "id": "b04-i28",
+            "page": 26,
+            "hanzi": "声调",
+            "explanation": "Thanh điệu",
+            "title": "声调"
+          },
+          {
+            "id": "b04-i29",
+            "page": 26,
+            "hanzi": "汉语普通话有四个基本声调，分别用声调符号：ˉ（第一声）、ˊ（第二声）、ˇ（第三声）、ˋ（第四声）。声调不同，表达的意义不同。例如：",
+            "explanation": "Tiếng Hán phổ thông có bốn thanh điệu cơ bản. Kí hiệu của các thanh là:\nˉ (Thanh một), ˊ (thanh hai), ˇ (thanh ba), ˋ (thanh tư)\nThanh điệu khác nhau thì ý nghĩa biểu đạt cũng khác nhau. Ví dụ:"
+          },
+          {
+            "id": "b04-i30",
+            "page": 26,
+            "rows": [
+              [
+                "bā (eight)",
+                "bá (pull)",
+                "bǎ (target)",
+                "bà (dad)"
+              ],
+              [
+                "mā (mum)",
+                "má (numb)",
+                "mǎ (horse)",
+                "mà (scold)"
+              ],
+              [
+                "yī (one)",
+                "yí (move)",
+                "yǐ (chair)",
+                "yì (a hundred million)"
+              ]
+            ]
+          },
+          {
+            "id": "b04-i31",
+            "page": 26,
+            "hanzi": "声调符号要标在主要元音上。元音 i 上有调号时，要去掉 i 的点。如：nǐ、bǐ。一个音节的韵母有两个或两个以上的元音时，声调符号要标在开口度最大的元音上，如：hǎo、mèi、lóu。",
+            "explanation": "Kí hiệu thanh điệu viết trên nguyên âm chính. Khi nguyên âm i mang thanh điệu phải bỏ dấu chấm ở trên i đi.Ví dụ: nǐ, bǐ. Khi vận mẫu của một âm tiết có hai hoặc hơn hai nguyên âm thì kí hiệu thanh điệu phải được viết ngay trên nguyên âm có độ mở của cửa miệng lớn nhất. Ví dụ: hǎo, mèi, lóu.",
+            "rows": [
+              [
+                "bā",
+                "bá",
+                "bǎ",
+                "bà"
+              ],
+              [
+                "八",
+                "拔",
+                "靶",
+                "爸"
+              ],
+              [
+                "eight",
+                "to pull",
+                "target",
+                "dad"
+              ],
+              [
+                "tám",
+                "nhổ",
+                "bia",
+                "bố"
+              ]
+            ]
+          },
+          {
+            "id": "b04-i32",
+            "page": 27,
+            "hanzi": "变调",
+            "explanation": "Biến điệu",
+            "title": "变调"
+          },
+          {
+            "id": "b04-i33",
+            "page": 27,
+            "hanzi": "两个第三声音节连读时，前一个要读成第二声。例如：",
+            "explanation": "Khi hai âm tiết mang thanh 3 liền nhau, thì thanh ba thứ nhất đọc thành thanh 2. Ví dụ:"
+          },
+          {
+            "id": "b04-i34",
+            "page": 27,
+            "pinyin": "nǐ hǎo → ní hǎo"
+          },
+          {
+            "id": "b04-i35",
+            "page": 27,
+            "hanzi": "音节和汉字",
+            "explanation": "Âm tiết và chữ Hán.",
+            "title": "音节和汉字"
+          },
+          {
+            "id": "b04-i36",
+            "page": 27,
+            "hanzi": "汉字是汉语的书写符号。每个音节可以写成一个或若干个汉字。例如：",
+            "explanation": "Chữ Hán là hình thức văn tự của tiếng Hán, mỗi âm tiết có thể được viết bởi một hoặc nhiều chữ Hán. Ví dụ:"
+          },
+          {
+            "id": "b04-i37",
+            "page": 27,
+            "rows": [
+              [
+                "bā 八",
+                "bá 拔",
+                "bǎ 靶",
+                "bà 爸"
+              ],
+              [
+                "mā 妈",
+                "má 麻",
+                "mǎ 马",
+                "mà 骂"
+              ],
+              [
+                "yī 一",
+                "yí 移",
+                "yǐ 椅",
+                "yì 亿"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b05",
+        "kind": "exercises",
+        "format": "other",
+        "title": "Luyện tập",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "pages": [
+          28,
+          29
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b05-i01",
+            "page": 28,
+            "hanzi": "声调",
+            "prompt": "声调 — Thanh điệu"
+          },
+          {
+            "id": "b05-i02",
+            "page": 28,
+            "rows": [
+              [
+                "yī",
+                "yí",
+                "yǐ",
+                "yì",
+                "yī",
+                "一"
+              ],
+              [
+                "wū",
+                "wú",
+                "wǔ",
+                "wù",
+                "wǔ",
+                "五"
+              ],
+              [
+                "yū",
+                "yú",
+                "yǔ",
+                "yù",
+                "yú",
+                ""
+              ],
+              [
+                "bā",
+                "bá",
+                "bǎ",
+                "bà",
+                "bā",
+                "八"
+              ],
+              [
+                "dā",
+                "dá",
+                "dǎ",
+                "dà",
+                "dà",
+                "大"
+              ],
+              [
+                "bū",
+                "bú",
+                "bǔ",
+                "bù",
+                "bù",
+                "不"
+              ],
+              [
+                "nǖ",
+                "nǘ",
+                "nǚ",
+                "nǜ",
+                "nǚ",
+                "女"
+              ],
+              [
+                "kōu",
+                "kóu",
+                "kǒu",
+                "kòu",
+                "kǒu",
+                "口"
+              ],
+              [
+                "bāi",
+                "bái",
+                "bǎi",
+                "bài",
+                "bái",
+                "白"
+              ],
+              [
+                "hēi",
+                "héi",
+                "hěi",
+                "hèi",
+                "hēi",
+                ""
+              ],
+              [
+                "mā",
+                "má",
+                "mǎ",
+                "mà",
+                "mǎ",
+                "马"
+              ],
+              [
+                "nī",
+                "ní",
+                "nǐ",
+                "nì",
+                "nǐ",
+                "你"
+              ],
+              [
+                "hāo",
+                "háo",
+                "hǎo",
+                "hào",
+                "hǎo",
+                "好"
+              ]
+            ]
+          },
+          {
+            "id": "b05-i03",
+            "page": 28,
+            "hanzi": "变调",
+            "prompt": "变调 — Biến điệu"
+          },
+          {
+            "id": "b05-i04",
+            "page": 28,
+            "rows": [
+              [
+                "nǐ hǎo",
+                "měihǎo",
+                "wǔ bǎi",
+                "Běihǎi"
+              ],
+              [
+                "gěi nǐ",
+                "yǔfǎ",
+                "kěyǐ",
+                "fǔdǎo"
+              ]
+            ]
+          },
+          {
+            "id": "b05-i05",
+            "page": 28,
+            "hanzi": "辨音",
+            "prompt": "辨音 — Phân biệt âm"
+          },
+          {
+            "id": "b05-i06",
+            "page": 28,
+            "hanzi": "辨别声母",
+            "prompt": "辨别声母 — Phân biệt thanh mẫu"
+          },
+          {
+            "id": "b05-i07",
+            "page": 28,
+            "rows": [
+              [
+                "ba",
+                "pa",
+                "da",
+                "ta",
+                "ga",
+                "ka"
+              ],
+              [
+                "bu",
+                "pu",
+                "du",
+                "tu",
+                "gu",
+                "ku"
+              ],
+              [
+                "bai",
+                "pai",
+                "dai",
+                "tai",
+                "gai",
+                "kai"
+              ],
+              [
+                "bao",
+                "pao",
+                "dou",
+                "tou",
+                "gao",
+                "kao"
+              ]
+            ]
+          },
+          {
+            "id": "b05-i08",
+            "page": 29,
+            "hanzi": "辨别韵母",
+            "prompt": "辨别韵母 — Phân biệt vận mẫu"
+          },
+          {
+            "id": "b05-i09",
+            "page": 29,
+            "rows": [
+              [
+                "ba",
+                "bo",
+                "he",
+                "fo"
+              ],
+              [
+                "pa",
+                "po",
+                "ne",
+                "mo"
+              ],
+              [
+                "ma",
+                "mo",
+                "de",
+                "bo"
+              ],
+              [
+                "fa",
+                "fo",
+                "ke",
+                "po"
+              ],
+              [
+                "bai",
+                "bei",
+                "pao",
+                "pou"
+              ],
+              [
+                "mai",
+                "mei",
+                "hao",
+                "hou"
+              ],
+              [
+                "gai",
+                "gei",
+                "kao",
+                "kou"
+              ],
+              [
+                "hai",
+                "hei",
+                "gao",
+                "gou"
+              ]
+            ]
+          },
+          {
+            "id": "b05-i10",
+            "page": 29,
+            "hanzi": "辨音辨调",
+            "prompt": "辨音辨调 — Phân biệt âm, thanh điệu"
+          },
+          {
+            "id": "b05-i11",
+            "page": 29,
+            "rows": [
+              [
+                "bā",
+                "pà",
+                "dà",
+                "tā",
+                "hé",
+                "fó",
+                "gē",
+                "kè"
+              ],
+              [
+                "bǐ",
+                "pí",
+                "dé",
+                "tè",
+                "hòu",
+                "fǒu",
+                "gū",
+                "kǔ"
+              ],
+              [
+                "bù",
+                "pù",
+                "dì",
+                "tì",
+                "hēi",
+                "fēi",
+                "gǎi",
+                "kǎi"
+              ],
+              [
+                "bái",
+                "pái",
+                "dú",
+                "tú",
+                "hù",
+                "fù",
+                "gěi",
+                "děi"
+              ],
+              [
+                "běi",
+                "péi",
+                "dài",
+                "tài",
+                "hā",
+                "fā",
+                "gǒu",
+                "kǒu"
+              ]
+            ]
+          },
+          {
+            "id": "b05-i12",
+            "page": 29,
+            "hanzi": "认读",
+            "prompt": "认读 — Nhận mặt chữ và đọc"
+          },
+          {
+            "id": "b05-i13",
+            "page": 29,
+            "rows": [
+              [
+                "yī hào",
+                "bā hào",
+                "nǐ hǎo",
+                "bù hǎo"
+              ],
+              [
+                "dà mǎ",
+                "bái mǎ",
+                "dìtú",
+                "yìtú"
+              ],
+              [
+                "dàitóu",
+                "tái tóu",
+                "dà lóu",
+                "tǎlóu"
+              ],
+              [
+                "kèfú",
+                "kèkǔ",
+                "dà yú",
+                "dà yǔ"
+              ],
+              [
+                "yǔfǎ",
+                "lǐ fà",
+                "měihǎo",
+                "méi lái"
+              ]
+            ]
+          },
+          {
+            "id": "b05-i14",
+            "page": 29,
+            "hanzi": "一 五 八 不 口 白 马 大 女 你 好",
+            "rows": [
+              [
+                "一",
+                "五",
+                "八",
+                "不",
+                "口",
+                "白",
+                "马",
+                "大",
+                "女",
+                "你",
+                "好"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b06",
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "5 写汉字 Learn to write Tập viết chữ Hán",
+        "pages": [
+          30
+        ],
+        "origin": "source",
+        "items": [
+          {
+            "id": "b06-i01",
+            "page": 30,
+            "hanzi": "一"
+          },
+          {
+            "id": "b06-i02",
+            "page": 30,
+            "hanzi": "八"
+          },
+          {
+            "id": "b06-i03",
+            "page": 30,
+            "hanzi": "五"
+          },
+          {
+            "id": "b06-i04",
+            "page": 30,
+            "hanzi": "不"
+          },
+          {
+            "id": "b06-i05",
+            "page": 30,
+            "hanzi": "大"
+          },
+          {
+            "id": "b06-i06",
+            "page": 30,
+            "hanzi": "口"
+          },
+          {
+            "id": "b06-i07",
+            "page": 30,
+            "hanzi": "白"
+          },
+          {
+            "id": "b06-i08",
+            "page": 30,
+            "hanzi": "女"
+          },
+          {
+            "id": "b06-i09",
+            "page": 30,
+            "hanzi": "你"
+          },
+          {
+            "id": "b06-i10",
+            "page": 30,
+            "hanzi": "好"
+          },
+          {
+            "id": "b06-i11",
+            "page": 30,
+            "hanzi": "马"
+          }
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 19,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 20,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 21,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 22,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 23,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 24,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 25,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 26,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 27,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 28,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 29,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 30,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v1/l1",
+    "sourceSha256": "88e797861e8a11dd4c6ca052b7b9f88ea2c2c21ac1528c81238860cbdb6d1bab",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 23895,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 15205,
+        "endMs": 15950,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 17265,
+        "endMs": 18000,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {},
+  "notes": {},
+  "approvals": {}
+}

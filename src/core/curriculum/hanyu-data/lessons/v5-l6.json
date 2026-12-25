@@ -1,0 +1,2409 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v5/l6",
+    "titleHanzi": "第六课 吃葡萄",
+    "titleVi": "Bài 6: Ăn nho",
+    "pdfStart": 80,
+    "pdfEnd": 91,
+    "goals": [],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Bài đọc",
+        "sourceHeading": "课文 Kèwén",
+        "origin": "source",
+        "items": [
+          {
+            "page": 80,
+            "hanzi": "我家院子里有一棵葡萄树，几年来一直半死不活的。不料，去年竟然长出了许多叶子，还结了许多葡萄。当秋天到来的时候，那一串串紫红色的葡萄，看了真让人高兴。摘下来一尝，特别甜，就想送一些给别人尝尝，大家也分享一下我收获的喜悦。",
+            "meaning": "Trong sân nhà tôi có một cây nho, mấy năm nay cứ sống dở chết dở. Chẳng ngờ, năm ngoái lại mọc rất nhiều lá, lại còn ra rất nhiều quả nho. Khi mùa thu đến, từng chùm nho màu tím đỏ ấy nhìn thấy thật khiến người ta vui mừng. Hái xuống nếm thử, vị đặc biệt ngọt, liền muốn biếu một ít cho người khác nếm thử, để mọi người cùng chia sẻ niềm vui thu hoạch của tôi.",
+            "prompt": "",
+            "answerSource": "none",
+            "id": "b01-i01",
+            "pinyin": "Wǒ jiā yuànzi li yǒu yì kē pútáo shù, jǐ nián lái yìzhí bàn sǐ bù huó de. Búliào, qùnián jìngrán zhǎngchū le xǔduō yèzi, hái jié le xǔduō pútáo. Dāng qiūtiān dàolái de shíhou, nà yí chuànchuàn zǐhóngsè de pútáo, kàn le zhēn ràng rén gāoxìng. Zhāi xiàlái yì cháng, tèbié tián, jiù xiǎng sòng yìxiē gěi biérén chángchang, dàjiā yě fēnxiǎng yíxià wǒ shōuhuò de xǐyuè."
+          },
+          {
+            "page": 80,
+            "hanzi": "我把葡萄送给一个做生意的朋友。他接过去，用两个手指捏了一颗送进嘴里，说，好吃，好吃，接着就问：“多少钱一斤？”我说不要钱，只是想请他尝尝。他不愿意，说不能白吃，坚持要付钱。没办法，我只好收下了他的钱。",
+            "meaning": "Tôi đem nho biếu một người bạn làm ăn kinh doanh. Anh ấy nhận lấy, dùng hai ngón tay nhón lấy một quả bỏ vào miệng, nói, ngon, ngon, tiếp theo liền hỏi: \"Bao nhiêu tiền một cân?\" Tôi nói không lấy tiền, chỉ muốn mời anh ấy nếm thử. Anh ấy không chịu, nói không thể ăn chùa, kiên quyết đòi trả tiền. Hết cách, đành phải nhận lấy tiền của anh ấy.",
+            "prompt": "",
+            "answerSource": "none",
+            "id": "b01-i02",
+            "pinyin": "Wǒ bǎ pútáo sònggěi yí ge zuò shēngyi de péngyou. Tā jiē guòqù, yòng liǎng ge shǒuzhǐ niē le yì kē sòngjìn zuǐ li, shuō, hǎochī, hǎochī, jiēzhe jiù wèn: “Duōshao qián yì jīn?” Wǒ shuō bú yào qián, zhǐshì xiǎng qǐng tā chángchang. Tā bú yuànyì, shuō bù néng bái chī, jiānchí yào fù qián. Méi bànfǎ, wǒ zhǐhǎo shōuxià le tā de qián."
+          },
+          {
+            "page": 81,
+            "hanzi": "我把葡萄送给一位领导。他接过我的葡萄后一直注视着我，然后低声问：“你有什么事要办吗？”我告诉他，我没有什么事，只是想让他尝尝这棵老树结的新葡萄。他吃了我的葡萄，但是从他脸上的表情看得出来，他并不相信我的话。",
+            "meaning": "Tôi đem nho biếu một vị lãnh đạo. Sau khi nhận lấy quả nho của tôi, ông ấy vẫn nhìn chằm chằm vào tôi, sau đó hạ giọng hỏi: \"Cậu có việc gì cần nhờ à?\" Tôi nói với ông ấy rằng tôi không có việc gì cả, chỉ là muốn ông ấy nếm thử mấy quả nho mới do cây già này kết ra. Ông ấy đã ăn nho của tôi, nhưng nhìn từ biểu cảm trên khuôn mặt ông ấy có thể nhận ra, ông ấy không tin lời tôi.",
+            "prompt": "",
+            "answerSource": "none",
+            "id": "b01-i03",
+            "pinyin": "Wǒ bǎ pútáo sònggěi yí wèi lǐngdǎo. Tā jiēguò wǒ de pútáo hòu yìzhí zhùshìzhe wǒ, ránhòu dīshēng wèn: “Nǐ yǒu shénme shì yào bàn ma?” Wǒ gàosu tā, wǒ méiyǒu shénme shì, zhǐshì xiǎng ràng tā chángchang zhè kē lǎo shù jiē de xīn pútáo. Tā chī le wǒ de pútáo, dànshì cóng tā liǎn shang de biǎoqíng kàn de chūlái, tā bìng bù xiāngxìn wǒ de huà."
+          },
+          {
+            "page": 81,
+            "hanzi": "我把葡萄送给漂亮的女邻居。她感到有些意外，她的丈夫更是一脸的警惕。我很尴尬，忙说这是从自己家的葡萄树上摘下来的，很甜，很好吃，想请大家尝尝。那男的像吃毒药一样吃了一颗。没想到，那天晚上他们家就传来了吵架声。",
+            "meaning": "Tôi đem nho biếu cô hàng xóm xinh đẹp. Cô ấy cảm thấy hơi bất ngờ, chồng cô ấy lại càng lộ rõ vẻ cảnh giác. Tôi rất ngượng ngùng, vội nói đây là hái từ cây nho nhà mình, rất ngọt, rất ngon, muốn mời mọi người nếm thử. Người đàn ông đó ăn một quả giống như uống thuốc độc vậy. Không ngờ, tối hôm đó nhà họ đã vang lên tiếng cãi nhau.",
+            "prompt": "",
+            "answerSource": "none",
+            "id": "b01-i04",
+            "pinyin": "Wǒ bǎ pútáo sònggěi piàoliang de nǚ línjū. Tā gǎndào yǒuxiē yìwài, tā de zhàngfu gèng shì yì liǎn de jǐngtì. Wǒ hěn gāngà, máng shuō zhè shì cóng zìjǐ jiā de pútáo shù shang zhāi xiàlái de, hěn tián, hěn hǎochī, xiǎng qǐng dàjiā chángchang. Nà nán de xiàng chī dúyào yíyàng chī le yì kē. Méi xiǎngdào, nà tiān wǎnshang tāmen jiā jiù chuánlái le chǎojià shēng."
+          },
+          {
+            "page": 81,
+            "hanzi": "我把葡萄送给隔壁的一个小孩儿。他吃了还想吃，脸上露出甜甜的笑，嘴里也甜甜地说着：“这种葡萄好甜啊，谢谢叔叔。”然后一蹦一跳地把葡萄拿走了。",
+            "meaning": "Tôi đem nho biếu đứa trẻ hàng xóm. Nó ăn xong lại muốn ăn nữa, trên mặt lộ ra nụ cười ngọt ngào, miệng cũng ngọt ngào nói: \"Loại nho này ngọt quá ạ, cảm ơn chú.\" Sau đó nhảy chân sáo cầm nho đi mất.",
+            "prompt": "",
+            "answerSource": "none",
+            "id": "b01-i05",
+            "pinyin": "Wǒ bǎ pútáo sònggěi gébì de yí ge xiǎoháir. Tā chī le hái xiǎng chī, liǎn shang lùchū tiántián de xiào, zuǐ li yě tiántián de shuōzhe: “Zhè zhǒng pútáo hǎo tián a, xièxie shūshu.” Ránhòu yí bèng yí tiào de bǎ pútáo názǒu le."
+          },
+          {
+            "page": 81,
+            "hanzi": "我很高兴，我终于找到了一个人，一个真正吃葡萄的人。",
+            "meaning": "Tôi rất vui, tôi cuối cùng đã tìm được một người, một người thực sự ăn nho.",
+            "prompt": "",
+            "answerSource": "none",
+            "id": "b01-i06",
+            "pinyin": "Wǒ hěn gāoxìng, wǒ zhōngyú zhǎodào le yí ge rén, yí ge zhēnzhèng chī pútáo de rén."
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          80,
+          81
+        ]
+      },
+      {
+        "kind": "comprehension",
+        "format": "comprehension",
+        "title": "Trả lời câu hỏi theo nội dung bài đọc",
+        "sourceHeading": "回答课文问题 Answer the questions according to the text",
+        "origin": "source",
+        "instructions": "Trả lời câu hỏi theo nội dung bài đọc",
+        "items": [
+          {
+            "page": 81,
+            "prompt": "作者为什么要把葡萄送给别人吃？",
+            "answerSource": "model-suggested",
+            "id": "b02-i01",
+            "answer": [
+              "因为葡萄树意外结了很多又甜又好吃的葡萄，作者想和别人分享收获的喜悦。"
+            ]
+          },
+          {
+            "page": 81,
+            "prompt": "作者送的第一个是什么人？他是什么态度？",
+            "answerSource": "model-suggested",
+            "id": "b02-i02",
+            "answer": [
+              "第一个是做生意的朋友。他觉得葡萄好吃，却坚持付钱，不肯白吃。"
+            ]
+          },
+          {
+            "page": 81,
+            "prompt": "作者送的第二个是什么人？他为什么问“你有什么事要办吗？”",
+            "answerSource": "model-suggested",
+            "id": "b02-i03",
+            "answer": [
+              "第二个是一位领导。他以为作者送葡萄是有事求他，所以那样问。"
+            ]
+          },
+          {
+            "page": 81,
+            "prompt": "作者送的第三个是什么人？他们为什么吵架？",
+            "answerSource": "model-suggested",
+            "id": "b02-i04",
+            "answer": [
+              "第三个是漂亮的女邻居。她的丈夫对作者的好意十分警惕，课文暗示夫妻因误会而争吵。"
+            ]
+          },
+          {
+            "page": 81,
+            "prompt": "作者送的第四个是什么人？他是什么态度？",
+            "answerSource": "model-suggested",
+            "id": "b02-i05",
+            "answer": [
+              "第四个是隔壁的小孩儿。他很喜欢葡萄，真诚地道谢，高兴地拿走了葡萄。"
+            ]
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          81
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí New Words",
+        "origin": "source",
+        "items": [
+          {
+            "page": 81,
+            "hanzi": "葡萄",
+            "pinyin": "pútao",
+            "hanViet": "bồ đào",
+            "wordType": "名",
+            "meaning": "nho, quả nho",
+            "id": "b03-i01"
+          },
+          {
+            "page": 81,
+            "hanzi": "来",
+            "pinyin": "lái",
+            "hanViet": "lai",
+            "wordType": "助",
+            "meaning": "đến nay",
+            "id": "b03-i02"
+          },
+          {
+            "page": 82,
+            "hanzi": "半死不活",
+            "pinyin": "bàn sǐ bù huó",
+            "hanViet": "bán tử bất hoạt",
+            "meaning": "sống dở chết dở",
+            "id": "b03-i03"
+          },
+          {
+            "page": 82,
+            "hanzi": "不料",
+            "pinyin": "búliào",
+            "hanViet": "bất liệu",
+            "wordType": "连",
+            "meaning": "không ngờ, chẳng dè",
+            "id": "b03-i04"
+          },
+          {
+            "page": 82,
+            "hanzi": "竟然",
+            "pinyin": "jìngrán",
+            "hanViet": "cảnh nhiên",
+            "wordType": "副",
+            "meaning": "vậy mà, mà",
+            "id": "b03-i05"
+          },
+          {
+            "page": 82,
+            "hanzi": "许多",
+            "pinyin": "xǔduō",
+            "hanViet": "hứa đa",
+            "wordType": "数",
+            "meaning": "nhiều, rất nhiều",
+            "id": "b03-i06"
+          },
+          {
+            "page": 82,
+            "hanzi": "叶子",
+            "pinyin": "yèzi",
+            "hanViet": "diệp tử",
+            "wordType": "名",
+            "meaning": "lá",
+            "id": "b03-i07"
+          },
+          {
+            "page": 82,
+            "hanzi": "当",
+            "pinyin": "dāng",
+            "hanViet": "đương",
+            "wordType": "介",
+            "meaning": "đang, đương",
+            "id": "b03-i08"
+          },
+          {
+            "page": 82,
+            "hanzi": "熟",
+            "pinyin": "shú",
+            "hanViet": "thục",
+            "wordType": "形",
+            "meaning": "chín",
+            "id": "b03-i09"
+          },
+          {
+            "page": 82,
+            "hanzi": "串",
+            "pinyin": "chuàn",
+            "hanViet": "xuyên",
+            "wordType": "量",
+            "meaning": "xuyên, xâu, chuỗi, chùm",
+            "id": "b03-i10"
+          },
+          {
+            "page": 82,
+            "hanzi": "紫",
+            "pinyin": "zǐ",
+            "hanViet": "tử",
+            "wordType": "形",
+            "meaning": "tía, tím",
+            "id": "b03-i11"
+          },
+          {
+            "page": 82,
+            "hanzi": "摘",
+            "pinyin": "zhāi",
+            "hanViet": "trích",
+            "wordType": "动",
+            "meaning": "hái, bẻ, ngắt",
+            "id": "b03-i12"
+          },
+          {
+            "page": 82,
+            "hanzi": "分享",
+            "pinyin": "fēnxiǎng",
+            "hanViet": "phân hưởng",
+            "wordType": "动",
+            "meaning": "cùng hưởng",
+            "id": "b03-i13"
+          },
+          {
+            "page": 82,
+            "hanzi": "收获",
+            "pinyin": "shōuhuò",
+            "hanViet": "thu hoạch",
+            "wordType": "名、动",
+            "meaning": "thu hoạch, mùa gặt",
+            "id": "b03-i14"
+          },
+          {
+            "page": 82,
+            "hanzi": "喜悦",
+            "pinyin": "xǐyuè",
+            "hanViet": "hỉ duyệt",
+            "wordType": "形",
+            "meaning": "vui vẻ, thích thú",
+            "id": "b03-i15"
+          },
+          {
+            "page": 82,
+            "hanzi": "生意",
+            "pinyin": "shēngyi",
+            "hanViet": "sinh ý",
+            "wordType": "名",
+            "meaning": "buôn bán, kinh doanh",
+            "id": "b03-i16"
+          },
+          {
+            "page": 82,
+            "hanzi": "手指",
+            "pinyin": "shǒuzhǐ",
+            "hanViet": "thủ chỉ",
+            "wordType": "名",
+            "meaning": "ngón tay",
+            "id": "b03-i17"
+          },
+          {
+            "page": 82,
+            "hanzi": "捏",
+            "pinyin": "niē",
+            "hanViet": "niết",
+            "wordType": "动",
+            "meaning": "nặn, cấu, véo, bóp",
+            "id": "b03-i18"
+          },
+          {
+            "page": 82,
+            "hanzi": "嘴",
+            "pinyin": "zuǐ",
+            "hanViet": "chủy",
+            "wordType": "名",
+            "meaning": "mồm, miệng",
+            "id": "b03-i19"
+          },
+          {
+            "page": 82,
+            "hanzi": "白",
+            "pinyin": "bái",
+            "hanViet": "bạch",
+            "wordType": "副",
+            "meaning": "phí công vô ích",
+            "id": "b03-i20"
+          },
+          {
+            "page": 82,
+            "hanzi": "注视",
+            "pinyin": "zhùshì",
+            "hanViet": "chú thị",
+            "wordType": "动",
+            "meaning": "dán mắt, chăm chú",
+            "id": "b03-i21"
+          },
+          {
+            "page": 82,
+            "hanzi": "低声",
+            "pinyin": "dīshēng",
+            "hanViet": "đê thanh",
+            "wordType": "副",
+            "meaning": "sẽ, khẽ, nói nhỏ, thì thầm",
+            "id": "b03-i22"
+          },
+          {
+            "id": "b03-i39",
+            "page": 82,
+            "hanzi": "低",
+            "pinyin": "dī",
+            "hanViet": "đê",
+            "wordType": "形",
+            "meaning": "thấp"
+          },
+          {
+            "page": 82,
+            "hanzi": "表情",
+            "pinyin": "biǎoqíng",
+            "hanViet": "biểu tình",
+            "wordType": "名",
+            "meaning": "nét mặt, vẻ mặt",
+            "id": "b03-i23"
+          },
+          {
+            "page": 82,
+            "hanzi": "并",
+            "pinyin": "bìng",
+            "hanViet": "bính",
+            "wordType": "副、连",
+            "meaning": "hơn nữa, và",
+            "id": "b03-i24"
+          },
+          {
+            "page": 83,
+            "hanzi": "邻居",
+            "pinyin": "línjū",
+            "hanViet": "lân cư",
+            "wordType": "名",
+            "meaning": "hàng xóm, láng giềng",
+            "id": "b03-i25"
+          },
+          {
+            "page": 83,
+            "hanzi": "意外",
+            "pinyin": "yìwài",
+            "hanViet": "ý ngoại",
+            "wordType": "形、名",
+            "meaning": "ngoài ý muốn, bất ngờ",
+            "id": "b03-i26"
+          },
+          {
+            "page": 83,
+            "hanzi": "丈夫",
+            "pinyin": "zhàngfu",
+            "hanViet": "trượng phu",
+            "wordType": "名",
+            "meaning": "chồng",
+            "id": "b03-i27"
+          },
+          {
+            "page": 83,
+            "hanzi": "警惕",
+            "pinyin": "jǐngtì",
+            "hanViet": "cảnh thích",
+            "wordType": "动",
+            "meaning": "cảnh giác",
+            "id": "b03-i28"
+          },
+          {
+            "page": 83,
+            "hanzi": "尴尬",
+            "pinyin": "gāngà",
+            "hanViet": "giám giới",
+            "wordType": "形",
+            "meaning": "bối rối, lúng túng",
+            "id": "b03-i29"
+          },
+          {
+            "page": 83,
+            "hanzi": "毒药",
+            "pinyin": "dúyào",
+            "hanViet": "độc dược",
+            "wordType": "名",
+            "meaning": "thuốc độc",
+            "id": "b03-i30"
+          },
+          {
+            "page": 83,
+            "hanzi": "颗",
+            "pinyin": "kē",
+            "hanViet": "khoả",
+            "wordType": "量",
+            "meaning": "quả, trái",
+            "id": "b03-i31"
+          },
+          {
+            "page": 83,
+            "hanzi": "传",
+            "pinyin": "chuán",
+            "hanViet": "truyền",
+            "wordType": "动",
+            "meaning": "truyền, vọng",
+            "id": "b03-i32"
+          },
+          {
+            "page": 83,
+            "hanzi": "吵架",
+            "pinyin": "chǎo jià",
+            "hanViet": "sao giá",
+            "meaning": "cãi nhau",
+            "id": "b03-i33"
+          },
+          {
+            "page": 83,
+            "hanzi": "隔壁",
+            "pinyin": "gébì",
+            "hanViet": "cách bích",
+            "wordType": "名",
+            "meaning": "hàng xóm, sát vách",
+            "id": "b03-i34"
+          },
+          {
+            "page": 83,
+            "hanzi": "露",
+            "pinyin": "lù",
+            "hanViet": "lộ",
+            "wordType": "动",
+            "meaning": "lộ, bộc lộ",
+            "id": "b03-i35"
+          },
+          {
+            "page": 83,
+            "hanzi": "蹦",
+            "pinyin": "bèng",
+            "hanViet": "bảng",
+            "wordType": "动",
+            "meaning": "nhảy, nhảy nhót",
+            "id": "b03-i36"
+          },
+          {
+            "page": 83,
+            "hanzi": "跳",
+            "pinyin": "tiào",
+            "hanViet": "khiêu",
+            "wordType": "动",
+            "meaning": "nhảy",
+            "id": "b03-i37"
+          },
+          {
+            "page": 83,
+            "hanzi": "真正",
+            "pinyin": "zhēnzhèng",
+            "hanViet": "chân chính",
+            "wordType": "形",
+            "meaning": "thật sự, chân chính",
+            "id": "b03-i38"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          81,
+          82,
+          83
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì Notes",
+        "origin": "source",
+        "items": [
+          {
+            "page": 83,
+            "title": "几年来一直半死不活的",
+            "explanation": "Mấy năm nay cứ sống dở chết dở",
+            "id": "b04-i01"
+          },
+          {
+            "page": 83,
+            "title": "“半……不……”",
+            "explanation": "常含有不满，不喜欢的意思。Cấu trúc “半……不……” mang nghĩa không hài lòng, không thích.",
+            "examples": [
+              {
+                "hanzi": "半懂不懂",
+                "pinyin": "bàn dǒng bù dǒng",
+                "meaning": "biết một nửa",
+                "segments": [
+                  {
+                    "text": "半懂不懂",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "半新不旧",
+                "pinyin": "bàn xīn bù jiù",
+                "meaning": "không mới không cũ",
+                "segments": [
+                  {
+                    "text": "半新不旧",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "半生不熟",
+                "pinyin": "bàn shēng bù shú",
+                "meaning": "nửa sống nửa chín",
+                "segments": [
+                  {
+                    "text": "半生不熟",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i02"
+          },
+          {
+            "page": 83,
+            "title": "一脸的警惕",
+            "explanation": "Ra mặt cảnh giác. 汉语的有些名词可以临时被借用来作名量词，后边可以加“的”。(Một số danh từ tiếng Hán có thể tạm thời được mượn làm danh lượng từ, phía sau có thể thêm “的”.)",
+            "id": "b04-i03"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          83
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Danh từ mượn làm lượng từ",
+        "sourceHeading": "",
+        "origin": "source",
+        "instructions": "Some Chinese nouns may be borrowed as noun-classifier, with \"的\" added after them, e.g. Có thể thêm \"的\" vào một số danh từ tiếng Hán, để dùng như danh lượng từ. Ví dụ: 一脸汗、一手土、一桌子菜、一屋子烟",
+        "items": [
+          {
+            "page": 84,
+            "title": "Ý nghĩa \"一\" (一脸)",
+            "explanation": "“一”有“满”的意思。“一脸的警惕”描写一个人警惕的表情，是幽默的说法。\n“一” connotes “full of”. “一脸的警惕” describes the watchful facial expression. It is used humorously here.\n“一” ở đây mang nghĩa như “满”. “一脸的警惕” là miêu tả sự rất cảnh giác, nhưng có ý hài hước.",
+            "id": "b05-i01"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          84
+        ]
+      },
+      {
+        "kind": "wordUsage",
+        "format": "word-usage",
+        "title": "Cách dùng từ 好",
+        "sourceHeading": "(三) 这种葡萄好甜呀",
+        "origin": "source",
+        "instructions": "These grapes are really sweet. 好。副词。表示程度深，有感叹的语气。例如：",
+        "items": [
+          {
+            "page": 84,
+            "title": "好",
+            "explanation": "\"好\" is an adverb here, giving force to sweetness of the grapes and having an exclamatory tone. \"好\" là phó từ để diễn tả mức độ cao mang theo ngữ khí cảm thán.",
+            "examples": [
+              {
+                "hanzi": "好大啊！",
+                "pinyin": "Hǎo dà a!",
+                "meaning": "To lớn làm sao!",
+                "segments": [
+                  {
+                    "text": "好",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "大",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "啊",
+                    "role": "other"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "好高啊！",
+                "pinyin": "Hǎo gāo a!",
+                "meaning": "Cao làm sao!",
+                "segments": [
+                  {
+                    "text": "好",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "高",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "啊",
+                    "role": "other"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "好热闹啊！",
+                "pinyin": "Hǎo rènao a!",
+                "meaning": "Náo nhiệt làm sao!",
+                "segments": [
+                  {
+                    "text": "好",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "热闹",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "啊",
+                    "role": "other"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          84
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp 不料",
+        "sourceHeading": "四 语法 Yǔfǎ",
+        "origin": "source",
+        "instructions": "(一) 不料 unexpected; to one's surprise Không ngờ, chẳng dè. 没想到。用在后半句的开头，表示转折。",
+        "items": [
+          {
+            "page": 84,
+            "title": "不料",
+            "explanation": "“不料” means “unexpected”. It is used at the beginning of the latter part of a compound sentence to indicate a turn in meaning. “不料” nghĩa là không ngờ, chẳng dè. Đặt ở đầu phân câu sau, biểu thị sự chuyển ngoặt.",
+            "examples": [
+              {
+                "hanzi": "我家院子里有一棵葡萄树，几年来一直半死不活的，不料去年竟然长了许多树叶，还结了许多葡萄。",
+                "pinyin": "Wǒ jiā yuànzi li yǒu yì kē pútáo shù, jǐ nián lái yìzhí bàn sǐ bù huó de, bùliào qùnián jìngrán zhǎng le xǔduō shùyè, hái jié le xǔduō pútáo.",
+                "meaning": "Trong sân nhà tôi có một cây nho, mấy năm nay vẫn sống dở chết dở, không ngờ năm ngoái lại mọc rất nhiều lá, còn kết rất nhiều quả nho.",
+                "segments": [
+                  {
+                    "text": "我家院子里有一棵葡萄树，几年来一直半死不活的，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不料",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "去年竟然长了许多树叶，还结了许多葡萄。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我想她不愿意跟我一起去，不料她说很高兴和我一起去。",
+                "pinyin": "Wǒ xiǎng tā bú yuànyì gēn wǒ yìqǐ qù, bùliào tā shuō hěn gāoxìng hé wǒ yìqǐ qù.",
+                "meaning": "Tôi nghĩ cô ấy không muốn đi cùng tôi, không ngờ cô ấy nói rất vui được đi cùng tôi.",
+                "segments": [
+                  {
+                    "text": "我想她不愿意跟我一起去，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不料",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "她说很高兴和我一起去。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他原来说有事不能来参加晚会了，不料今天他早早地就来了。",
+                "pinyin": "Tā yuánlái shuō yǒu shì bù néng lái cānjiā wǎnhuì le, bùliào jīntiān tā zǎozǎo de jiù lái le.",
+                "meaning": "Anh ấy vốn nói có việc không thể đến tham dự dạ hội nữa, không ngờ hôm nay anh ấy đã đến từ sớm.",
+                "segments": [
+                  {
+                    "text": "他原来说有事不能来参加晚会了，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不料",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "今天他早早地就来了。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "已经是春天了，不料竟下起雪来了。",
+                "pinyin": "Yǐjīng shì chūntiān le, bùliào jìng xià qǐ xuě lái le.",
+                "meaning": "Đã là mùa xuân rồi, không ngờ lại đổ tuyết.",
+                "segments": [
+                  {
+                    "text": "已经是春天了，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "不料",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "竟下起雪来了。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          84
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Cấu trúc \"一 + 动词\"",
+        "sourceHeading": "(二) 一 + 动词",
+        "origin": "source",
+        "instructions": "表示经过某一短暂的动作就得出某种结果或结论。",
+        "items": [
+          {
+            "page": 85,
+            "title": "一 + 动词",
+            "explanation": "\"一 + Verb\" indicates that an outcome results or a conclusion is drawn through a quick act, e. g. \"一 + động từ\" nghĩa là thông qua động tác ngắn ngủi rút ra được kết luận.",
+            "examples": [
+              {
+                "hanzi": "我一尝，特别甜。",
+                "pinyin": "Wǒ yì cháng, tèbié tián.",
+                "meaning": "Tôi nếm thử một cái, ngọt đặc biệt.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "一",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "尝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "特别",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "甜",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他一说，我们都笑了。",
+                "pinyin": "Tā yì shuō, wǒmen dōu xiào le.",
+                "meaning": "Cậu ấy vừa nói, chúng tôi đều cười.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "一",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "笑了",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我回头一看，她的车已经开过来了。",
+                "pinyin": "Wǒ huítóu yí kàn, tā de chē yǐjīng kāi guòlái le.",
+                "meaning": "Tôi quay đầu nhìn lại, xe của cô ấy đã lái tới rồi.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "回头",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "一",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "看",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "她的车已经开过来了",
+                    "role": "other"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b08-i01"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          85
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp 竟然",
+        "sourceHeading": "(三) 竟然 unexpected; to one's surprise",
+        "origin": "source",
+        "instructions": "Vậy mà, mà, nào ngờ... 意外，没想到(出现这样的情况或结果)。有时也说 “竟”。 “竟然” means “to one’s surprise” or “never imagined (such a circumstance or result)”. It is sometimes shortened to “竟”. “竟然” là ngoài ý nghĩ, không ngờ tới. Đôi khi chỉ dùng “竟”.",
+        "items": [
+          {
+            "page": 85,
+            "title": "竟然 + 动词",
+            "explanation": "Trường hợp 竟然 đi với động từ.",
+            "examples": [
+              {
+                "hanzi": "我家院子里有一棵葡萄树，几年来一直半死不活的，不料去年竟然长了许多叶子，还结了许多葡萄。",
+                "pinyin": "Wǒ jiā yuànzi li yǒu yì kē pútáo shù, jǐ nián lái yìzhí bàn sǐ bù huó de, bùliào qùnián jìngrán zhǎng le xǔduō yèzi, hái jié le xǔduō pútáo.",
+                "meaning": "Trong sân nhà tôi có một cây nho, mấy năm nay vẫn sống dở chết dở, không ngờ năm ngoái lại mọc rất nhiều lá, còn kết rất nhiều quả nho.",
+                "segments": [
+                  {
+                    "text": "我家院子里有一棵葡萄树，几年来一直半死不活的，不料去年",
+                    "role": "other"
+                  },
+                  {
+                    "text": "竟然",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "长了许多叶子，还结了许多葡萄。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他工作太忙了，竟然把妻子的生日都忘了。",
+                "pinyin": "Tā gōngzuò tài máng le, jìngrán bǎ qīzi de shēngrì dōu wàng le.",
+                "meaning": "Anh ấy làm việc quá bận, vậy mà ngày sinh nhật của vợ cũng quên mất.",
+                "segments": [
+                  {
+                    "text": "他工作太忙了，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "竟然",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "把妻子的生日都忘了。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "没想到，昨天竟然在地铁里遇到了中学的同学。",
+                "pinyin": "Méi xiǎngdào, zuótiān jìngrán zài dìtiě li yùdào le zhōngxué de tóngxué.",
+                "meaning": "Không ngờ, ngày hôm qua vậy mà lại gặp bạn học cấp hai ở tàu điện ngầm.",
+                "segments": [
+                  {
+                    "text": "没想到，昨天",
+                    "role": "other"
+                  },
+                  {
+                    "text": "竟然",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "在地铁里遇到了中学的同学。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "电视里说，已进入初夏的长江地区竟然下了一场雪。",
+                "pinyin": "Diànshì li shuō, yǐ jìnrù chūxià de Chángjiāng dìqū jìngrán xià le yì chǎng xuě.",
+                "meaning": "Trong tivi nói, khu vực Trường Giang đã bước vào đầu hạ vậy mà lại đổ một trận tuyết.",
+                "segments": [
+                  {
+                    "text": "电视里说，已进入初夏的长江地区",
+                    "role": "other"
+                  },
+                  {
+                    "text": "竟然",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "下了一场雪。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i01"
+          },
+          {
+            "page": 85,
+            "title": "竟然 + 形容词",
+            "explanation": "Trường hợp 竟然 đi với tính từ.",
+            "examples": [
+              {
+                "hanzi": "没想到这次考试题竟然这么简单。",
+                "pinyin": "Méi xiǎngdào zhè cì kǎoshìtí jìngrán zhème jiǎndān.",
+                "meaning": "Không ngờ đề thi lần này lại đơn giản thế.",
+                "segments": [
+                  {
+                    "text": "没想到这次考试题",
+                    "role": "other"
+                  },
+                  {
+                    "text": "竟然",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "这么简单。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这种树还能开花，而且开的花竟然这么漂亮。",
+                "pinyin": "Zhè zhǒng shù hái néng kāihuā, érqiě kāi de huā jìngrán zhème piàoliang.",
+                "meaning": "Loại cây này còn có thể nở hoa, hơn nữa hoa nở ra lại đẹp thế này.",
+                "segments": [
+                  {
+                    "text": "这种树还能开花，而且开的花",
+                    "role": "other"
+                  },
+                  {
+                    "text": "竟然",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "这么漂亮。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b09-i02"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          85
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp 只是",
+        "sourceHeading": "(四) 只是 only; just; merely; nothing but Chỉ là, chỉ...",
+        "origin": "source",
+        "instructions": "Chỉ là, chỉ...",
+        "items": [
+          {
+            "page": 85,
+            "title": "只是",
+            "explanation": "Biểu thị ý nghĩa chỉ là, không có ý gì khác.",
+            "examples": [
+              {
+                "hanzi": "我没有什么事，只是想让你尝尝这棵老树结的新葡萄。",
+                "pinyin": "Wǒ méiyǒu shénme shì, zhǐshì xiǎng ràng nǐ chángchang zhè kē lǎo shù jié de xīn pútáo.",
+                "meaning": "Tôi không có việc gì cả, chỉ là muốn để bạn nếm thử quả nho mới do cây già này kết ra.",
+                "segments": [
+                  {
+                    "text": "我没有什么事，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "只是",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "想让你尝尝这棵老树结的新葡萄。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我只是问问你，没有别的意思。",
+                "pinyin": "Wǒ zhǐshì wènwen nǐ, méiyǒu bié de yìsi.",
+                "meaning": "Tôi chỉ hỏi thăm bạn một chút, không có ý gì khác.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "只是",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "问问你，没有别的意思。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我只是认识她，对她并不了解。",
+                "pinyin": "Wǒ zhǐshì rènshi tā, duì tā bìng bù liǎojiě.",
+                "meaning": "Tôi chỉ quen biết cô ấy, đối với cô ấy thì không hiểu rõ lắm.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "只是",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "认识她，对她并不了解。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b10-i01"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          85
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp 并",
+        "sourceHeading": "(五) 并 actually; definitely Thật sự, hoàn toàn là...",
+        "origin": "source",
+        "instructions": "用在否定词前，强调否定，有反驳的语气。 “并” is used before a negation word to make an emphasis indicating a tone of refutation, e. g. “并” đặt trước từ phủ định, để nhấn mạnh sự phủ định, mang ngữ khí phản bác. Ví dụ:",
+        "items": [
+          {
+            "page": 86,
+            "title": "并",
+            "explanation": "Dùng trước từ phủ định để nhấn mạnh.",
+            "examples": [
+              {
+                "hanzi": "从脸上的表情看得出，他并不相信我的话。",
+                "pinyin": "Cóng liǎn shang de biǎoqíng kàn de chū, tā bìng bù xiāngxìn wǒ de huà.",
+                "meaning": "Nhìn biểu cảm trên khuôn mặt có thể thấy, anh ấy hoàn toàn không tin lời tôi.",
+                "segments": [
+                  {
+                    "text": "从脸上的表情看得出，他",
+                    "role": "other"
+                  },
+                  {
+                    "text": "并",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不相信我的话。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你说他笨，其实他并不笨。",
+                "pinyin": "Nǐ shuō tā bèn, qíshí tā bìng bú bèn.",
+                "meaning": "Bạn nói cậu ấy ngốc, thực ra cậu ấy không hề ngốc.",
+                "segments": [
+                  {
+                    "text": "你说他笨，其实他",
+                    "role": "other"
+                  },
+                  {
+                    "text": "并",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "不笨。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你说她回国了，其实她并没有回国，是去旅行了。",
+                "pinyin": "Nǐ shuō tā huí guó le, qíshí tā bìng méiyǒu huí guó, shì qù lǚxíng le.",
+                "meaning": "Bạn nói cô ấy về nước rồi, thực ra cô ấy nào có về nước, mà đi du lịch rồi.",
+                "segments": [
+                  {
+                    "text": "你说她回国了，其实她",
+                    "role": "other"
+                  },
+                  {
+                    "text": "并",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "没有回国，是去旅行了。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我并没有对他说过这件事，不知道他是怎么知道的。",
+                "pinyin": "Wǒ bìng méiyǒu duì tā shuō guò zhè jiàn shì, bù zhīdào tā shì zěnme zhīdào de.",
+                "meaning": "Tôi vốn không hề nói với anh ấy chuyện này, không biết anh ấy làm sao mà biết được.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "并",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "没有对他说过这件事，不知道他是怎么知道的。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b11-i01"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          86
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Cấu trúc 一……一……",
+        "sourceHeading": "(六) 一……一…… Vừa... vừa...",
+        "origin": "source",
+        "instructions": "分别用在同类动词的前面，表示动作是连续的。例如： “一……一……” takes two verbs of the same type to indicate the continuity of the acts, e. g. “一……一……” lần lượt dùng trước động từ cùng loại, diễn tả động tác liên tục. Ví dụ:",
+        "items": [
+          {
+            "page": 86,
+            "title": "一……一…… (1)",
+            "explanation": "分别用在同类动词的前面，表示动作是连续的。",
+            "examples": [
+              {
+                "hanzi": "（一）蹦一跳、一走一拐",
+                "pinyin": "(yí) bèng yí tiào, yì zǒu yì guǎi",
+                "meaning": "Vừa nhảy nhót vừa đi khập khiễng",
+                "segments": [
+                  {
+                    "text": "（一）蹦一跳",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "一走一拐",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b12-i01"
+          },
+          {
+            "page": 86,
+            "title": "一……一…… (2)",
+            "explanation": "分别用在相对的动词前面表示动作交替进行。It takes two verbs opposite in meaning to indicate the alternation of the two acts, e. g. Lần lượt dùng trước động từ trái nghĩa, biểu thị động tác thay nhau tiến hành.",
+            "examples": [
+              {
+                "hanzi": "一问一答",
+                "pinyin": "yì wèn yì dá",
+                "meaning": "Một hỏi một đáp",
+                "segments": [
+                  {
+                    "text": "一问一答",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b12-i02"
+          },
+          {
+            "page": 86,
+            "title": "一……一…… (3)",
+            "explanation": "分别用在两个同类名词前面，表示整个，或数量少。It can also take two nouns of the same type to emphasize the wholeness or limitedness in number, e. g. Lần lượt dùng trước 2 danh từ cùng loại, diễn tả toàn bộ, số lượng ít.",
+            "examples": [
+              {
+                "hanzi": "一心一意、一针一线、一草一木、一言一行、一举一动",
+                "pinyin": "yì xīn yí yì, yì zhēn yí xiàn, yì cǎo yí mù, yì yán yí xíng, yì jǔ yí dòng",
+                "meaning": "Toàn tâm toàn ý, một kim một chỉ, một cỏ một cây, một lời một hành động, một cử một động",
+                "segments": [
+                  {
+                    "text": "一心一意、一针一线、一草一木、一言一行、一举一动",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b12-i03"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          86
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Phonetics Exercises - Ngữ âm",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "(1) 辨音辨调 Pronunciations and tones Phân biệt âm, thanh điệu",
+        "items": [
+          {
+            "page": 86,
+            "hanzi": "葡萄",
+            "pinyin": "pútao",
+            "meaning": "Nho",
+            "id": "b13-i01"
+          },
+          {
+            "page": 86,
+            "hanzi": "辅导",
+            "pinyin": "fǔdǎo",
+            "meaning": "Phụ đạo",
+            "id": "b13-i02"
+          },
+          {
+            "page": 86,
+            "hanzi": "生意",
+            "pinyin": "shēngyi",
+            "meaning": "Việc kinh doanh",
+            "id": "b13-i03"
+          },
+          {
+            "page": 86,
+            "hanzi": "生疑",
+            "pinyin": "shēngyí",
+            "meaning": "Nảy sinh nghi ngờ",
+            "id": "b13-i04"
+          },
+          {
+            "page": 87,
+            "hanzi": "收获",
+            "pinyin": "shōuhuò",
+            "meaning": "Thu hoạch",
+            "id": "b13-i05"
+          },
+          {
+            "page": 87,
+            "hanzi": "售货",
+            "pinyin": "shòuhuò",
+            "meaning": "Bán hàng",
+            "id": "b13-i06"
+          },
+          {
+            "page": 87,
+            "hanzi": "意外",
+            "pinyin": "yìwài",
+            "meaning": "Ngoài ý muốn",
+            "id": "b13-i07"
+          },
+          {
+            "page": 87,
+            "hanzi": "以外",
+            "pinyin": "yǐwài",
+            "meaning": "Ngoài ra, ngoại trừ",
+            "id": "b13-i08"
+          },
+          {
+            "page": 87,
+            "hanzi": "真正",
+            "pinyin": "zhēnzhèng",
+            "meaning": "Chân chính",
+            "id": "b13-i09"
+          },
+          {
+            "page": 87,
+            "hanzi": "真诚",
+            "pinyin": "zhēnchéng",
+            "meaning": "Chân thành",
+            "id": "b13-i10"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          86,
+          87
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Đọc thành tiếng các thành ngữ",
+        "sourceHeading": "(2) 朗读 Read out the following phrases Đọc thành tiếng",
+        "origin": "source",
+        "instructions": "Đọc thành tiếng các câu thành ngữ",
+        "items": [
+          {
+            "page": 87,
+            "hanzi": "不经一事，不长一智。",
+            "pinyin": "Bù jīng yí shì, bù zhǎng yí zhì.",
+            "meaning": "Không qua một sự việc, không tăng một khôn ngoan (đi một ngày đàng học một sàng khôn).",
+            "id": "b14-i01"
+          },
+          {
+            "page": 87,
+            "hanzi": "不比不知道，一比吓一跳。",
+            "pinyin": "Bù bǐ bù zhīdào, yì bǐ xià yí tiào.",
+            "meaning": "Không so sánh thì không biết, so sánh rồi giật mình.",
+            "id": "b14-i02"
+          },
+          {
+            "page": 87,
+            "hanzi": "无求到处人情好，不饮随它酒价高。",
+            "pinyin": "Wú qiú dào chù rén qíng hǎo, bù yǐn suí tā jiǔ jià gāo.",
+            "id": "b14-i03",
+            "meaning": "Không cầu cạnh ai thì đi đâu tình người cũng đẹp; không uống rượu thì mặc kệ giá rượu có cao."
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          87
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ ngữ",
+        "sourceHeading": "(2) 词语 Read out the following phrases Từ ngữ",
+        "origin": "source",
+        "instructions": "Đọc các từ ngữ sau",
+        "items": [
+          {
+            "page": 87,
+            "hanzi": "一脸警惕",
+            "pinyin": "yì liǎn jǐngtì",
+            "meaning": "Vẻ mặt cảnh giác",
+            "id": "b15-i01"
+          },
+          {
+            "page": 87,
+            "hanzi": "一脸汗",
+            "pinyin": "yì liǎn hàn",
+            "meaning": "Đầy mặt mồ hôi",
+            "id": "b15-i02"
+          },
+          {
+            "page": 87,
+            "hanzi": "一身汗",
+            "pinyin": "yì shēn hàn",
+            "meaning": "Đầy người mồ hôi",
+            "id": "b15-i03"
+          },
+          {
+            "page": 87,
+            "hanzi": "真正的朋友",
+            "pinyin": "zhēnzhèng de péngyǒu",
+            "meaning": "Bạn bè chân chính",
+            "id": "b15-i04"
+          },
+          {
+            "page": 87,
+            "hanzi": "真正的友谊",
+            "pinyin": "zhēnzhèng de yǒuyì",
+            "meaning": "Tình hữu nghị chân chính",
+            "id": "b15-i05"
+          },
+          {
+            "page": 87,
+            "hanzi": "真正好吃",
+            "pinyin": "zhēnzhèng hǎochī",
+            "meaning": "Thực sự ngon",
+            "id": "b15-i06"
+          },
+          {
+            "page": 87,
+            "hanzi": "有些意外",
+            "pinyin": "yǒuxiē yìwài",
+            "meaning": "Hơi ngoài ý muốn",
+            "id": "b15-i07"
+          },
+          {
+            "page": 87,
+            "hanzi": "有些迟疑",
+            "pinyin": "yǒuxiē chíyí",
+            "meaning": "Hơi chần chừ",
+            "id": "b15-i08"
+          },
+          {
+            "page": 87,
+            "hanzi": "有些尴尬",
+            "pinyin": "yǒuxiē gāngà",
+            "meaning": "Hơi lúng túng, ngại ngùng",
+            "id": "b15-i09"
+          },
+          {
+            "page": 87,
+            "hanzi": "分享收获的喜悦",
+            "pinyin": "fēnxiǎng shōuhuò de xǐyuè",
+            "meaning": "Chia sẻ niềm vui thu hoạch",
+            "id": "b15-i10"
+          },
+          {
+            "page": 87,
+            "hanzi": "分享胜利的喜悦",
+            "pinyin": "fēnxiǎng shènglì de xǐyuè",
+            "meaning": "Chia sẻ niềm vui chiến thắng",
+            "id": "b15-i11"
+          },
+          {
+            "page": 87,
+            "hanzi": "分享成功的喜悦",
+            "pinyin": "fēnxiǎng chénggōng de xǐyuè",
+            "meaning": "Chia sẻ niềm vui thành công",
+            "id": "b15-i12"
+          },
+          {
+            "page": 87,
+            "hanzi": "树上结了许多葡萄",
+            "pinyin": "shù shang jié le xǔduō pútáo",
+            "meaning": "Trên cây kết rất nhiều quả nho",
+            "id": "b15-i13"
+          },
+          {
+            "page": 87,
+            "hanzi": "树上结了很多苹果",
+            "pinyin": "shù shang jié le hěn duō píngguǒ",
+            "meaning": "Trên cây kết rất nhiều táo",
+            "id": "b15-i14"
+          },
+          {
+            "page": 87,
+            "hanzi": "树上结了很多枣",
+            "pinyin": "shù shang jié le hěn duō zǎo",
+            "meaning": "Trên cây kết rất nhiều táo tàu",
+            "id": "b15-i15"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          87
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "(3) 选词填空 Choose from the following words to fill in the blanks",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống",
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "高兴"
+          },
+          {
+            "id": "w2",
+            "text": "许多"
+          },
+          {
+            "id": "w3",
+            "text": "意外"
+          },
+          {
+            "id": "w4",
+            "text": "不料"
+          },
+          {
+            "id": "w5",
+            "text": "尴尬"
+          },
+          {
+            "id": "w6",
+            "text": "真正"
+          },
+          {
+            "id": "w7",
+            "text": "注视"
+          },
+          {
+            "id": "w8",
+            "text": "传"
+          },
+          {
+            "id": "w9",
+            "text": "分享"
+          },
+          {
+            "id": "w10",
+            "text": "竟然"
+          },
+          {
+            "id": "w11",
+            "text": "半死不活"
+          }
+        ],
+        "items": [
+          {
+            "page": 87,
+            "prompt": "(1) 我不会养花，我家的花都让我弄得_______的。",
+            "answer": [
+              "半死不活"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i01"
+          },
+          {
+            "page": 87,
+            "prompt": "(2) 我们出门时天气还很好，_______走到半路突然下起雨来了。",
+            "answer": [
+              "不料"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i02"
+          },
+          {
+            "page": 87,
+            "prompt": "(3) 他刚学了半年，_______能说得这么好。",
+            "answer": [
+              "竟然"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i03"
+          },
+          {
+            "page": 87,
+            "prompt": "(4) 来中国后我交了_______朋友。",
+            "answer": [
+              "许多"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i04"
+          },
+          {
+            "page": 87,
+            "prompt": "(5) 我愿意和朋友_______快乐。",
+            "answer": [
+              "分享"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i05"
+          },
+          {
+            "page": 87,
+            "prompt": "(6) 拿到毕业证时，我的心里有说不出的_______。",
+            "answer": [
+              "高兴"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b16-i06"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          87
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền trống (tiếp)",
+        "sourceHeading": "3 选词填空 Choose from the following words to fill in the blanks",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp trong bảng điền vào chỗ trống (tiếp theo câu 7–11).",
+        "items": [
+          {
+            "page": 88,
+            "prompt": "(7) 这件事让我感到很________。",
+            "answer": [
+              "意外"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i01"
+          },
+          {
+            "page": 88,
+            "prompt": "(8) 他的表情很________。",
+            "answer": [
+              "尴尬"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i02"
+          },
+          {
+            "page": 88,
+            "prompt": "(9) 他们两个是________的朋友。",
+            "answer": [
+              "真正"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i03"
+          },
+          {
+            "page": 88,
+            "prompt": "(10) 这个消息是怎么________到你耳朵里去的？",
+            "answer": [
+              "传"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i04"
+          },
+          {
+            "page": 88,
+            "prompt": "(11) 上课时，同学们都________着黑板。",
+            "answer": [
+              "注视"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b17-i05"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          88
+        ],
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "高兴"
+          },
+          {
+            "id": "w2",
+            "text": "许多"
+          },
+          {
+            "id": "w3",
+            "text": "意外"
+          },
+          {
+            "id": "w4",
+            "text": "不料"
+          },
+          {
+            "id": "w5",
+            "text": "尴尬"
+          },
+          {
+            "id": "w6",
+            "text": "真正"
+          },
+          {
+            "id": "w7",
+            "text": "注视"
+          },
+          {
+            "id": "w8",
+            "text": "传"
+          },
+          {
+            "id": "w9",
+            "text": "分享"
+          },
+          {
+            "id": "w10",
+            "text": "竟然"
+          },
+          {
+            "id": "w11",
+            "text": "半死不活"
+          }
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Hoàn thành câu",
+        "sourceHeading": "4 完成句子 Complete the sentences",
+        "origin": "source",
+        "instructions": "Dùng từ gợi ý để hoàn thành câu.",
+        "items": [
+          {
+            "page": 88,
+            "prompt": "(1) 我正要做饭，________。（不料）",
+            "answer": [
+              "不料突然停电了"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i06"
+          },
+          {
+            "page": 88,
+            "prompt": "(2) 我们已经好多年没见过面，________。（竟然）",
+            "answer": [
+              "今天竟然在这里碰见了"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i07"
+          },
+          {
+            "page": 88,
+            "prompt": "(3) 今年，当葡萄熟了的时候，________。（也许）",
+            "answer": [
+              "也许我们会去旅游"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i08"
+          },
+          {
+            "page": 88,
+            "prompt": "(4) 和一个中国同学去饭馆吃饭，吃完饭，他坚持要替我付钱，________。（只好）",
+            "answer": [
+              "我只好让他付了"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i09"
+          },
+          {
+            "page": 88,
+            "prompt": "(5) 我跟这位同学不太熟，________。（只是）",
+            "answer": [
+              "只是见过几次面"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i10"
+          },
+          {
+            "page": 88,
+            "prompt": "(6) 我对她说的那些话，________。（意外）",
+            "answer": [
+              "让她感到很意外"
+            ],
+            "answerSource": "open-ended",
+            "id": "b17-i11"
+          }
+        ],
+        "id": "b17-completion",
+        "pages": [
+          88
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành bài hội thoại",
+        "sourceHeading": "完成会话",
+        "origin": "source",
+        "instructions": "Hoàn thành bài hội thoại",
+        "items": [
+          {
+            "page": 88,
+            "prompt": "(1) A: 这是你养的花呀？\nB: 是呀，我不太会养花，________。（半死不活）",
+            "answer": [
+              "现在这些花都半死不活的"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i01"
+          },
+          {
+            "page": 88,
+            "prompt": "(2) A: 我送给你那盆花长得好吗？\nB: 开始的时候长得好极了，________。（不料）",
+            "answer": [
+              "不料后来死了"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i02"
+          },
+          {
+            "page": 88,
+            "prompt": "(3) A: 今天，我多找一个顾客八十块钱，________。\nB: 是吗？你遇到好人了。（不料）",
+            "answer": [
+              "不料他把钱退给我了"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i03"
+          },
+          {
+            "page": 88,
+            "prompt": "(4) A: 你听说了吗？小王跟小马离婚了。\nB: 是吗？________。（意外）",
+            "answer": [
+              "这事真让人感到意外"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i04"
+          },
+          {
+            "page": 89,
+            "prompt": "(5) A: 他愿意跟我们一起去吗？\nB: 他说他愿意，可是________。（看得出 并不）",
+            "answer": [
+              "看得出他并不是真的愿意"
+            ],
+            "answerSource": "open-ended",
+            "id": "b18-i05"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          88,
+          89
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "ordering",
+        "title": "Liên kết câu thành đoạn văn",
+        "sourceHeading": "连句成段",
+        "origin": "source",
+        "instructions": "Liên kết câu thành đoạn văn",
+        "items": [
+          {
+            "page": 89,
+            "prompt": "(1) A. 因此，来中国留学后，我就在音乐学院找了一位老师教我弹琵琶\nB. 他留给我最初的印象是太严厉，脸上没有一点儿笑容\nC. 来中国以前，我就觉得中国的琵琶非常神奇，也非常有意思\nD. 和老师第一次见面时我有点儿不好意思",
+            "options": [
+              {
+                "id": "A",
+                "text": "因此，来中国留学后，我就在音乐学院找了一位老师教我弹琵琶"
+              },
+              {
+                "id": "B",
+                "text": "他留给我最初的印象是太严厉，脸上没有一点儿笑容"
+              },
+              {
+                "id": "C",
+                "text": "来中国以前，我就觉得中国的琵琶非常神奇，也非常有意思"
+              },
+              {
+                "id": "D",
+                "text": "和老师第一次见面时我有点儿不好意思"
+              }
+            ],
+            "answer": [
+              "C",
+              "A",
+              "D",
+              "B"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 190,
+            "id": "b19-i01"
+          },
+          {
+            "page": 89,
+            "prompt": "(2) A. 保持着读书人那种“心底无私天地宽”的品格\nB. 我的老师都是很好的人，他们的待遇虽然远没有国外的高\nC. 对外面花花绿绿的世界，他们的心里很平静\nD. 可他们似乎不太在乎这些\nE. 因此，我感到很幸运，遇到了这么好的老师，他们的优秀品格将影响我的一生",
+            "options": [
+              {
+                "id": "A",
+                "text": "保持着读书人那种“心底无私天地宽”的品格"
+              },
+              {
+                "id": "B",
+                "text": "我的老师都是很好的人，他们的待遇虽然远没有国外的高"
+              },
+              {
+                "id": "C",
+                "text": "对外面花花绿绿的世界，他们的心里很平静"
+              },
+              {
+                "id": "D",
+                "text": "可他们似乎不太在乎这些"
+              },
+              {
+                "id": "E",
+                "text": "因此，我感到很幸运，遇到了这么好的老师，他们的优秀品格将影响我的一生"
+              }
+            ],
+            "answer": [
+              "B",
+              "D",
+              "C",
+              "A",
+              "E"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 190,
+            "id": "b19-i02"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          89
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句",
+        "origin": "source",
+        "instructions": "Sửa câu sai",
+        "items": [
+          {
+            "page": 89,
+            "prompt": "(1) 虽然我们两个不久认识，但很快成了好朋友。",
+            "answer": [
+              "虽然我们两个认识的时间不长，但很快成了好朋友。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 190,
+            "id": "b20-i01"
+          },
+          {
+            "page": 90,
+            "prompt": "(2) 今天该上口语课，老师不料没来。",
+            "answer": [
+              "今天该上口语课，不料老师没来。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 190,
+            "id": "b20-i02"
+          },
+          {
+            "page": 90,
+            "prompt": "(3) 每次舞会她都不参加，没想到今天竟然她参加。",
+            "answer": [
+              "每次舞会她都不参加，没想到今天她竟然来了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 190,
+            "id": "b20-i03"
+          },
+          {
+            "page": 90,
+            "prompt": "(4) 她是我的老师并是我的朋友。",
+            "answer": [
+              "她是我的老师，也是我的朋友。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 190,
+            "id": "b20-i04"
+          },
+          {
+            "page": 90,
+            "prompt": "(5) 星期六晚上我都特别睡得晚。",
+            "answer": [
+              "星期六晚上我都睡得特别晚。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 190,
+            "id": "b20-i05"
+          },
+          {
+            "page": 90,
+            "prompt": "(6) 学校里的花开得非常特别好看。",
+            "answer": [
+              "校园里的花开得非常好看。"
+            ],
+            "answerSource": "source-key",
+            "id": "b20-i06",
+            "answerPage": 190
+          }
+        ],
+        "id": "b20",
+        "pages": [
+          89,
+          90
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "other",
+        "title": "Biểu đạt theo tình huống",
+        "sourceHeading": "情景表达",
+        "origin": "source",
+        "instructions": "Biểu đạt theo tình huống",
+        "items": [
+          {
+            "page": 90,
+            "prompt": "A. 下列几句话可能是在什么情况下说的？\n(1) 我想让朋友和我分享快乐和喜悦。\n(2) 没办法，我只好这样做。\n(3) 当时我真的感到非常尴尬。",
+            "answerSource": "model-suggested",
+            "id": "b21-i01",
+            "answer": [
+              "（1）自己取得好成绩，想和朋友一起庆祝时。（2）没有别的选择，只能采取某种办法时。（3）好心帮忙却被别人误会时。"
+            ]
+          },
+          {
+            "page": 90,
+            "prompt": "B. 下列情况应该怎么说？\n(1) 你的书包丢了，不久有人给你送回来了。（没想到）\n(2) 你买了一件和朋友一样的衣服，但价钱却比朋友的贵得多。（竟然）\n(3) 你送给朋友一件小礼物，他如果问你为什么时，你怎么说？（只是）",
+            "answerSource": "model-suggested",
+            "id": "b21-i02",
+            "answer": [
+              "（1）没想到，我丢了的书包这么快就有人送回来了。（2）我们买的衣服一模一样，我的竟然比你的贵得多。（3）没什么，我只是想送你一件小礼物。"
+            ]
+          }
+        ],
+        "id": "b21",
+        "pages": [
+          90
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "综合填空",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống",
+        "items": [
+          {
+            "page": 91,
+            "prompt": "邻居一个小女孩①________一家体育馆工作。她说：“在羽毛球馆看人打球，发现一②________非常有趣的现象。\n两对夫妻双打，当然是两位先生和各自的太太搭配。奇怪③________是，夫妻之间常常吵架，男的说女的打④________不对，女的说男的打⑤________不好，两人互相埋怨，结果闹得几乎无法再继续打下⑥________了。\n这时候，邻居女孩很有经验地走过去，⑦________他们“换换搭档”，就是让各自的太太换到对方一边去，再开始打。\n结果，球场⑧________充满了欢笑，双方打得高高兴兴，不愿离去。",
+            "answerSource": "source-key",
+            "answerPage": 190,
+            "id": "b22-i01",
+            "answer": [
+              "在",
+              "个",
+              "的",
+              "得",
+              "得",
+              "去",
+              "要/让",
+              "上"
+            ]
+          }
+        ],
+        "id": "b22",
+        "pages": [
+          91
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 91,
+            "hanzi": "搭档",
+            "pinyin": "dādàng",
+            "hanViet": "đáp đáng",
+            "meaning": "người cộng tác, đối tác",
+            "id": "b23-i01"
+          },
+          {
+            "page": 91,
+            "hanzi": "羽毛球",
+            "pinyin": "yǔmáoqiú",
+            "hanViet": "vũ mao cầu",
+            "meaning": "cầu lông",
+            "id": "b23-i02"
+          },
+          {
+            "page": 91,
+            "hanzi": "有趣",
+            "pinyin": "yǒuqù",
+            "hanViet": "hữu thú",
+            "meaning": "thú vị",
+            "id": "b23-i03"
+          },
+          {
+            "page": 91,
+            "hanzi": "现象",
+            "pinyin": "xiànxiàng",
+            "hanViet": "hiện tượng",
+            "meaning": "hiện tượng",
+            "id": "b23-i04"
+          },
+          {
+            "page": 91,
+            "hanzi": "埋怨",
+            "pinyin": "mányuàn",
+            "hanViet": "mai oán",
+            "meaning": "oán trách",
+            "id": "b23-i05"
+          },
+          {
+            "page": 91,
+            "hanzi": "闹",
+            "pinyin": "nào",
+            "hanViet": "náo",
+            "meaning": "ồn ào, ầm ĩ, gây ra, làm ồn",
+            "id": "b23-i06"
+          }
+        ],
+        "id": "b23",
+        "pages": [
+          91
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 80,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 81,
+        "blockIds": [
+          "b01",
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 82,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 83,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 84,
+        "blockIds": [
+          "b05",
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 85,
+        "blockIds": [
+          "b08",
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 86,
+        "blockIds": [
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 87,
+        "blockIds": [
+          "b13",
+          "b14",
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 88,
+        "blockIds": [
+          "b17",
+          "b17-completion",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 89,
+        "blockIds": [
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 90,
+        "blockIds": [
+          "b20",
+          "b21"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 91,
+        "blockIds": [
+          "b22",
+          "b23"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v5/l6",
+    "sourceSha256": "5b7c5106a5b48375794998f937012693a21e48fc50e297807a857d95dd6e59f4",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 193215,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 5355,
+        "endMs": 42045,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 43835,
+        "endMs": 76925,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 78495,
+        "endMs": 111975,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 114355,
+        "endMs": 150275,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 151809,
+        "endMs": 178415,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 178935,
+        "endMs": 187865,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {},
+  "notes": {},
+  "approvals": {
+    "b19-i01": {
+      "itemId": "b19-i01",
+      "mode": "ordering",
+      "sourcePage": 190,
+      "expected": [
+        [
+          "C"
+        ],
+        [
+          "A"
+        ],
+        [
+          "D"
+        ],
+        [
+          "B"
+        ]
+      ],
+      "fingerprint": "[\"b19\",\"ordering\",\"b19-i01\",89,\"(1) A. 因此，来中国留学后，我就在音乐学院找了一位老师教我弹琵琶\\nB. 他留给我最初的印象是太严厉，脸上没有一点儿笑容\\nC. 来中国以前，我就觉得中国的琵琶非常神奇，也非常有意思\\nD. 和老师第一次见面时我有点儿不好意思\",null,[{\"id\":\"A\",\"text\":\"因此，来中国留学后，我就在音乐学院找了一位老师教我弹琵琶\"},{\"id\":\"B\",\"text\":\"他留给我最初的印象是太严厉，脸上没有一点儿笑容\"},{\"id\":\"C\",\"text\":\"来中国以前，我就觉得中国的琵琶非常神奇，也非常有意思\"},{\"id\":\"D\",\"text\":\"和老师第一次见面时我有点儿不好意思\"}],null,[\"C\",\"A\",\"D\",\"B\"],\"source-key\",190]"
+    },
+    "b19-i02": {
+      "itemId": "b19-i02",
+      "mode": "ordering",
+      "sourcePage": 190,
+      "expected": [
+        [
+          "B"
+        ],
+        [
+          "D"
+        ],
+        [
+          "C"
+        ],
+        [
+          "A"
+        ],
+        [
+          "E"
+        ]
+      ],
+      "fingerprint": "[\"b19\",\"ordering\",\"b19-i02\",89,\"(2) A. 保持着读书人那种“心底无私天地宽”的品格\\nB. 我的老师都是很好的人，他们的待遇虽然远没有国外的高\\nC. 对外面花花绿绿的世界，他们的心里很平静\\nD. 可他们似乎不太在乎这些\\nE. 因此，我感到很幸运，遇到了这么好的老师，他们的优秀品格将影响我的一生\",null,[{\"id\":\"A\",\"text\":\"保持着读书人那种“心底无私天地宽”的品格\"},{\"id\":\"B\",\"text\":\"我的老师都是很好的人，他们的待遇虽然远没有国外的高\"},{\"id\":\"C\",\"text\":\"对外面花花绿绿的世界，他们的心里很平静\"},{\"id\":\"D\",\"text\":\"可他们似乎不太在乎这些\"},{\"id\":\"E\",\"text\":\"因此，我感到很幸运，遇到了这么好的老师，他们的优秀品格将影响我的一生\"}],null,[\"B\",\"D\",\"C\",\"A\",\"E\"],\"source-key\",190]"
+    },
+    "b22-i01": {
+      "itemId": "b22-i01",
+      "mode": "slots",
+      "sourcePage": 190,
+      "expected": [
+        [
+          "在"
+        ],
+        [
+          "个"
+        ],
+        [
+          "的"
+        ],
+        [
+          "得"
+        ],
+        [
+          "得"
+        ],
+        [
+          "去"
+        ],
+        [
+          "要",
+          "让"
+        ],
+        [
+          "上"
+        ]
+      ],
+      "fingerprint": "[\"b22\",\"cloze\",\"b22-i01\",91,\"邻居一个小女孩①________一家体育馆工作。她说：“在羽毛球馆看人打球，发现一②________非常有趣的现象。\\n两对夫妻双打，当然是两位先生和各自的太太搭配。奇怪③________是，夫妻之间常常吵架，男的说女的打④________不对，女的说男的打⑤________不好，两人互相埋怨，结果闹得几乎无法再继续打下⑥________了。\\n这时候，邻居女孩很有经验地走过去，⑦________他们“换换搭档”，就是让各自的太太换到对方一边去，再开始打。\\n结果，球场⑧________充满了欢笑，双方打得高高兴兴，不愿离去。\",null,null,null,[\"在\",\"个\",\"的\",\"得\",\"得\",\"去\",\"要/让\",\"上\"],\"source-key\",190]"
+    }
+  }
+}

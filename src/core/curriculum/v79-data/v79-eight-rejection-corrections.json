@@ -1,0 +1,2709 @@
+{
+  "kind": "v79-eight-rejection-corrections",
+  "status": "USER_REJECTED_CUES_CORRECTED_FOR_FOCUSED_REVIEW_ONLY",
+  "sourceBaseline": "v78-karaoke-reading-candidate/sidecar.json",
+  "sourceAudioModified": false,
+  "v77Modified": false,
+  "v78Modified": false,
+  "previousDecisionsPreserved": true,
+  "humanApproved": false,
+  "timingGold": false,
+  "items": [
+    {
+      "tag": "v1-l11",
+      "itemId": "b01-i10",
+      "previousUserDecision": "REJECT",
+      "status": "PROVISIONAL_CORRECTION_NOT_APPROVED",
+      "correctedHanzi": "不，他们俩不是留学生。他们都是中国学生。",
+      "correctedPinyin": "Bù, tāmen liǎ bú shì liúxuéshēng. Tāmen dōu shì Zhōngguó xuésheng.",
+      "normalizedHanzi": "不他们俩不是留学生他们都是中国学生",
+      "correctedWindowMs": [
+        59935,
+        67645
+      ],
+      "clipPath": "v79-corrected-cues/v1-l11__b01-i10.wav",
+      "clipSha256": "3e68e47cb720583079e67fa6942e890172710e2c76d1b2bb9202e2664b6777a5",
+      "clipBytes": 246854,
+      "durationMs": 7710.0,
+      "karaokeTokens": [
+        {
+          "text": "不",
+          "pinyin": "Bù",
+          "displayText": "不",
+          "startMs": 60125.0,
+          "endMs": 60495.0
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "displayText": "他",
+          "startMs": 61205.0,
+          "endMs": 61445.0
+        },
+        {
+          "text": "们",
+          "pinyin": "men",
+          "displayText": "们",
+          "startMs": 61445.0,
+          "endMs": 61665.0
+        },
+        {
+          "text": "俩",
+          "pinyin": "liǎ",
+          "displayText": "俩",
+          "startMs": 61665.0,
+          "endMs": 62065.0
+        },
+        {
+          "text": "不",
+          "pinyin": "bú",
+          "displayText": "不",
+          "startMs": 62285.0,
+          "endMs": 62595.0
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "displayText": "是",
+          "startMs": 62595.0,
+          "endMs": 63055.0
+        },
+        {
+          "text": "留",
+          "pinyin": "liú",
+          "displayText": "留",
+          "startMs": 63055.0,
+          "endMs": 63405.0
+        },
+        {
+          "text": "学",
+          "pinyin": "xué",
+          "displayText": "学",
+          "startMs": 63405.0,
+          "endMs": 63685.0
+        },
+        {
+          "text": "生",
+          "pinyin": "shēng",
+          "displayText": "生",
+          "startMs": 63685.0,
+          "endMs": 64085.0
+        },
+        {
+          "text": "他",
+          "pinyin": "Tā",
+          "displayText": "他",
+          "startMs": 64895.0,
+          "endMs": 65105.0
+        },
+        {
+          "text": "们",
+          "pinyin": "men",
+          "displayText": "们",
+          "startMs": 65105.0,
+          "endMs": 65335.0
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "displayText": "都",
+          "startMs": 65335.0,
+          "endMs": 65585.0
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "displayText": "是",
+          "startMs": 65585.0,
+          "endMs": 66065.0
+        },
+        {
+          "text": "中",
+          "pinyin": "Zhōng",
+          "displayText": "中",
+          "startMs": 66255.0,
+          "endMs": 66645.0
+        },
+        {
+          "text": "国",
+          "pinyin": "guó",
+          "displayText": "国",
+          "startMs": 66645.0,
+          "endMs": 66965.0
+        },
+        {
+          "text": "学",
+          "pinyin": "xué",
+          "displayText": "学",
+          "startMs": 66965.0,
+          "endMs": 67315.0
+        },
+        {
+          "text": "生",
+          "pinyin": "sheng",
+          "displayText": "生",
+          "startMs": 67315.0,
+          "endMs": 67595.0
+        }
+      ],
+      "karaokeDisplaySegments": [
+        {
+          "type": "hanzi",
+          "tokenIndex": 0,
+          "text": "不"
+        },
+        {
+          "type": "literal",
+          "text": "，"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 1,
+          "text": "他"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 2,
+          "text": "们"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 3,
+          "text": "俩"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 4,
+          "text": "不"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 5,
+          "text": "是"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 6,
+          "text": "留"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 7,
+          "text": "学"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 8,
+          "text": "生"
+        },
+        {
+          "type": "literal",
+          "text": "。"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 9,
+          "text": "他"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 10,
+          "text": "们"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 11,
+          "text": "都"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 12,
+          "text": "是"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 13,
+          "text": "中"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 14,
+          "text": "国"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 15,
+          "text": "学"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 16,
+          "text": "生"
+        },
+        {
+          "type": "literal",
+          "text": "。"
+        }
+      ],
+      "mfaStatus": "TIMED",
+      "mfaDualValid": true,
+      "mfaDriftMs": 80.0,
+      "mfaReason": null,
+      "humanTimingConfirmed": false,
+      "timingGold": false,
+      "note": "Cắt khoảng 1,4 giây lặng đầu câu để chữ 不 hiện sớm hơn; văn bản và phần còn lại của câu giữ đủ.",
+      "fixCategory": "boundary_or_text"
+    },
+    {
+      "tag": "v2-l26",
+      "itemId": "b02-i13",
+      "previousUserDecision": "REJECT",
+      "status": "PROVISIONAL_CORRECTION_NOT_APPROVED",
+      "correctedHanzi": "几比几？",
+      "correctedPinyin": "Jǐ bǐ jǐ?",
+      "normalizedHanzi": "几比几",
+      "correctedWindowMs": [
+        134175,
+        135425
+      ],
+      "clipPath": "v79-corrected-cues/v2-l26__b02-i13.wav",
+      "clipSha256": "f8123a977cc4802ea637b04a148886e0fd4b903c4af6d4808ab0ba506dd761b0",
+      "clipBytes": 40136,
+      "durationMs": 1250.0,
+      "karaokeTokens": [
+        {
+          "text": "几",
+          "pinyin": "Jǐ",
+          "displayText": "几",
+          "startMs": 134315.0,
+          "endMs": 134555.0
+        },
+        {
+          "text": "比",
+          "pinyin": "bǐ",
+          "displayText": "比",
+          "startMs": 134555.0,
+          "endMs": 134645.0
+        },
+        {
+          "text": "几",
+          "pinyin": "jǐ",
+          "displayText": "几",
+          "startMs": 134835.0,
+          "endMs": 135385.0
+        }
+      ],
+      "karaokeDisplaySegments": [
+        {
+          "type": "hanzi",
+          "tokenIndex": 0,
+          "text": "几"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 1,
+          "text": "比"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 2,
+          "text": "几"
+        },
+        {
+          "type": "literal",
+          "text": "？"
+        }
+      ],
+      "mfaStatus": "APPROXIMATE_RUN1",
+      "mfaDualValid": true,
+      "mfaDriftMs": 430.0,
+      "mfaReason": null,
+      "humanTimingConfirmed": false,
+      "timingGold": false,
+      "note": "Cửa sổ cũ lẫn âm cuối câu trước 这次我们赢了; cắt tới 134,175 giây để bắt đầu đúng chữ 几, giữ tới 135,425 giây.",
+      "fixCategory": "boundary_or_text"
+    },
+    {
+      "tag": "v2-l29",
+      "itemId": "b01-i09",
+      "previousUserDecision": "REJECT",
+      "status": "PROVISIONAL_CORRECTION_NOT_APPROVED",
+      "correctedHanzi": "我没看见你的词典。你找词典干什么？",
+      "correctedPinyin": "Wǒ méi kànjiàn nǐ de cídiǎn. Nǐ zhǎo cídiǎn gàn shénme?",
+      "normalizedHanzi": "我没看见你的词典你找词典干什么",
+      "correctedWindowMs": [
+        55485,
+        60850
+      ],
+      "clipPath": "v79-corrected-cues/v2-l29__b01-i09.wav",
+      "clipSha256": "89051d6da873e3648e35229a22513d37cfc9e5a1f152d1de209f36f3d1e1d9ea",
+      "clipBytes": 171816,
+      "durationMs": 5365.0,
+      "karaokeTokens": [
+        {
+          "text": "我",
+          "pinyin": "Wǒ",
+          "displayText": "我",
+          "startMs": 55955.0,
+          "endMs": 56155.0
+        },
+        {
+          "text": "没",
+          "pinyin": "méi",
+          "displayText": "没",
+          "startMs": 56155.0,
+          "endMs": 56415.0
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "displayText": "看",
+          "startMs": 56415.0,
+          "endMs": 56755.0
+        },
+        {
+          "text": "见",
+          "pinyin": "jiàn",
+          "displayText": "见",
+          "startMs": 56755.0,
+          "endMs": 57095.0
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "displayText": "你",
+          "startMs": 57135.0,
+          "endMs": 57265.0
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "displayText": "的",
+          "startMs": 57265.0,
+          "endMs": 57395.0
+        },
+        {
+          "text": "词",
+          "pinyin": "cí",
+          "displayText": "词",
+          "startMs": 57535.0,
+          "endMs": 57665.0
+        },
+        {
+          "text": "典",
+          "pinyin": "diǎn",
+          "displayText": "典",
+          "startMs": 57665.0,
+          "endMs": 58065.0
+        },
+        {
+          "text": "你",
+          "pinyin": "Nǐ",
+          "displayText": "你",
+          "startMs": 58935.0,
+          "endMs": 59115.0
+        },
+        {
+          "text": "找",
+          "pinyin": "zhǎo",
+          "displayText": "找",
+          "startMs": 59115.0,
+          "endMs": 59375.0
+        },
+        {
+          "text": "词",
+          "pinyin": "cí",
+          "displayText": "词",
+          "startMs": 59375.0,
+          "endMs": 59665.0
+        },
+        {
+          "text": "典",
+          "pinyin": "diǎn",
+          "displayText": "典",
+          "startMs": 59665.0,
+          "endMs": 60085.0
+        },
+        {
+          "text": "干",
+          "pinyin": "gàn",
+          "displayText": "干",
+          "startMs": 60215.0,
+          "endMs": 60435.0
+        },
+        {
+          "text": "什",
+          "pinyin": "shén",
+          "displayText": "什",
+          "startMs": 60435.0,
+          "endMs": 60665.0
+        },
+        {
+          "text": "么",
+          "pinyin": "me",
+          "displayText": "么",
+          "startMs": 60665.0,
+          "endMs": 60825.0
+        }
+      ],
+      "karaokeDisplaySegments": [
+        {
+          "type": "hanzi",
+          "tokenIndex": 0,
+          "text": "我"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 1,
+          "text": "没"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 2,
+          "text": "看"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 3,
+          "text": "见"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 4,
+          "text": "你"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 5,
+          "text": "的"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 6,
+          "text": "词"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 7,
+          "text": "典"
+        },
+        {
+          "type": "literal",
+          "text": "。"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 8,
+          "text": "你"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 9,
+          "text": "找"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 10,
+          "text": "词"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 11,
+          "text": "典"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 12,
+          "text": "干"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 13,
+          "text": "什"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 14,
+          "text": "么"
+        },
+        {
+          "type": "literal",
+          "text": "？"
+        }
+      ],
+      "mfaStatus": "TIMED",
+      "mfaDualValid": true,
+      "mfaDriftMs": 100.0,
+      "mfaReason": null,
+      "humanTimingConfirmed": false,
+      "timingGold": false,
+      "note": "Văn bản và audio cũ cắt sau 干; nối thêm 什么 và nới đuôi để nghe trọn câu.",
+      "fixCategory": "audio_window_and_text",
+      "mergedContinuationIds": [
+        "b01-i10"
+      ]
+    },
+    {
+      "tag": "v2-l29",
+      "itemId": "b01-i14",
+      "previousUserDecision": "REJECT",
+      "status": "PROVISIONAL_CORRECTION_NOT_APPROVED",
+      "correctedHanzi": "别查了，休息休息吧。快打开电脑，看看你买的电影光盘吧。",
+      "correctedPinyin": "Bié chá le, xiūxi xiūxi ba. Kuài dǎ kāi diànnǎo, kànkan nǐ mǎi de diànyǐng guāngpán ba.",
+      "normalizedHanzi": "别查了休息休息吧快打开电脑看看你买的电影光盘吧",
+      "correctedWindowMs": [
+        77345,
+        86130
+      ],
+      "clipPath": "v79-corrected-cues/v2-l29__b01-i14.wav",
+      "clipSha256": "02043967c6aa3996b38e8015cefbc62c9bc133717f6ae524e01e4fed63ea5967",
+      "clipBytes": 281256,
+      "durationMs": 8785.0,
+      "karaokeTokens": [
+        {
+          "text": "别",
+          "pinyin": "Bié",
+          "displayText": "别",
+          "startMs": 77575.0,
+          "endMs": 77835.0
+        },
+        {
+          "text": "查",
+          "pinyin": "chá",
+          "displayText": "查",
+          "startMs": 77835.0,
+          "endMs": 78185.0
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "displayText": "了",
+          "startMs": 78185.0,
+          "endMs": 78505.0
+        },
+        {
+          "text": "休",
+          "pinyin": "xiū",
+          "displayText": "休",
+          "startMs": 79295.0,
+          "endMs": 79615.0
+        },
+        {
+          "text": "息",
+          "pinyin": "xi",
+          "displayText": "息",
+          "startMs": 79615.0,
+          "endMs": 79795.0
+        },
+        {
+          "text": "休",
+          "pinyin": "xiū",
+          "displayText": "休",
+          "startMs": 79795.0,
+          "endMs": 80035.0
+        },
+        {
+          "text": "息",
+          "pinyin": "xi",
+          "displayText": "息",
+          "startMs": 80035.0,
+          "endMs": 80215.0
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba",
+          "displayText": "吧",
+          "startMs": 80215.0,
+          "endMs": 80475.0
+        },
+        {
+          "text": "快",
+          "pinyin": "Kuài",
+          "displayText": "快",
+          "startMs": 81585.0,
+          "endMs": 81815.0
+        },
+        {
+          "text": "打",
+          "pinyin": "dǎ",
+          "displayText": "打",
+          "startMs": 81815.0,
+          "endMs": 81985.0
+        },
+        {
+          "text": "开",
+          "pinyin": "kāi",
+          "displayText": "开",
+          "startMs": 82015.0,
+          "endMs": 82205.0
+        },
+        {
+          "text": "电",
+          "pinyin": "diàn",
+          "displayText": "电",
+          "startMs": 82205.0,
+          "endMs": 82425.0
+        },
+        {
+          "text": "脑",
+          "pinyin": "nǎo",
+          "displayText": "脑",
+          "startMs": 82425.0,
+          "endMs": 82865.0
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "displayText": "看",
+          "startMs": 83475.0,
+          "endMs": 83695.0
+        },
+        {
+          "text": "看",
+          "pinyin": "kan",
+          "displayText": "看",
+          "startMs": 83695.0,
+          "endMs": 83915.0
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "displayText": "你",
+          "startMs": 83915.0,
+          "endMs": 84085.0
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "displayText": "买",
+          "startMs": 84085.0,
+          "endMs": 84355.0
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "displayText": "的",
+          "startMs": 84355.0,
+          "endMs": 84685.0
+        },
+        {
+          "text": "电",
+          "pinyin": "diàn",
+          "displayText": "电",
+          "startMs": 84805.0,
+          "endMs": 84985.0
+        },
+        {
+          "text": "影",
+          "pinyin": "yǐng",
+          "displayText": "影",
+          "startMs": 84985.0,
+          "endMs": 85235.0
+        },
+        {
+          "text": "光",
+          "pinyin": "guāng",
+          "displayText": "光",
+          "startMs": 85235.0,
+          "endMs": 85465.0
+        },
+        {
+          "text": "盘",
+          "pinyin": "pán",
+          "displayText": "盘",
+          "startMs": 85465.0,
+          "endMs": 85825.0
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba",
+          "displayText": "吧",
+          "startMs": 85825.0,
+          "endMs": 86085.0
+        }
+      ],
+      "karaokeDisplaySegments": [
+        {
+          "type": "hanzi",
+          "tokenIndex": 0,
+          "text": "别"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 1,
+          "text": "查"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 2,
+          "text": "了"
+        },
+        {
+          "type": "literal",
+          "text": "，"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 3,
+          "text": "休"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 4,
+          "text": "息"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 5,
+          "text": "休"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 6,
+          "text": "息"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 7,
+          "text": "吧"
+        },
+        {
+          "type": "literal",
+          "text": "。"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 8,
+          "text": "快"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 9,
+          "text": "打"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 10,
+          "text": "开"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 11,
+          "text": "电"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 12,
+          "text": "脑"
+        },
+        {
+          "type": "literal",
+          "text": "，"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 13,
+          "text": "看"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 14,
+          "text": "看"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 15,
+          "text": "你"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 16,
+          "text": "买"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 17,
+          "text": "的"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 18,
+          "text": "电"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 19,
+          "text": "影"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 20,
+          "text": "光"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 21,
+          "text": "盘"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 22,
+          "text": "吧"
+        },
+        {
+          "type": "literal",
+          "text": "。"
+        }
+      ],
+      "mfaStatus": "TIMED",
+      "mfaDualValid": true,
+      "mfaDriftMs": 20.0,
+      "mfaReason": null,
+      "humanTimingConfirmed": false,
+      "timingGold": false,
+      "note": "Văn bản cũ cắt sau 看看; nối thêm 你买的电影光盘吧 và nới đuôi tới trước cue kế.",
+      "fixCategory": "audio_window_and_text"
+    },
+    {
+      "tag": "v3-l10",
+      "itemId": "b01-i09",
+      "previousUserDecision": "REJECT",
+      "status": "PROVISIONAL_CORRECTION_NOT_APPROVED",
+      "correctedHanzi": "里边 正 开着 会 呢 吗？",
+      "correctedPinyin": "Lǐbiān zhèng kāizhe huì ne ma?",
+      "normalizedHanzi": "里边正开着会呢吗",
+      "correctedWindowMs": [
+        65455,
+        67515
+      ],
+      "clipPath": "v79-corrected-cues/v3-l10__b01-i09.wav",
+      "clipSha256": "14d2587517b99dd33d0356cf37b28876bc1ca7869fecd90230f08d62d73548e7",
+      "clipBytes": 66012,
+      "durationMs": 2060.0,
+      "karaokeTokens": [
+        {
+          "text": "里",
+          "pinyin": "Lǐ",
+          "displayText": "里",
+          "startMs": 65465.0,
+          "endMs": 65715.0
+        },
+        {
+          "text": "边",
+          "pinyin": "biān",
+          "displayText": "边",
+          "startMs": 65715.0,
+          "endMs": 66105.0
+        },
+        {
+          "text": "正",
+          "pinyin": "zhèng",
+          "displayText": "正",
+          "startMs": 66105.0,
+          "endMs": 66295.0
+        },
+        {
+          "text": "开",
+          "pinyin": "kāi",
+          "displayText": "开",
+          "startMs": 66325.0,
+          "endMs": 66565.0
+        },
+        {
+          "text": "着",
+          "pinyin": "zhe",
+          "displayText": "着",
+          "startMs": 66565.0,
+          "endMs": 66695.0
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "displayText": "会",
+          "startMs": 66695.0,
+          "endMs": 67005.0
+        },
+        {
+          "text": "呢",
+          "pinyin": "ne",
+          "displayText": "呢",
+          "startMs": 67005.0,
+          "endMs": 67175.0
+        },
+        {
+          "text": "吗",
+          "pinyin": "ma",
+          "displayText": "吗",
+          "startMs": 67175.0,
+          "endMs": 67475.0
+        }
+      ],
+      "karaokeDisplaySegments": [
+        {
+          "type": "hanzi",
+          "tokenIndex": 0,
+          "text": "里"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 1,
+          "text": "边"
+        },
+        {
+          "type": "literal",
+          "text": " "
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 2,
+          "text": "正"
+        },
+        {
+          "type": "literal",
+          "text": " "
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 3,
+          "text": "开"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 4,
+          "text": "着"
+        },
+        {
+          "type": "literal",
+          "text": " "
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 5,
+          "text": "会"
+        },
+        {
+          "type": "literal",
+          "text": " "
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 6,
+          "text": "呢"
+        },
+        {
+          "type": "literal",
+          "text": " "
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 7,
+          "text": "吗"
+        },
+        {
+          "type": "literal",
+          "text": "？"
+        }
+      ],
+      "mfaStatus": "TIMED",
+      "mfaDualValid": true,
+      "mfaDriftMs": 20.0,
+      "mfaReason": null,
+      "humanTimingConfirmed": false,
+      "timingGold": false,
+      "note": "Audio đã có 呢 nhưng văn bản/pinyin thiếu 呢; thêm 呢 và chỉnh timing chữ.",
+      "fixCategory": "boundary_or_text"
+    },
+    {
+      "tag": "v4-l14",
+      "itemId": "b02-i05",
+      "previousUserDecision": "REJECT",
+      "status": "PROVISIONAL_CORRECTION_NOT_APPROVED",
+      "correctedHanzi": "钱不多，才几十块钱。但我最近遇到好几件倒霉事了。",
+      "correctedPinyin": "Qián bù duō, cái jǐ shí kuài qián. Dàn wǒ zuìjìn yùdào hǎojǐ jiàn dǎoméi shì le.",
+      "normalizedHanzi": "钱不多才几十块钱但我最近遇到好几件倒霉事了",
+      "correctedWindowMs": [
+        112075,
+        119685
+      ],
+      "clipPath": "v79-corrected-cues/v4-l14__b02-i05.wav",
+      "clipSha256": "7d18d04ee8cec316c6fe7f73e536977a5eae6a91a2e3156b8c1c145348eed885",
+      "clipBytes": 243648,
+      "durationMs": 7610.0,
+      "karaokeTokens": [
+        {
+          "text": "钱",
+          "pinyin": "Qián",
+          "displayText": "钱",
+          "startMs": 112095.0,
+          "endMs": 112535.0
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "displayText": "不",
+          "startMs": 112535.0,
+          "endMs": 112735.0
+        },
+        {
+          "text": "多",
+          "pinyin": "duō",
+          "displayText": "多",
+          "startMs": 112735.0,
+          "endMs": 113115.0
+        },
+        {
+          "text": "才",
+          "pinyin": "cái",
+          "displayText": "才",
+          "startMs": 114145.0,
+          "endMs": 114345.0
+        },
+        {
+          "text": "几",
+          "pinyin": "jǐ",
+          "displayText": "几",
+          "startMs": 114505.0,
+          "endMs": 114735.0
+        },
+        {
+          "text": "十",
+          "pinyin": "shí",
+          "displayText": "十",
+          "startMs": 114735.0,
+          "endMs": 114945.0
+        },
+        {
+          "text": "块",
+          "pinyin": "kuài",
+          "displayText": "块",
+          "startMs": 114945.0,
+          "endMs": 115165.0
+        },
+        {
+          "text": "钱",
+          "pinyin": "qián",
+          "displayText": "钱",
+          "startMs": 115165.0,
+          "endMs": 115605.0
+        },
+        {
+          "text": "但",
+          "pinyin": "Dàn",
+          "displayText": "但",
+          "startMs": 116375.0,
+          "endMs": 116635.0
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "displayText": "我",
+          "startMs": 116635.0,
+          "endMs": 116795.0
+        },
+        {
+          "text": "最",
+          "pinyin": "zuì",
+          "displayText": "最",
+          "startMs": 116795.0,
+          "endMs": 117005.0
+        },
+        {
+          "text": "近",
+          "pinyin": "jìn",
+          "displayText": "近",
+          "startMs": 117005.0,
+          "endMs": 117305.0
+        },
+        {
+          "text": "遇",
+          "pinyin": "yù",
+          "displayText": "遇",
+          "startMs": 117335.0,
+          "endMs": 117495.0
+        },
+        {
+          "text": "到",
+          "pinyin": "dào",
+          "displayText": "到",
+          "startMs": 117495.0,
+          "endMs": 117675.0
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "displayText": "好",
+          "startMs": 117675.0,
+          "endMs": 118005.0
+        },
+        {
+          "text": "几",
+          "pinyin": "jǐ",
+          "displayText": "几",
+          "startMs": 118005.0,
+          "endMs": 118265.0
+        },
+        {
+          "text": "件",
+          "pinyin": "jiàn",
+          "displayText": "件",
+          "startMs": 118265.0,
+          "endMs": 118685.0
+        },
+        {
+          "text": "倒",
+          "pinyin": "dǎo",
+          "displayText": "倒",
+          "startMs": 118685.0,
+          "endMs": 118885.0
+        },
+        {
+          "text": "霉",
+          "pinyin": "méi",
+          "displayText": "霉",
+          "startMs": 118885.0,
+          "endMs": 119095.0
+        },
+        {
+          "text": "事",
+          "pinyin": "shì",
+          "displayText": "事",
+          "startMs": 119095.0,
+          "endMs": 119325.0
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "displayText": "了",
+          "startMs": 119325.0,
+          "endMs": 119585.0
+        }
+      ],
+      "karaokeDisplaySegments": [
+        {
+          "type": "hanzi",
+          "tokenIndex": 0,
+          "text": "钱"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 1,
+          "text": "不"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 2,
+          "text": "多"
+        },
+        {
+          "type": "literal",
+          "text": "，"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 3,
+          "text": "才"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 4,
+          "text": "几"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 5,
+          "text": "十"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 6,
+          "text": "块"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 7,
+          "text": "钱"
+        },
+        {
+          "type": "literal",
+          "text": "。"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 8,
+          "text": "但"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 9,
+          "text": "我"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 10,
+          "text": "最"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 11,
+          "text": "近"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 12,
+          "text": "遇"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 13,
+          "text": "到"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 14,
+          "text": "好"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 15,
+          "text": "几"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 16,
+          "text": "件"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 17,
+          "text": "倒"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 18,
+          "text": "霉"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 19,
+          "text": "事"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 20,
+          "text": "了"
+        },
+        {
+          "type": "literal",
+          "text": "。"
+        }
+      ],
+      "mfaStatus": "APPROXIMATE_RUN1",
+      "mfaDualValid": true,
+      "mfaDriftMs": 140.0,
+      "mfaReason": null,
+      "humanTimingConfirmed": false,
+      "timingGold": false,
+      "note": "Audio có 了 cuối câu nhưng văn bản/pinyin thiếu; thêm 了 và nới đuôi 100 ms.",
+      "fixCategory": "audio_window_and_text"
+    },
+    {
+      "tag": "v4-l19",
+      "itemId": "b01-i05",
+      "previousUserDecision": "REJECT",
+      "status": "PROVISIONAL_CORRECTION_NOT_APPROVED",
+      "correctedHanzi": "在一个十字路口，我看见一对老夫妻，看样子是从农村来的。他们要过马路，但是看到来往的车那么多，等了半天，也没敢过来。这时，一个交通警察看见了",
+      "correctedPinyin": "Zài yí gè shízì lùkǒu, wǒ kànjiàn yí duì lǎo fūqī, kàn yàngzi shì cóng nóngcūn lái de. Tāmen yào guò mǎlù, dànshì kàndào láiwǎng de chē nàme duō, děng le bàntiān, yě méi gǎn guòlái. Zhè shí, yí gè jiāotōng jǐngchá kànjiàn le",
+      "normalizedHanzi": "在一个十字路口我看见一对老夫妻看样子是从农村来的他们要过马路但是看到来往的车那么多等了半天也没敢过来这时一个交通警察看见了",
+      "correctedWindowMs": [
+        33325,
+        60735
+      ],
+      "clipPath": "v79-corrected-cues/v4-l19__b01-i05.wav",
+      "clipSha256": "7a3aee0dc273cf96f819b6a0ee3146c0f90981f8afa62e452f7dc5a742f23c21",
+      "clipBytes": 877252,
+      "durationMs": 27410.0,
+      "karaokeTokens": [
+        {
+          "text": "在",
+          "pinyin": "Zài",
+          "displayText": "在",
+          "startMs": 33715.0,
+          "endMs": 33975.0
+        },
+        {
+          "text": "一",
+          "pinyin": "yí",
+          "displayText": "一",
+          "startMs": 34075.0,
+          "endMs": 34135.0
+        },
+        {
+          "text": "个",
+          "pinyin": "gè",
+          "displayText": "个",
+          "startMs": 34175.0,
+          "endMs": 34275.0
+        },
+        {
+          "text": "十",
+          "pinyin": "shí",
+          "displayText": "十",
+          "startMs": 34395.0,
+          "endMs": 34515.0
+        },
+        {
+          "text": "字",
+          "pinyin": "zì",
+          "displayText": "字",
+          "startMs": 34515.0,
+          "endMs": 34655.0
+        },
+        {
+          "text": "路",
+          "pinyin": "lù",
+          "displayText": "路",
+          "startMs": 34675.0,
+          "endMs": 34795.0
+        },
+        {
+          "text": "口",
+          "pinyin": "kǒu",
+          "displayText": "口",
+          "startMs": 34915.0,
+          "endMs": 35195.0
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "displayText": "我",
+          "startMs": 36675.0,
+          "endMs": 36775.0
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "displayText": "看",
+          "startMs": 36895.0,
+          "endMs": 37155.0
+        },
+        {
+          "text": "见",
+          "pinyin": "jiàn",
+          "displayText": "见",
+          "startMs": 37155.0,
+          "endMs": 37355.0
+        },
+        {
+          "text": "一",
+          "pinyin": "yí",
+          "displayText": "一",
+          "startMs": 37435.0,
+          "endMs": 37475.0
+        },
+        {
+          "text": "对",
+          "pinyin": "duì",
+          "displayText": "对",
+          "startMs": 37495.0,
+          "endMs": 37675.0
+        },
+        {
+          "text": "老",
+          "pinyin": "lǎo",
+          "displayText": "老",
+          "startMs": 37735.0,
+          "endMs": 37915.0
+        },
+        {
+          "text": "夫",
+          "pinyin": "fū",
+          "displayText": "夫",
+          "startMs": 38015.0,
+          "endMs": 38155.0
+        },
+        {
+          "text": "妻",
+          "pinyin": "qī",
+          "displayText": "妻",
+          "startMs": 38195.0,
+          "endMs": 38415.0
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "displayText": "看",
+          "startMs": 40115.0,
+          "endMs": 40395.0
+        },
+        {
+          "text": "样",
+          "pinyin": "yàng",
+          "displayText": "样",
+          "startMs": 40435.0,
+          "endMs": 40635.0
+        },
+        {
+          "text": "子",
+          "pinyin": "zi",
+          "displayText": "子",
+          "startMs": 40675.0,
+          "endMs": 40815.0
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "displayText": "是",
+          "startMs": 41835.0,
+          "endMs": 41935.0
+        },
+        {
+          "text": "从",
+          "pinyin": "cóng",
+          "displayText": "从",
+          "startMs": 41955.0,
+          "endMs": 42275.0
+        },
+        {
+          "text": "农",
+          "pinyin": "nóng",
+          "displayText": "农",
+          "startMs": 42315.0,
+          "endMs": 42515.0
+        },
+        {
+          "text": "村",
+          "pinyin": "cūn",
+          "displayText": "村",
+          "startMs": 42555.0,
+          "endMs": 42815.0
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "displayText": "来",
+          "startMs": 42835.0,
+          "endMs": 43055.0
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "displayText": "的",
+          "startMs": 43115.0,
+          "endMs": 43195.0
+        },
+        {
+          "text": "他",
+          "pinyin": "Tā",
+          "displayText": "他",
+          "startMs": 44955.0,
+          "endMs": 45135.0
+        },
+        {
+          "text": "们",
+          "pinyin": "men",
+          "displayText": "们",
+          "startMs": 45195.0,
+          "endMs": 45355.0
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "displayText": "要",
+          "startMs": 45355.0,
+          "endMs": 45515.0
+        },
+        {
+          "text": "过",
+          "pinyin": "guò",
+          "displayText": "过",
+          "startMs": 45555.0,
+          "endMs": 45695.0
+        },
+        {
+          "text": "马",
+          "pinyin": "mǎ",
+          "displayText": "马",
+          "startMs": 45755.0,
+          "endMs": 45875.0
+        },
+        {
+          "text": "路",
+          "pinyin": "lù",
+          "displayText": "路",
+          "startMs": 45995.0,
+          "endMs": 46115.0
+        },
+        {
+          "text": "但",
+          "pinyin": "dàn",
+          "displayText": "但",
+          "startMs": 47615.0,
+          "endMs": 47815.0
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "displayText": "是",
+          "startMs": 47895.0,
+          "endMs": 48015.0
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "displayText": "看",
+          "startMs": 48955.0,
+          "endMs": 49215.0
+        },
+        {
+          "text": "到",
+          "pinyin": "dào",
+          "displayText": "到",
+          "startMs": 49235.0,
+          "endMs": 49395.0
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "displayText": "来",
+          "startMs": 49475.0,
+          "endMs": 49655.0
+        },
+        {
+          "text": "往",
+          "pinyin": "wǎng",
+          "displayText": "往",
+          "startMs": 49715.0,
+          "endMs": 49875.0
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "displayText": "的",
+          "startMs": 49875.0,
+          "endMs": 49975.0
+        },
+        {
+          "text": "车",
+          "pinyin": "chē",
+          "displayText": "车",
+          "startMs": 50015.0,
+          "endMs": 50215.0
+        },
+        {
+          "text": "那",
+          "pinyin": "nà",
+          "displayText": "那",
+          "startMs": 50675.0,
+          "endMs": 50795.0
+        },
+        {
+          "text": "么",
+          "pinyin": "me",
+          "displayText": "么",
+          "startMs": 50875.0,
+          "endMs": 50955.0
+        },
+        {
+          "text": "多",
+          "pinyin": "duō",
+          "displayText": "多",
+          "startMs": 51035.0,
+          "endMs": 51175.0
+        },
+        {
+          "text": "等",
+          "pinyin": "děng",
+          "displayText": "等",
+          "startMs": 52555.0,
+          "endMs": 52735.0
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "displayText": "了",
+          "startMs": 52755.0,
+          "endMs": 52835.0
+        },
+        {
+          "text": "半",
+          "pinyin": "bàn",
+          "displayText": "半",
+          "startMs": 52875.0,
+          "endMs": 53075.0
+        },
+        {
+          "text": "天",
+          "pinyin": "tiān",
+          "displayText": "天",
+          "startMs": 53075.0,
+          "endMs": 53375.0
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "displayText": "也",
+          "startMs": 54155.0,
+          "endMs": 54235.0
+        },
+        {
+          "text": "没",
+          "pinyin": "méi",
+          "displayText": "没",
+          "startMs": 54315.0,
+          "endMs": 54475.0
+        },
+        {
+          "text": "敢",
+          "pinyin": "gǎn",
+          "displayText": "敢",
+          "startMs": 54515.0,
+          "endMs": 54735.0
+        },
+        {
+          "text": "过",
+          "pinyin": "guò",
+          "displayText": "过",
+          "startMs": 54755.0,
+          "endMs": 54915.0
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "displayText": "来",
+          "startMs": 55015.0,
+          "endMs": 55195.0
+        },
+        {
+          "text": "这",
+          "pinyin": "Zhè",
+          "displayText": "这",
+          "startMs": 56755.0,
+          "endMs": 56895.0
+        },
+        {
+          "text": "时",
+          "pinyin": "shí",
+          "displayText": "时",
+          "startMs": 57075.0,
+          "endMs": 57195.0
+        },
+        {
+          "text": "一",
+          "pinyin": "yí",
+          "displayText": "一",
+          "startMs": 58575.0,
+          "endMs": 58635.0
+        },
+        {
+          "text": "个",
+          "pinyin": "gè",
+          "displayText": "个",
+          "startMs": 58715.0,
+          "endMs": 58835.0
+        },
+        {
+          "text": "交",
+          "pinyin": "jiāo",
+          "displayText": "交",
+          "startMs": 58915.0,
+          "endMs": 59155.0
+        },
+        {
+          "text": "通",
+          "pinyin": "tōng",
+          "displayText": "通",
+          "startMs": 59175.0,
+          "endMs": 59375.0
+        },
+        {
+          "text": "警",
+          "pinyin": "jǐng",
+          "displayText": "警",
+          "startMs": 59395.0,
+          "endMs": 59635.0
+        },
+        {
+          "text": "察",
+          "pinyin": "chá",
+          "displayText": "察",
+          "startMs": 59635.0,
+          "endMs": 59875.0
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "displayText": "看",
+          "startMs": 59995.0,
+          "endMs": 60235.0
+        },
+        {
+          "text": "见",
+          "pinyin": "jiàn",
+          "displayText": "见",
+          "startMs": 60235.0,
+          "endMs": 60435.0
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "displayText": "了",
+          "startMs": 60435.0,
+          "endMs": 60635.0
+        }
+      ],
+      "karaokeDisplaySegments": [
+        {
+          "type": "hanzi",
+          "tokenIndex": 0,
+          "text": "在"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 1,
+          "text": "一"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 2,
+          "text": "个"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 3,
+          "text": "十"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 4,
+          "text": "字"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 5,
+          "text": "路"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 6,
+          "text": "口"
+        },
+        {
+          "type": "literal",
+          "text": "，"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 7,
+          "text": "我"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 8,
+          "text": "看"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 9,
+          "text": "见"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 10,
+          "text": "一"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 11,
+          "text": "对"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 12,
+          "text": "老"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 13,
+          "text": "夫"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 14,
+          "text": "妻"
+        },
+        {
+          "type": "literal",
+          "text": "，"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 15,
+          "text": "看"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 16,
+          "text": "样"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 17,
+          "text": "子"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 18,
+          "text": "是"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 19,
+          "text": "从"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 20,
+          "text": "农"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 21,
+          "text": "村"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 22,
+          "text": "来"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 23,
+          "text": "的"
+        },
+        {
+          "type": "literal",
+          "text": "。"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 24,
+          "text": "他"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 25,
+          "text": "们"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 26,
+          "text": "要"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 27,
+          "text": "过"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 28,
+          "text": "马"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 29,
+          "text": "路"
+        },
+        {
+          "type": "literal",
+          "text": "，"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 30,
+          "text": "但"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 31,
+          "text": "是"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 32,
+          "text": "看"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 33,
+          "text": "到"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 34,
+          "text": "来"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 35,
+          "text": "往"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 36,
+          "text": "的"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 37,
+          "text": "车"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 38,
+          "text": "那"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 39,
+          "text": "么"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 40,
+          "text": "多"
+        },
+        {
+          "type": "literal",
+          "text": "，"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 41,
+          "text": "等"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 42,
+          "text": "了"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 43,
+          "text": "半"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 44,
+          "text": "天"
+        },
+        {
+          "type": "literal",
+          "text": "，"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 45,
+          "text": "也"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 46,
+          "text": "没"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 47,
+          "text": "敢"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 48,
+          "text": "过"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 49,
+          "text": "来"
+        },
+        {
+          "type": "literal",
+          "text": "。"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 50,
+          "text": "这"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 51,
+          "text": "时"
+        },
+        {
+          "type": "literal",
+          "text": "，"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 52,
+          "text": "一"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 53,
+          "text": "个"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 54,
+          "text": "交"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 55,
+          "text": "通"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 56,
+          "text": "警"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 57,
+          "text": "察"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 58,
+          "text": "看"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 59,
+          "text": "见"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 60,
+          "text": "了"
+        }
+      ],
+      "mfaStatus": "SINGLE_WINDOW_OR_COMPOSITE_FALLBACK",
+      "mfaDualValid": false,
+      "mfaDriftMs": null,
+      "mfaReason": "CTC_REVIEW_FULL_SPAN_PLUS_ASR_ANCHORED_FINAL_LE_MFA_LONG_SPAN_FAILED",
+      "humanTimingConfirmed": false,
+      "timingGold": false,
+      "note": "Audio có 了 sau 看见 nhưng văn bản/pinyin thiếu; thêm 了 và nới đuôi 100 ms.",
+      "fixCategory": "boundary_or_text"
+    },
+    {
+      "tag": "v5-l10",
+      "itemId": "b01-i05",
+      "previousUserDecision": "REJECT",
+      "status": "PROVISIONAL_CORRECTION_NOT_APPROVED",
+      "correctedHanzi": "那人听从了朋友的建议，从此刻苦学习，甚至下班之后，仍然留在办公室加班，还常常开夜车练习写各种商业文件。",
+      "correctedPinyin": "Nà rén tīngcóng le péngyǒu de jiànyì, cóngcǐ kèkǔ xuéxí, shènzhì xiàbān zhīhòu, réngrán liú zài bàngōngshì jiābān, hái chángcháng kāi yèchē liànxí xiě gèzhǒng shāngyè wénjiàn.",
+      "normalizedHanzi": "那人听从了朋友的建议从此刻苦学习甚至下班之后仍然留在办公室加班还常常开夜车练习写各种商业文件",
+      "correctedWindowMs": [
+        100205,
+        117535
+      ],
+      "clipPath": "v79-corrected-cues/v5-l10__b01-i05.wav",
+      "clipSha256": "58a6b1ea8554cb8202b1f3d6a3ae515f5d75073de65acab9019b21f343e322f8",
+      "clipBytes": 554654,
+      "durationMs": 17330.0,
+      "karaokeTokens": [
+        {
+          "text": "那",
+          "pinyin": "Nà",
+          "displayText": "那",
+          "startMs": 100725.0,
+          "endMs": 100925.0
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "displayText": "人",
+          "startMs": 100925.0,
+          "endMs": 101355.0
+        },
+        {
+          "text": "听",
+          "pinyin": "tīng",
+          "displayText": "听",
+          "startMs": 101355.0,
+          "endMs": 101665.0
+        },
+        {
+          "text": "从",
+          "pinyin": "cóng",
+          "displayText": "从",
+          "startMs": 101665.0,
+          "endMs": 101895.0
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "displayText": "了",
+          "startMs": 101895.0,
+          "endMs": 102005.0
+        },
+        {
+          "text": "朋",
+          "pinyin": "péng",
+          "displayText": "朋",
+          "startMs": 102005.0,
+          "endMs": 102305.0
+        },
+        {
+          "text": "友",
+          "pinyin": "yǒu",
+          "displayText": "友",
+          "startMs": 102305.0,
+          "endMs": 102475.0
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "displayText": "的",
+          "startMs": 102475.0,
+          "endMs": 102595.0
+        },
+        {
+          "text": "建",
+          "pinyin": "jiàn",
+          "displayText": "建",
+          "startMs": 102595.0,
+          "endMs": 102925.0
+        },
+        {
+          "text": "议",
+          "pinyin": "yì",
+          "displayText": "议",
+          "startMs": 102925.0,
+          "endMs": 103195.0
+        },
+        {
+          "text": "从",
+          "pinyin": "cóng",
+          "displayText": "从",
+          "startMs": 103865.0,
+          "endMs": 104125.0
+        },
+        {
+          "text": "此",
+          "pinyin": "cǐ",
+          "displayText": "此",
+          "startMs": 104125.0,
+          "endMs": 104545.0
+        },
+        {
+          "text": "刻",
+          "pinyin": "kè",
+          "displayText": "刻",
+          "startMs": 104595.0,
+          "endMs": 104935.0
+        },
+        {
+          "text": "苦",
+          "pinyin": "kǔ",
+          "displayText": "苦",
+          "startMs": 104935.0,
+          "endMs": 105165.0
+        },
+        {
+          "text": "学",
+          "pinyin": "xué",
+          "displayText": "学",
+          "startMs": 105165.0,
+          "endMs": 105445.0
+        },
+        {
+          "text": "习",
+          "pinyin": "xí",
+          "displayText": "习",
+          "startMs": 105445.0,
+          "endMs": 105865.0
+        },
+        {
+          "text": "甚",
+          "pinyin": "shèn",
+          "displayText": "甚",
+          "startMs": 106705.0,
+          "endMs": 106985.0
+        },
+        {
+          "text": "至",
+          "pinyin": "zhì",
+          "displayText": "至",
+          "startMs": 106985.0,
+          "endMs": 107345.0
+        },
+        {
+          "text": "下",
+          "pinyin": "xià",
+          "displayText": "下",
+          "startMs": 107375.0,
+          "endMs": 107705.0
+        },
+        {
+          "text": "班",
+          "pinyin": "bān",
+          "displayText": "班",
+          "startMs": 107705.0,
+          "endMs": 107945.0
+        },
+        {
+          "text": "之",
+          "pinyin": "zhī",
+          "displayText": "之",
+          "startMs": 107945.0,
+          "endMs": 108145.0
+        },
+        {
+          "text": "后",
+          "pinyin": "hòu",
+          "displayText": "后",
+          "startMs": 108145.0,
+          "endMs": 108565.0
+        },
+        {
+          "text": "仍",
+          "pinyin": "réng",
+          "displayText": "仍",
+          "startMs": 109115.0,
+          "endMs": 109425.0
+        },
+        {
+          "text": "然",
+          "pinyin": "rán",
+          "displayText": "然",
+          "startMs": 109425.0,
+          "endMs": 109865.0
+        },
+        {
+          "text": "留",
+          "pinyin": "liú",
+          "displayText": "留",
+          "startMs": 109895.0,
+          "endMs": 110155.0
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "displayText": "在",
+          "startMs": 110155.0,
+          "endMs": 110385.0
+        },
+        {
+          "text": "办",
+          "pinyin": "bàn",
+          "displayText": "办",
+          "startMs": 110385.0,
+          "endMs": 110635.0
+        },
+        {
+          "text": "公",
+          "pinyin": "gōng",
+          "displayText": "公",
+          "startMs": 110635.0,
+          "endMs": 110845.0
+        },
+        {
+          "text": "室",
+          "pinyin": "shì",
+          "displayText": "室",
+          "startMs": 110845.0,
+          "endMs": 111165.0
+        },
+        {
+          "text": "加",
+          "pinyin": "jiā",
+          "displayText": "加",
+          "startMs": 111165.0,
+          "endMs": 111445.0
+        },
+        {
+          "text": "班",
+          "pinyin": "bān",
+          "displayText": "班",
+          "startMs": 111445.0,
+          "endMs": 111775.0
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "displayText": "还",
+          "startMs": 112535.0,
+          "endMs": 112835.0
+        },
+        {
+          "text": "常",
+          "pinyin": "cháng",
+          "displayText": "常",
+          "startMs": 112835.0,
+          "endMs": 113215.0
+        },
+        {
+          "text": "常",
+          "pinyin": "cháng",
+          "displayText": "常",
+          "startMs": 113215.0,
+          "endMs": 113595.0
+        },
+        {
+          "text": "开",
+          "pinyin": "kāi",
+          "displayText": "开",
+          "startMs": 113595.0,
+          "endMs": 113835.0
+        },
+        {
+          "text": "夜",
+          "pinyin": "yè",
+          "displayText": "夜",
+          "startMs": 113835.0,
+          "endMs": 114135.0
+        },
+        {
+          "text": "车",
+          "pinyin": "chē",
+          "displayText": "车",
+          "startMs": 114135.0,
+          "endMs": 114535.0
+        },
+        {
+          "text": "练",
+          "pinyin": "liàn",
+          "displayText": "练",
+          "startMs": 114955.0,
+          "endMs": 115225.0
+        },
+        {
+          "text": "习",
+          "pinyin": "xí",
+          "displayText": "习",
+          "startMs": 115225.0,
+          "endMs": 115485.0
+        },
+        {
+          "text": "写",
+          "pinyin": "xiě",
+          "displayText": "写",
+          "startMs": 115485.0,
+          "endMs": 115865.0
+        },
+        {
+          "text": "各",
+          "pinyin": "gè",
+          "displayText": "各",
+          "startMs": 115865.0,
+          "endMs": 116135.0
+        },
+        {
+          "text": "种",
+          "pinyin": "zhǒng",
+          "displayText": "种",
+          "startMs": 116135.0,
+          "endMs": 116365.0
+        },
+        {
+          "text": "商",
+          "pinyin": "shāng",
+          "displayText": "商",
+          "startMs": 116395.0,
+          "endMs": 116715.0
+        },
+        {
+          "text": "业",
+          "pinyin": "yè",
+          "displayText": "业",
+          "startMs": 116715.0,
+          "endMs": 116845.0
+        },
+        {
+          "text": "文",
+          "pinyin": "wén",
+          "displayText": "文",
+          "startMs": 116845.0,
+          "endMs": 117095.0
+        },
+        {
+          "text": "件",
+          "pinyin": "jiàn",
+          "displayText": "件",
+          "startMs": 117095.0,
+          "endMs": 117395.0
+        }
+      ],
+      "karaokeDisplaySegments": [
+        {
+          "type": "hanzi",
+          "tokenIndex": 0,
+          "text": "那"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 1,
+          "text": "人"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 2,
+          "text": "听"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 3,
+          "text": "从"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 4,
+          "text": "了"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 5,
+          "text": "朋"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 6,
+          "text": "友"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 7,
+          "text": "的"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 8,
+          "text": "建"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 9,
+          "text": "议"
+        },
+        {
+          "type": "literal",
+          "text": "，"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 10,
+          "text": "从"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 11,
+          "text": "此"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 12,
+          "text": "刻"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 13,
+          "text": "苦"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 14,
+          "text": "学"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 15,
+          "text": "习"
+        },
+        {
+          "type": "literal",
+          "text": "，"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 16,
+          "text": "甚"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 17,
+          "text": "至"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 18,
+          "text": "下"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 19,
+          "text": "班"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 20,
+          "text": "之"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 21,
+          "text": "后"
+        },
+        {
+          "type": "literal",
+          "text": "，"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 22,
+          "text": "仍"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 23,
+          "text": "然"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 24,
+          "text": "留"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 25,
+          "text": "在"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 26,
+          "text": "办"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 27,
+          "text": "公"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 28,
+          "text": "室"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 29,
+          "text": "加"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 30,
+          "text": "班"
+        },
+        {
+          "type": "literal",
+          "text": "，"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 31,
+          "text": "还"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 32,
+          "text": "常"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 33,
+          "text": "常"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 34,
+          "text": "开"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 35,
+          "text": "夜"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 36,
+          "text": "车"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 37,
+          "text": "练"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 38,
+          "text": "习"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 39,
+          "text": "写"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 40,
+          "text": "各"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 41,
+          "text": "种"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 42,
+          "text": "商"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 43,
+          "text": "业"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 44,
+          "text": "文"
+        },
+        {
+          "type": "hanzi",
+          "tokenIndex": 45,
+          "text": "件"
+        },
+        {
+          "type": "literal",
+          "text": "。"
+        }
+      ],
+      "mfaStatus": "TIMED",
+      "mfaDualValid": true,
+      "mfaDriftMs": 110.0,
+      "mfaReason": null,
+      "humanTimingConfirmed": false,
+      "timingGold": false,
+      "note": "Audio và văn bản cũ cắt giữa câu ngay sau 留; nối trọn câu tới 商业文件。 và dừng trước đoạn kế.",
+      "fixCategory": "audio_window_and_text",
+      "mergedContinuationIds": [
+        "b01-i06"
+      ]
+    }
+  ],
+  "count": 8,
+  "integrationNote": "Preview overlay only. The two split continuation items (v2-l29/b01-i10 and v5-l10/b01-i06) are folded into the corrected preceding cue so they are not displayed or played twice. Textbook source, V76/V77/V78 files remain unchanged."
+}

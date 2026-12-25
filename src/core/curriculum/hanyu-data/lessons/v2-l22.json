@@ -1,0 +1,1532 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v2/l22",
+    "titleHanzi": "第二十二课 我打算请老师教我京剧",
+    "titleVi": "Bài 22: Tôi định mời giáo viên dạy tôi kinh kịch",
+    "pdfStart": 94,
+    "pdfEnd": 107,
+    "goals": [
+      "Nói về sở thích cá nhân",
+      "Sử dụng câu kiêm ngữ",
+      "Sử dụng các từ chỉ thời gian trước và sau"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc",
+        "sourceHeading": "课文",
+        "origin": "source",
+        "instructions": "（上课的时候，王老师叫同学们谈谈自己的爱好……）\nTrong giờ học, thầy giáo Vương bàn luận với học sinh về sở thích của mỗi người.",
+        "items": [
+          {
+            "page": 94,
+            "speaker": "老师",
+            "hanzi": "今天想请大家谈谈自己的爱好。谁先说？",
+            "pinyin": "Jīntiān xiǎng qǐng dàjiā tántan zìjǐ de àihào. Shéi xiān shuō?",
+            "meaning": "Hôm nay muốn mời mọi người bàn luận về sở thích của bản thân. Ai nói trước?",
+            "id": "b01-i01"
+          },
+          {
+            "page": 94,
+            "speaker": "玛丽",
+            "hanzi": "老师，让我先说吧。",
+            "pinyin": "Lǎoshī, ràng wǒ xiān shuō ba.",
+            "meaning": "Thầy ơi, để em nói trước nhé.",
+            "id": "b01-i02"
+          },
+          {
+            "page": 94,
+            "speaker": "老师",
+            "hanzi": "好，你说吧。你有什么爱好？",
+            "pinyin": "Hǎo, nǐ shuō ba. Nǐ yǒu shénme àihào?",
+            "meaning": "Được, em nói đi. Em có sở thích gì?",
+            "id": "b01-i03"
+          },
+          {
+            "page": 94,
+            "speaker": "玛丽",
+            "hanzi": "我的爱好是看京剧。",
+            "pinyin": "Wǒ de àihào shì kàn jīngjù.",
+            "meaning": "Sở thích của em là xem kinh kịch.",
+            "id": "b01-i04"
+          },
+          {
+            "page": 94,
+            "speaker": "老师",
+            "hanzi": "你喜欢看京剧？",
+            "pinyin": "Nǐ xǐhuan kàn jīngjù?",
+            "meaning": "Em thích xem kinh kịch à?",
+            "id": "b01-i05"
+          },
+          {
+            "page": 95,
+            "speaker": "玛丽",
+            "hanzi": "是啊，非常喜欢。我还想学唱京剧，打算请一个老师教我。",
+            "pinyin": "Shì a, fēicháng xǐhuan. Wǒ hái xiǎng xué chàng jīngjù, dǎsuan qǐng yí gè lǎoshī jiāo wǒ.",
+            "meaning": "Vâng, vô cùng thích. Em còn muốn học hát kinh kịch, định mời một giáo viên dạy em.",
+            "id": "b01-i06"
+          },
+          {
+            "page": 95,
+            "speaker": "老师",
+            "hanzi": "麦克，你喜欢做什么？",
+            "pinyin": "Màikè, nǐ xǐhuan zuò shénme?",
+            "meaning": "Mạch Khắc, em thích làm gì?",
+            "id": "b01-i07"
+          },
+          {
+            "page": 95,
+            "speaker": "麦克",
+            "hanzi": "我喜欢玩电脑。",
+            "pinyin": "Wǒ xǐhuan wán diànnǎo.",
+            "meaning": "Em thích chơi máy tính.",
+            "id": "b01-i08"
+          },
+          {
+            "page": 95,
+            "speaker": "老师",
+            "hanzi": "罗兰呢？",
+            "pinyin": "Luólán ne?",
+            "meaning": "Còn La Lan thì sao?",
+            "id": "b01-i09"
+          },
+          {
+            "page": 95,
+            "speaker": "罗兰",
+            "hanzi": "我喜欢听音乐，下课以后，听听音乐或者跟朋友聊聊天儿，感到心情很愉快。",
+            "pinyin": "Wǒ xǐhuan tīng yīnyuè, xiàkè yǐhòu, tīngting yīnyuè huòzhě gēn péngyou liáoliao tiānr, gǎndào xīnqíng hěn yúkuài.",
+            "meaning": "Em thích nghe nhạc, sau giờ học, nghe chút nhạc hoặc trò chuyện với bạn bè, cảm thấy tâm trạng rất vui vẻ.",
+            "id": "b01-i10"
+          },
+          {
+            "page": 95,
+            "speaker": "老师",
+            "hanzi": "田中 业余时间 常常 做什么？",
+            "pinyin": "Tiánzhōng yèyú shíjiān chángcháng zuò shénme?",
+            "meaning": "Điền Trung thời gian rảnh thường làm gì?",
+            "id": "b01-i11"
+          },
+          {
+            "page": 95,
+            "speaker": "田中",
+            "hanzi": "我来中国以前就对书法特别感兴趣。",
+            "pinyin": "Wǒ lái Zhōngguó yǐqián jiù duì shūfǎ tèbié gǎn xìngqù.",
+            "meaning": "Tôi trước khi đến Trung Quốc đã đặc biệt có hứng thú với thư pháp.",
+            "id": "b01-i12"
+          },
+          {
+            "page": 95,
+            "speaker": "田中",
+            "hanzi": "今年公司派我来中国，我非常高兴。",
+            "pinyin": "Jīnnián gōngsī pài wǒ lái Zhōngguó, wǒ fēicháng gāoxìng.",
+            "meaning": "Năm nay công ty phái tôi đến Trung Quốc, tôi vô cùng vui mừng.",
+            "id": "b01-i13"
+          },
+          {
+            "page": 95,
+            "speaker": "田中",
+            "hanzi": "现在我正跟一个老师学书法，还学画中国画儿。",
+            "pinyin": "Xiànzài wǒ zhèng gēn yí gè lǎoshī xué shūfǎ, hái xué huà Zhōngguó huàr.",
+            "meaning": "Hiện tại tôi đang học thư pháp với một giáo viên, còn học vẽ tranh Trung Quốc.",
+            "id": "b01-i14"
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          94,
+          95
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 96,
+            "hanzi": "叫",
+            "pinyin": "jiào",
+            "hanViet": "khiếu",
+            "wordType": "động từ",
+            "meaning": "gọi, kêu",
+            "id": "b02-i01"
+          },
+          {
+            "page": 96,
+            "hanzi": "让",
+            "pinyin": "ràng",
+            "hanViet": "nhượng",
+            "wordType": "động từ",
+            "meaning": "nhượng, cho phép",
+            "id": "b02-i02"
+          },
+          {
+            "page": 96,
+            "hanzi": "大家",
+            "pinyin": "dàjiā",
+            "hanViet": "đại gia",
+            "wordType": "đại từ",
+            "meaning": "mọi người",
+            "id": "b02-i03"
+          },
+          {
+            "page": 96,
+            "hanzi": "谈",
+            "pinyin": "tán",
+            "hanViet": "đàm",
+            "wordType": "động từ",
+            "meaning": "nói, đàm thoại",
+            "id": "b02-i04"
+          },
+          {
+            "page": 96,
+            "hanzi": "自己",
+            "pinyin": "zìjǐ",
+            "hanViet": "tự kỷ",
+            "wordType": "đại từ",
+            "meaning": "tự mình, bản thân",
+            "id": "b02-i05"
+          },
+          {
+            "page": 96,
+            "hanzi": "爱好",
+            "pinyin": "àihào",
+            "hanViet": "ái hiếu",
+            "wordType": "danh từ, động từ",
+            "meaning": "sở thích",
+            "id": "b02-i06"
+          },
+          {
+            "page": 96,
+            "hanzi": "京剧",
+            "pinyin": "jīngjù",
+            "hanViet": "kinh kịch",
+            "wordType": "danh từ",
+            "meaning": "kinh kịch",
+            "id": "b02-i07"
+          },
+          {
+            "page": 96,
+            "hanzi": "喜欢",
+            "pinyin": "xǐhuan",
+            "hanViet": "hỉ hoan",
+            "wordType": "động từ",
+            "meaning": "thích",
+            "id": "b02-i08"
+          },
+          {
+            "page": 96,
+            "hanzi": "非常",
+            "pinyin": "fēicháng",
+            "hanViet": "phi thường",
+            "wordType": "phó từ",
+            "meaning": "vô cùng, đặc biệt",
+            "id": "b02-i09"
+          },
+          {
+            "page": 96,
+            "hanzi": "唱",
+            "pinyin": "chàng",
+            "hanViet": "xướng",
+            "wordType": "động từ",
+            "meaning": "hát",
+            "id": "b02-i10"
+          },
+          {
+            "page": 96,
+            "hanzi": "玩",
+            "pinyin": "wán",
+            "hanViet": "ngoạn",
+            "wordType": "động từ",
+            "meaning": "chơi",
+            "id": "b02-i11"
+          },
+          {
+            "page": 96,
+            "hanzi": "电脑",
+            "pinyin": "diànnǎo",
+            "hanViet": "điện não",
+            "wordType": "danh từ",
+            "meaning": "máy tính",
+            "id": "b02-i12"
+          },
+          {
+            "page": 96,
+            "hanzi": "下课",
+            "pinyin": "xià kè",
+            "hanViet": "hạ khóa",
+            "meaning": "tan học",
+            "id": "b02-i13"
+          },
+          {
+            "page": 96,
+            "hanzi": "感到",
+            "pinyin": "gǎndào",
+            "hanViet": "cảm đáo",
+            "wordType": "động từ",
+            "meaning": "cảm thấy, thấy",
+            "id": "b02-i14"
+          },
+          {
+            "page": 96,
+            "hanzi": "心情",
+            "pinyin": "xīnqíng",
+            "hanViet": "tâm tình",
+            "wordType": "danh từ",
+            "meaning": "tâm tình, tâm trạng",
+            "id": "b02-i15"
+          },
+          {
+            "page": 96,
+            "hanzi": "愉快",
+            "pinyin": "yúkuài",
+            "hanViet": "du khoái",
+            "wordType": "hình dung từ",
+            "meaning": "vui vẻ, vui mừng, vui sướng",
+            "id": "b02-i16"
+          },
+          {
+            "page": 96,
+            "hanzi": "业余",
+            "pinyin": "yèyú",
+            "hanViet": "nghiệp dư",
+            "wordType": "danh từ",
+            "meaning": "nghiệp dư, không chuyên",
+            "id": "b02-i17"
+          },
+          {
+            "page": 96,
+            "hanzi": "以前",
+            "pinyin": "yǐqián",
+            "hanViet": "dĩ tiền",
+            "wordType": "danh từ",
+            "meaning": "trước đây, trước khi",
+            "id": "b02-i18"
+          },
+          {
+            "page": 96,
+            "hanzi": "就",
+            "pinyin": "jiù",
+            "hanViet": "tựu",
+            "wordType": "phó từ",
+            "meaning": "thì, ngay, liền",
+            "id": "b02-i19"
+          },
+          {
+            "page": 96,
+            "hanzi": "对",
+            "pinyin": "duì",
+            "hanViet": "đối",
+            "wordType": "giới từ",
+            "meaning": "đối, đúng",
+            "id": "b02-i20"
+          },
+          {
+            "page": 96,
+            "hanzi": "书法",
+            "pinyin": "shūfǎ",
+            "hanViet": "thư pháp",
+            "wordType": "danh từ",
+            "meaning": "thư pháp",
+            "id": "b02-i21"
+          },
+          {
+            "page": 96,
+            "hanzi": "特别",
+            "pinyin": "tèbié",
+            "hanViet": "đặc biệt",
+            "wordType": "phó từ",
+            "meaning": "đặc biệt",
+            "id": "b02-i22"
+          },
+          {
+            "page": 96,
+            "hanzi": "感兴趣",
+            "pinyin": "gǎn xìngqù",
+            "hanViet": "cảm hứng thú",
+            "meaning": "cảm thấy hứng thú",
+            "id": "b02-i23"
+          },
+          {
+            "page": 97,
+            "hanzi": "兴趣",
+            "pinyin": "xìngqù",
+            "hanViet": "hứng thú",
+            "wordType": "danh từ",
+            "meaning": "niềm hứng thú",
+            "id": "b02-i24"
+          },
+          {
+            "page": 97,
+            "hanzi": "派",
+            "pinyin": "pài",
+            "hanViet": "phái",
+            "wordType": "động từ",
+            "meaning": "phái, cử đi",
+            "id": "b02-i25"
+          },
+          {
+            "page": 97,
+            "hanzi": "高兴",
+            "pinyin": "gāoxìng",
+            "hanViet": "cao hứng",
+            "wordType": "hình dung từ",
+            "meaning": "vui mừng",
+            "id": "b02-i26"
+          },
+          {
+            "page": 97,
+            "hanzi": "画",
+            "pinyin": "huà",
+            "hanViet": "họa",
+            "wordType": "động từ",
+            "meaning": "vẽ",
+            "id": "b02-i27"
+          },
+          {
+            "page": 97,
+            "hanzi": "画儿",
+            "pinyin": "huàr",
+            "hanViet": "họa nhi",
+            "wordType": "danh từ",
+            "meaning": "bức tranh.",
+            "id": "b02-i28"
+          },
+          {
+            "page": 97,
+            "hanzi": "田中",
+            "pinyin": "Tiánzhōng",
+            "hanViet": "Điền Trung",
+            "wordType": "Tên riêng",
+            "meaning": "Tanake (tên của người Nhật)",
+            "id": "b02-i29"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          96,
+          97
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 97,
+            "title": "你喜欢看京剧？是啊。 (Bạn thích xem kinh kịch à? Vâng.)",
+            "explanation": "“是啊”表示肯定的语气。\n“是啊” expresses an affirmative tone.\n“是啊” biểu thị ngữ khí khẳng định.\n“啊”受前一个音节尾音影响而发生音变，音变的规则如下：\nThe pronunciation of “啊” may vary in spoken Chinese. This is determined by the last phoneme of the preceding syllable. The basic rules are as follows:\n“啊” biến âm do chịu ảnh hưởng của âm cuối trong âm tiết trước nó, quy tắc biến âm như sau:\n前一个音节是 a、e、i、o、ü 时，读 “ya”。可以写作 “呀”。If the preceding syllable ends with a, e, i, o or ü, it is pronounced as “ya”, written as “呀”. Khi âm cuối của âm tiết trước là: a, e, i, o, u thì đọc thành “ya”. Có thể viết thành “呀”.\n(2) 前一个音节尾音是 u、ou、ao 时，读 “wa”。可以写作 “哇”。If the preceding syllable ends with u, ou, or ao, it is pronounced as “wa”, written as “哇”. Khi âm cuối của âm tiết trước là: u, ou, ao, đọc là “wa”. Có thể viết thành “哇”.\n(3) 前一个音节尾音是 n 时，读 “na”。可以写作 “哪”。If the preceding syllable ends with n, it is pronounced as “na”. Khi âm cuối của âm tiết trước là n thì đọc là “na”. Có thể viết thành “哪”.\n(4) 前一个音节的尾音是 ng 时，读 “nga”。If the preceding syllable ends with ng, it is pronounced as “nga”. Khi âm cuối cùng của âm tiết trước là ng thì đọc là “nga”.\n使用时可以都写作“啊”。 / In writing all the above can be “啊”. / Khi sử dụng có thể đều viết thành “啊”。",
+            "id": "b03-i01"
+          },
+          {
+            "page": 98,
+            "title": "“以前”和“以后”",
+            "explanation": "“以前”、“以后” 可以单独用。例如：\n(1) 以前我是公司职员，现在是留学生。\n(2) 现在他是学生，以后想当教师。\n前边也可以附加词语，作时间状语。例如：“……以前”、“……以后”。\nPhía trước có thể thêm các từ ngữ khác, dùng làm trạng ngữ chỉ thời gian. Ví dụ:\n(3) 来中国以前我是公司职员。\n(4) 我一个星期以后回来。",
+            "id": "b03-i02"
+          },
+          {
+            "page": 98,
+            "title": "我来中国以前就对书法感兴趣。",
+            "explanation": "Trước khi đến Trung Quốc tôi đã có hứng thú với thư pháp.\n介宾词组 “对 + 名词” 在句中作状语表示动作的对象。\nThe prepositional phrase in the sentence is an adverbial, indicating the target of an action.\nCụm giới từ “对 + danh từ” làm trạng ngữ trong câu biểu thị đối tượng của động tác.\n(1) 我对书法感兴趣。\n不能说：*我感兴趣书法。\n(2) 她对这件事不感兴趣。",
+            "id": "b03-i03"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          97,
+          98
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp",
+        "sourceHeading": "语法",
+        "origin": "source",
+        "items": [
+          {
+            "page": 98,
+            "title": "兼语句 The pivotal sentence Câu kiêm ngữ",
+            "explanation": "汉语表达“让某人做某事”的意义时，用兼语句，这种句子的谓语是由两个动宾词组构成的，前一个动词的宾语又是第二个动词的主语，前一个动词常是“请”、“叫”、“让”等有使令意义的动词。\nWhen we want to express “to ask someone to do something”, we use pivotal constructions. The predicate of a pivotal sentence is formed by two Verb-Object phrases. The object of the first verb is at the same time the subject of the second verb. The first verb in a pivotal sentence is often a causative verb. Such verbs include, for examples, “请”, “叫”, “让” etc.\nTrong tiếng Hán, khi muốn biểu đạt ý nghĩa “yêu cầu ai làm việc gì đó” thì dùng câu kiêm ngữ. Vị ngữ của câu kiêm ngữ do hai cụm động từ và tân ngữ cấu tạo thành, tân ngữ của động từ thứ nhất lại là chủ ngữ của động từ thứ hai, động từ thứ nhất trong câu kiêm ngữ thường là các động từ mang ý nghĩa sai khiến như: “请，叫，让”.",
+            "id": "b04-i01"
+          },
+          {
+            "page": 99,
+            "title": "Cấu trúc câu kiêm ngữ",
+            "explanation": "Vị ngữ của câu kiêm ngữ do hai cụm động từ và tân ngữ cấu tạo thành, tân ngữ của động từ thứ nhất lại là chủ ngữ của động từ thứ hai. (Sơ đồ minh họa trong sách: 主语 điều khiển 兼语 — 宾语.)",
+            "formula": [
+              {
+                "text": "主语",
+                "role": "subject"
+              },
+              {
+                "text": " + ",
+                "role": "other"
+              },
+              {
+                "text": "使令动词(叫、让、请)",
+                "role": "verb"
+              },
+              {
+                "text": " + ",
+                "role": "other"
+              },
+              {
+                "text": "兼语(宾语/主语)",
+                "role": "object"
+              },
+              {
+                "text": " + ",
+                "role": "other"
+              },
+              {
+                "text": "动词",
+                "role": "verb"
+              },
+              {
+                "text": " + ",
+                "role": "other"
+              },
+              {
+                "text": "宾语",
+                "role": "object"
+              }
+            ],
+            "columns": [
+              "代/名",
+              "动词①",
+              "宾语 / 主语",
+              "动词②",
+              "宾语"
+            ],
+            "rows": [
+              [
+                "(我)",
+                "请",
+                "你们",
+                "谈谈",
+                "自己的爱好。"
+              ],
+              [
+                "老师",
+                "叫",
+                "大家",
+                "回答",
+                "问题。"
+              ],
+              [
+                "公司",
+                "派",
+                "他",
+                "来",
+                "中国。"
+              ],
+              [
+                "我",
+                "想请",
+                "一个老师",
+                "教",
+                "我书法。"
+              ]
+            ],
+            "id": "b04-i02"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          98,
+          99
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "intonation",
+        "title": "Ngữ âm",
+        "sourceHeading": "语音",
+        "origin": "source",
+        "items": [
+          {
+            "page": 100,
+            "title": "Trọng âm câu của câu kiêm ngữ",
+            "explanation": "1. 兼语 + 动词，动词要重读。\nIn “Pivotal word + verb”, the verb is stressed.\n“Kiêm ngữ + động từ”, động từ cần đọc mạnh.\n2. 兼语 + 动词 + 宾语，宾语要重读。\nIn “Pivotal word + verb + object”, the object is stressed.\n“Kiêm ngữ + động từ + tân ngữ”, tân ngữ cần đọc nhấn mạnh.",
+            "id": "b05-i01",
+            "examples": [
+              {
+                "hanzi": "请你’回答。",
+                "pinyin": "Qǐng nǐ ’huídá.",
+                "meaning": "Mời bạn trả lời.",
+                "segments": []
+              },
+              {
+                "hanzi": "请你’参加。",
+                "pinyin": "Qǐng nǐ ’cānjiā.",
+                "meaning": "Mời bạn tham gia.",
+                "segments": []
+              },
+              {
+                "hanzi": "公司派我来’中国。",
+                "pinyin": "Gōngsī pài wǒ lái ’Zhōngguó.",
+                "meaning": "Công ty phái tôi đến Trung Quốc.",
+                "segments": []
+              },
+              {
+                "hanzi": "请老师教’书法。",
+                "pinyin": "Qǐng lǎoshī jiāo ’shūfǎ.",
+                "meaning": "Mời thầy giáo dạy thư pháp.",
+                "segments": []
+              }
+            ]
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          100
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "pronunciation",
+        "title": "Bài tập phát âm",
+        "sourceHeading": "练习",
+        "origin": "source",
+        "items": [
+          {
+            "page": 100,
+            "prompt": "Phân biệt âm, thanh điệu",
+            "columns": [
+              "zìjǐ",
+              "zhījǐ",
+              "jīngjù",
+              "jīngjì"
+            ],
+            "rows": [
+              [
+                "yèyú",
+                "yěxǔ",
+                "fēicháng",
+                "péicháng"
+              ],
+              [
+                "xìngqù",
+                "xīngqī",
+                "yǐqián",
+                "yì nián"
+              ]
+            ],
+            "id": "b06-i01"
+          },
+          {
+            "id": "b06-i02",
+            "page": 100,
+            "title": "(2) 多音节连读 Multisyllabic liaison Đọc liền nhiều âm tiết",
+            "prompt": "Đọc liền nhiều âm tiết",
+            "rows": [
+              [
+                "bù dǒng wàiyǔ",
+                "bú bì kèqi",
+                "bú yào kuàng kè"
+              ],
+              [
+                "bú pà kùnnan",
+                "bù nán xué huì",
+                "bú yào hòutuì"
+              ]
+            ]
+          },
+          {
+            "id": "b06-i03",
+            "page": 100,
+            "title": "(3) 朗读 Read out the following phrases Đọc thành tiếng",
+            "prompt": "Đọc thành tiếng (trang PDF 100–101)",
+            "rows": [
+              [
+                "来啊",
+                "去啊",
+                "跑啊",
+                "走啊"
+              ],
+              [
+                "好啊",
+                "是啊",
+                "看啊",
+                "想啊"
+              ],
+              [
+                "喜欢汉语",
+                "喜欢音乐",
+                "喜欢学习",
+                "喜欢看电视"
+              ],
+              [
+                "爱好京剧",
+                "爱好音乐",
+                "爱好体育",
+                "爱好运动"
+              ],
+              [
+                "上课以前",
+                "睡觉以前",
+                "下课以后",
+                "回家以后"
+              ],
+              [
+                "对玩电脑感兴趣",
+                "对京剧感兴趣",
+                "对这个不感兴趣",
+                ""
+              ],
+              [
+                "请你说",
+                "请大家看",
+                "请你们读",
+                ""
+              ],
+              [
+                "派我来中国",
+                "派他去上海",
+                "让我们谈爱好",
+                ""
+              ],
+              [
+                "请老师教书法",
+                "请老师教英语",
+                "请老师教京剧",
+                ""
+              ]
+            ]
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          100,
+          101
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 101,
+            "hanzi": "歌",
+            "pinyin": "gē",
+            "meaning": "bài hát",
+            "id": "b07-i01"
+          },
+          {
+            "page": 101,
+            "hanzi": "太极拳",
+            "pinyin": "tàijíquán",
+            "meaning": "thái cực quyền",
+            "id": "b07-i02"
+          },
+          {
+            "page": 101,
+            "hanzi": "足球",
+            "pinyin": "zúqiú",
+            "meaning": "bóng đá",
+            "id": "b07-i03"
+          },
+          {
+            "page": 101,
+            "hanzi": "比赛",
+            "pinyin": "bǐsài",
+            "meaning": "thi đấu",
+            "id": "b07-i04"
+          },
+          {
+            "page": 101,
+            "hanzi": "网球",
+            "pinyin": "wǎngqiú",
+            "meaning": "quần vợt",
+            "id": "b07-i05"
+          },
+          {
+            "page": 101,
+            "hanzi": "武术",
+            "pinyin": "wǔshù",
+            "meaning": "võ thuật",
+            "id": "b07-i06"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          101
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "练习",
+        "origin": "source",
+        "items": [
+          {
+            "page": 102,
+            "prompt": "Nhóm 1:\nMẫu:\nA: 你请老师教什么？\nB: 我请老师教京剧。\nTừ/cụm từ thay thế (lần lượt): 汉语；英语；电脑；书法；语法；画画儿\n\nNhóm 2:\nMẫu:\nA: 公司派他做什么？\nB: 公司派他去中国学习汉语。\nTừ/cụm từ thay thế (lần lượt): 老师/让/我/回答问题；他/让/我/帮他借书；她/让/我/帮她买邮票；他/请/我/教京剧；他/请/我/喝咖啡；她/请/我/跳舞\n\nNhóm 3:\nMẫu:\nA: 你有什么爱好？\nB: 我喜欢看京剧。\nTừ/cụm từ thay thế (lần lượt): 练书法；听音乐；看电视；唱中文歌；看足球比赛；爬山\n\nNhóm 4:\nMẫu:\nA: 业余时间你常常做什么？\nB: 我常常听音乐。\nTừ/cụm từ thay thế (lần lượt): 看电视；看电影；看书；打网球；跟朋友聊天儿；玩电脑\n\nNhóm 5:\nMẫu:\nA: 你对什么感兴趣？\nB: 我对书法感兴趣。\nTừ/cụm từ thay thế (lần lượt): 太极拳；京剧；武术；中国画；上网；玩电脑",
+            "id": "b08-i01",
+            "answer": [
+              "Nhóm 1 — A: 你请老师教什么？\nB: 我请老师教汉语。",
+              "Nhóm 1 — A: 你请老师教什么？\nB: 我请老师教英语。",
+              "Nhóm 1 — A: 你请老师教什么？\nB: 我请老师教电脑。",
+              "Nhóm 1 — A: 你请老师教什么？\nB: 我请老师教书法。",
+              "Nhóm 1 — A: 你请老师教什么？\nB: 我请老师教语法。",
+              "Nhóm 1 — A: 你请老师教什么？\nB: 我请老师教画画儿。",
+              "Nhóm 2 — A: 老师让我做什么？\nB: 老师让我回答问题。",
+              "Nhóm 2 — A: 他让我做什么？\nB: 他让我帮他借书。",
+              "Nhóm 2 — A: 她让我做什么？\nB: 她让我帮她买邮票。",
+              "Nhóm 2 — A: 他请我做什么？\nB: 他请我教京剧。",
+              "Nhóm 2 — A: 他请我做什么？\nB: 他请我喝咖啡。",
+              "Nhóm 2 — A: 她请我做什么？\nB: 她请我跳舞。",
+              "Nhóm 3 — A: 你有什么爱好？\nB: 我喜欢练书法。",
+              "Nhóm 3 — A: 你有什么爱好？\nB: 我喜欢听音乐。",
+              "Nhóm 3 — A: 你有什么爱好？\nB: 我喜欢看电视。",
+              "Nhóm 3 — A: 你有什么爱好？\nB: 我喜欢唱中文歌。",
+              "Nhóm 3 — A: 你有什么爱好？\nB: 我喜欢看足球比赛。",
+              "Nhóm 3 — A: 你有什么爱好？\nB: 我喜欢爬山。",
+              "Nhóm 4 — A: 业余时间你常常做什么？\nB: 我常常看电视。",
+              "Nhóm 4 — A: 业余时间你常常做什么？\nB: 我常常看电影。",
+              "Nhóm 4 — A: 业余时间你常常做什么？\nB: 我常常看书。",
+              "Nhóm 4 — A: 业余时间你常常做什么？\nB: 我常常打网球。",
+              "Nhóm 4 — A: 业余时间你常常做什么？\nB: 我常常跟朋友聊天儿。",
+              "Nhóm 4 — A: 业余时间你常常做什么？\nB: 我常常玩电脑。",
+              "Nhóm 5 — A: 你对什么感兴趣？\nB: 我对太极拳感兴趣。",
+              "Nhóm 5 — A: 你对什么感兴趣？\nB: 我对京剧感兴趣。",
+              "Nhóm 5 — A: 你对什么感兴趣？\nB: 我对武术感兴趣。",
+              "Nhóm 5 — A: 你对什么感兴趣？\nB: 我对中国画感兴趣。",
+              "Nhóm 5 — A: 你对什么感兴趣？\nB: 我对上网感兴趣。",
+              "Nhóm 5 — A: 你对什么感兴趣？\nB: 我对玩电脑感兴趣。"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          101,
+          102
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền vào chỗ trống",
+        "sourceHeading": "练习",
+        "origin": "source",
+        "items": [
+          {
+            "page": 103,
+            "prompt": "A. 唱、对、让、爱好、以前、喜欢\n(1) 我______中国文化非常感兴趣。\n(2) 我来中国______是公司职员。\n(3) 老师______我们谈谈自己的爱好。\n(4) 我______吃中国菜。\n(5) A: 你有什么______？\nB: 我的______是画画儿。\n(6) 她非常喜欢______京剧。\nB. 还是、或者\n(1) A: 你喝茶______喝咖啡？\nB: 我喝茶。\n(2) A: 下午你去书店______去商店？\nB: 我去书店。\n(3) A: 晚上你做什么？\nB: 我预习生词______复习课文。\n(4) A: 你喜欢吃米饭______喜欢吃馒头？\nB: 都不喜欢。我喜欢吃面包。\n(5) A: 你们怎么去？\nB: 我们坐车去______骑车去。",
+            "id": "b09-i01",
+            "answer": [
+              "对",
+              "以前",
+              "让",
+              "喜欢",
+              "爱好",
+              "爱好",
+              "唱",
+              "还是",
+              "还是",
+              "或者",
+              "还是",
+              "或者"
+            ],
+            "answerSource": "model-suggested"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          103
+        ]
+      },
+      {
+        "id": "b09-ex4",
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "4 按照例句做练习",
+        "sourceHeading": "4 按照例句做练习",
+        "pages": [
+          103,
+          104
+        ],
+        "origin": "source",
+        "instructions": "Practise after the models / Làm bài tập theo các ví dụ dưới đây.",
+        "items": [
+          {
+            "id": "b09-ex4-i01",
+            "page": 103,
+            "title": "Mẫu hội thoại",
+            "prompt": "例：A: 你喜欢唱歌吗？\nB: 喜欢。\nA: 你喜欢跳舞吗？\nB: 不喜欢。你呢？\nA: 我喜欢唱歌，也喜欢跳舞。"
+          },
+          {
+            "id": "b09-ex4-i02",
+            "page": 104,
+            "title": "Từ/cụm từ luyện tập",
+            "prompt": "Luyện hội thoại theo mẫu với 10 cụm từ gợi ý:",
+            "rows": [
+              [
+                "听音乐",
+                "看京剧"
+              ],
+              [
+                "看足球",
+                "看乒乓球"
+              ],
+              [
+                "吃米饭",
+                "吃馒头"
+              ],
+              [
+                "打太极拳",
+                "跑步"
+              ],
+              [
+                "游泳",
+                "爬山"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Đặt các từ trong ngoặc vào vị trí thích hợp",
+        "sourceHeading": "5 把括号里的词填入适当的位置",
+        "origin": "source",
+        "instructions": "Put the words in the brackets in the proper place",
+        "items": [
+          {
+            "page": 104,
+            "prompt": "(1) 我 A 很少看电视，有时候我 B 看看 C 天气预报 D。（只）",
+            "answer": [
+              "B"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i01"
+          },
+          {
+            "page": 104,
+            "prompt": "(2) 星期六 A 和星期日 B 我 C 常 D 看足球比赛。（也）",
+            "answer": [
+              "C"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i02"
+          },
+          {
+            "page": 104,
+            "prompt": "(3) A 她 B 喜欢 C 看 D 京剧。（非常）",
+            "answer": [
+              "B"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i03"
+          },
+          {
+            "page": 104,
+            "prompt": "(4) A 业余时间 B 你们 C 做 D 什么？（常）",
+            "answer": [
+              "C"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i04"
+          },
+          {
+            "page": 104,
+            "prompt": "(5) A 业余时间 B 我们 C 喜欢 D 看电视。（都）",
+            "answer": [
+              "C"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i05"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          104
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Hoàn thành các hội thoại",
+        "sourceHeading": "6 完成会话",
+        "origin": "source",
+        "instructions": "Complete the dialogues",
+        "items": [
+          {
+            "page": 104,
+            "hanzi": "。",
+            "pinyin": "",
+            "meaning": "",
+            "id": "b11-i02",
+            "prompt": "A: 休息的时候你们常做什么？\nB: ________。",
+            "answer": [
+              "我们常听音乐"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 104,
+            "hanzi": "。",
+            "pinyin": "",
+            "meaning": "",
+            "id": "b11-i04",
+            "prompt": "A: 你喜欢看电视吗？\nB: ________。",
+            "answer": [
+              "喜欢"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 104,
+            "hanzi": "。",
+            "pinyin": "",
+            "meaning": "",
+            "id": "b11-i06",
+            "prompt": "A: 喜欢看什么节目？\nB: ________。",
+            "answer": [
+              "我喜欢看体育节目"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 104,
+            "hanzi": "？",
+            "pinyin": "",
+            "meaning": "",
+            "id": "b11-i07",
+            "prompt": "A: ________？\nB: 这个节目很好。",
+            "answer": [
+              "你觉得这个节目怎么样"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 104,
+            "hanzi": "。",
+            "pinyin": "",
+            "meaning": "",
+            "id": "b11-i10",
+            "prompt": "A: 星期六和星期日常去旅行吗？\nB: ________。",
+            "answer": [
+              "常去"
+            ],
+            "answerSource": "open-ended"
+          },
+          {
+            "page": 105,
+            "hanzi": "。",
+            "pinyin": "",
+            "meaning": "",
+            "id": "b11-i12",
+            "prompt": "A: 你喜欢自己一个人去还是和朋友一起去？\nB: ________。",
+            "answer": [
+              "我喜欢和朋友一起去"
+            ],
+            "answerSource": "open-ended"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          104,
+          105
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "7 改错句",
+        "origin": "source",
+        "instructions": "Correct the sentences",
+        "items": [
+          {
+            "page": 105,
+            "prompt": "(1) 老师给我们去参观。",
+            "answerSource": "model-suggested",
+            "id": "b12-i01",
+            "answer": [
+              "老师带我们去参观。"
+            ]
+          },
+          {
+            "page": 105,
+            "prompt": "(2) 我非常感兴趣书法。",
+            "answerSource": "model-suggested",
+            "id": "b12-i02",
+            "answer": [
+              "我对书法非常感兴趣。"
+            ]
+          },
+          {
+            "page": 105,
+            "prompt": "(3) 她请我吃饭去饭店。",
+            "answerSource": "model-suggested",
+            "id": "b12-i03",
+            "answer": [
+              "她请我去饭店吃饭。"
+            ]
+          },
+          {
+            "page": 105,
+            "prompt": "(4) 请大家不要抽烟在楼里。",
+            "answerSource": "model-suggested",
+            "id": "b12-i04",
+            "answer": [
+              "请大家不要在楼里抽烟。"
+            ]
+          },
+          {
+            "page": 105,
+            "prompt": "(5) 我们去香港坐飞机。",
+            "answerSource": "model-suggested",
+            "id": "b12-i05",
+            "answer": [
+              "我们坐飞机去香港。"
+            ]
+          },
+          {
+            "page": 105,
+            "prompt": "(6) 请明天你来我的宿舍吧。",
+            "answerSource": "model-suggested",
+            "id": "b12-i06",
+            "answer": [
+              "请你明天来我的宿舍吧。"
+            ]
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          105
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Diễn đạt thành đoạn văn",
+        "sourceHeading": "8 成段表达",
+        "origin": "source",
+        "instructions": "Express yourself",
+        "items": [
+          {
+            "page": 105,
+            "title": "玛丽的日记",
+            "hanzi": "十月八日 星期三 晴",
+            "pinyin": "Shí yuè bā rì xīngqísān qíng",
+            "meaning": "Ngày 8 tháng 10, thứ Tư, trời nắng",
+            "id": "b13-i01"
+          },
+          {
+            "page": 105,
+            "hanzi": "今天上课的时候，老师让我们谈谈自己的爱好。老师让我先说。我说我非常喜欢看京剧。老师感到很惊讶。她问：“你喜欢看京剧？”我说我非常喜欢。我知道，在中国，有不少年轻人不喜欢看京剧。我这个“老外”这么喜欢看京剧，老师当然感到很惊讶。",
+            "pinyin": "Jīntiān shàngkè de shíhou, lǎoshī ràng wǒmen tántán zìjǐ de àihào. Lǎoshī ràng wǒ xiān shuō. Wǒ shuō wǒ fēicháng xǐhuan kàn jīngjù. Lǎoshī gǎndào hěn jīngyà. Tā wèn: “Nǐ xǐhuan kàn jīngjù?” Wǒ shuō wǒ fēicháng xǐhuan. Wǒ zhīdào, zài Zhōngguó, yǒu bùshǎo niánqīngrén bù xǐhuan kàn jīngjù. Wǒ zhège “lǎowài” zhème xǐhuan kàn jīngjù, lǎoshī dāngrán gǎndào hěn jīngyà.",
+            "meaning": "Hôm nay trong giờ học, thầy giáo bảo chúng tôi nói về sở thích của bản thân. Thầy giáo bảo tôi nói trước. Tôi nói tôi rất thích xem Kinh kịch. Thầy giáo cảm thấy rất ngạc nhiên. Cô hỏi: \"Em thích xem Kinh kịch à?\" Tôi nói tôi rất thích. Tôi biết ở Trung Quốc, không ít người trẻ tuổi không thích xem Kinh kịch. Một \"người nước ngoài\" như tôi lại thích xem Kinh kịch đến thế, thầy giáo đương nhiên cảm thấy rất ngạc nhiên.",
+            "id": "b13-i02"
+          },
+          {
+            "page": 105,
+            "hanzi": "我们班的同学都谈了自己的爱好。麦克说他喜欢玩电脑。他有一个笔记本电脑，业余时间他常常练习在电脑上用汉字写东西。罗兰喜欢音乐。她说下课以后听听音乐，跟朋友聊聊天，感到心情很愉快。",
+            "pinyin": "Wǒmen bān de tóngxué dōu tán le zìjǐ de àihào. Màikè shuō tā xǐhuan wán diànnǎo. Tā yǒu yí gè bǐjìběn diànnǎo, yèyú shíjiān tā chángcháng liànxí zài diànnǎo shàng yòng Hànzì xiě dōngxi. Luólán xǐhuan yīnyuè. Tā shuō xiàkè yǐhòu tīngting yīnyuè, gēn péngyou liáoliao tiān, gǎndào xīnqíng hěn yúkuài.",
+            "meaning": "Các bạn học trong lớp chúng tôi đều nói về sở thích của mình. Mạch Khắc nói anh ấy thích chơi máy tính. Anh ấy có một chiếc máy tính xách tay, thời gian rỗi anh ấy thường luyện tập viết chữ Hán trên máy tính. La Lan thích âm nhạc. Cô ấy nói sau giờ tan học nghe nhạc, trò chuyện với bạn bè, cảm thấy tâm trạng rất vui vẻ.",
+            "id": "b13-i03"
+          },
+          {
+            "page": 106,
+            "hanzi": "田同学说，他来中国以前就对书法很感兴趣。他现在正跟一个老师学习书法。我也打算学唱京剧，想请一个老师教我。我希望以后能参加演出。",
+            "pinyin": "Tián tóngxué shuō, tā lái Zhōngguó yǐqián jiù duì shūfǎ hěn gǎn xìngqù. Tā xiànzài zhèng gēn yí gè lǎoshī xuéxí shūfǎ. Wǒ yě dǎsuan xué chàng jīngjù, xiǎng qǐng yí gè lǎoshī jiāo wǒ. Wǒ xīwàng yǐhòu néng cānjiā yǎnchū.",
+            "meaning": "Bạn Điền nói, trước khi đến Trung Quốc anh ấy đã rất có hứng thú với thư pháp. Anh ấy hiện đang học thư pháp với một giáo viên. Tôi cũng dự định học hát Kinh kịch, muốn mời một giáo viên dạy tôi. Tôi hy vọng sau này có thể tham gia biểu diễn.",
+            "id": "b13-i04"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          105,
+          106
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ bổ sung",
+        "sourceHeading": "补充生词",
+        "origin": "source",
+        "items": [
+          {
+            "page": 106,
+            "hanzi": "惊讶",
+            "pinyin": "jīngyà",
+            "meaning": "kinh ngạc",
+            "id": "b14-i01"
+          },
+          {
+            "page": 106,
+            "hanzi": "老外",
+            "pinyin": "lǎowài",
+            "meaning": "người nước ngoài",
+            "id": "b14-i02"
+          },
+          {
+            "page": 106,
+            "hanzi": "笔记本",
+            "pinyin": "bǐjìběn",
+            "meaning": "sổ ghi chép",
+            "id": "b14-i03"
+          },
+          {
+            "page": 106,
+            "hanzi": "希望",
+            "pinyin": "xīwàng",
+            "meaning": "hi vọng",
+            "id": "b14-i04"
+          },
+          {
+            "page": 106,
+            "hanzi": "演出",
+            "pinyin": "yǎnchū",
+            "meaning": "diễn xuất, biểu diễn",
+            "id": "b14-i05"
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          106
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "9 写汉字",
+        "origin": "source",
+        "instructions": "Learn to write",
+        "items": [
+          {
+            "page": 106,
+            "hanzi": "已",
+            "pinyin": "yǐ",
+            "id": "b15-i01"
+          },
+          {
+            "page": 106,
+            "hanzi": "爱",
+            "pinyin": "ài",
+            "id": "b15-i02"
+          },
+          {
+            "page": 106,
+            "hanzi": "非",
+            "pinyin": "fēi",
+            "id": "b15-i03"
+          },
+          {
+            "page": 106,
+            "hanzi": "特",
+            "pinyin": "tè",
+            "id": "b15-i04"
+          },
+          {
+            "page": 106,
+            "hanzi": "让",
+            "pinyin": "ràng",
+            "id": "b15-i05"
+          },
+          {
+            "page": 106,
+            "hanzi": "谈",
+            "pinyin": "tán",
+            "id": "b15-i06"
+          },
+          {
+            "page": 106,
+            "hanzi": "喜",
+            "pinyin": "xǐ",
+            "id": "b15-i07"
+          },
+          {
+            "page": 107,
+            "hanzi": "剧",
+            "pinyin": "jù",
+            "id": "b15-i08"
+          },
+          {
+            "page": 107,
+            "hanzi": "高",
+            "pinyin": "gāo",
+            "id": "b15-i09"
+          },
+          {
+            "page": 107,
+            "hanzi": "感",
+            "pinyin": "gǎn",
+            "id": "b15-i10"
+          },
+          {
+            "page": 107,
+            "hanzi": "兴",
+            "pinyin": "xīng",
+            "id": "b15-i11"
+          },
+          {
+            "page": 107,
+            "hanzi": "趣",
+            "pinyin": "qù",
+            "id": "b15-i12"
+          },
+          {
+            "page": 107,
+            "hanzi": "地",
+            "pinyin": "de",
+            "id": "b15-i13"
+          },
+          {
+            "page": 107,
+            "hanzi": "派",
+            "pinyin": "pài",
+            "id": "b15-i14"
+          },
+          {
+            "page": 107,
+            "hanzi": "余",
+            "pinyin": "yú",
+            "id": "b15-i15"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          106,
+          107
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 94,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 95,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 96,
+        "blockIds": [
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 97,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 98,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 99,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 100,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 101,
+        "blockIds": [
+          "b06",
+          "b07",
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 102,
+        "blockIds": [
+          "b08"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 103,
+        "blockIds": [
+          "b09",
+          "b09-ex4"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 104,
+        "blockIds": [
+          "b09-ex4",
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 105,
+        "blockIds": [
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 106,
+        "blockIds": [
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 107,
+        "blockIds": [
+          "b15"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v2/l22",
+    "sourceSha256": "e05e764cc97d7570a6586153aa56467ab9bb004f00342498e7819c3e562813b1",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 94235,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 11925,
+        "endMs": 17730,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 18795,
+        "endMs": 21510,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 22655,
+        "endMs": 26520,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 27695,
+        "endMs": 30360,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 31665,
+        "endMs": 33465,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 34655,
+        "endMs": 44070,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 45351,
+        "endMs": 48235,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 49215,
+        "endMs": 51250,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 52375,
+        "endMs": 53220,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 54145,
+        "endMs": 66770,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 67915,
+        "endMs": 71595,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i12",
+        "startMs": 72375,
+        "endMs": 76880,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i13",
+        "startMs": 77495,
+        "endMs": 81980,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i14",
+        "startMs": 82595,
+        "endMs": 88955,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b06-i01": {
+      "role": "oral",
+      "category": "oral-practice",
+      "target": null
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v1/l13",
+  "sourceSha256": "e488b32335f8c09bebd2b2d7de845905930b65fd997cd9a030651979ff819b8f",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 110485,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 16895,
+      "endMs": 18725,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 20075,
+      "endMs": 24165,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 25555,
+      "endMs": 29295,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 30675,
+      "endMs": 36025,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 37605,
+      "endMs": 41820,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 43155,
+      "endMs": 48750,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 56915,
+      "endMs": 62100,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 63455,
+      "endMs": 65050,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 65985,
+      "endMs": 66790,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 68085,
+      "endMs": 68730,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 70105,
+      "endMs": 71815,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 73495,
+      "endMs": 76650,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 78215,
+      "endMs": 80785,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i08",
+      "startMs": 82545,
+      "endMs": 98590,
+      "tokens": []
+    }
+  ]
+}

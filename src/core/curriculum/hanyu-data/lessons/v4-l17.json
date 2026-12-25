@@ -1,0 +1,3799 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v4/l17",
+    "titleHanzi": "第十七课 我想起来了",
+    "titleVi": "BÀI 17 TÔI NHỚ RA RỒI",
+    "pdfStart": 104,
+    "pdfEnd": 119,
+    "goals": [],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc - Tôi nhớ ra rồi",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "instructions": "(一) 我想起来了",
+        "items": [
+          {
+            "page": 104,
+            "hanzi": "(一天，王老师突然接到一个电话，原来是他三年前的学生打来的。)",
+            "id": "b01-i01",
+            "pinyin": "(Yì tiān, Wáng lǎoshī tūrán jiēdào yí ge diànhuà, yuánlái shì tā sān nián qián de xuésheng dǎlai de.)",
+            "meaning": "(Một hôm, thầy Vương đột nhiên nhận được một cuộc điện thoại, hóa ra là do học sinh ba năm trước của thầy gọi tới.)"
+          },
+          {
+            "page": 104,
+            "speaker": "海伦",
+            "hanzi": "喂，是王老师吗？",
+            "pinyin": "Wèi, shì Wáng lǎoshī ma?",
+            "id": "b01-i02",
+            "meaning": "A lô, có phải thầy Vương không ạ?"
+          },
+          {
+            "page": 104,
+            "speaker": "王老师",
+            "hanzi": "是，你是……",
+            "pinyin": "Shì, nǐ shì...",
+            "id": "b01-i03",
+            "meaning": "Phải, em là……"
+          },
+          {
+            "page": 104,
+            "speaker": "海伦",
+            "hanzi": "老师，你听得出来我是谁吗？",
+            "pinyin": "Lǎoshī, nǐ tīng de chūlái wǒ shì shéi ma?",
+            "id": "b01-i04",
+            "meaning": "Thầy ơi, thầy có nghe ra em là ai không ạ?"
+          },
+          {
+            "page": 104,
+            "speaker": "王老师",
+            "hanzi": "你是……对不起，声音有点儿熟，但一下子想不起来是谁了。",
+            "pinyin": "Nǐ shì... duìbuqǐ, shēngyīn yǒudiǎnr shú, dàn yīxiàzi xiǎng bù qǐlái shì shéi le.",
+            "id": "b01-i05",
+            "meaning": "Em là…… xin lỗi, giọng nghe hơi quen, nhưng thoáng chốc thầy chưa nhớ ra là ai."
+          },
+          {
+            "page": 104,
+            "speaker": "海伦",
+            "hanzi": "我是你三年前的学生，老师还参加过我的婚礼呢。",
+            "pinyin": "Wǒ shì nǐ sān nián qián de xuéshēng, lǎoshī hái cānjiā guò wǒ de hūnlǐ ne.",
+            "id": "b01-i06",
+            "meaning": "Em là học sinh ba năm trước của thầy, thầy còn từng tham dự đám cưới của em nữa đấy ạ."
+          },
+          {
+            "page": 104,
+            "speaker": "王老师",
+            "hanzi": "啊，我想起来了，海伦！你现在在哪儿？",
+            "pinyin": "A, wǒ xiǎng qǐlái le, Hǎilún! Nǐ xiànzài zài nǎr?",
+            "id": "b01-i07",
+            "meaning": "À, thầy nhớ ra rồi, Helen! Bây giờ em đang ở đâu?"
+          },
+          {
+            "page": 104,
+            "speaker": "海伦",
+            "hanzi": "我就在北京。",
+            "pinyin": "Wǒ jiù zài Běijīng.",
+            "id": "b01-i08",
+            "meaning": "Em đang ở ngay Bắc Kinh ạ."
+          },
+          {
+            "page": 104,
+            "speaker": "王老师",
+            "hanzi": "你怎么知道这个电话号码的？",
+            "pinyin": "Nǐ zěnme zhīdào zhè gè diànhuà hàomǎ de?",
+            "id": "b01-i09",
+            "meaning": "Sao em biết số điện thoại này vậy?"
+          },
+          {
+            "page": 104,
+            "speaker": "海伦",
+            "hanzi": "是罗兰告诉我的。",
+            "pinyin": "Shì Luólán gàosù wǒ de.",
+            "id": "b01-i10",
+            "meaning": "Là Roland nói cho em biết ạ."
+          },
+          {
+            "page": 104,
+            "speaker": "王老师",
+            "hanzi": "是吗？你是来旅行的吗？",
+            "pinyin": "Shì ma? Nǐ shì lái lǚxíng de ma?",
+            "id": "b01-i11",
+            "meaning": "Thế à? Em sang đây du lịch à?"
+          },
+          {
+            "page": 105,
+            "speaker": "海伦",
+            "hanzi": "不是。我是应国际广播电台的邀请来北京工作的。",
+            "pinyin": "Bù shì. Wǒ shì yìng guójì guǎngbō diàntái de yāoqǐng lái Běijīng gōngzuò de.",
+            "id": "b01-i12",
+            "meaning": "Không phải ạ. Em nhận lời mời của Đài Phát thanh Quốc tế đến Bắc Kinh làm việc."
+          },
+          {
+            "page": 105,
+            "speaker": "王老师",
+            "hanzi": "要呆多长时间？",
+            "pinyin": "Yào dāi duō cháng shíjiān?",
+            "id": "b01-i13",
+            "meaning": "Em định ở lại bao lâu?"
+          },
+          {
+            "page": 105,
+            "speaker": "海伦",
+            "hanzi": "我跟他们签了两年的合同。",
+            "pinyin": "Wǒ gēn tāmen qiān le liǎng nián de hétóng.",
+            "id": "b01-i14",
+            "meaning": "Em ký hợp đồng hai năm với họ ạ."
+          },
+          {
+            "page": 105,
+            "speaker": "王老师",
+            "hanzi": "保罗呢？",
+            "pinyin": "Bǎoluó ne?",
+            "id": "b01-i15",
+            "meaning": "Còn Paul thì sao?"
+          },
+          {
+            "page": 105,
+            "speaker": "海伦",
+            "hanzi": "保罗也来了。他在北京的一家中外合资公司工作。老师，我们想请您来我家做客。",
+            "pinyin": "Bǎoluó yě lái le. Tā zài Běijīng de yī jiā zhōngwài hézī gōngsī gōngzuò. Lǎoshī, wǒmen xiǎng qǐng nín lái wǒ jiā zuòkè.",
+            "id": "b01-i16",
+            "meaning": "Paul cũng đến rồi ạ. Anh ấy làm việc ở một công ty liên doanh Trung-ngoại tại Bắc Kinh. Thưa thầy, chúng em muốn mời thầy đến nhà chúng em chơi ạ."
+          },
+          {
+            "page": 105,
+            "speaker": "王老师",
+            "hanzi": "好啊。",
+            "pinyin": "Hǎo a.",
+            "id": "b01-i17",
+            "meaning": "Được chứ."
+          },
+          {
+            "page": 105,
+            "speaker": "海伦",
+            "hanzi": "不知道您星期六下午有没有空儿？",
+            "pinyin": "Bù zhīdào nín xīngqīliù xiàwǔ yǒu méiyǒu kòngr?",
+            "id": "b01-i18",
+            "meaning": "Không biết chiều thứ Bảy thầy có rảnh không ạ?"
+          },
+          {
+            "page": 105,
+            "speaker": "王老师",
+            "hanzi": "这个星期六下午可以。",
+            "pinyin": "Zhè gè xīngqīliù xiàwǔ kěyǐ.",
+            "id": "b01-i19",
+            "meaning": "Chiều thứ Bảy tuần này được."
+          },
+          {
+            "page": 105,
+            "speaker": "海伦",
+            "hanzi": "那我让保罗开车去接您。您还住在原来的地方吗？",
+            "pinyin": "Nà wǒ ràng Bǎoluó kāichē qù jiē nín. Nín hái zhù zài yuánlái de dìfang ma?",
+            "id": "b01-i20",
+            "meaning": "Vậy em bảo Paul lái xe đi đón thầy. Thầy vẫn ở chỗ cũ chứ ạ?"
+          },
+          {
+            "page": 105,
+            "speaker": "王老师",
+            "hanzi": "不，我早就搬家了，搬到学校附近一个新建的住宅小区了。我告诉你，你把我的地址记下来。保罗来的时候，给我来个电话，我去门口接他。",
+            "pinyin": "Bù, wǒ zǎo jiù bānjiā le, bān dào xuéxiào fùjìn yī gè xīnjiàn de zhùzhái xiǎoqū le. Wǒ gàosù nǐ, nǐ bǎ wǒ de dìzhǐ jì xiàlái. Bǎoluó lái de shíhou, gěi wǒ lái gè diànhuà, wǒ qù ménkǒu jiē tā.",
+            "id": "b01-i21",
+            "meaning": "Không, thầy chuyển nhà từ lâu rồi, chuyển sang một khu chung cư mới xây gần trường. Để thầy đọc cho em ghi lại địa chỉ của thầy. Khi nào Paul tới thì gọi cho thầy một cuộc, thầy ra cổng đón cậu ấy."
+          },
+          {
+            "page": 105,
+            "speaker": "海伦",
+            "hanzi": "好的。",
+            "pinyin": "Hǎo de.",
+            "id": "b01-i22",
+            "meaning": "Vâng ạ."
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          104,
+          105
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2 - Chúng tôi vẫn muốn học tiếp",
+        "sourceHeading": "课文 Kèwén Text - Bài đọc",
+        "origin": "source",
+        "instructions": "(二) 我们还想学下去",
+        "items": [
+          {
+            "page": 105,
+            "hanzi": "(在海伦家……)",
+            "id": "b02-i01",
+            "pinyin": "(Zài Hǎilún jiā……)",
+            "meaning": "(Tại nhà Helen……)"
+          },
+          {
+            "page": 105,
+            "speaker": "海伦",
+            "hanzi": "老师，您喝点儿什么？茶还是咖啡？",
+            "pinyin": "Lǎoshī, nín hē diǎnr shénme? Chá háishi kāfēi?",
+            "id": "b02-i02",
+            "meaning": "Thưa thầy, thầy uống chút gì ạ? Trà hay cà phê ạ?"
+          },
+          {
+            "page": 105,
+            "speaker": "王老师",
+            "hanzi": "我茶和咖啡都喝不了，一喝晚上就睡不着觉。就喝点儿水吧。你们这儿真不错！",
+            "pinyin": "Wǒ chá hé kāfēi dōu hē bù liǎo, yī hē wǎnshang jiù shuì bù zháo jiào. Jiù hē diǎnr shuǐ ba. Nǐmen zhèr zhēn bùcuò!",
+            "id": "b02-i03",
+            "meaning": "Thầy không uống được cả trà lẫn cà phê, hễ uống là tối không ngủ được. Cho thầy chút nước lọc thôi. Chỗ ở của hai em đẹp quá!"
+          },
+          {
+            "page": 105,
+            "speaker": "海伦",
+            "hanzi": "这是保罗的公司给我们租的房子。要是让我们自己花钱可租不起。",
+            "pinyin": "Zhè shì Bǎoluó de gōngsī gěi wǒmen zū de fángzi. Yào shì ràng wǒmen zìjǐ huā qián kě zū bù qǐ.",
+            "id": "b02-i04",
+            "meaning": "Đây là nhà công ty của Paul thuê cho chúng em đấy ạ. Nếu để chúng em tự bỏ tiền ra thì thuê không nổi đâu."
+          },
+          {
+            "page": 105,
+            "speaker": "王老师",
+            "hanzi": "保罗，你们公司的业务是什么？",
+            "pinyin": "Bǎoluó, nǐmen gōngsī de yèwù shì shénme?",
+            "id": "b02-i05",
+            "meaning": "Paul, lĩnh vực kinh doanh của công ty em là gì?"
+          },
+          {
+            "page": 106,
+            "speaker": "保罗",
+            "hanzi": "我们公司是搞中外文化交流的。公司成立不久，业务也刚开展起来。",
+            "pinyin": "Wǒmen gōngsī shì gǎo zhōngwài wénhuà jiāoliú de. Gōngsī chénglì bùjiǔ, yèwù yě gāng kāizhǎn qǐlái.",
+            "id": "b02-i06",
+            "meaning": "Công ty em chuyên làm về giao lưu văn hóa Trung-ngoại ạ. Công ty thành lập chưa lâu, công việc kinh doanh cũng mới bắt đầu triển khai."
+          },
+          {
+            "page": 106,
+            "speaker": "海伦",
+            "hanzi": "老师，我和保罗的工作都需要用汉语，所以打算继续学下去。我们想利用在北京工作的机会把汉语学好。",
+            "pinyin": "Lǎoshī, wǒ hé Bǎoluó de gōngzuò dōu xūyào yòng Hànyǔ, suǒyǐ dǎsuàn jìxù xué xiàqù. Wǒmen xiǎng lìyòng zài Běijīng gōngzuò de jīhuì bǎ Hànyǔ xué hǎo.",
+            "id": "b02-i07",
+            "meaning": "Thưa thầy, công việc của em và Paul đều cần dùng tiếng Hán, nên chúng em định tiếp tục học lên. Chúng em muốn tận dụng cơ hội làm việc ở Bắc Kinh để học thật giỏi tiếng Hán."
+          },
+          {
+            "page": 106,
+            "speaker": "王老师",
+            "hanzi": "你们俩原来都学得不错，有一定的基础，坚持学下去的话，一定能学好。",
+            "pinyin": "Nǐmen liǎ yuánlái dōu xué de búcuò, yǒu yīdìng de jīchǔ, jiānchí xué xiàqù de huà, yīdìng néng xué hǎo.",
+            "id": "b02-i08",
+            "meaning": "Trước đây hai em đều học rất khá, có nền tảng nhất định rồi, nếu kiên trì học tiếp thì nhất định sẽ học giỏi."
+          },
+          {
+            "page": 106,
+            "speaker": "海伦",
+            "hanzi": "时间过得真快！离开中国都三年多了。刚回国的时候，还常听听录音，读读课文。后来因为忙，也没坚持下来。很长时间不说，汉语差不多都忘光了，要用的时候，好多词都想不起来了。",
+            "pinyin": "Shíjiān guò de zhēn kuài! Lí kāi Zhōngguó dōu sān nián duō le. Gāng huíguó de shíhou, hái cháng tīngting lùyīn, dúdu kèwén. Hòulái yīnwèi máng, yě méi jiānchí xiàlái. Hěn cháng shíjiān bù shuō, Hànyǔ chàbuduō dōu wàng guāng le, yào yòng de shíhou, hǎoduō cí dōu xiǎng bù qǐlái le.",
+            "id": "b02-i09",
+            "meaning": "Thời gian trôi nhanh thật! Rời Trung Quốc đã hơn ba năm rồi. Lúc mới về nước em còn hay nghe băng, đọc bài khóa. Sau này vì bận quá nên không duy trì được. Lâu ngày không nói, tiếng Hán gần như quên sạch rồi, lúc cần dùng thì bao nhiêu từ đều không nhớ nổi."
+          },
+          {
+            "page": 106,
+            "speaker": "王老师",
+            "hanzi": "是。学外语，只有坚持下去，多听、多说、多练才能学好。",
+            "pinyin": "Shì. Xué wàiyǔ, zhǐyǒu jiānchí xiàqù, duō tīng, duō shuō, duō liàn cái néng xué hǎo.",
+            "id": "b02-i10",
+            "meaning": "Đúng vậy. Học ngoại ngữ chỉ có kiên trì tiếp tục, nghe nhiều, nói nhiều, luyện nhiều thì mới học giỏi được."
+          },
+          {
+            "page": 106,
+            "speaker": "海伦",
+            "hanzi": "我们还想请老师业余教我们，不知道老师能不能抽出时间来。",
+            "pinyin": "Wǒmen hái xiǎng qǐng lǎoshī yèyú jiāo wǒmen, bù zhīdào lǎoshī néng bù néng chōuchū shíjiān lái.",
+            "id": "b02-i11",
+            "meaning": "Chúng em còn muốn mời thầy dạy thêm ngoài giờ cho chúng em, không biết thầy có thể thu xếp thời gian được không ạ."
+          },
+          {
+            "page": 106,
+            "speaker": "王老师",
+            "hanzi": "我工作比较忙，抽不出时间来。你们打算怎么学？",
+            "pinyin": "Wǒ gōngzuò bǐjiào máng, chōu bù chū shíjiān lái. Nǐmen dǎsuàn zěnme xué?",
+            "id": "b02-i12",
+            "meaning": "Công việc của thầy khá bận, không thu xếp được thời gian đâu. Hai em định học thế nào?"
+          },
+          {
+            "page": 106,
+            "speaker": "海伦",
+            "hanzi": "白天我们都没有时间，只有晚上才抽得出时间。要是老师同意的话，我们想到老师家里去上课。",
+            "pinyin": "Báitiān wǒmen dōu méiyǒu shíjiān, zhǐyǒu wǎnshang cái chōudechū shíjiān. Yào shì lǎoshī tóngyì de huà, wǒmen xiǎng dào lǎoshī jiālǐ qù shàngkè.",
+            "id": "b02-i13",
+            "meaning": "Ban ngày chúng em đều không có thời gian, chỉ có buổi tối mới thu xếp được thôi ạ. Nếu thầy đồng ý, chúng em muốn đến nhà thầy học ạ."
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          105,
+          106
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí New Words - Từ mới",
+        "origin": "source",
+        "items": [
+          {
+            "page": 106,
+            "hanzi": "突然",
+            "pinyin": "tūrán",
+            "hanViet": "(đột nhiên)",
+            "wordType": "(形、副)",
+            "meaning": "đột nhiên, đột ngột",
+            "id": "b03-i01"
+          },
+          {
+            "page": 106,
+            "hanzi": "熟",
+            "pinyin": "shú",
+            "hanViet": "(thục)",
+            "wordType": "(形)",
+            "meaning": "quen, biết, thông thạo",
+            "id": "b03-i02"
+          },
+          {
+            "page": 106,
+            "hanzi": "一下子",
+            "pinyin": "yīxiàzi",
+            "hanViet": "(nhất hạ tử)",
+            "wordType": "",
+            "meaning": "loáng một cái, vèo một cái, thoáng qua",
+            "id": "b03-i03"
+          },
+          {
+            "page": 106,
+            "hanzi": "应",
+            "pinyin": "yìng",
+            "hanViet": "(ứng)",
+            "wordType": "(动)",
+            "meaning": "nhận (lời mời)",
+            "id": "b03-i04"
+          },
+          {
+            "page": 106,
+            "hanzi": "国际",
+            "pinyin": "guójì",
+            "hanViet": "(quốc tế)",
+            "wordType": "(名)",
+            "meaning": "quốc tế",
+            "id": "b03-i05"
+          },
+          {
+            "page": 106,
+            "hanzi": "广播",
+            "pinyin": "guǎngbō",
+            "hanViet": "(quảng bá)",
+            "wordType": "(名)",
+            "meaning": "phát thanh",
+            "id": "b03-i06"
+          },
+          {
+            "page": 107,
+            "hanzi": "电台",
+            "pinyin": "diàntái",
+            "hanViet": "(điện đài)",
+            "wordType": "(名)",
+            "meaning": "đài",
+            "id": "b03-i07"
+          },
+          {
+            "page": 107,
+            "hanzi": "邀请",
+            "pinyin": "yāoqǐng",
+            "hanViet": "(yêu thỉnh)",
+            "wordType": "(动、名)",
+            "meaning": "mời",
+            "id": "b03-i08"
+          },
+          {
+            "page": 107,
+            "hanzi": "呆",
+            "pinyin": "dāi",
+            "hanViet": "(ngai)",
+            "wordType": "(动)",
+            "meaning": "ở lại, lưu lại",
+            "id": "b03-i09"
+          },
+          {
+            "page": 107,
+            "hanzi": "签",
+            "pinyin": "qiān",
+            "hanViet": "(tiềm, tiêm)",
+            "wordType": "(动)",
+            "meaning": "ký",
+            "id": "b03-i10"
+          },
+          {
+            "page": 107,
+            "hanzi": "合同",
+            "pinyin": "hétong",
+            "hanViet": "(hợp đồng)",
+            "wordType": "(名)",
+            "meaning": "hợp đồng",
+            "id": "b03-i11"
+          },
+          {
+            "page": 107,
+            "hanzi": "中外",
+            "pinyin": "zhōng-wài",
+            "hanViet": "(trung-ngoại)",
+            "wordType": "",
+            "meaning": "Trung quốc và nước ngoài",
+            "id": "b03-i12"
+          },
+          {
+            "page": 107,
+            "hanzi": "合资",
+            "pinyin": "hézī",
+            "hanViet": "(hợp tư)",
+            "wordType": "(动)",
+            "meaning": "hợp tác đầu tư",
+            "id": "b03-i13"
+          },
+          {
+            "page": 107,
+            "hanzi": "空儿",
+            "pinyin": "kòngr",
+            "hanViet": "(không)",
+            "wordType": "(名)",
+            "meaning": "thời gian trống",
+            "id": "b03-i14"
+          },
+          {
+            "page": 107,
+            "hanzi": "地址",
+            "pinyin": "dìzhǐ",
+            "hanViet": "(địa chỉ)",
+            "wordType": "(名)",
+            "meaning": "địa chỉ",
+            "id": "b03-i15"
+          },
+          {
+            "page": 107,
+            "hanzi": "业务",
+            "pinyin": "yèwù",
+            "hanViet": "(nghiệp vụ)",
+            "wordType": "(名)",
+            "meaning": "nghiệp vụ",
+            "id": "b03-i16"
+          },
+          {
+            "page": 107,
+            "hanzi": "搞",
+            "pinyin": "gǎo",
+            "hanViet": "(cảo)",
+            "wordType": "(动)",
+            "meaning": "làm",
+            "id": "b03-i17"
+          },
+          {
+            "page": 107,
+            "hanzi": "交流",
+            "pinyin": "jiāoliú",
+            "hanViet": "(giao lưu)",
+            "wordType": "(动)",
+            "meaning": "giao lưu",
+            "id": "b03-i18"
+          },
+          {
+            "page": 107,
+            "hanzi": "成立",
+            "pinyin": "chénglì",
+            "hanViet": "(thành lập)",
+            "wordType": "(动)",
+            "meaning": "thành lập",
+            "id": "b03-i19"
+          },
+          {
+            "page": 107,
+            "hanzi": "不久",
+            "pinyin": "bùjiǔ",
+            "hanViet": "(bất cửu)",
+            "wordType": "(名)",
+            "meaning": "không lâu",
+            "id": "b03-i20"
+          },
+          {
+            "page": 107,
+            "hanzi": "开展",
+            "pinyin": "kāizhǎn",
+            "hanViet": "(khai triển)",
+            "wordType": "(动)",
+            "meaning": "mở ra, triển khai",
+            "id": "b03-i21"
+          },
+          {
+            "page": 107,
+            "hanzi": "继续",
+            "pinyin": "jìxù",
+            "hanViet": "(kế tục)",
+            "wordType": "(动)",
+            "meaning": "tiếp tục",
+            "id": "b03-i22"
+          },
+          {
+            "page": 107,
+            "hanzi": "一定",
+            "pinyin": "yídìng",
+            "hanViet": "(nhất định)",
+            "wordType": "(形)",
+            "meaning": "nhất định",
+            "id": "b03-i23"
+          },
+          {
+            "page": 107,
+            "hanzi": "基础",
+            "pinyin": "jīchǔ",
+            "hanViet": "(cơ sở)",
+            "wordType": "(名)",
+            "meaning": "cơ sở",
+            "id": "b03-i24"
+          },
+          {
+            "page": 107,
+            "hanzi": "只有…才…",
+            "pinyin": "zhǐyǒu…cái…",
+            "hanViet": "(chỉ hữu…tài…)",
+            "wordType": "",
+            "meaning": "chỉ có...mới...",
+            "id": "b03-i25"
+          },
+          {
+            "page": 107,
+            "hanzi": "光",
+            "pinyin": "guāng",
+            "hanViet": "(quang)",
+            "wordType": "(形)",
+            "meaning": "nhẵn bóng, hết sạch",
+            "id": "b03-i26"
+          },
+          {
+            "page": 107,
+            "hanzi": "抽",
+            "pinyin": "chōu",
+            "hanViet": "(trừu)",
+            "wordType": "(动)",
+            "meaning": "rút (thời gian)",
+            "id": "b03-i27"
+          },
+          {
+            "page": 107,
+            "hanzi": "同意",
+            "pinyin": "tóngyì",
+            "hanViet": "(đồng ý)",
+            "wordType": "(动)",
+            "meaning": "đồng ý",
+            "id": "b03-i28"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          106,
+          107
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Tên riêng",
+        "sourceHeading": "专名 Zhuānmíng Proper names Tên riêng",
+        "origin": "source",
+        "items": [
+          {
+            "page": 107,
+            "hanzi": "海伦",
+            "pinyin": "Hǎilún",
+            "hanViet": "(Hải Luân)",
+            "meaning": "Helen",
+            "id": "b04-i01"
+          },
+          {
+            "page": 107,
+            "hanzi": "保罗",
+            "pinyin": "Bǎoluó",
+            "hanViet": "(Bảo La)",
+            "meaning": "Paul",
+            "id": "b04-i02"
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          107
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释",
+        "origin": "source",
+        "items": [
+          {
+            "page": 108,
+            "title": "要是让我们自己花钱可租不起",
+            "hanzi": "要是让我们自己花钱可租不起",
+            "pinyin": "yào shì ràng wǒ men zì jǐ huā qián kě zū bù qǐ",
+            "meaning": "Nếu chúng em tự bỏ tiền chắc không thuê nổi",
+            "explanation": "\"租不起\"的意思是因价钱贵而不能租，肯定形式是“租得起”。\"租不起\" means \"cannot afford\". The affirmative form is \"租得起\". Ý nghĩa của \"租不起\" do giá cả cao mà không thuê được, hình thức khẳng định \"租得起\".",
+            "id": "b05-i01"
+          },
+          {
+            "page": 108,
+            "title": "我们公司是搞中外文化交流的",
+            "hanzi": "我们公司是搞中外文化交流的",
+            "pinyin": "wǒ men gōng sī shì gǎo zhōng wài wén huà jiāo liú de",
+            "meaning": "Công ty chúng tôi chuyên hoạt động giao lưu văn hóa Trung - Ngoại",
+            "explanation": "动词“搞”有”办、干、做”等意思。The verb “搞” means “办 (do, handle), 干 (do), 做 (do)”. Động từ “搞” có ý nghĩa là “办, 干, 做 làm",
+            "id": "b05-i02"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          108
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Ngữ pháp: Biểu đạt kết quả động tác: cách dùng mở rộng của bổ ngữ xu hướng",
+        "sourceHeading": "语法",
+        "origin": "source",
+        "instructions": "(一) 动作结果的表达：趋向补语的引申用法",
+        "items": [
+          {
+            "page": 108,
+            "title": "动词 + 起来",
+            "explanation": "表示动作开始并继续。例如：Indicating an act begins and continues, e. g. Biểu thị động tác bắt đầu và tiếp tục. Ví dụ:",
+            "formula": [
+              {
+                "text": "动词",
+                "role": "verb"
+              },
+              {
+                "text": "起来",
+                "role": "complement"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "笑起来、下起来、打起来、跑起来、开展起来",
+                "pinyin": "xiào qǐ lái, xià qǐ lái, dǎ qǐ lái, pǎo qǐ lái, kāi zhǎn qǐ lái",
+                "meaning": "Cười lên, mưa xuống, đánh nhau, chạy lên, triển khai lên",
+                "segments": [
+                  {
+                    "text": "笑起来",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "下起来",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "打起来",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "跑起来",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "开展起来",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她说得大家都笑起来了。",
+                "pinyin": "tā shuō de dà jiā dōu xiào qǐ lái le.",
+                "meaning": "Cô ấy nói khiến mọi người đều cười rộ lên.",
+                "segments": [
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "大家",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "都",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "笑起来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "刚才还是晴天，突然下起雨来了。",
+                "pinyin": "gāng cái hái shì qíng tiān, tū rán xià qǐ yǔ lái le.",
+                "meaning": "Ban nãy trời vẫn quang đãng, đột nhiên mưa đổ xuống rồi.",
+                "segments": [
+                  {
+                    "text": "刚才",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "还是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "晴天",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "突然",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "下起雨来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          },
+          {
+            "page": 108,
+            "title": "“想 + 起来”",
+            "explanation": "“想 + 起来”的意思是：恢复记忆。例如：“想 + 起来” means “call to mind” or “remember”, e. g. Ý nghĩa “想 + 起来” là: khôi phục ký ức. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "啊！我想起来了，钥匙还在楼下自行车上插着呢，忘了拔下来了。",
+                "pinyin": "a! wǒ xiǎng qǐ lái le, yào shi hái zài lóu xià zì xíng chē shàng chā zhe ne, wàng le bá xià lái le.",
+                "meaning": "À! Tôi nhớ ra rồi, chìa khóa vẫn cắm ở xe đạp dưới lầu kia, quên rút ra rồi.",
+                "segments": [
+                  {
+                    "text": "啊",
+                    "role": "other"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "想起来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "钥匙",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "还在",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "楼下",
+                    "role": "other"
+                  },
+                  {
+                    "text": "自行车",
+                    "role": "object"
+                  },
+                  {
+                    "text": "上",
+                    "role": "other"
+                  },
+                  {
+                    "text": "插",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "着",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "呢",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "忘",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "拔下来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我想起来了，这个地方我们来过。",
+                "pinyin": "wǒ xiǎng qǐ lái le, zhè gè dì fāng wǒ men lái guò.",
+                "meaning": "Tôi nhớ ra rồi, nơi này chúng ta đã từng đến.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "想起来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "这个",
+                    "role": "other"
+                  },
+                  {
+                    "text": "地方",
+                    "role": "object"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "过",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们在一起学习过，但是她叫什么名字我想不起来了。",
+                "pinyin": "wǒ men zài yì qǐ xué xí guò, dàn shì tā jiào shén me míng zi wǒ xiǎng bù qǐ lái le.",
+                "meaning": "Chúng ta đã từng học cùng nhau, nhưng cô ấy tên là gì tôi không tài nào nhớ nổi nữa.",
+                "segments": [
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "在一起",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "学习",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "过",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "但是",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "她",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "叫",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "什么",
+                    "role": "other"
+                  },
+                  {
+                    "text": "名字",
+                    "role": "object"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "想不起来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i02"
+          },
+          {
+            "page": 109,
+            "title": "动词 + 出来",
+            "explanation": "表示辨认或动作使事物从无到有或由隐蔽到显露。例如：Indicating the revelation or emergence of something through recognition or an act, e. g. Biểu thị sự nhận rõ hoặc động tác làm cho sự vật từ không đến có hoặc từ ẩn đến hiện. Ví dụ:",
+            "formula": [
+              {
+                "text": "动词",
+                "role": "verb"
+              },
+              {
+                "text": "出来",
+                "role": "complement"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "听出来、看出来、喝出来、洗出来、画出来、写出来",
+                "pinyin": "tīng chū lái, kàn chū lái, hē chū lái, xǐ chū lái, huà chū lái, xiě chū lái",
+                "meaning": "Nghe ra, nhìn ra, uống ra, rửa (ảnh) ra, vẽ ra, viết ra",
+                "segments": [
+                  {
+                    "text": "听出来",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "看出来",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "喝出来",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "洗出来",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "画出来",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "写出来",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这道题我做出来了。",
+                "pinyin": "zhè dào tí wǒ zuò chū lái le.",
+                "meaning": "Bài tập này tôi đã làm ra rồi.",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "other"
+                  },
+                  {
+                    "text": "道",
+                    "role": "other"
+                  },
+                  {
+                    "text": "题",
+                    "role": "object"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "做出来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A：这是什么茶你喝得出来吗？\nB：我喝不出来。",
+                "pinyin": "A: zhè shì shén me chá nǐ hē de chū lái ma? \nB: wǒ hē bù chū lái.",
+                "meaning": "A: Đây là trà gì anh uống có nhận ra không?\nB: Tôi uống không nhận ra.",
+                "segments": [
+                  {
+                    "text": "A：这是什么茶你",
+                    "role": "other"
+                  },
+                  {
+                    "text": "喝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "得",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "出来",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "吗？\nB：我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "喝",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "出来",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我看出来了，这是王老师写的字。",
+                "pinyin": "wǒ kàn chū lái le, zhè shì wáng lǎo shī xiě de zì.",
+                "meaning": "Tôi nhìn ra rồi, đây là chữ do thầy Vương viết.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "看出来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "这",
+                    "role": "other"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "王老师",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "写",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "字",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们照的照片洗出来了。",
+                "pinyin": "wǒ men zhào de zhào piàn xǐ chū lái le.",
+                "meaning": "Những bức ảnh chúng tôi chụp đã rửa ra rồi.",
+                "segments": [
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "照",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "照片",
+                    "role": "object"
+                  },
+                  {
+                    "text": "洗出来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i03"
+          },
+          {
+            "page": 109,
+            "title": "“想出来”",
+            "explanation": "“想出来”的意思是：大脑产生新的想法。例如：“想出来” means “think out”, “think up”, e. g. Ý nghĩa “想出来” là: trong đầu nảy sinh ý kiến mới. Ví dụ:",
+            "examples": [
+              {
+                "hanzi": "他想出来了一个办法。",
+                "pinyin": "tā xiǎng chū lái le yí gè bàn fǎ.",
+                "meaning": "Anh ấy đã nghĩ ra một biện pháp.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "想出来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了一",
+                    "role": "other"
+                  },
+                  {
+                    "text": "个",
+                    "role": "other"
+                  },
+                  {
+                    "text": "办法",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这个方法是谁想出来的？",
+                "pinyin": "zhè gè fāng fǎ shì shuí xiǎng chū lái de?",
+                "meaning": "Phương pháp này là do ai nghĩ ra vậy?",
+                "segments": [
+                  {
+                    "text": "这个",
+                    "role": "other"
+                  },
+                  {
+                    "text": "方法",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "是",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "谁",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "想出来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A：我们怎么办呢？\nB：我也想不出办法来。",
+                "pinyin": "A: wǒ men zěn me bàn ne? \nB: wǒ yě xiǎng bù chū bàn fǎ lái.",
+                "meaning": "A: Chúng ta phải làm thế nào đây?\nB: Tôi cũng không nghĩ ra được cách nào.",
+                "segments": [
+                  {
+                    "text": "A：我们怎么办呢？\nB：我也",
+                    "role": "other"
+                  },
+                  {
+                    "text": "想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "出",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "办法",
+                    "role": "other"
+                  },
+                  {
+                    "text": "来",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i04"
+          },
+          {
+            "page": 110,
+            "title": "比较：“想起来” 和 “想出来”",
+            "explanation": "Compare: “想起来” and “想出来”. So sánh: “想起来” và “想出来”.\n“想起来”：大脑原有的信息忘记了，后经过回忆又恢复了记忆。“想起来” means to recall something forgotten. “想起来” thông tin vốn có của đại não đã quên mất, sau khi hồi tưởng đã nhớ lại.\n“想出来”：大脑原来没有的信息，经过思考产生了。宾语一般是“办法”、“主意”、“意见”等。“想出来” means “to think up”, i. e. to create something in the mind. Its object is usually such words as “办法” (way, method), “主意” (decision), “意见” (opinion), etc. “想出来” tin tức vốn không có trong đại não, qua suy nghĩ mà có, tân ngữ thông thường là “办法”, “主意”, “意见”...",
+            "examples": [
+              {
+                "hanzi": "想起来了，我把钥匙放在提包里了。",
+                "pinyin": "xiǎng qǐ lái le, wǒ bǎ yào shi fàng zài tí bāo lǐ le.",
+                "meaning": "Nhớ ra rồi, tôi để chìa khóa trong túi xách rồi.",
+                "segments": [
+                  {
+                    "text": "想起来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "钥匙",
+                    "role": "object"
+                  },
+                  {
+                    "text": "放在",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "提包",
+                    "role": "other"
+                  },
+                  {
+                    "text": "里",
+                    "role": "other"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我想不起来把那本书借给谁了。",
+                "pinyin": "wǒ xiǎng bù qǐ lái bǎ nà běn shū jiè gěi shuí le.",
+                "meaning": "Tôi không tài nào nhớ nổi đã cho ai mượn cuốn sách đó rồi.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "想不起来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "那",
+                    "role": "other"
+                  },
+                  {
+                    "text": "本",
+                    "role": "other"
+                  },
+                  {
+                    "text": "书",
+                    "role": "object"
+                  },
+                  {
+                    "text": "借给",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "谁",
+                    "role": "object"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A：我怎么办呢，你能帮我想出一个好办法吗？\nB：我也想不出好办法来。",
+                "pinyin": "A: wǒ zěn me bàn ne, nǐ néng bāng wǒ xiǎng chū yí gè hǎo bàn fǎ ma? \nB: wǒ yě xiǎng bù chū hǎo bàn fǎ lái.",
+                "meaning": "A: Tôi phải làm sao đây, anh có thể giúp tôi nghĩ ra một cách hay không?\nB: Tôi cũng không nghĩ ra cách hay nào.",
+                "segments": [
+                  {
+                    "text": "A：我怎么办呢，你能帮我",
+                    "role": "other"
+                  },
+                  {
+                    "text": "想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "出",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "一个好办法吗？\nB：我也",
+                    "role": "other"
+                  },
+                  {
+                    "text": "想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "不",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "出",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "好办法",
+                    "role": "other"
+                  },
+                  {
+                    "text": "来",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i05"
+          },
+          {
+            "page": 110,
+            "title": "动词 + 下去",
+            "explanation": "表示正在进行的动作继续进行。例如：Indicating something one is doing will continue, e. g. Biểu thị tiếp tục động tác đang tiến hành. Ví dụ:",
+            "formula": [
+              {
+                "text": "动词",
+                "role": "verb"
+              },
+              {
+                "text": "下去",
+                "role": "complement"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "学下去、说下去、读下去、做下去、干下去、住下去",
+                "pinyin": "xué xià qù, shuō xià qù, dú xià qù, zuò xià qù, gàn xià qù, zhù xià qù",
+                "meaning": "Học tiếp, nói tiếp, đọc tiếp, làm tiếp, làm tiếp, ở tiếp",
+                "segments": [
+                  {
+                    "text": "学下去",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "说下去",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "读下去",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "做下去",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "干下去",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "住下去",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "明年，我还想继续在这儿学下去。",
+                "pinyin": "míng nián, wǒ hái xiǎng jì xù zài zhèr xué xià qù.",
+                "meaning": "Năm sau, tôi vẫn muốn tiếp tục học ở đây.",
+                "segments": [
+                  {
+                    "text": "明年",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "还",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "想",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "继续",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "在",
+                    "role": "other"
+                  },
+                  {
+                    "text": "这儿",
+                    "role": "other"
+                  },
+                  {
+                    "text": "学下去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "让他说下去。",
+                "pinyin": "ràng tā shuō xià qù.",
+                "meaning": "Hãy để anh ấy nói tiếp đi.",
+                "segments": [
+                  {
+                    "text": "让",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "他",
+                    "role": "object"
+                  },
+                  {
+                    "text": "说下去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这件事我们准备坚持做下去。",
+                "pinyin": "zhè jiàn shì wǒ men zhǔn bèi jiān chí zuò xià qù.",
+                "meaning": "Việc này chúng tôi chuẩn bị kiên trì làm tiếp.",
+                "segments": [
+                  {
+                    "text": "这",
+                    "role": "other"
+                  },
+                  {
+                    "text": "件",
+                    "role": "other"
+                  },
+                  {
+                    "text": "事",
+                    "role": "object"
+                  },
+                  {
+                    "text": "我们",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "准备",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "坚持",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "做下去",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i06"
+          },
+          {
+            "page": 111,
+            "title": "动词 + 下来",
+            "explanation": "表示动作使事物固定或动作（状态）从过去继续到现在。例如：Indicating something is recorded in a given manner, or an act (state) continued from the past to the present, e. g. Biểu thị động tác làm cho sự vật cố định hoặc hoạt động (trạng thái) trước đây tiếp diễn đến thời điểm hiện tại. Ví dụ:",
+            "formula": [
+              {
+                "text": "动词",
+                "role": "verb"
+              },
+              {
+                "text": "下来",
+                "role": "complement"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "记下来、写下来、照下来、画下来、拍下来、坚持下来",
+                "pinyin": "jì xià lái, xiě xià lái, zhào xià lái, huà xià lái, pāi xià lái, jiān chí xià lái",
+                "meaning": "Ghi lại, viết lại, chụp lại, vẽ lại, quay lại, kiên trì lại",
+                "segments": [
+                  {
+                    "text": "记下来",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "写下来",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "照下来",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "画下来",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "拍下来",
+                    "role": "other"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "坚持下来",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我已经把他的地址和电话号码记下来了。",
+                "pinyin": "wǒ yǐ jīng bǎ tā de dì zhǐ hé diàn huà hào mǎ jì xià lái le.",
+                "meaning": "Tôi đã ghi lại địa chỉ và số điện thoại của anh ấy rồi.",
+                "segments": [
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "已经",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "他",
+                    "role": "other"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "地址",
+                    "role": "object"
+                  },
+                  {
+                    "text": "和",
+                    "role": "other"
+                  },
+                  {
+                    "text": "电话号码",
+                    "role": "object"
+                  },
+                  {
+                    "text": "记下来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "了",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "应该把这儿的风景照下来。",
+                "pinyin": "yīng gāi bǎ zhè ér de fēng jǐng zhào xià lái.",
+                "meaning": "Nên chụp lại phong cảnh ở đây.",
+                "segments": [
+                  {
+                    "text": "应该",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "这儿",
+                    "role": "other"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "风景",
+                    "role": "object"
+                  },
+                  {
+                    "text": "照下来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "请大家把黑板上的句子记下来。",
+                "pinyin": "qǐng dà jiā bǎ hēi bǎn shàng de jù zi jì xià lái.",
+                "meaning": "Mọi người hãy ghi lại các câu trên bảng đen.",
+                "segments": [
+                  {
+                    "text": "请",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "大家",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "把",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "黑板",
+                    "role": "other"
+                  },
+                  {
+                    "text": "上",
+                    "role": "other"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "句子",
+                    "role": "object"
+                  },
+                  {
+                    "text": "记下来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "后来因为忙，我没有坚持下来。",
+                "pinyin": "hòu lái yīn wèi máng, wǒ méi yǒu jiān chí xià lái.",
+                "meaning": "Sau này vì bận, tôi đã không kiên trì làm được tiếp.",
+                "segments": [
+                  {
+                    "text": "后来",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "因为",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "忙",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "没有",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "坚持下来",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i07"
+          },
+          {
+            "page": 111,
+            "title": "只有……才……",
+            "explanation": "“只有……才……”连接一个条件句。“只有”表示必需的条件，“才”表示在这一条件下出现的情况或的结果。例如：“只有……才……” links a conditional complex sentence. “只有” indicates a necessary condition; “才” indicates the consequence or result under the stated condition, e. g. “只有……才……” liên kết câu phức điều kiện. “只有” biểu thị điều kiện cần có “才” biểu thị tình hình xuất hiện hoặc kết quả qua điều kiện đó. Ví dụ:",
+            "formula": [
+              {
+                "text": "只有",
+                "role": "marker"
+              },
+              {
+                "text": "条件",
+                "role": "other"
+              },
+              {
+                "text": "才",
+                "role": "marker"
+              },
+              {
+                "text": "结果",
+                "role": "other"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "只有努力学习才能得到好成绩。",
+                "pinyin": "zhǐ yǒu nǔ lì xué xí cái néng dé dào hǎo chéng jì.",
+                "meaning": "Chỉ có nỗ lực học tập mới có thể đạt được thành tích tốt.",
+                "segments": [
+                  {
+                    "text": "只有",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "努力",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "学习",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "才",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "能",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "得到",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "好成绩",
+                    "role": "object"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "学外语，只有多听、多说、多练才能学好。",
+                "pinyin": "xué wài yǔ, zhǐ yǒu duō tīng, duō shuō, duō liàn cái néng xué hǎo.",
+                "meaning": "Học ngoại ngữ, chỉ có nghe nhiều, nói nhiều, luyện tập nhiều mới có thể học tốt.",
+                "segments": [
+                  {
+                    "text": "学",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "外语",
+                    "role": "object"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "只有",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "多听",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "多说",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "、",
+                    "role": "other"
+                  },
+                  {
+                    "text": "多练",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "才",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "能",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "学好",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i08"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          108,
+          109,
+          110,
+          111
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm: Phân biệt âm, thanh điệu",
+        "sourceHeading": "练习",
+        "origin": "source",
+        "instructions": "辨音辨调 Pronunciations and tones",
+        "items": [
+          {
+            "page": 111,
+            "hanzi": "shēngyīn shēnyīng gàosù gāosù",
+            "pinyin": "shēngyīn shēnyīng gàosù gāosù",
+            "prompt": "shēngyīn shēnyīng gàosù gāosù",
+            "id": "b07-i01"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          111
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Phát âm các từ",
+        "sourceHeading": "guóji",
+        "origin": "source",
+        "instructions": "Đọc các từ sau",
+        "items": [
+          {
+            "page": 112,
+            "hanzi": "guójì guójí tūrán hūrán",
+            "pinyin": "guójì guójí tūrán hūrán",
+            "id": "b08-i01"
+          },
+          {
+            "page": 112,
+            "hanzi": "hézī hézi chénglì chéngyī",
+            "pinyin": "hézī hézi chénglì chéngyī",
+            "id": "b08-i02"
+          },
+          {
+            "page": 112,
+            "hanzi": "jìxù jíxū tóngyì tǒngyī",
+            "pinyin": "jìxù jíxū tóngyì tǒngyī",
+            "id": "b08-i03"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          112
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Đọc thành tiếng các cụm từ",
+        "sourceHeading": "(2) 朗读 Read out the followingphrases",
+        "origin": "source",
+        "instructions": "Đọc thành tiếng",
+        "items": [
+          {
+            "page": 112,
+            "hanzi": "花钱 花时间 租汽车 租房子 租不起 买不起 住不起 上不起",
+            "pinyin": "huā qián huā shíjiān zū qìchē zū fángzi zū bù qǐ mǎi bù qǐ zhù bù qǐ shàng bù qǐ",
+            "id": "b09-i01",
+            "meaning": "tiêu tiền · tốn thời gian · thuê ô tô · thuê nhà · không thuê nổi · không mua nổi · không ở nổi · không đi học nổi"
+          },
+          {
+            "page": 112,
+            "hanzi": "看出来了 没看出来 听出来了 没听出来 吃出来了 没吃出来 喝出来了 没喝出来 想起来了 没想起来 想出来了 没想出来 记下来了 没记下来 背下来了 没背下来 学不下去了 干不下去了 背不出来了 读不出来了 吃得出来吃不出来 想得出来想不出来 看得出来看不出来 听得出来听不出来",
+            "pinyin": "kàn chūlái le méi kàn chūlái tīng chūlái le méi tīng chūlái chī chūlái le méi chī chūlái hē chūlái le méi hē chūlái xiǎng qǐlái le méi xiǎng qǐlái xiǎng chūlái le méi xiǎng chūlái jì xiàlái le méi jì xiàlái bèi xiàlái le méi bèi xiàlái xué bù xiàqù le gàn bù xiàqù le bèi bù chūlái le dú bù chūlái le chī de chūlái chī bù chūlái xiǎng de chūlái xiǎng bù chūlái kàn de chūlái kàn bù chūlái tīng de chūlái tīng bù chūlái",
+            "id": "b09-i02",
+            "meaning": "nhìn ra rồi / chưa nhìn ra · nghe ra rồi / chưa nghe ra · nếm ra rồi / chưa nếm ra · uống ra vị rồi / chưa uống ra · nhớ ra rồi / chưa nhớ ra · nghĩ ra rồi / chưa nghĩ ra · ghi lại được rồi / chưa ghi lại được · học thuộc rồi / chưa học thuộc · không học tiếp nổi nữa · không làm tiếp nổi nữa · không thuộc nổi nữa · không đọc nổi nữa · có nếm ra được không · có nghĩ ra được không · có nhìn ra được không · có nghe ra được không"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          112
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "2 替换 Substitutions",
+        "origin": "source",
+        "instructions": "Bài tập thay thế",
+        "items": [
+          {
+            "page": 112,
+            "speaker": "A",
+            "hanzi": "你听得出来这是谁唱的歌吗？",
+            "pinyin": "Nǐ tīng de chūlái zhè shì shéi chàng de gē ma?",
+            "meaning": "Bạn có nghe ra đây là bài hát do ai hát không?",
+            "id": "b10-i01",
+            "prompt": "Mẫu:\nA: 你听得出来这是谁唱的歌吗？\nB: 我听不出来。\nTừ thay thế: 听/我是谁；看/他是哪国人；看/照片上的人是谁；吃/这是什么肉；喝/这是什么茶",
+            "answer": [
+              "A: 你听得出来我是谁吗？\nB: 我听不出来。",
+              "A: 你看得出来他是哪国人吗？\nB: 我看不出来。",
+              "A: 你看得出来照片上的人是谁吗？\nB: 我看不出来。",
+              "A: 你吃得出来这是什么肉吗？\nB: 我吃不出来。",
+              "A: 你喝得出来这是什么茶吗？\nB: 我喝不出来。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 112,
+            "speaker": "B",
+            "hanzi": "我听不出来。",
+            "pinyin": "Wǒ tīng bù chūlái.",
+            "meaning": "Tôi nghe không ra.",
+            "id": "b10-i02"
+          },
+          {
+            "page": 112,
+            "prompt": "听 / 我是谁",
+            "columns": [
+              "听",
+              "我是谁"
+            ],
+            "id": "b10-i03"
+          },
+          {
+            "page": 112,
+            "prompt": "看 / 他是哪国人",
+            "columns": [
+              "看",
+              "他是哪国人"
+            ],
+            "id": "b10-i04"
+          },
+          {
+            "page": 112,
+            "prompt": "看 / 照片上的人是谁",
+            "columns": [
+              "看",
+              "照片上的人是谁"
+            ],
+            "id": "b10-i05"
+          },
+          {
+            "page": 112,
+            "prompt": "吃 / 这是什么肉",
+            "columns": [
+              "吃",
+              "这是什么肉"
+            ],
+            "id": "b10-i06"
+          },
+          {
+            "page": 112,
+            "prompt": "喝 / 这是什么茶",
+            "columns": [
+              "喝",
+              "这是什么茶"
+            ],
+            "id": "b10-i07"
+          },
+          {
+            "page": 113,
+            "speaker": "A",
+            "hanzi": "你还想学下去吗？",
+            "pinyin": "Nǐ hái xiǎng xué xiàqù ma?",
+            "meaning": "Bạn còn muốn học tiếp không?",
+            "id": "b10-i08",
+            "prompt": "Mẫu:\nA: 你还想学下去吗？\nB: 对！我还想继续学下去。\nTừ thay thế: 干；写；做；住；搞；研究",
+            "answer": [
+              "A: 你还想干下去吗？\nB: 对！我还想继续干下去。",
+              "A: 你还想写下去吗？\nB: 对！我还想继续写下去。",
+              "A: 你还想做下去吗？\nB: 对！我还想继续做下去。",
+              "A: 你还想住下去吗？\nB: 对！我还想继续住下去。",
+              "A: 你还想搞下去吗？\nB: 对！我还想继续搞下去。",
+              "A: 你还想研究下去吗？\nB: 对！我还想继续研究下去。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 113,
+            "speaker": "B",
+            "hanzi": "对！我还想继续学下去。",
+            "pinyin": "Duì! Wǒ hái xiǎng jìxù xué xiàqù.",
+            "meaning": "Đúng! Tôi vẫn muốn tiếp tục học.",
+            "id": "b10-i09"
+          },
+          {
+            "page": 113,
+            "prompt": "干、做、搞 / 写、住、研究",
+            "columns": [
+              "干",
+              "写"
+            ],
+            "rows": [
+              [
+                "做",
+                "住"
+              ],
+              [
+                "搞",
+                "研究"
+              ]
+            ],
+            "id": "b10-i10"
+          },
+          {
+            "page": 113,
+            "speaker": "A",
+            "hanzi": "这套房子怎么样？",
+            "pinyin": "Zhè tào fángzi zěnmeyàng?",
+            "meaning": "Căn hộ này thế nào?",
+            "id": "b10-i11",
+            "prompt": "Mẫu:\nA: 这套房子怎么样？\nB: 这套房子太贵了，我租不起。\nTừ thay thế: 这种汽车/买；这件礼物/买；这个饭店/住；这个大学/上；坐飞机/坐",
+            "answer": [
+              "A: 这种汽车怎么样？\nB: 这种汽车太贵了，我买不起。",
+              "A: 这件礼物怎么样？\nB: 这件礼物太贵了，我买不起。",
+              "A: 这个饭店怎么样？\nB: 这个饭店太贵了，我住不起。",
+              "A: 这个大学怎么样？\nB: 这个大学太贵了，我上不起。",
+              "A: 坐飞机怎么样？\nB: 坐飞机太贵了，我坐不起。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 113,
+            "speaker": "B",
+            "hanzi": "这套房子太贵了，我租不起。",
+            "pinyin": "Zhè tào fángzi tài guì le, wǒ zū bù qǐ.",
+            "meaning": "Căn hộ này đắt quá, tôi thuê không nổi.",
+            "id": "b10-i12"
+          },
+          {
+            "page": 113,
+            "prompt": "这种汽车 / 买",
+            "columns": [
+              "这种汽车",
+              "买"
+            ],
+            "id": "b10-i13"
+          },
+          {
+            "page": 113,
+            "prompt": "这件礼物 / 买",
+            "columns": [
+              "这件礼物",
+              "买"
+            ],
+            "id": "b10-i14"
+          },
+          {
+            "page": 113,
+            "prompt": "这个饭店 / 住",
+            "columns": [
+              "这个饭店",
+              "住"
+            ],
+            "id": "b10-i15"
+          },
+          {
+            "page": 113,
+            "prompt": "这个大学 / 上",
+            "columns": [
+              "这个大学",
+              "上"
+            ],
+            "id": "b10-i16"
+          },
+          {
+            "page": 113,
+            "prompt": "坐飞机 / 坐",
+            "columns": [
+              "坐飞机",
+              "坐"
+            ],
+            "id": "b10-i17"
+          },
+          {
+            "page": 113,
+            "speaker": "A",
+            "hanzi": "你把他的电话号码记下来了吗？",
+            "pinyin": "Nǐ bǎ tā de diànhuà hàomǎ jì xiàlái le ma?",
+            "meaning": "Bạn đã ghi lại số điện thoại của anh ấy chưa?",
+            "id": "b10-i18",
+            "prompt": "Mẫu:\nA: 你把他的电话号码记下来了吗？\nB: 记下来了。\nTừ thay thế: 黑板上的句子/写；这张图/画；那儿的风景/拍；这个节目/录；她的地址/记",
+            "answer": [
+              "A: 你把黑板上的句子写下来了吗？\nB: 写下来了。",
+              "A: 你把这张图画下来了吗？\nB: 画下来了。",
+              "A: 你把那儿的风景拍下来了吗？\nB: 拍下来了。",
+              "A: 你把这个节目录下来了吗？\nB: 录下来了。",
+              "A: 你把她的地址记下来了吗？\nB: 记下来了。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 113,
+            "speaker": "B",
+            "hanzi": "记下来了。",
+            "pinyin": "Jì xiàlái le.",
+            "meaning": "Đã ghi lại rồi.",
+            "id": "b10-i19"
+          },
+          {
+            "page": 113,
+            "prompt": "黑板上的句子 / 写",
+            "columns": [
+              "黑板上的句子",
+              "写"
+            ],
+            "id": "b10-i20"
+          },
+          {
+            "page": 113,
+            "prompt": "这张图 / 画",
+            "columns": [
+              "这张图",
+              "画"
+            ],
+            "id": "b10-i21"
+          },
+          {
+            "page": 113,
+            "prompt": "那儿的风景 / 拍",
+            "columns": [
+              "那儿的风景",
+              "拍"
+            ],
+            "id": "b10-i22"
+          },
+          {
+            "page": 113,
+            "prompt": "这个节目 / 录",
+            "columns": [
+              "这个节目",
+              "录"
+            ],
+            "id": "b10-i23"
+          },
+          {
+            "page": 113,
+            "prompt": "她的地址 / 记",
+            "columns": [
+              "她的地址",
+              "记"
+            ],
+            "id": "b10-i24"
+          },
+          {
+            "page": 114,
+            "speaker": "A",
+            "hanzi": "想起来了，她叫安娜。",
+            "pinyin": "Xiǎng qǐlái le, tā jiào Ānnà.",
+            "meaning": "Nhớ ra rồi, cô ấy tên là Anna.",
+            "id": "b10-i25",
+            "prompt": "Mẫu:\n想起来了，她叫安娜。\nTừ thay thế: 我把护照放在大衣口袋里了；我把那本书借给玛丽了；这个地方我们前年来过；这个人我见过；这个电影我看过",
+            "answer": [
+              "想起来了，我把护照放在大衣口袋里了。",
+              "想起来了，我把那本书借给玛丽了。",
+              "想起来了，这个地方我们前年来过。",
+              "想起来了，这个人我见过。",
+              "想起来了，这个电影我看过。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 114,
+            "prompt": "我把护照放在大衣口袋里了",
+            "columns": [
+              "我把护照放在大衣口袋里了"
+            ],
+            "id": "b10-i26"
+          },
+          {
+            "page": 114,
+            "prompt": "我把那本书借给玛丽了",
+            "columns": [
+              "我把那本书借给玛丽了"
+            ],
+            "id": "b10-i27"
+          },
+          {
+            "page": 114,
+            "prompt": "这个地方我们前年来过",
+            "columns": [
+              "这个地方我们前年来过"
+            ],
+            "id": "b10-i28"
+          },
+          {
+            "page": 114,
+            "prompt": "这个人我见过",
+            "columns": [
+              "这个人我见过"
+            ],
+            "id": "b10-i29"
+          },
+          {
+            "page": 114,
+            "prompt": "这个电影我看过",
+            "columns": [
+              "这个电影我看过"
+            ],
+            "id": "b10-i30"
+          },
+          {
+            "page": 114,
+            "speaker": "A",
+            "hanzi": "只有多听多说才能学好汉语。",
+            "pinyin": "Zhǐyǒu duō tīng duō shuō cái néng xué hǎo Hànyǔ.",
+            "meaning": "Chỉ có nghe nhiều nói nhiều mới có thể học tốt tiếng Trung.",
+            "id": "b10-i31",
+            "prompt": "Mẫu:\n只有多听多说才能学好汉语。\nTừ thay thế: 坚持学下去/能学好汉语；坚持下去/会成功；通过托福考试/能去美国留学；针灸/能把这种病治好；你去/能把他叫来\nLưu ý: các mệnh đề trong bảng là dữ liệu luyện ngữ pháp của sách, không phải khuyến cáo điều trị hoặc điều kiện tuyển sinh thực tế.",
+            "answer": [
+              "只有坚持学下去才能学好汉语。",
+              "只有坚持下去才会成功。",
+              "只有通过托福考试才能去美国留学。",
+              "只有针灸才能把这种病治好。",
+              "只有你去才能把他叫来。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 114,
+            "prompt": "坚持学下去 / 能学好汉语",
+            "columns": [
+              "坚持学下去",
+              "能学好汉语"
+            ],
+            "id": "b10-i32"
+          },
+          {
+            "page": 114,
+            "prompt": "坚持下去 / 会成功",
+            "columns": [
+              "坚持下去",
+              "会成功"
+            ],
+            "id": "b10-i33"
+          },
+          {
+            "page": 114,
+            "prompt": "通过托福考试 / 能去美国留学",
+            "columns": [
+              "通过托福考试",
+              "能去美国留学"
+            ],
+            "id": "b10-i34"
+          },
+          {
+            "page": 114,
+            "prompt": "针灸 / 能把这种病治好",
+            "columns": [
+              "针灸",
+              "能把这种病治好"
+            ],
+            "id": "b10-i35"
+          },
+          {
+            "page": 114,
+            "prompt": "你去 / 能把他叫来",
+            "columns": [
+              "你去",
+              "能把他叫来"
+            ],
+            "id": "b10-i36"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          112,
+          113,
+          114
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ điền trống",
+        "sourceHeading": "3 选词填空 Choose the right words to fill in blanks",
+        "origin": "source",
+        "instructions": "Chọn từ điền trống",
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "邀请"
+          },
+          {
+            "id": "w2",
+            "text": "离开"
+          },
+          {
+            "id": "w3",
+            "text": "抽"
+          },
+          {
+            "id": "w5",
+            "text": "熟"
+          },
+          {
+            "id": "w6",
+            "text": "成立"
+          },
+          {
+            "id": "w7",
+            "text": "搞"
+          },
+          {
+            "id": "w8",
+            "text": "呆"
+          },
+          {
+            "id": "w9",
+            "text": "签"
+          },
+          {
+            "id": "w10",
+            "text": "继续"
+          },
+          {
+            "id": "w11",
+            "text": "花"
+          }
+        ],
+        "items": [
+          {
+            "page": 114,
+            "prompt": "这个声音我听起来很________，但是一下子想不起来是谁了。",
+            "answer": [
+              "熟"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i01"
+          },
+          {
+            "page": 114,
+            "prompt": "你打算在中国________多长时间？",
+            "answer": [
+              "呆"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i02"
+          },
+          {
+            "page": 114,
+            "prompt": "国外一个大学想________我去工作。",
+            "answer": [
+              "邀请"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i03"
+          },
+          {
+            "page": 114,
+            "prompt": "去加拿大工作的合同________了没有？",
+            "answer": [
+              "签"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i04"
+          },
+          {
+            "page": 114,
+            "prompt": "她准备________三年时间把这本书翻译出来。",
+            "answer": [
+              "花"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i05"
+          },
+          {
+            "page": 114,
+            "prompt": "我觉得________中外文化交流工作很有意思。",
+            "answer": [
+              "搞"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i06"
+          },
+          {
+            "page": 114,
+            "prompt": "他们公司刚________不久，很多业务还没有开展起来。",
+            "answer": [
+              "成立"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i07"
+          },
+          {
+            "page": 115,
+            "prompt": "回国后我还要________学下去，要是不坚持学下去的话，学过的也会忘记的。",
+            "answer": [
+              "继续"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i08"
+          },
+          {
+            "page": 115,
+            "prompt": "我想________空儿回家去看看妈妈，我已经几年没回过家了。",
+            "answer": [
+              "抽"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i09"
+          },
+          {
+            "page": 115,
+            "prompt": "在家的时候想出来，但是一________家就想家。",
+            "answer": [
+              "离开"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b11-i10"
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          114,
+          115
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "multiple-choice",
+        "title": "Chọn đáp án đúng",
+        "sourceHeading": "B.",
+        "origin": "source",
+        "instructions": "Chọn đáp án đúng điền vào chỗ trống",
+        "items": [
+          {
+            "page": 115,
+            "prompt": "他说明年还要在这个学校________。",
+            "options": [
+              {
+                "id": "A",
+                "text": "学下去"
+              },
+              {
+                "id": "B",
+                "text": "学下来"
+              },
+              {
+                "id": "C",
+                "text": "学起来"
+              },
+              {
+                "id": "D",
+                "text": "学上来"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i01"
+          },
+          {
+            "page": 115,
+            "prompt": "他的电话号码是多少，我________了。",
+            "options": [
+              {
+                "id": "A",
+                "text": "想不起来"
+              },
+              {
+                "id": "B",
+                "text": "想不出来"
+              },
+              {
+                "id": "C",
+                "text": "想起来"
+              },
+              {
+                "id": "D",
+                "text": "想出来"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i02"
+          },
+          {
+            "page": 115,
+            "prompt": "你________了没有，这是谁唱的歌？",
+            "options": [
+              {
+                "id": "A",
+                "text": "听起来"
+              },
+              {
+                "id": "B",
+                "text": "听出来"
+              },
+              {
+                "id": "C",
+                "text": "听不出来"
+              },
+              {
+                "id": "D",
+                "text": "听起来"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i03"
+          },
+          {
+            "page": 115,
+            "prompt": "我________了，我看过她演的电影。",
+            "options": [
+              {
+                "id": "A",
+                "text": "想起来"
+              },
+              {
+                "id": "B",
+                "text": "想出来"
+              },
+              {
+                "id": "C",
+                "text": "想不起来"
+              },
+              {
+                "id": "D",
+                "text": "想不出来"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i04"
+          },
+          {
+            "page": 115,
+            "prompt": "她难过得________了。",
+            "options": [
+              {
+                "id": "A",
+                "text": "说不上来"
+              },
+              {
+                "id": "B",
+                "text": "说不下去"
+              },
+              {
+                "id": "C",
+                "text": "说不下来"
+              },
+              {
+                "id": "D",
+                "text": "说不出来"
+              }
+            ],
+            "answer": [
+              "D"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i05"
+          },
+          {
+            "page": 115,
+            "prompt": "你________了吗？这是什么茶？",
+            "options": [
+              {
+                "id": "A",
+                "text": "喝得出来"
+              },
+              {
+                "id": "B",
+                "text": "喝不下去"
+              },
+              {
+                "id": "C",
+                "text": "喝不出来"
+              },
+              {
+                "id": "D",
+                "text": "喝出来"
+              }
+            ],
+            "answer": [
+              "D"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b12-i06"
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          115
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "multiple-choice",
+        "title": "Chọn đáp án đúng",
+        "sourceHeading": "练习",
+        "origin": "source",
+        "instructions": "Chọn đáp án đúng điền vào chỗ trống",
+        "items": [
+          {
+            "page": 116,
+            "prompt": "(7) 这儿风景真美，快把它______吧。",
+            "options": [
+              {
+                "id": "A",
+                "text": "拍进来"
+              },
+              {
+                "id": "B",
+                "text": "拍下来"
+              },
+              {
+                "id": "C",
+                "text": "拍下去"
+              },
+              {
+                "id": "D",
+                "text": "拍出来"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i01"
+          },
+          {
+            "page": 116,
+            "prompt": "(8) 一看到他那样子, 大家就都______。",
+            "options": [
+              {
+                "id": "A",
+                "text": "笑了起来"
+              },
+              {
+                "id": "B",
+                "text": "笑了一下"
+              },
+              {
+                "id": "C",
+                "text": "笑了出来"
+              },
+              {
+                "id": "D",
+                "text": "笑了一会儿"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i02"
+          },
+          {
+            "page": 116,
+            "prompt": "(9) 你能______她是哪国人吗?",
+            "options": [
+              {
+                "id": "A",
+                "text": "看得出来"
+              },
+              {
+                "id": "B",
+                "text": "看得过来"
+              },
+              {
+                "id": "C",
+                "text": "看得起来"
+              },
+              {
+                "id": "D",
+                "text": "猜得到"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i03"
+          },
+          {
+            "page": 116,
+            "prompt": "(10) 我也______好办法。",
+            "options": [
+              {
+                "id": "A",
+                "text": "想出来"
+              },
+              {
+                "id": "B",
+                "text": "想不起来"
+              },
+              {
+                "id": "C",
+                "text": "想不出来"
+              },
+              {
+                "id": "D",
+                "text": "想不到"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b13-i04"
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          116
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Theo mẫu đặt câu",
+        "sourceHeading": "练习",
+        "origin": "source",
+        "instructions": "按照例句做练习，并说出句子在什么情况下用\nPractice after the models and then tell in what situations they are used\nLàm bài tập theo mẫu, đồng thời nêu rõ tình huống sử dụng của câu nói.",
+        "items": [
+          {
+            "page": 116,
+            "prompt": "Hai mẫu: A: 把它拍下来吗？ B: 拍下来吧。\nA: 你把它拍下来了没有？ B: 拍下来了。\nTừ thay thế: 照；画；录；写；记。 Nêu tình huống sử dụng từng mẫu.",
+            "answerSource": "model-suggested",
+            "id": "b14-i01",
+            "answer": [
+              "A: 把它照下来吗？ B: 照下来吧。\nA: 你把它照下来了没有？ B: 照下来了。\nTình huống: ghi lại bằng ảnh.",
+              "A: 把它画下来吗？ B: 画下来吧。\nA: 你把它画下来了没有？ B: 画下来了。\nTình huống: vẽ lại.",
+              "A: 把它录下来吗？ B: 录下来吧。\nA: 你把它录下来了没有？ B: 录下来了。\nTình huống: ghi âm hoặc ghi hình.",
+              "A: 把它写下来吗？ B: 写下来吧。\nA: 你把它写下来了没有？ B: 写下来了。\nTình huống: viết lại.",
+              "A: 把它记下来吗？ B: 记下来吧。\nA: 你把它记下来了没有？ B: 记下来了。\nTình huống: ghi nhớ hoặc ghi chép."
+            ]
+          },
+          {
+            "page": 116,
+            "prompt": "Mẫu: A: 听出来了吗？ B: 听不出来。\nTừ thay thế: 看；猜；吃；喝；想。 Nêu tình huống sử dụng.",
+            "answerSource": "model-suggested",
+            "id": "b14-i02",
+            "answer": [
+              "A: 看出来了吗？\nB: 看不出来。\nTình huống: không nhận ra qua quan sát.",
+              "A: 猜出来了吗？\nB: 猜不出来。\nTình huống: không đoán ra.",
+              "A: 吃出来了吗？\nB: 吃不出来。\nTình huống: không nhận ra vị thức ăn.",
+              "A: 喝出来了吗？\nB: 喝不出来。\nTình huống: không nhận ra loại đồ uống.",
+              "A: 想出来了吗？\nB: 想不出来。\nTình huống: không nghĩ ra câu trả lời."
+            ]
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          116
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Nói tình huống",
+        "sourceHeading": "练习",
+        "origin": "source",
+        "instructions": "在下列情况下怎么说 (用“动词+趋向补语”)\nWhat should you say in the following situations (using “Verb + Complement of direction”)\nDùng từ kết cấu “Động từ + Bổ ngữ xu hướng” nói theo các tình huống sau",
+        "items": [
+          {
+            "page": 116,
+            "prompt": "(1) 在一次会上，一个多年不见的同学走过来，跟你握手，但是你认不出来他是谁。\n同学: 还认识我吗?\nA: 对不起，________________________________。",
+            "answerSource": "model-suggested",
+            "id": "b15-i01",
+            "answer": [
+              "我实在认不出来你是谁了"
+            ]
+          },
+          {
+            "page": 117,
+            "prompt": "(2) 朋友请你吃饭，一个菜很好吃，朋友问你，是什么菜，你吃得出来吗? 你吃不出来，怎么回答?\nA: ________________________________。",
+            "answerSource": "model-suggested",
+            "id": "b15-i02",
+            "answer": [
+              "我吃不出来这是什么菜"
+            ]
+          },
+          {
+            "page": 117,
+            "prompt": "(3) 老师让你们听写，但是你觉得老师念得太快，有两个句子没有写下来……\n老师: 都写下来了吗?\nA: ________________________________。",
+            "answerSource": "model-suggested",
+            "id": "b15-i03",
+            "answer": [
+              "老师，有两个句子我没写下来"
+            ]
+          },
+          {
+            "page": 117,
+            "prompt": "(4) 去洗照片，你希望一个小时后能洗出来，怎么问?\nA: ________________________________?\nB: 没问题，洗得出来。",
+            "answerSource": "model-suggested",
+            "id": "b15-i04",
+            "answer": [
+              "一个小时以后能洗出来吗"
+            ]
+          },
+          {
+            "page": 117,
+            "prompt": "(5) 听到一个小提琴曲，朋友问你听得出来这是什么曲子吗? 你怎么回答?\nA: ________________________________。",
+            "answerSource": "model-suggested",
+            "id": "b15-i05",
+            "answer": [
+              "我听不出来这是什么曲子"
+            ]
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          116,
+          117
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "练习",
+        "origin": "source",
+        "instructions": "改错句 Correct the sentences Sửa câu sai",
+        "items": [
+          {
+            "page": 117,
+            "prompt": "(1) 他照起来的照片很好看。",
+            "answer": [
+              "他照出来的照片很好看。",
+              "他洗出来的照片很好看。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 169,
+            "id": "b16-i01"
+          },
+          {
+            "page": 117,
+            "prompt": "(2) 我把这个词查不出来。",
+            "answer": [
+              "这个词我查不出来。",
+              "这个词我没查出来。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b16-i02"
+          },
+          {
+            "page": 117,
+            "prompt": "(3) 因为家里没有钱，没办法让我继续下去学习了。",
+            "answer": [
+              "因为家里没有钱，没办法让我继续学习下去了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b16-i03"
+          },
+          {
+            "page": 117,
+            "prompt": "(4) 我想不出来她叫什么名字了。",
+            "answer": [
+              "我想不起来她叫什么名字了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b16-i04"
+          },
+          {
+            "page": 118,
+            "prompt": "(5) 他想起来了一个办法。",
+            "answer": [
+              "他想出来了一个办法。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b16-i05"
+          },
+          {
+            "page": 118,
+            "prompt": "(6) 这件事我不想告诉她，但是她已经把这件事知道了。",
+            "answer": [
+              "这件事我不想告诉她，但是她已经知道了。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b16-i06"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          117,
+          118
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền từ trống",
+        "sourceHeading": "练习",
+        "origin": "source",
+        "instructions": "综合填空 Fill in the blanks Điền từ trống\n司马光砸缸\n这是中国古时候的故事。\n有一天，司马光和小朋友们在院子里玩，院子里有个大水缸，水缸里装满了水，他们玩得正高兴的时候，一个小朋友不小心掉①______水缸里去了，一个孩子看见了，就大声喊了②______：“救人啊！救人啊！有人掉到水缸里③______了。”有的孩子吓得哭了④______来。司马光看到这种情况，很快想⑤______了一个好办法。他连忙搬起一块石头，跑了过来，向着水缸砸去，一下子⑥______水缸砸破了。水缸里的水都流了⑦______来。掉在水缸里的小朋友得救了。\n看到从水缸里爬出来的小朋友，大家都笑了⑧______……",
+        "items": [
+          {
+            "page": 118,
+            "prompt": "司马光砸缸\n这是中国古时候的故事。\n有一天，司马光和小朋友们在院子里玩，院子里有个大水缸，水缸里装满了水，他们玩得正高兴的时候，一个小朋友不小心掉①________水缸里去了，",
+            "answer": [
+              "进"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b17-i01"
+          },
+          {
+            "page": 118,
+            "prompt": "一个孩子看见了，就大声喊了②________：",
+            "answer": [
+              "起来"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b17-i02"
+          },
+          {
+            "page": 118,
+            "prompt": "“救人啊！救人啊！有人掉到水缸里③________了。”",
+            "answer": [
+              "去"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b17-i03"
+          },
+          {
+            "page": 118,
+            "prompt": "有的孩子吓得哭了④________来。",
+            "answer": [
+              "起"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b17-i04"
+          },
+          {
+            "page": 118,
+            "prompt": "司马光看到这种情况，很快想⑤________了一个好办法。",
+            "answer": [
+              "出来"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b17-i05"
+          },
+          {
+            "page": 118,
+            "prompt": "他连忙搬起一块石头，跑了过来，向着水缸砸去，一下子⑥________水缸砸破了。",
+            "answer": [
+              "把"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b17-i06"
+          },
+          {
+            "page": 118,
+            "prompt": "水缸里的水都流了⑦________来。掉在水缸里的小朋友得救了。",
+            "answer": [
+              "出"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b17-i07"
+          },
+          {
+            "page": 118,
+            "prompt": "看到从水缸里爬出来的小朋友，大家都笑了⑧________……",
+            "answer": [
+              "起来"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b17-i08"
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          118
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Tập viết chữ Hán",
+        "sourceHeading": "写汉字",
+        "origin": "source",
+        "instructions": "Learn to write Viết chữ Hán",
+        "items": [
+          {
+            "page": 118,
+            "hanzi": "突",
+            "id": "b18-i01"
+          },
+          {
+            "page": 118,
+            "hanzi": "资",
+            "id": "b18-i02"
+          },
+          {
+            "page": 118,
+            "hanzi": "邀",
+            "id": "b18-i03"
+          },
+          {
+            "page": 119,
+            "hanzi": "际",
+            "id": "b18-i04"
+          },
+          {
+            "page": 119,
+            "hanzi": "播",
+            "id": "b18-i05"
+          },
+          {
+            "page": 119,
+            "hanzi": "址",
+            "id": "b18-i06"
+          },
+          {
+            "page": 119,
+            "hanzi": "搞",
+            "id": "b18-i07"
+          },
+          {
+            "page": 119,
+            "hanzi": "基",
+            "id": "b18-i08"
+          },
+          {
+            "page": 119,
+            "hanzi": "础",
+            "id": "b18-i09"
+          },
+          {
+            "page": 119,
+            "hanzi": "继",
+            "id": "b18-i10"
+          },
+          {
+            "page": 119,
+            "hanzi": "租",
+            "id": "b18-i11"
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          118,
+          119
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 104,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 105,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 106,
+        "blockIds": [
+          "b02",
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 107,
+        "blockIds": [
+          "b03",
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 108,
+        "blockIds": [
+          "b05",
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 109,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 110,
+        "blockIds": [
+          "b06"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 111,
+        "blockIds": [
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 112,
+        "blockIds": [
+          "b08",
+          "b09",
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 113,
+        "blockIds": [
+          "b10"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 114,
+        "blockIds": [
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 115,
+        "blockIds": [
+          "b11",
+          "b12"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 116,
+        "blockIds": [
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 117,
+        "blockIds": [
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 118,
+        "blockIds": [
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 119,
+        "blockIds": [
+          "b18"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v4/l17",
+    "sourceSha256": "464354b0f7b377190b1c732258d26cd2e265d99b69675cf9b5f6e53101258d66",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 305375,
+    "cues": [
+      {
+        "itemId": "b01-i02",
+        "startMs": 14905,
+        "endMs": 17555,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 18825,
+        "endMs": 20775,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 22695,
+        "endMs": 26460,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 27575,
+        "endMs": 36500,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 37735,
+        "endMs": 44990,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 46115,
+        "endMs": 52800,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 54005,
+        "endMs": 55625,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 57185,
+        "endMs": 60465,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 61855,
+        "endMs": 64160,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 65185,
+        "endMs": 68950,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i12",
+        "startMs": 69915,
+        "endMs": 77160,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i13",
+        "startMs": 78085,
+        "endMs": 79905,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i14",
+        "startMs": 81415,
+        "endMs": 84645,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i15",
+        "startMs": 85735,
+        "endMs": 86515,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i17",
+        "startMs": 101525,
+        "endMs": 102230,
+        "tokens": [
+          {
+            "text": "好",
+            "pinyin": "Hǎo",
+            "startMs": 101525,
+            "endMs": 101830
+          },
+          {
+            "text": "啊",
+            "pinyin": "a",
+            "startMs": 101830,
+            "endMs": 102170
+          }
+        ]
+      },
+      {
+        "itemId": "b01-i18",
+        "startMs": 103325,
+        "endMs": 107775,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i19",
+        "startMs": 109325,
+        "endMs": 112135,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i20",
+        "startMs": 113865,
+        "endMs": 121120,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i21",
+        "startMs": 122225,
+        "endMs": 141235,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i22",
+        "startMs": 142305,
+        "endMs": 142870,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 150805,
+        "endMs": 157325,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 158045,
+        "endMs": 169425,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 171285,
+        "endMs": 180540,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 181195,
+        "endMs": 185210,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 186595,
+        "endMs": 195345,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 197335,
+        "endMs": 214350,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 215525,
+        "endMs": 224520,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i09",
+        "startMs": 226075,
+        "endMs": 255770,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i10",
+        "startMs": 256875,
+        "endMs": 265590,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i11",
+        "startMs": 267015,
+        "endMs": 276535,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i12",
+        "startMs": 277555,
+        "endMs": 284425,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i13",
+        "startMs": 285635,
+        "endMs": 299715,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b10-i02": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i01"
+    },
+    "b10-i03": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i01"
+    },
+    "b10-i04": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i01"
+    },
+    "b10-i05": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i01"
+    },
+    "b10-i06": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i01"
+    },
+    "b10-i07": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i01"
+    },
+    "b10-i09": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i08"
+    },
+    "b10-i10": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i08"
+    },
+    "b10-i12": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i11"
+    },
+    "b10-i13": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i11"
+    },
+    "b10-i14": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i11"
+    },
+    "b10-i15": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i11"
+    },
+    "b10-i16": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i11"
+    },
+    "b10-i17": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i11"
+    },
+    "b10-i19": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i18"
+    },
+    "b10-i20": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i18"
+    },
+    "b10-i21": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i18"
+    },
+    "b10-i22": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i18"
+    },
+    "b10-i23": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i18"
+    },
+    "b10-i24": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i18"
+    },
+    "b10-i26": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i25"
+    },
+    "b10-i27": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i25"
+    },
+    "b10-i28": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i25"
+    },
+    "b10-i29": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i25"
+    },
+    "b10-i30": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i25"
+    },
+    "b10-i32": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i31"
+    },
+    "b10-i33": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i31"
+    },
+    "b10-i34": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i31"
+    },
+    "b10-i35": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i31"
+    },
+    "b10-i36": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b10-i31"
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

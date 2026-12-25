@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v1/l14",
+  "sourceSha256": "ef25fe1449e8878de9848618977f2d381347df101c7deafbd527416b184bd694",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 90815,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 17775,
+      "endMs": 20590,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 21395,
+      "endMs": 25285,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 26255,
+      "endMs": 28000,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 28815,
+      "endMs": 32235,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 32955,
+      "endMs": 33905,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 34905,
+      "endMs": 37735,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 38715,
+      "endMs": 40480,
+      "tokens": [
+        {
+          "text": "不",
+          "pinyin": "Bú",
+          "startMs": 38715,
+          "endMs": 38890
+        },
+        {
+          "text": "太",
+          "pinyin": "tài",
+          "startMs": 38890,
+          "endMs": 39130
+        },
+        {
+          "text": "忙",
+          "pinyin": "máng",
+          "startMs": 39130,
+          "endMs": 39370
+        },
+        {
+          "text": "您",
+          "pinyin": "nín",
+          "startMs": 39930,
+          "endMs": 40170
+        },
+        {
+          "text": "呢",
+          "pinyin": "ne",
+          "startMs": 40170,
+          "endMs": 40410
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 41265,
+      "endMs": 47585,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i09",
+      "startMs": 48485,
+      "endMs": 49470,
+      "tokens": [
+        {
+          "text": "喝",
+          "pinyin": "Hē",
+          "startMs": 48485,
+          "endMs": 48670
+        },
+        {
+          "text": "杯",
+          "pinyin": "bēi",
+          "startMs": 48670,
+          "endMs": 48850
+        },
+        {
+          "text": "茶",
+          "pinyin": "chá",
+          "startMs": 48850,
+          "endMs": 49170
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba",
+          "startMs": 49170,
+          "endMs": 49470
+        }
+      ]
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 58355,
+      "endMs": 59555,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 60805,
+      "endMs": 63855,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 65125,
+      "endMs": 65790,
+      "tokens": [
+        {
+          "text": "蓝",
+          "pinyin": "Lán",
+          "startMs": 65210,
+          "endMs": 65470
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "startMs": 65470,
+          "endMs": 65790
+        }
+      ]
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 66475,
+      "endMs": 69425,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 70455,
+      "endMs": 71220,
+      "tokens": [
+        {
+          "text": "新",
+          "pinyin": "Xīn",
+          "startMs": 70455,
+          "endMs": 70810
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "startMs": 70810,
+          "endMs": 71190
+        }
+      ]
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 72195,
+      "endMs": 75450,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 76165,
+      "endMs": 76915,
+      "tokens": [
+        {
+          "text": "哪",
+          "pinyin": "Nǎ",
+          "startMs": 76230,
+          "endMs": 76450
+        },
+        {
+          "text": "辆",
+          "pinyin": "liàng",
+          "startMs": 76450,
+          "endMs": 76790
+        }
+      ]
+    },
+    {
+      "itemId": "b02-i08",
+      "startMs": 77745,
+      "endMs": 78505,
+      "tokens": [
+        {
+          "text": "那",
+          "pinyin": "Nà",
+          "startMs": 77745,
+          "endMs": 78050
+        },
+        {
+          "text": "辆",
+          "pinyin": "liàng",
+          "startMs": 78050,
+          "endMs": 78490
+        }
+      ]
+    },
+    {
+      "itemId": "b02-i09",
+      "startMs": 79405,
+      "endMs": 84395,
+      "tokens": []
+    }
+  ]
+}

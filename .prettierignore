@@ -1,0 +1,16 @@
+# Only curriculum code is formatted in Q4.
+*
+!src/
+src/*
+!src/core/
+src/core/*
+!src/core/curriculum/
+src/core/curriculum/*
+!src/core/curriculum/**/*.ts
+!src/core/curriculum/**/*.tsx
+!src/components/
+src/components/*
+!src/components/curriculum/
+src/components/curriculum/*
+!src/components/curriculum/**/*.ts
+!src/components/curriculum/**/*.tsx

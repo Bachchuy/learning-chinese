@@ -1,0 +1,3029 @@
+{
+  "schemaVersion": 1,
+  "lesson": {
+    "schemaVersion": 2,
+    "lessonKey": "hanyu/v3/l1",
+    "titleHanzi": "第一课 我比你更喜欢音乐",
+    "titleVi": "BÀI 1 TÔI THÍCH ÂM NHẠC HƠN BẠN",
+    "pdfStart": 10,
+    "pdfEnd": 30,
+    "goals": [
+      "Nói về sự so sánh giữa hai đối tượng",
+      "Thể hiện sở thích cá nhân"
+    ],
+    "blocks": [
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 1: Bắc Kinh lớn hơn Thượng Hải phải không",
+        "sourceHeading": "课文 Kèwén - Text - Bài đọc",
+        "origin": "source",
+        "instructions": "(一) 北京比上海大吧",
+        "items": [
+          {
+            "page": 10,
+            "speaker": "山本",
+            "hanzi": "田芳，上海怎么样？我想坐火车去上海旅行。",
+            "pinyin": "Tiánfāng, Shànghǎi zěnme yàng? Wǒ xiǎng zuò huǒchē qù Shànghǎi lǚxíng.",
+            "id": "b01-i01",
+            "meaning": "Điền Phương, Thượng Hải thế nào? Tôi muốn đi tàu hỏa đến Thượng Hải du lịch."
+          },
+          {
+            "page": 10,
+            "speaker": "田芳",
+            "hanzi": "上海很好，这几年变化很大。今年暑假我还在那儿玩了一个多月呢。我的一个同学家就在上海。",
+            "pinyin": "Shànghǎi hěn hǎo, zhè jǐ nián biànhuà hěn dà. Jīnnián shǔjià wǒ hái zài nàr wán le yí gè duō yuè ne. Wǒ de yí gè tóngxué jiā jiù zài Shànghǎi.",
+            "id": "b01-i02",
+            "meaning": "Thượng Hải rất tốt, mấy năm nay thay đổi rất lớn. Kỳ nghỉ hè năm nay tôi còn chơi ở đó hơn một tháng đấy. Nhà một người bạn học của tôi ở ngay Thượng Hải."
+          },
+          {
+            "page": 10,
+            "speaker": "山本",
+            "hanzi": "上海比北京大吧？",
+            "pinyin": "Shànghǎi bǐ Běijīng dà ba?",
+            "id": "b01-i03",
+            "meaning": "Thượng Hải lớn hơn Bắc Kinh nhỉ?"
+          },
+          {
+            "page": 10,
+            "speaker": "田芳",
+            "hanzi": "不，上海没有北京大，不过人口比北京多。上海是中国人口最多的城市。这几年，增加了不少新建筑，上海比过去变得更漂亮了。",
+            "pinyin": "Bù, Shànghǎi méiyǒu Běijīng dà, búguò rénkǒu bǐ Běijīng duō. Shànghǎi shì Zhōngguó rénkǒu zuì duō de chéngshì. Zhè jǐ nián, zēngjiā le bùshǎo xīn jiànzhù, Shànghǎi bǐ guòqù biàn de gèng piàoliang le.",
+            "id": "b01-i04",
+            "meaning": "Không, Thượng Hải không lớn bằng Bắc Kinh, nhưng dân số đông hơn Bắc Kinh. Thượng Hải là thành phố đông dân nhất Trung Quốc. Mấy năm nay xây thêm không ít công trình mới, Thượng Hải trở nên đẹp hơn trước nhiều rồi."
+          },
+          {
+            "page": 10,
+            "speaker": "山本",
+            "hanzi": "上海的公园有北京的多吗？",
+            "pinyin": "Shànghǎi de gōngyuán yǒu Běijīng de duō ma?",
+            "id": "b01-i05",
+            "meaning": "Công viên ở Thượng Hải có nhiều bằng ở Bắc Kinh không?"
+          },
+          {
+            "page": 10,
+            "speaker": "田芳",
+            "hanzi": "上海的公园没有北京的多，也没有北京的公园这么大。",
+            "pinyin": "Shànghǎi de gōngyuán méiyǒu Běijīng de duō, yě méiyǒu Běijīng de gōngyuán zhème dà.",
+            "id": "b01-i06",
+            "meaning": "Công viên ở Thượng Hải không nhiều bằng Bắc Kinh, cũng không lớn như công viên ở Bắc Kinh."
+          },
+          {
+            "page": 10,
+            "speaker": "山本",
+            "hanzi": "上海的冬天是不是比北京暖和一点儿？",
+            "pinyin": "Shànghǎi de dōngtiān shì bú shì bǐ Běijīng nuǎnhuo yìdiǎnr?",
+            "id": "b01-i07",
+            "meaning": "Mùa đông ở Thượng Hải có ấm hơn Bắc Kinh một chút không?"
+          },
+          {
+            "page": 11,
+            "speaker": "田芳",
+            "hanzi": "上海不一定比北京暖和。",
+            "pinyin": "Shànghǎi bù yídìng bǐ Běijīng nuǎnhuo.",
+            "id": "b01-i08",
+            "meaning": "Thượng Hải chưa chắc đã ấm hơn Bắc Kinh đâu."
+          },
+          {
+            "page": 11,
+            "speaker": "山本",
+            "hanzi": "可是，我看天气预报，上海的气温比北京高得多。",
+            "pinyin": "Kěshì, wǒ kàn tiānqì yùbào, Shànghǎi de qìwēn bǐ Běijīng gāo de duō.",
+            "id": "b01-i09",
+            "meaning": "Nhưng tôi xem dự báo thời tiết thấy nhiệt độ Thượng Hải cao hơn Bắc Kinh nhiều mà."
+          },
+          {
+            "page": 11,
+            "speaker": "田芳",
+            "hanzi": "是，上海的气温比北京高好几度，不过因为屋子里没有暖气，所以感觉还没有北京暖和。",
+            "pinyin": "Shì, Shànghǎi de qìwēn bǐ Běijīng gāo hǎo jǐ dù, búguò yīnwèi wūzi lǐ méiyǒu nuǎnqì, suǒyǐ gǎnjué hái méiyǒu Běijīng nuǎnhuo.",
+            "id": "b01-i10",
+            "meaning": "Đúng, nhiệt độ Thượng Hải cao hơn Bắc Kinh mấy độ, nhưng vì trong nhà không có hệ thống sưởi nên cảm giác vẫn không ấm bằng Bắc Kinh."
+          },
+          {
+            "page": 11,
+            "speaker": "山本",
+            "hanzi": "上海人家里没有暖气？",
+            "pinyin": "Shànghǎi rén jiālǐ méiyǒu nuǎnqì?",
+            "id": "b01-i11",
+            "meaning": "Trong nhà người Thượng Hải không có hệ thống sưởi à?"
+          },
+          {
+            "page": 11,
+            "speaker": "田芳",
+            "hanzi": "一般的家庭没有，不过旅馆和饭店里有。",
+            "pinyin": "Yìbān de jiātíng méiyǒu, búguò lǚguǎn hé fàndiàn lǐ yǒu.",
+            "id": "b01-i12",
+            "meaning": "Các gia đình bình thường thì không có, nhưng trong khách sạn và nhà hàng thì có."
+          }
+        ],
+        "id": "b01",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "dialogue",
+        "title": "Bài đọc 2: Tôi thích âm nhạc hơn bạn",
+        "sourceHeading": "课文 Kèwén - Text - Bài đọc",
+        "origin": "source",
+        "instructions": "(二) 我比你更喜欢音乐",
+        "items": [
+          {
+            "page": 11,
+            "speaker": "林老师",
+            "hanzi": "王老师，你喜欢音乐吗？",
+            "pinyin": "Wáng lǎoshī, nǐ xǐhuān yīnyuè ma?",
+            "id": "b02-i01",
+            "meaning": "Thầy Vương, thầy có thích âm nhạc không?"
+          },
+          {
+            "page": 11,
+            "speaker": "王老师",
+            "hanzi": "喜欢啊！我是个音乐迷，光 CD 就有好几百张呢。",
+            "pinyin": "Xǐhuān a! Wǒ shì gè yīnyuè mí, guāng CD jiù yǒu hǎo jǐ bǎi zhāng ne.",
+            "id": "b02-i02",
+            "meaning": "Thích chứ! Tôi là một người mê âm nhạc, riêng đĩa CD đã có đến mấy trăm chiếc rồi."
+          },
+          {
+            "page": 11,
+            "speaker": "林老师",
+            "hanzi": "我也很喜欢音乐，也许比你更喜欢。你喜欢古典音乐还是喜欢现代音乐？",
+            "pinyin": "Wǒ yě hěn xǐhuān yīnyuè, yěxǔ bǐ nǐ gèng xǐhuān. Nǐ xǐhuān gǔdiǎn yīnyuè háishi xǐhuān xiàndài yīnyuè?",
+            "id": "b02-i03",
+            "meaning": "Tôi cũng rất thích âm nhạc, có lẽ còn thích hơn thầy nữa. Thầy thích nhạc cổ điển hay thích nhạc hiện đại?"
+          },
+          {
+            "page": 11,
+            "speaker": "王老师",
+            "hanzi": "我喜欢古典音乐。喜欢听世界名曲，还喜欢听民歌。",
+            "pinyin": "Wǒ xǐhuān gǔdiǎn yīnyuè. Xǐhuān tīng shìjiè míngqǔ, hái xǐhuān tīng míngē.",
+            "id": "b02-i04",
+            "meaning": "Tôi thích nhạc cổ điển. Thích nghe danh khúc thế giới, còn thích nghe dân ca nữa."
+          },
+          {
+            "page": 11,
+            "speaker": "林老师",
+            "hanzi": "我也喜欢古典音乐。你喜欢流行歌曲吗？",
+            "pinyin": "Wǒ yě xǐhuān gǔdiǎn yīnyuè. Nǐ xǐhuān liúxíng gēqǔ ma?",
+            "id": "b02-i05",
+            "meaning": "Tôi cũng thích nhạc cổ điển. Thầy có thích nhạc trẻ (nhạc thịnh hành) không?"
+          },
+          {
+            "page": 11,
+            "speaker": "王老师",
+            "hanzi": "怎么说呢？可能没有你们年轻人那么喜欢。我觉得流行歌曲的歌词没有民歌写得好。",
+            "pinyin": "Zěnme shuō ne? Kěnéng méiyǒu nǐmen niánqīng rén nàme xǐhuān. Wǒ juéde liúxíng gēqǔ de gēcí méiyǒu míngē xiě de hǎo.",
+            "id": "b02-i06",
+            "meaning": "Nói thế nào nhỉ? Có lẽ không thích bằng lớp trẻ các bạn. Tôi thấy ca từ nhạc trẻ viết không hay bằng dân ca."
+          },
+          {
+            "page": 11,
+            "speaker": "林老师",
+            "hanzi": "有些流行歌曲的歌词写得还是不错的。",
+            "pinyin": "Yǒuxiē liúxíng gēqǔ de gēcí xiě de háishi búcuò de.",
+            "id": "b02-i07",
+            "meaning": "Ca từ của một số bài nhạc trẻ viết cũng khá hay mà."
+          },
+          {
+            "page": 11,
+            "speaker": "王老师",
+            "hanzi": "可是，我还是觉得民歌的歌词好。你听咱们的民歌，“在那遥远的地方，……”，写得多好！",
+            "pinyin": "Kěshì, wǒ háishi juéde míngē de gēcí hǎo. Nǐ tīng zánmen de míngē, “Zài nà yáoyuǎn de dìfang,……”, xiě de duō hǎo!",
+            "id": "b02-i08",
+            "meaning": "Nhưng tôi vẫn thấy lời bài hát dân ca hay. Bạn nghe bài dân ca của chúng ta này, “Ở nơi xa xôi ấy……” viết hay biết bao!"
+          }
+        ],
+        "id": "b02",
+        "pages": [
+          11
+        ]
+      },
+      {
+        "kind": "vocabulary",
+        "format": "vocabulary",
+        "title": "Từ mới",
+        "sourceHeading": "生词 Shēngcí - New Words - Từ mới",
+        "origin": "source",
+        "items": [
+          {
+            "page": 12,
+            "hanzi": "变化",
+            "pinyin": "biànhuà",
+            "hanViet": "biến hóa",
+            "wordType": "động từ, danh từ",
+            "meaning": "biến hóa, thay đổi",
+            "id": "b03-i01"
+          },
+          {
+            "page": 12,
+            "hanzi": "暑假",
+            "pinyin": "shǔjià",
+            "hanViet": "thử gia",
+            "wordType": "danh từ",
+            "meaning": "kỳ nghỉ hè",
+            "id": "b03-i02"
+          },
+          {
+            "page": 12,
+            "hanzi": "还",
+            "pinyin": "hái",
+            "hanViet": "hoàn",
+            "wordType": "phó từ",
+            "meaning": "vẫn, vẫn còn",
+            "id": "b03-i03"
+          },
+          {
+            "page": 12,
+            "hanzi": "比",
+            "pinyin": "bǐ",
+            "hanViet": "tỉ",
+            "wordType": "giới từ",
+            "meaning": "so sánh, so với",
+            "id": "b03-i04"
+          },
+          {
+            "page": 12,
+            "hanzi": "人口",
+            "pinyin": "rénkǒu",
+            "hanViet": "nhân khẩu",
+            "wordType": "danh từ",
+            "meaning": "nhân khẩu, dân số",
+            "id": "b03-i05"
+          },
+          {
+            "page": 12,
+            "hanzi": "最",
+            "pinyin": "zuì",
+            "hanViet": "tối",
+            "wordType": "phó từ",
+            "meaning": "nhất",
+            "id": "b03-i06"
+          },
+          {
+            "page": 12,
+            "hanzi": "城市",
+            "pinyin": "chéngshì",
+            "hanViet": "thành thị",
+            "wordType": "danh từ",
+            "meaning": "thành phố",
+            "id": "b03-i07"
+          },
+          {
+            "page": 12,
+            "hanzi": "增加",
+            "pinyin": "zēngjiā",
+            "hanViet": "tăng gia",
+            "wordType": "động từ",
+            "meaning": "tăng thêm, tăng lên",
+            "id": "b03-i08"
+          },
+          {
+            "page": 12,
+            "hanzi": "建筑",
+            "pinyin": "jiànzhù",
+            "hanViet": "kiến trúc",
+            "wordType": "động từ, danh từ",
+            "meaning": "kiến trúc, xây dựng",
+            "id": "b03-i09"
+          },
+          {
+            "page": 12,
+            "hanzi": "过去",
+            "pinyin": "guòqù",
+            "hanViet": "quá khứ",
+            "wordType": "danh từ",
+            "meaning": "quá khứ",
+            "id": "b03-i10"
+          },
+          {
+            "page": 12,
+            "hanzi": "变",
+            "pinyin": "biàn",
+            "hanViet": "biến",
+            "wordType": "động từ",
+            "meaning": "biến, thay đổi",
+            "id": "b03-i11"
+          },
+          {
+            "page": 12,
+            "hanzi": "更",
+            "pinyin": "gèng",
+            "hanViet": "cánh",
+            "wordType": "phó từ",
+            "meaning": "hơn, càng",
+            "id": "b03-i12"
+          },
+          {
+            "page": 12,
+            "hanzi": "漂亮",
+            "pinyin": "piàoliang",
+            "hanViet": "phiêu lượng",
+            "wordType": "tính từ",
+            "meaning": "đẹp, xinh đẹp",
+            "id": "b03-i13"
+          },
+          {
+            "page": 12,
+            "hanzi": "冬天",
+            "pinyin": "dōngtiān",
+            "hanViet": "đông thiên",
+            "wordType": "danh từ",
+            "meaning": "mùa đông",
+            "id": "b03-i14"
+          },
+          {
+            "page": 12,
+            "hanzi": "暖和",
+            "pinyin": "nuǎnhuo",
+            "hanViet": "noãn hòa",
+            "wordType": "tính từ",
+            "meaning": "ấm áp",
+            "id": "b03-i15"
+          },
+          {
+            "page": 12,
+            "hanzi": "可是",
+            "pinyin": "kěshì",
+            "hanViet": "khả thị",
+            "wordType": "liên từ",
+            "meaning": "nhưng",
+            "id": "b03-i16"
+          },
+          {
+            "page": 12,
+            "hanzi": "暖气",
+            "pinyin": "nuǎnqì",
+            "hanViet": "noãn khí",
+            "wordType": "danh từ",
+            "meaning": "hệ thống sưởi",
+            "id": "b03-i17"
+          },
+          {
+            "page": 12,
+            "hanzi": "天气",
+            "pinyin": "tiānqì",
+            "hanViet": "thiên khí",
+            "wordType": "danh từ",
+            "meaning": "thời tiết",
+            "id": "b03-i18"
+          },
+          {
+            "page": 12,
+            "hanzi": "预报",
+            "pinyin": "yùbào",
+            "hanViet": "dự báo",
+            "wordType": "động từ, danh từ",
+            "meaning": "dự báo, báo trước",
+            "id": "b03-i19"
+          },
+          {
+            "page": 12,
+            "hanzi": "气温",
+            "pinyin": "qìwēn",
+            "hanViet": "khí ôn",
+            "wordType": "danh từ",
+            "meaning": "nhiệt độ không khí",
+            "id": "b03-i20"
+          },
+          {
+            "page": 13,
+            "hanzi": "高",
+            "pinyin": "gāo",
+            "hanViet": "cao",
+            "wordType": "tính từ",
+            "meaning": "cao",
+            "id": "b03-i21"
+          },
+          {
+            "page": 13,
+            "hanzi": "度",
+            "pinyin": "dù",
+            "hanViet": "độ",
+            "wordType": "lượng từ",
+            "meaning": "độ",
+            "id": "b03-i22"
+          },
+          {
+            "page": 13,
+            "hanzi": "屋子",
+            "pinyin": "wūzi",
+            "hanViet": "ốc tử",
+            "wordType": "danh từ",
+            "meaning": "phòng",
+            "id": "b03-i23"
+          },
+          {
+            "page": 13,
+            "hanzi": "感觉",
+            "pinyin": "gǎnjué",
+            "hanViet": "cảm giác",
+            "wordType": "động từ, danh từ",
+            "meaning": "cảm giác",
+            "id": "b03-i24"
+          },
+          {
+            "page": 13,
+            "hanzi": "家庭",
+            "pinyin": "jiātíng",
+            "hanViet": "gia đình",
+            "wordType": "danh từ",
+            "meaning": "gia đình",
+            "id": "b03-i25"
+          },
+          {
+            "page": 13,
+            "hanzi": "旅馆",
+            "pinyin": "lǚguǎn",
+            "hanViet": "lữ quán",
+            "wordType": "danh từ",
+            "meaning": "nhà nghỉ, khách sạn",
+            "id": "b03-i26"
+          },
+          {
+            "page": 13,
+            "hanzi": "饭店",
+            "pinyin": "fàndiàn",
+            "hanViet": "phạn điếm",
+            "wordType": "danh từ",
+            "meaning": "khách sạn, tiệm ăn",
+            "id": "b03-i27"
+          },
+          {
+            "page": 13,
+            "hanzi": "迷",
+            "pinyin": "mí",
+            "hanViet": "mê",
+            "wordType": "danh từ, động từ",
+            "meaning": "người hâm mộ, say mê, mê, lạc (đường)",
+            "id": "b03-i28"
+          },
+          {
+            "page": 13,
+            "hanzi": "光",
+            "pinyin": "guāng",
+            "hanViet": "quang",
+            "wordType": "phó từ",
+            "meaning": "chỉ",
+            "id": "b03-i29"
+          },
+          {
+            "page": 13,
+            "hanzi": "也许",
+            "pinyin": "yěxǔ",
+            "hanViet": "dã hứa",
+            "wordType": "phó từ",
+            "meaning": "có thể, có lẽ",
+            "id": "b03-i30"
+          },
+          {
+            "page": 13,
+            "hanzi": "古典",
+            "pinyin": "gǔdiǎn",
+            "hanViet": "cổ điển",
+            "wordType": "danh từ",
+            "meaning": "cổ điển",
+            "id": "b03-i31"
+          },
+          {
+            "page": 13,
+            "hanzi": "现代",
+            "pinyin": "xiàndài",
+            "hanViet": "hiện đại",
+            "wordType": "danh từ, tính từ",
+            "meaning": "hiện đại",
+            "id": "b03-i32"
+          },
+          {
+            "page": 13,
+            "hanzi": "世界",
+            "pinyin": "shìjiè",
+            "hanViet": "thế giới",
+            "wordType": "danh từ",
+            "meaning": "thế giới",
+            "id": "b03-i33"
+          },
+          {
+            "page": 13,
+            "hanzi": "名曲",
+            "pinyin": "míngqǔ",
+            "hanViet": "danh khúc",
+            "wordType": "danh từ",
+            "meaning": "bản nhạc nổi tiếng, danh khúc",
+            "id": "b03-i34"
+          },
+          {
+            "page": 13,
+            "hanzi": "民歌",
+            "pinyin": "míngē",
+            "hanViet": "dân ca",
+            "wordType": "danh từ",
+            "meaning": "dân ca",
+            "id": "b03-i35"
+          },
+          {
+            "page": 13,
+            "hanzi": "流行",
+            "pinyin": "liúxíng",
+            "hanViet": "lưu hành",
+            "wordType": "tính từ",
+            "meaning": "lưu hành, thịnh hành",
+            "id": "b03-i36"
+          },
+          {
+            "page": 13,
+            "hanzi": "歌曲",
+            "pinyin": "gēqǔ",
+            "hanViet": "ca khúc",
+            "wordType": "danh từ",
+            "meaning": "bài hát",
+            "id": "b03-i37"
+          },
+          {
+            "page": 13,
+            "hanzi": "年轻",
+            "pinyin": "niánqīng",
+            "hanViet": "niên khinh",
+            "wordType": "tính từ",
+            "meaning": "trẻ",
+            "id": "b03-i38"
+          },
+          {
+            "page": 13,
+            "hanzi": "歌词",
+            "pinyin": "gēcí",
+            "hanViet": "ca từ",
+            "wordType": "danh từ",
+            "meaning": "lời bài hát",
+            "id": "b03-i39"
+          },
+          {
+            "page": 13,
+            "hanzi": "有些",
+            "pinyin": "yǒuxiē",
+            "hanViet": "hữu ta",
+            "wordType": "đại từ",
+            "meaning": "một vài",
+            "id": "b03-i40"
+          },
+          {
+            "page": 13,
+            "hanzi": "遥远",
+            "pinyin": "yáoyuǎn",
+            "hanViet": "dao viễn",
+            "wordType": "tính từ",
+            "meaning": "xa xôi, xa thẳm",
+            "id": "b03-i41"
+          }
+        ],
+        "id": "b03",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      {
+        "kind": "notes",
+        "format": "note",
+        "title": "Chú thích",
+        "sourceHeading": "注释 Zhùshì - Notes - Chú thích",
+        "origin": "source",
+        "items": [
+          {
+            "page": 14,
+            "title": "怎么说呢",
+            "explanation": "Nói như thế nào? Biểu thị không dễ nói ra, không biết nói như thế nào.",
+            "id": "b04-i01"
+          },
+          {
+            "page": 14,
+            "title": "我还是喜欢古典音乐",
+            "explanation": "Tôi vẫn thấy thích nhạc cổ điển. “还是” là phó từ, biểu thị sự lựa chọn sau khi đã so sánh giữa hai sự vật đã biết. Có khi trong câu không biểu thị đối tượng so sánh nhưng trong suy nghĩ lại có đối tượng so sánh.",
+            "examples": [
+              {
+                "hanzi": "A: 我们去上海还是去西安？ B: 还是去西安吧。",
+                "pinyin": "A: Wǒmen qù Shànghǎi háishi qù Xī'ān? B: Háishi qù Xī'ān ba.",
+                "meaning": "A: Chúng ta đi Thượng Hải hay đi Tây An? B: Hay là đi Tây An đi.",
+                "segments": [
+                  {
+                    "text": "A: 我们去上海还是去西安？ B: 还是去西安吧。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们还是坐火车去吧。（已经与坐飞机或坐汽车等做了比较）",
+                "pinyin": "Wǒmen háishi zuò huǒchē qù ba.",
+                "meaning": "Chúng ta đi tàu hỏa đi. (đã so sánh với đi máy bay hoặc ô tô)",
+                "segments": [
+                  {
+                    "text": "我们还是坐火车去吧。（已经与坐飞机或坐汽车等做了比较）",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我还是喜欢古典音乐。（已与现代音乐或流行音乐等做了比较）",
+                "pinyin": "Wǒ háishi xǐhuān gǔdiǎn yīnyuè.",
+                "meaning": "Tôi vẫn thích âm nhạc cổ điển hơn. (đã so sánh với âm nhạc hiện đại hoặc ca khúc thịnh hành)",
+                "segments": [
+                  {
+                    "text": "我还是喜欢古典音乐。（已与现代音乐或流行音乐等做了比较）",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b04-i02"
+          },
+          {
+            "page": 14,
+            "title": "这几年变化很大",
+            "explanation": "Mấy năm nay thay đổi rất nhiều. Ý nghĩa của “这几年” là “最近几年” (mấy năm gần đây, mấy năm nay). Đại từ nghi vấn “几” ở đây biểu thị số ước lượng nhỏ hơn 10. Đại từ nghi vấn “几” trong câu “上海的气温比北京高好几度” trong bài đọc cũng là biểu thị số ước lượng.",
+            "examples": [],
+            "id": "b04-i03"
+          },
+          {
+            "id": "b04-i04",
+            "page": 15,
+            "title": "上海的气温比北京高得多",
+            "explanation": "Nhiệt độ của Thượng Hải cao hơn Bắc Kinh rất nhiều. “……得多” dùng trong câu so sánh, biểu thị sự chênh lệch quá lớn giữa hai sự vật.",
+            "examples": [
+              {
+                "hanzi": "这件比那件贵得多。",
+                "pinyin": "Zhè jiàn bǐ nà jiàn guì de duō.",
+                "meaning": "Cái này đắt hơn cái kia nhiều.",
+                "segments": [
+                  {
+                    "text": "这件比那件贵得多。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这个教室比那个大得多。",
+                "pinyin": "Zhège jiàoshì bǐ nàge dà de duō.",
+                "meaning": "Phòng học này lớn hơn phòng học kia nhiều.",
+                "segments": [
+                  {
+                    "text": "这个教室比那个大得多。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "id": "b04",
+        "pages": [
+          14,
+          15
+        ],
+        "instructions": "Chú thích"
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Câu so sánh",
+        "sourceHeading": "四 语法 Yǔfǎ Grammar - Ngữ pháp",
+        "origin": "source",
+        "instructions": "(一) 比较句 Câu so sánh",
+        "items": [
+          {
+            "page": 15,
+            "title": "“比”字句 Câu chữ “比”",
+            "explanation": "Để so sánh sự khác nhau giữa hai sự vật người ta thường dùng câu chữ “比”：“A 比 B……”。 Cấu trúc: A 比 B + hình dung từ.",
+            "examples": [
+              {
+                "hanzi": "飞机比汽车快。",
+                "pinyin": "Fēijī bǐ qìchē kuài.",
+                "meaning": "Máy bay nhanh hơn ô tô.",
+                "segments": [
+                  {
+                    "text": "飞机",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "比",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "汽车",
+                    "role": "object"
+                  },
+                  {
+                    "text": "快",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "西瓜比苹果大。",
+                "pinyin": "Xīguā bǐ píngguǒ dà.",
+                "meaning": "Dưa hấu to hơn táo.",
+                "segments": [
+                  {
+                    "text": "西瓜",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "比",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "苹果",
+                    "role": "object"
+                  },
+                  {
+                    "text": "大",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "大象比熊猫重。",
+                "pinyin": "Dàxiàng bǐ xióngmāo zhòng.",
+                "meaning": "Con voi nặng hơn con gấu trúc.",
+                "segments": [
+                  {
+                    "text": "大象",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "比",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "熊猫",
+                    "role": "object"
+                  },
+                  {
+                    "text": "重",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i01"
+          },
+          {
+            "page": 16,
+            "title": "“比”字句谓语前不能用副词",
+            "explanation": "Trong câu chữ “比” nếu vị ngữ là hình dung từ thì trước hình dung từ không thể sử dụng các phó từ như “很”、“真”、“非常”… (Không nói: *飞机比汽车很快。 *西瓜比苹果很大。). Cấu trúc với động từ: A 比 B + động từ + tân ngữ. Nếu động từ mang bổ ngữ trạng thái, “比” có thể đặt trước động từ, cũng có thể đặt trước bổ ngữ.",
+            "examples": [
+              {
+                "hanzi": "她比我喜欢音乐。",
+                "pinyin": "Tā bǐ wǒ xǐhuān yīnyuè.",
+                "meaning": "Cô ấy thích âm nhạc hơn tôi.",
+                "segments": [
+                  {
+                    "text": "她比我喜欢音乐。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我比她喜欢学习。",
+                "pinyin": "Wǒ bǐ tā xǐhuān xuéxí.",
+                "meaning": "Tôi thích học hơn cô ấy.",
+                "segments": [
+                  {
+                    "text": "我比她喜欢学习。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他比我考得好。／他考得比我好。",
+                "pinyin": "Tā bǐ wǒ kǎo de hǎo. / Tā kǎo de bǐ wǒ hǎo.",
+                "meaning": "Anh ấy thi tốt hơn tôi.",
+                "segments": [
+                  {
+                    "text": "他比我考得好。／他考得比我好。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我今天比你来得早。／我今天来得比你早。",
+                "pinyin": "Wǒ jīntiān bǐ nǐ lái de zǎo. / Wǒ jīntiān lái de bǐ nǐ zǎo.",
+                "meaning": "Hôm nay tôi đến sớm hơn bạn.",
+                "segments": [
+                  {
+                    "text": "我今天比你来得早。／我今天来得比你早。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i02"
+          },
+          {
+            "page": 17,
+            "title": "表示差别程度",
+            "explanation": "Khi muốn biểu đạt sự khác biệt tương đối giữa các sự vật, thường sử dụng “一点儿”、“一些” biểu đạt sự khác biệt không lớn; dùng “多”、“得多”、“多了” biểu đạt sự khác biệt lớn.",
+            "examples": [
+              {
+                "hanzi": "上海冬天是不是比北京暖和一点儿？",
+                "pinyin": "Shànghǎi dōngtiān shì bú shì bǐ Běijīng nuǎnhuo yìdiǎnr?",
+                "meaning": "Mùa đông Thượng Hải có ấm hơn Bắc Kinh một chút không?",
+                "segments": [
+                  {
+                    "text": "上海冬天是不是比北京暖和一点儿？",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这件比那件贵多了。",
+                "pinyin": "Zhè jiàn bǐ nà jiàn guì duō le.",
+                "meaning": "Cái này đắt hơn cái kia nhiều.",
+                "segments": [
+                  {
+                    "text": "这件比那件贵多了。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "她跑得比我快得多。",
+                "pinyin": "Tā pǎo de bǐ wǒ kuài de duō.",
+                "meaning": "Cô ấy chạy nhanh hơn tôi rất nhiều.",
+                "segments": [
+                  {
+                    "text": "她跑得比我快得多。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i03"
+          },
+          {
+            "page": 17,
+            "title": "“比”的否定形式",
+            "explanation": "Hình thức phủ định của câu chữ “比” là “没有”, không phải là “不比” (A 比 B + C → B 没有 A + C). “不比” chỉ dùng để phủ định hoặc phản bác lời nói của đối phương.",
+            "examples": [
+              {
+                "hanzi": "飞机比火车快。→ 火车没有飞机快。",
+                "pinyin": "Fēijī bǐ huǒchē kuài. → Huǒchē méiyǒu fēijī kuài.",
+                "meaning": "Máy bay nhanh hơn tàu hỏa. → Tàu hỏa không nhanh bằng máy bay.",
+                "segments": [
+                  {
+                    "text": "飞机比火车快。→ 火车没有飞机快。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "西瓜比苹果大。→ 苹果没有西瓜大。",
+                "pinyin": "Xīguā bǐ píngguǒ dà. → Píngguǒ méiyǒu xīguā dà.",
+                "meaning": "Dưa hấu to hơn táo. → Táo không to bằng dưa hấu.",
+                "segments": [
+                  {
+                    "text": "西瓜比苹果大。→ 苹果没有西瓜大。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "大象比熊猫重。→ 熊猫没有大象重。",
+                "pinyin": "Dàxiàng bǐ xióngmāo zhòng. → Xióngmāo méiyǒu dàxiàng zhòng.",
+                "meaning": "Voi nặng hơn gấu trúc. → Gấu trúc không nặng bằng voi.",
+                "segments": [
+                  {
+                    "text": "大象比熊猫重。→ 熊猫没有大象重。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 我看你比麦克高。 B: 我不比他高。我们俩差不多高。",
+                "pinyin": "A: Wǒ kàn nǐ bǐ Màikè gāo. B: Wǒ bù bǐ tā gāo. Wǒmen liǎ chàbuduō gāo.",
+                "meaning": "A: Tôi thấy bạn cao hơn Mike. B: Tôi không cao hơn anh ấy đâu. Hai chúng tôi cao xấp xỉ nhau.",
+                "segments": [
+                  {
+                    "text": "A: 我看你比麦克高。 B: 我不比他高。我们俩差不多高。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 冬天上海比北京暖和。 B: 冬天，上海不比北京暖和。",
+                "pinyin": "A: Dōngtiān Shànghǎi bǐ Běijīng nuǎnhuo. B: Dōngtiān, Shànghǎi bù bǐ Běijīng nuǎnhuo.",
+                "meaning": "A: Mùa đông Thượng Hải ấm hơn Bắc Kinh. B: Mùa đông Thượng Hải không ấm hơn Bắc Kinh đâu.",
+                "segments": [
+                  {
+                    "text": "A: 冬天上海比北京暖和。 B: 冬天，上海不比北京暖和。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i04"
+          },
+          {
+            "page": 17,
+            "title": "A有/没有B(这么/那么)+形容词",
+            "explanation": "Động từ “有” biểu thị đạt tới hoặc ước lượng. Hình thức khẳng định thường dùng trong câu nghi vấn hoặc phản vấn; hình thức phủ định thường dùng trong câu trần thuật.",
+            "examples": [
+              {
+                "hanzi": "A: 她有你（这么）高吗？ B: 她没有我（这么）高。",
+                "pinyin": "A: Tā yǒu nǐ (zhème) gāo ma? B: Tā méiyǒu wǒ (zhème) gāo.",
+                "meaning": "A: Cô ấy có cao bằng bạn không? B: Cô ấy không cao bằng tôi.",
+                "segments": [
+                  {
+                    "text": "A: 她有你（这么）高吗？ B: 她没有我（这么）高。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "A: 你这次考得怎么样？ B: 我没有你考得（那么）好。",
+                "pinyin": "A: Nǐ zhè cì kǎo de zěnmeyàng? B: Wǒ méiyǒu nǐ kǎo de (nàme) hǎo.",
+                "meaning": "A: Lần này bạn thi thế nào? B: Tôi thi không tốt bằng bạn.",
+                "segments": [
+                  {
+                    "text": "A: 你这次考得怎么样？ B: 我没有你考得（那么）好。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "我们那儿冬天没有这儿（这么）冷。",
+                "pinyin": "Wǒmen nàr dōngtiān méiyǒu zhèr (zhème) lěng.",
+                "meaning": "Mùa đông chỗ chúng tôi không lạnh bằng ở đây.",
+                "segments": [
+                  {
+                    "text": "我们那儿冬天没有这儿（这么）冷。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i05"
+          },
+          {
+            "page": 18,
+            "title": "“更”和“最”",
+            "explanation": "“更” (hơn, càng) và “最” (nhất).",
+            "examples": [
+              {
+                "hanzi": "熊猫比狗大。大象比熊猫更大。大象最大。",
+                "pinyin": "Xióngmāo bǐ gǒu dà. Dàxiàng bǐ xióngmāo gèng dà. Dàxiàng zuì dà.",
+                "meaning": "Gấu trúc to hơn chó. Voi to hơn gấu trúc. Voi to nhất.",
+                "segments": [
+                  {
+                    "text": "熊猫比狗大。大象比熊猫更大。大象最大。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "苹果比葡萄重。西瓜比苹果更重。西瓜最重。",
+                "pinyin": "Píngguǒ bǐ pútao zhòng. Xīguā bǐ píngguǒ gèng zhòng. Xīguā zuì zhòng.",
+                "meaning": "Táo nặng hơn nho. Dưa hấu nặng hơn táo. Dưa hấu nặng nhất.",
+                "segments": [
+                  {
+                    "text": "苹果比葡萄重。西瓜比苹果更重。西瓜最重。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "汽车比自行车快。飞机比汽车更快。飞机最快。",
+                "pinyin": "Qìchē bǐ zìxíngchē kuài. Fēijī bǐ qìchē gèng kuài. Fēijī zuì kuài.",
+                "meaning": "Ô tô nhanh hơn xe đạp. Máy bay nhanh hơn ô tô. Máy bay nhanh nhất.",
+                "segments": [
+                  {
+                    "text": "汽车比自行车快。飞机比汽车更快。飞机最快。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b05-i06"
+          }
+        ],
+        "id": "b05",
+        "pages": [
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Bổ ngữ số lượng",
+        "sourceHeading": "(二) 数量补语 The complement of quantity",
+        "origin": "source",
+        "instructions": "Dùng bổ ngữ số lượng khi so sánh sự khác biệt cụ thể về số lượng, mức độ giữa các sự vật. Bổ ngữ số lượng phải đặt sau hình dung từ.",
+        "items": [
+          {
+            "page": 19,
+            "title": "Cấu trúc bổ ngữ số lượng",
+            "explanation": "Dùng bổ ngữ số lượng khi so sánh sự khác biệt cụ thể về số lượng, mức độ giữa các sự vật. Bổ ngữ số lượng phải đặt sau hình dung từ.",
+            "formula": [
+              {
+                "text": "A",
+                "role": "subject"
+              },
+              {
+                "text": "比",
+                "role": "marker"
+              },
+              {
+                "text": "B",
+                "role": "subject"
+              },
+              {
+                "text": "+",
+                "role": "other"
+              },
+              {
+                "text": "形容词",
+                "role": "adjective"
+              },
+              {
+                "text": "+",
+                "role": "other"
+              },
+              {
+                "text": "数量词",
+                "role": "other"
+              },
+              {
+                "text": "(补语)",
+                "role": "complement"
+              }
+            ],
+            "examples": [
+              {
+                "hanzi": "罗兰比我跑得快五分钟。",
+                "pinyin": "Luólán bǐ wǒ pǎo de kuài wǔ fēnzhōng.",
+                "meaning": "Roland chạy nhanh hơn tôi năm phút.",
+                "segments": [
+                  {
+                    "text": "罗兰",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "比",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "我",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "跑得",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "快",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "五分钟",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "他比弟弟大两岁。",
+                "pinyin": "Tā bǐ dìdi dà liǎng suì.",
+                "meaning": "Nó lớn hơn em trai hai tuổi.",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "比",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "弟弟",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "大",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "两岁",
+                    "role": "complement"
+                  },
+                  {
+                    "text": "。",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b06-i01"
+          }
+        ],
+        "id": "b06",
+        "pages": [
+          19
+        ]
+      },
+      {
+        "kind": "grammar",
+        "format": "grammar-pattern",
+        "title": "Câu cảm thán",
+        "sourceHeading": "(三) 感叹句 Exclamatory sentences",
+        "origin": "source",
+        "instructions": "Câu cảm thán biểu thị cảm thán.",
+        "items": [
+          {
+            "page": 19,
+            "title": "太 / 真 + 形容词",
+            "explanation": "Câu cảm thán biểu thị cảm thán.",
+            "examples": [
+              {
+                "hanzi": "太好了！",
+                "pinyin": "Tài hǎo le!",
+                "meaning": "Tốt quá!",
+                "segments": [
+                  {
+                    "text": "太好了",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "真好！",
+                "pinyin": "Zhēn hǎo!",
+                "meaning": "Thật tốt!",
+                "segments": [
+                  {
+                    "text": "真好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这儿的风景真美！",
+                "pinyin": "Zhèr de fēngjǐng zhēn měi!",
+                "meaning": "Phong cảnh ở đây đẹp thật!",
+                "segments": [
+                  {
+                    "text": "这儿",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "风景",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "真",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "美",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i01"
+          },
+          {
+            "page": 19,
+            "title": "Lưu ý về câu cảm thán",
+            "explanation": "Câu cảm thán không dùng miêu tả khách quan. Ví dụ: Không nói: *他是一个真好的老师。 应说：他是一个很好的老师。",
+            "examples": [],
+            "id": "b07-i02"
+          },
+          {
+            "page": 20,
+            "title": "好 / 多 + 形容词",
+            "explanation": "Câu cảm thán thường có thêm “啊” ở cuối câu.",
+            "examples": [
+              {
+                "hanzi": "他写得多好啊！",
+                "pinyin": "Tā xiě de duō hǎo a!",
+                "meaning": "Anh ấy viết đẹp làm sao!",
+                "segments": [
+                  {
+                    "text": "他",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "写得",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "多",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "啊",
+                    "role": "other"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "这个公园好漂亮啊！",
+                "pinyin": "Zhège gōngyuán hǎo piàoliang a!",
+                "meaning": "Công viên này đẹp quá!",
+                "segments": [
+                  {
+                    "text": "这个",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "公园",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "漂亮",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "啊",
+                    "role": "other"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              },
+              {
+                "hanzi": "你听，这支歌的歌词写得多好啊！",
+                "pinyin": "Nǐ tīng, zhè zhī gē de gēcí xiě de duō hǎo a!",
+                "meaning": "Bạn nghe kìa, lời bài hát này viết hay biết bao!",
+                "segments": [
+                  {
+                    "text": "你",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "听",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "，",
+                    "role": "other"
+                  },
+                  {
+                    "text": "这",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "支",
+                    "role": "other"
+                  },
+                  {
+                    "text": "歌",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "的",
+                    "role": "marker"
+                  },
+                  {
+                    "text": "歌词",
+                    "role": "subject"
+                  },
+                  {
+                    "text": "写得",
+                    "role": "verb"
+                  },
+                  {
+                    "text": "多",
+                    "role": "adverb"
+                  },
+                  {
+                    "text": "好",
+                    "role": "adjective"
+                  },
+                  {
+                    "text": "啊",
+                    "role": "other"
+                  },
+                  {
+                    "text": "！",
+                    "role": "other"
+                  }
+                ]
+              }
+            ],
+            "id": "b07-i03"
+          }
+        ],
+        "id": "b07",
+        "pages": [
+          19,
+          20
+        ]
+      },
+      {
+        "kind": "phonetics",
+        "format": "pronunciation",
+        "title": "Ngữ âm",
+        "sourceHeading": "五 练习 Liànxí Exercises - Bài tập",
+        "origin": "source",
+        "instructions": "语音 Ngữ âm",
+        "items": [
+          {
+            "page": 20,
+            "prompt": "辨音辨调 Phân biệt âm, thanh điệu",
+            "columns": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "rows": [
+              [
+                "chéngshì",
+                "chéngshí",
+                "tiānqì",
+                "diànqì"
+              ],
+              [
+                "yùbào",
+                "yíbào",
+                "qìwēn",
+                "qùwén"
+              ],
+              [
+                "fàndiàn",
+                "fángjiān",
+                "chángpiàn",
+                "chángjiàn"
+              ],
+              [
+                "míngqǔ",
+                "míngqì",
+                "liúxíng",
+                "lǚxíng"
+              ]
+            ],
+            "id": "b08-i01"
+          },
+          {
+            "page": 20,
+            "prompt": "朗读 Đọc thành tiếng các cụm từ sau.",
+            "rows": [
+              [
+                "歌迷",
+                "球迷",
+                "影迷",
+                "京剧迷",
+                "舞迷"
+              ],
+              [
+                "高得多",
+                "大得多",
+                "好得多",
+                "多得多",
+                "漂亮得多"
+              ],
+              [
+                "飞机比火车快",
+                "火车没有飞机快"
+              ],
+              [
+                "田芳比张东考得好",
+                "张东没有田芳考得好"
+              ],
+              [
+                "麦克跑得比我快",
+                "爱德华跑得比麦克更快"
+              ],
+              [
+                "今天比昨天暖和",
+                "今天的气温比昨天高两度"
+              ]
+            ],
+            "id": "b08-i02"
+          }
+        ],
+        "id": "b08",
+        "pages": [
+          20
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "Bài tập thay thế",
+        "sourceHeading": "替换 Substitution exercises Bài tập thay thế",
+        "origin": "source",
+        "instructions": "Thay thế theo mẫu",
+        "items": [
+          {
+            "page": 20,
+            "speaker": "A",
+            "hanzi": "这个歌怎么样？",
+            "pinyin": "Zhège gē zěnmeyàng?",
+            "meaning": "Bài hát này thế nào?",
+            "id": "b09-i01",
+            "prompt": "Mẫu:\nA: 这个歌怎么样？\nB: 这个歌比那个好听。\nTừ thay thế: 张/画儿/贵；件/大衣/长；个/房间/大；辆/汽车/新；个/地方/安静；座/楼/高",
+            "answer": [
+              "A: 这张画儿怎么样？\nB: 这张画儿比那张贵。",
+              "A: 这件大衣怎么样？\nB: 这件大衣比那件长。",
+              "A: 这个房间怎么样？\nB: 这个房间比那个大。",
+              "A: 这辆汽车怎么样？\nB: 这辆汽车比那辆新。",
+              "A: 这个地方怎么样？\nB: 这个地方比那个安静。",
+              "A: 这座楼怎么样？\nB: 这座楼比那座高。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 20,
+            "speaker": "B",
+            "hanzi": "这个歌比那个好听。",
+            "pinyin": "Zhège gē bǐ nàge hǎotīng.",
+            "meaning": "Bài hát này hay hơn bài kia.",
+            "id": "b09-i02"
+          },
+          {
+            "page": 21,
+            "rows": [
+              [
+                "张",
+                "画儿",
+                "贵"
+              ],
+              [
+                "件",
+                "大衣",
+                "长"
+              ],
+              [
+                "个",
+                "房间",
+                "大"
+              ],
+              [
+                "辆",
+                "汽车",
+                "新"
+              ],
+              [
+                "个",
+                "地方",
+                "安静"
+              ],
+              [
+                "座",
+                "楼",
+                "高"
+              ]
+            ],
+            "id": "b09-i03"
+          },
+          {
+            "page": 21,
+            "speaker": "A",
+            "hanzi": "这件大衣比那件贵吗？",
+            "pinyin": "Zhè jiàn dàyī bǐ nà jiàn guì ma?",
+            "meaning": "Chiếc áo khoác này đắt hơn chiếc kia phải không?",
+            "id": "b09-i04",
+            "prompt": "Mẫu:\nA: 这件大衣比那件贵吗？\nB: 这件没有那件贵。\nTừ thay thế: 这台电脑/那台/好；这辆汽车/那辆/便宜；这间屋子/那间/大；这一课/那一课/难；你/弟弟/高；他/你/大",
+            "answer": [
+              "A: 这台电脑比那台好吗？\nB: 这台电脑没有那台好。",
+              "A: 这辆汽车比那辆便宜吗？\nB: 这辆汽车没有那辆便宜。",
+              "A: 这间屋子比那间大吗？\nB: 这间屋子没有那间大。",
+              "A: 这一课比那一课难吗？\nB: 这一课没有那一课难。",
+              "A: 你比弟弟高吗？\nB: 我没有弟弟高。",
+              "A: 他比你大吗？\nB: 他没有我大。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 21,
+            "speaker": "B",
+            "hanzi": "这件没有那件贵。",
+            "pinyin": "Zhè jiàn méiyǒu nà jiàn guì.",
+            "meaning": "Chiếc này không đắt bằng chiếc kia.",
+            "id": "b09-i05"
+          },
+          {
+            "page": 21,
+            "rows": [
+              [
+                "这台电脑",
+                "那台",
+                "好"
+              ],
+              [
+                "这辆汽车",
+                "那辆",
+                "便宜"
+              ],
+              [
+                "这间屋子",
+                "那间",
+                "大"
+              ],
+              [
+                "这一课",
+                "那一课",
+                "难"
+              ],
+              [
+                "你",
+                "弟弟",
+                "高"
+              ],
+              [
+                "他",
+                "你",
+                "大"
+              ]
+            ],
+            "id": "b09-i06"
+          },
+          {
+            "page": 21,
+            "speaker": "A",
+            "hanzi": "那儿的气温有北京高吗？",
+            "pinyin": "Nàr de qìwēn yǒu Běijīng gāo ma?",
+            "meaning": "Nhiệt độ ở đó có cao bằng Bắc Kinh không?",
+            "id": "b09-i07",
+            "prompt": "Mẫu:\nA: 那儿的气温有北京高吗？\nB: 比北京高得多。\nTừ thay thế: 这个教室/那个/大；弟弟/你/高；这个城市的人口/北京/多；这个公园/那个/漂亮；这个手机/那个/贵；这辆车/那辆/便宜",
+            "answer": [
+              "A: 这个教室有那个大吗？\nB: 比那个大得多。",
+              "A: 弟弟有你高吗？\nB: 比我高得多。",
+              "A: 这个城市的人口有北京多吗？\nB: 比北京多得多。",
+              "A: 这个公园有那个漂亮吗？\nB: 比那个漂亮得多。",
+              "A: 这个手机有那个贵吗？\nB: 比那个贵得多。",
+              "A: 这辆车有那辆便宜吗？\nB: 比那辆便宜得多。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 21,
+            "speaker": "B",
+            "hanzi": "比北京高得多。",
+            "pinyin": "Bǐ Běijīng gāo de duō.",
+            "meaning": "Cao hơn Bắc Kinh nhiều.",
+            "id": "b09-i08"
+          },
+          {
+            "page": 21,
+            "rows": [
+              [
+                "这个教室",
+                "那个",
+                "大"
+              ],
+              [
+                "弟弟",
+                "你",
+                "高"
+              ],
+              [
+                "这个城市的人口",
+                "北京",
+                "多"
+              ],
+              [
+                "这个公园",
+                "那个",
+                "漂亮"
+              ],
+              [
+                "这个手机",
+                "那个",
+                "贵"
+              ],
+              [
+                "这辆车",
+                "那辆",
+                "便宜"
+              ]
+            ],
+            "id": "b09-i09"
+          },
+          {
+            "page": 22,
+            "speaker": "A",
+            "hanzi": "她唱歌唱得比我好。",
+            "pinyin": "Tā chànggē chàng de bǐ wǒ hǎo.",
+            "meaning": "Cô ấy hát hay hơn tôi.",
+            "readingRef": "4",
+            "id": "b09-i10",
+            "prompt": "Mẫu:\n她唱歌唱得比我好。\nTừ thay thế: 写/汉字/快；做/练习/认真；跳/舞/好；看/书/多；读/课文/熟；说/英语/流利",
+            "answer": [
+              "她写汉字写得比我快。",
+              "她做练习做得比我认真。",
+              "她跳舞跳得比我好。",
+              "她看书看得比我多。",
+              "她读课文读得比我熟。",
+              "她说英语说得比我流利。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 22,
+            "rows": [
+              [
+                "写",
+                "汉字",
+                "快"
+              ],
+              [
+                "做",
+                "练习",
+                "认真"
+              ],
+              [
+                "跳",
+                "舞",
+                "好"
+              ],
+              [
+                "看",
+                "书",
+                "多"
+              ],
+              [
+                "读",
+                "课文",
+                "熟"
+              ],
+              [
+                "说",
+                "英语",
+                "流利"
+              ]
+            ],
+            "id": "b09-i11"
+          },
+          {
+            "page": 22,
+            "speaker": "A",
+            "hanzi": "你们谁考得好？",
+            "pinyin": "Nǐmen shuí kǎo de hǎo?",
+            "meaning": "Ai trong các bạn thi tốt hơn?",
+            "id": "b09-i12",
+            "prompt": "Mẫu:\nA: 你们谁考得好？\nB: 我没有他考得好。\nTừ thay thế: 学/好；说/流利；唱/好；跑/快；打/好；写/漂亮",
+            "answer": [
+              "A: 你们谁学得好？\nB: 我没有他学得好。",
+              "A: 你们谁说得流利？\nB: 我没有他说得流利。",
+              "A: 你们谁唱得好？\nB: 我没有他唱得好。",
+              "A: 你们谁跑得快？\nB: 我没有他跑得快。",
+              "A: 你们谁打得好？\nB: 我没有他打得好。",
+              "A: 你们谁写得漂亮？\nB: 我没有他写得漂亮。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 22,
+            "speaker": "B",
+            "hanzi": "我没有他考得好。",
+            "pinyin": "Wǒ méiyǒu tā kǎo de hǎo.",
+            "meaning": "Tôi thi không tốt bằng anh ấy.",
+            "id": "b09-i13"
+          },
+          {
+            "page": 22,
+            "rows": [
+              [
+                "学",
+                "好"
+              ],
+              [
+                "说",
+                "流利"
+              ],
+              [
+                "唱",
+                "好"
+              ],
+              [
+                "跑",
+                "快"
+              ],
+              [
+                "打",
+                "好"
+              ],
+              [
+                "写",
+                "漂亮"
+              ]
+            ],
+            "id": "b09-i14"
+          },
+          {
+            "page": 22,
+            "speaker": "A",
+            "hanzi": "你比妹妹大几岁？",
+            "pinyin": "Nǐ bǐ mèimei dà jǐ suì?",
+            "meaning": "Bạn lớn hơn em gái mấy tuổi?",
+            "id": "b09-i15",
+            "prompt": "Mẫu:\nA: 你比妹妹大几岁？\nB: 大两岁。\nTừ thay thế: 她/你/快/两分钟；这台电脑/那台/贵/一千元；这个屋子/那间/大/二十平方米；这条河/那条/长/一百公里；今天的气温/昨天/高/三度；这件/那件/便宜/五十元",
+            "answer": [
+              "A: 她比你快多少？\nB: 快两分钟。",
+              "A: 这台电脑比那台贵多少？\nB: 贵一千元。",
+              "A: 这个屋子比那间大多少？\nB: 大二十平方米。",
+              "A: 这条河比那条长多少？\nB: 长一百公里。",
+              "A: 今天的气温比昨天高多少？\nB: 高三度。",
+              "A: 这件比那件便宜多少？\nB: 便宜五十元。"
+            ],
+            "answerSource": "model-suggested"
+          },
+          {
+            "page": 22,
+            "speaker": "B",
+            "hanzi": "大两岁。（我比妹妹大两岁。）",
+            "pinyin": "Dà liǎng suì. (Wǒ bǐ mèimei dà liǎng suì.)",
+            "meaning": "Lớn hơn hai tuổi. (Tôi lớn hơn em gái hai tuổi.)",
+            "id": "b09-i16"
+          },
+          {
+            "page": 22,
+            "rows": [
+              [
+                "她",
+                "你",
+                "快",
+                "两分钟"
+              ],
+              [
+                "这台电脑",
+                "那台",
+                "贵",
+                "一千元"
+              ],
+              [
+                "这个屋子",
+                "那间",
+                "大",
+                "二十平方米"
+              ],
+              [
+                "这条河",
+                "那条",
+                "长",
+                "一百公里"
+              ],
+              [
+                "今天的气温",
+                "昨天",
+                "高",
+                "三度"
+              ],
+              [
+                "这件",
+                "那件",
+                "便宜",
+                "五十元"
+              ]
+            ],
+            "id": "b09-i17"
+          }
+        ],
+        "id": "b09",
+        "pages": [
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Chọn từ thích hợp điền vào chỗ trống",
+        "sourceHeading": "选词填空",
+        "origin": "source",
+        "instructions": "Chọn từ thích hợp điền vào chỗ trống.",
+        "wordBank": [
+          {
+            "id": "w1",
+            "text": "气温"
+          },
+          {
+            "id": "w2",
+            "text": "预报"
+          },
+          {
+            "id": "w3",
+            "text": "最"
+          },
+          {
+            "id": "w4",
+            "text": "名曲"
+          },
+          {
+            "id": "w5",
+            "text": "流行"
+          },
+          {
+            "id": "w6",
+            "text": "迷"
+          },
+          {
+            "id": "w7",
+            "text": "增加"
+          },
+          {
+            "id": "w8",
+            "text": "暖和"
+          }
+        ],
+        "items": [
+          {
+            "page": 23,
+            "prompt": "(1) 他______喜欢看足球比赛。",
+            "answer": [
+              "最"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i01"
+          },
+          {
+            "page": 23,
+            "prompt": "(2) 我们国家的冬天比这儿______。",
+            "answer": [
+              "暖和"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i02"
+          },
+          {
+            "page": 23,
+            "prompt": "(3) 我们班又______了两个新同学。",
+            "answer": [
+              "增加"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i03"
+          },
+          {
+            "page": 23,
+            "prompt": "(4) 他是一个足球______，要是晚上电视里有足球比赛，他可以不睡觉。",
+            "answer": [
+              "迷"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i04"
+          },
+          {
+            "page": 23,
+            "prompt": "(5) 我没有你那么喜欢民歌，我喜欢______歌曲。",
+            "answer": [
+              "流行"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i05"
+          },
+          {
+            "page": 23,
+            "prompt": "(6) 这是一支世界______。",
+            "answer": [
+              "名曲"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i06"
+          },
+          {
+            "page": 23,
+            "prompt": "(7) 天气预报说，今天最高______是零下一度。",
+            "answer": [
+              "气温"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i07"
+          },
+          {
+            "page": 23,
+            "prompt": "(8) 天气______说得不一定对。",
+            "answer": [
+              "预报"
+            ],
+            "answerSource": "model-suggested",
+            "id": "b10-i08"
+          }
+        ],
+        "id": "b10",
+        "pages": [
+          23
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền từ thích hợp",
+        "sourceHeading": "选词填空",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "b1",
+            "text": "冷一点儿"
+          },
+          {
+            "id": "b2",
+            "text": "深一点儿"
+          },
+          {
+            "id": "b3",
+            "text": "高三度"
+          },
+          {
+            "id": "b4",
+            "text": "大两岁"
+          },
+          {
+            "id": "b5",
+            "text": "贵得多"
+          },
+          {
+            "id": "b6",
+            "text": "早得多"
+          },
+          {
+            "id": "b7",
+            "text": "高得多"
+          },
+          {
+            "id": "b8",
+            "text": "快得多"
+          }
+        ],
+        "items": [
+          {
+            "page": 23,
+            "prompt": "(1) 北京比我们那儿______。",
+            "answerSource": "model-suggested",
+            "id": "b11-i01",
+            "answer": [
+              "冷一点儿"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "(2) 我姐姐比我______。",
+            "answerSource": "model-suggested",
+            "id": "b11-i02",
+            "answer": [
+              "大两岁"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "(3) 每天早上她都比我起得______。",
+            "answerSource": "model-suggested",
+            "id": "b11-i03",
+            "answer": [
+              "早得多"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "(4) 他比我跑得______。",
+            "answerSource": "model-suggested",
+            "id": "b11-i04",
+            "answer": [
+              "快得多"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "(5) 这件羽绒服比那件______。",
+            "answerSource": "model-suggested",
+            "id": "b11-i05",
+            "answer": [
+              "贵得多"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "(6) 这件的颜色比那件______。",
+            "answerSource": "model-suggested",
+            "id": "b11-i06",
+            "answer": [
+              "深一点儿"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "(7) 明天上海的气温比北京______。",
+            "answerSource": "model-suggested",
+            "id": "b11-i07",
+            "answer": [
+              "高得多"
+            ]
+          },
+          {
+            "page": 23,
+            "prompt": "(8) 今天的气温比昨天______。",
+            "answerSource": "model-suggested",
+            "id": "b11-i08",
+            "answer": [
+              "高三度"
+            ]
+          }
+        ],
+        "id": "b11",
+        "pages": [
+          23
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền từ就、才、再、又",
+        "sourceHeading": "就 才 再 又",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "x1",
+            "text": "就"
+          },
+          {
+            "id": "x2",
+            "text": "才"
+          },
+          {
+            "id": "x3",
+            "text": "再"
+          },
+          {
+            "id": "x4",
+            "text": "又"
+          }
+        ],
+        "items": [
+          {
+            "page": 24,
+            "prompt": "(1) 爸爸每天都很晚______下班，今天下午五点______下班了。",
+            "answerSource": "model-suggested",
+            "id": "b12-i01",
+            "answer": [
+              "才",
+              "就"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "(2) 明天我下了课______去看她。",
+            "answerSource": "model-suggested",
+            "id": "b12-i02",
+            "answer": [
+              "就"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "(3) 您的话我没听懂，请您______说一遍，好吗？",
+            "answerSource": "model-suggested",
+            "id": "b12-i03",
+            "answer": [
+              "再"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "(4) 老师______说了一遍，我______听懂。",
+            "answerSource": "model-suggested",
+            "id": "b12-i04",
+            "answer": [
+              "又",
+              "才"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "(5) 上星期我已经买了一本，今天我______买了一本。",
+            "answerSource": "model-suggested",
+            "id": "b12-i05",
+            "answer": [
+              "又"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "(6) 要是你不想看，我们______回学校吧。",
+            "answerSource": "model-suggested",
+            "id": "b12-i06",
+            "answer": [
+              "就"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "(7) 看见她哭了，我______问：“你是不是想家了？”",
+            "answerSource": "model-suggested",
+            "id": "b12-i07",
+            "answer": [
+              "就"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "(8) 你怎么现在______来，晚会早______开始了。",
+            "answerSource": "model-suggested",
+            "id": "b12-i08",
+            "answer": [
+              "才",
+              "就"
+            ]
+          }
+        ],
+        "id": "b12",
+        "pages": [
+          24
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "cloze",
+        "title": "Điền bổ ngữ kết quả hoặc xu hướng",
+        "sourceHeading": "懂 完 见 对 上 开",
+        "origin": "source",
+        "wordBank": [
+          {
+            "id": "d1",
+            "text": "懂"
+          },
+          {
+            "id": "d2",
+            "text": "完"
+          },
+          {
+            "id": "d3",
+            "text": "见"
+          },
+          {
+            "id": "d4",
+            "text": "对"
+          },
+          {
+            "id": "d5",
+            "text": "上"
+          },
+          {
+            "id": "d6",
+            "text": "开"
+          }
+        ],
+        "items": [
+          {
+            "page": 24,
+            "prompt": "(1) 这课的语法你听______了没有？",
+            "answerSource": "model-suggested",
+            "id": "b13-i01",
+            "answer": [
+              "懂"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "(2) A: 我叫你，你怎么不回答？ B: 对不起，我正听录音呢，没听______。",
+            "answerSource": "model-suggested",
+            "id": "b13-i02",
+            "answer": [
+              "见"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "(3) A: 你看______麦克了没有？ B: 看______了，他正在操场跑步呢。",
+            "answerSource": "model-suggested",
+            "id": "b13-i03",
+            "answer": [
+              "见",
+              "见"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "(4) A: 老师，这些练习题我做______了没有？ B: 你没都做______，做______了三道题，做错了一道题。",
+            "answerSource": "model-suggested",
+            "id": "b13-i04",
+            "answer": [
+              "对",
+              "对",
+              "对"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "(5) 快开______窗户吧，屋子里太热了。",
+            "answerSource": "model-suggested",
+            "id": "b13-i05",
+            "answer": [
+              "开"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "(6) 关______电视吧，已经十二点了。",
+            "answerSource": "model-suggested",
+            "id": "b13-i06",
+            "answer": [
+              "上"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "(7) A: 我给你的书你看______了没有？ B: 还没有看______呢。",
+            "answerSource": "model-suggested",
+            "id": "b13-i07",
+            "answer": [
+              "完",
+              "完"
+            ]
+          },
+          {
+            "page": 24,
+            "prompt": "(8) 这课课文有点儿难，我没有看______。",
+            "answerSource": "model-suggested",
+            "id": "b13-i08",
+            "answer": [
+              "懂"
+            ]
+          }
+        ],
+        "id": "b13",
+        "pages": [
+          24
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "按照例句做练习",
+        "sourceHeading": "按照例句做练习",
+        "origin": "source",
+        "instructions": "Làm bài tập theo các ví dụ sau:",
+        "items": [
+          {
+            "page": 25,
+            "prompt": "Mẫu: 小张20岁，小李19岁，小王18岁。A: 小李比小王大吗？ B: 小李比小王大。A: 小张比小李大吗？ B: 小张比小李更大。A: 小张比小李大几岁？ B: 大一岁。A: 谁最大？ B: 小张最大。\nDữ liệu (小张／小李／小王): 身高180／175／170cm；体重70／65／60kg；成绩100／95／90分；写字每分钟24／22／20个字。",
+            "answerSource": "model-suggested",
+            "id": "b14-i01",
+            "answer": [
+              "A: 小李比小王高吗？ B: 小李比小王高。A: 小张比小李高吗？ B: 小张比小李更高。A: 小张比小李高多少？ B: 高五厘米。A: 谁最高？ B: 小张最高。",
+              "A: 小李比小王重吗？ B: 小李比小王重。A: 小张比小李重吗？ B: 小张比小李更重。A: 小张比小李重多少？ B: 重五公斤。A: 谁最重？ B: 小张最重。",
+              "A: 小李的成绩比小王好吗？ B: 小李的成绩比小王好。A: 小张的成绩比小李好吗？ B: 小张的成绩比小李更好。A: 小张比小李多考几分？ B: 多考五分。A: 谁的成绩最好？ B: 小张的成绩最好。",
+              "A: 小李写字写得比小王快吗？ B: 小李写字写得比小王快。A: 小张写字写得比小李快吗？ B: 小张写字写得比小李更快。A: 小张比小李每分钟多写几个字？ B: 多写两个字。A: 谁写字写得最快？ B: 小张写字写得最快。"
+            ]
+          }
+        ],
+        "id": "b14",
+        "pages": [
+          25
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "dialogue-completion",
+        "title": "完成会话",
+        "sourceHeading": "完成会话",
+        "origin": "source",
+        "instructions": "Hoàn thành bài hội thoại.",
+        "items": [
+          {
+            "page": 25,
+            "prompt": "(1) [Hình: 宿舍楼 40米；教学楼 60米。]\nA: 哪座楼高？\nB: ________。\nA: ________？\nB: 那座楼比这座楼高20米。",
+            "answerSource": "open-ended",
+            "id": "b15-i01",
+            "answer": [
+              "教学楼高",
+              "那座楼比这座楼高多少米"
+            ]
+          },
+          {
+            "page": 26,
+            "prompt": "(2) A: 黄河有长江长吗？\nB: ________。\nA: 长江比黄河长________？\nB: 长江比黄河长________。",
+            "answerSource": "open-ended",
+            "id": "b15-i02",
+            "answer": [
+              "黄河没有长江长",
+              "得多吗",
+              "得多"
+            ]
+          },
+          {
+            "page": 26,
+            "prompt": "(3) [Hình: 台式电脑 6000元；笔记本电脑 8000元。 Quy ước trong câu mẫu: 这台 = máy 8000元, 那台 = máy 6000元.]\nA: 那台电脑有这台贵吗？\nB: ________。\nA: 这台电脑比________？\nB: 这台电脑比________。",
+            "answerSource": "open-ended",
+            "id": "b15-i03",
+            "answer": [
+              "那台电脑没有这台贵",
+              "那台贵多少钱",
+              "那台贵2000元"
+            ]
+          },
+          {
+            "page": 26,
+            "prompt": "(4) [Hình: 红箱子 15公斤；黑箱子 20公斤。]\nA: 红箱子有黑箱子重吗？\nB: ________。\nA: 黑的比红的________？\nB: 黑箱子比红的重5公斤。",
+            "answerSource": "open-ended",
+            "id": "b15-i04",
+            "answer": [
+              "红箱子没有黑箱子重",
+              "重多少公斤"
+            ]
+          },
+          {
+            "page": 27,
+            "prompt": "(5) [Hình: 玛丽 6点；麦克 8点。]\nA: 麦克比玛丽起得早吗？\nB: ________。\nA: 麦克比玛丽晚起________？\nB: 麦克比玛丽晚起________。",
+            "answer": [
+              "麦克比玛丽起得晚",
+              "多长时间",
+              "两个小时"
+            ],
+            "answerSource": "open-ended",
+            "id": "b16-i01"
+          }
+        ],
+        "id": "b15",
+        "pages": [
+          25,
+          26,
+          27
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "rewrite",
+        "title": "Sửa câu sai",
+        "sourceHeading": "改错句 Correct the sentences",
+        "origin": "source",
+        "instructions": "Sửa câu sai.",
+        "items": [
+          {
+            "page": 27,
+            "prompt": "(1) 他们的生活比以前很好。",
+            "answer": [
+              "他们的生活比以前好。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b16-i02"
+          },
+          {
+            "page": 27,
+            "prompt": "(2) 玛丽考了成绩比我考了成绩好。",
+            "answer": [
+              "玛丽考得比我好。",
+              "玛丽比我考得好。",
+              "玛丽的成绩比我的好。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b16-i03"
+          },
+          {
+            "page": 27,
+            "prompt": "(3) 她说比我好得多。",
+            "answer": [
+              "她说得比我好得多。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b16-i04"
+          },
+          {
+            "page": 27,
+            "prompt": "(4) 弟弟比我不高。",
+            "answer": [
+              "弟弟没有我高。",
+              "弟弟不比我高。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b16-i05"
+          },
+          {
+            "page": 27,
+            "prompt": "(5) 他们比我们不来得早。",
+            "answer": [
+              "他们不比我们来得早。",
+              "他们来得没有我们早。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b16-i06"
+          },
+          {
+            "page": 28,
+            "prompt": "(6) 麦克比我一点儿高。",
+            "answer": [
+              "麦克比我高一点儿。"
+            ],
+            "answerSource": "source-key",
+            "answerPage": 170,
+            "id": "b16-i07"
+          }
+        ],
+        "id": "b16",
+        "pages": [
+          27,
+          28
+        ]
+      },
+      {
+        "kind": "exercises",
+        "format": "comprehension",
+        "title": "Trả lời câu hỏi theo tình huống thực tế",
+        "sourceHeading": "根据实际情况回答下列问题",
+        "origin": "source",
+        "instructions": "Trả lời câu hỏi theo tình huống thực tế.",
+        "items": [
+          {
+            "page": 28,
+            "prompt": "(1) 北京冬天最冷是零下14度，你们国家的冬天比北京冷吗？",
+            "answerSource": "model-suggested",
+            "id": "b17-i01",
+            "answer": [
+              "我们国家的冬天没有北京那么冷。"
+            ]
+          },
+          {
+            "page": 28,
+            "prompt": "(2) 你住的城市东西比中国的便宜吗？",
+            "answerSource": "model-suggested",
+            "id": "b17-i02",
+            "answer": [
+              "我住的城市有些东西比中国的便宜。"
+            ]
+          },
+          {
+            "page": 28,
+            "prompt": "(3) 语言大学有10000多学生，你们学校的学生比语言大学多吗？",
+            "answerSource": "model-suggested",
+            "id": "b17-i03",
+            "answer": [
+              "我们学校的学生比语言大学少。"
+            ]
+          },
+          {
+            "page": 28,
+            "prompt": "(4) 玛丽语法考了95分，你考得比她好吗？",
+            "answerSource": "model-suggested",
+            "id": "b17-i04",
+            "answer": [
+              "我没有玛丽考得好。"
+            ]
+          },
+          {
+            "page": 28,
+            "prompt": "(5) 爱德华一分钟能写18个汉字，你写得比他快吗？",
+            "answerSource": "model-suggested",
+            "id": "b17-i05",
+            "answer": [
+              "我写得没有爱德华快。"
+            ]
+          },
+          {
+            "page": 28,
+            "prompt": "(6) 山本每天7点45分到教室，你比她到得早吗？",
+            "answerSource": "model-suggested",
+            "id": "b17-i06",
+            "answer": [
+              "我比她到得早一点儿。"
+            ]
+          },
+          {
+            "page": 28,
+            "prompt": "(7) 山本有二百多本中文书，你的中文书比她多吗？",
+            "answerSource": "model-suggested",
+            "id": "b17-i07",
+            "answer": [
+              "我的中文书没有她的多。"
+            ]
+          },
+          {
+            "page": 28,
+            "prompt": "(8) 罗兰每天锻炼一个小时，你锻炼的时间比她长吗？",
+            "answerSource": "model-suggested",
+            "id": "b17-i08",
+            "answer": [
+              "我锻炼的时间没有她的长。"
+            ]
+          }
+        ],
+        "id": "b17",
+        "pages": [
+          28
+        ]
+      },
+      {
+        "kind": "reading",
+        "format": "paragraph",
+        "title": "Luyện nói sau khi đọc bài khóa sau",
+        "sourceHeading": "读后说 Read and express",
+        "origin": "source",
+        "instructions": "Luyện nói sau khi đọc bài khóa sau.",
+        "items": [
+          {
+            "page": 29,
+            "title": "逛公园",
+            "hanzi": "昨天晚上我对罗兰说，听说我们学校西边有个公园，那个公园很大。公园里有山有水，很漂亮。明天是星期六，我们去公园玩玩儿怎么样？罗兰说，她也正想去公园散散步呢。\n我问罗兰怎么去，罗兰说，星期六坐公共汽车的人比较多，我们最好骑自行车去，还可以锻炼身体。\n今天早上，我们起得很早，吃了早饭就出发了，半个小时就到公园了。\n今天逛公园的人真多，买票要排队，我们排了五分钟才买到票。买了票我们就进去了。我和罗兰先爬山，爬了二十多分钟就爬到了山上。因为爬得太快了，我出了一身汗。从山上往下看，非常漂亮。山上有很多树，还有很多花。公园里有一个很大的湖。湖上有一座白色的桥。很多人在湖边散步，还有不少人在湖上划船。罗兰说，这个公园真大、真漂亮。\n我和罗兰在山上照了很多相。照完相我们就下山了。\n我们在公园里玩了一个上午，看了很多地方。\n我对罗兰说，学校离这个公园不太远。可以经常骑车到这儿来玩儿。爬爬山，划划船或者跟朋友一起来散散步，聊聊天。罗兰说，以后我们可以再来。",
+            "pinyin": "Zuótiān wǎnshang wǒ duì Luólán shuō, tīngshuō wǒmen xuéxiào xībiān yǒu gè gōngyuán, nàge gōngyuán hěn dà. Gōngyuán lǐ yǒu shān yǒu shuǐ, hěn piàoliang. Míngtiān shì xīngqīliù, wǒmen qù gōngyuán wánwanr zěnmeyàng? Luólán shuō, tā yě zhèng xiǎng qù gōngyuán sànsan bù ne.\nWǒ wèn Luólán zěnme qù, Luólán shuō, xīngqīliù zuò gōnggòng qìchē de rén bǐjiào duō, wǒmen zuìhǎo qí zìxíngchē qù, hái kěyǐ duànliàn shēntǐ.\nJīntiān zǎoshang, wǒmen qǐ de hěn zǎo, chī le zǎofàn jiù chūfā le, bàn gè xiǎoshí jiù dào gōngyuán le.\nJīntiān guàng gōngyuán de rén zhēn duō, mǎipiào yào páiduì, wǒmen pái le wǔ fēnzhōng cái mǎidào piào. Mǎi le piào wǒmen jiù jìn qù le. Wǒ hé Luólán xiān pá shān, pá le èrshí duō fēnzhōng jiù pá dào le shān shàng. Yīnwei pá de tài kuài le, wǒ chū le yì shēn hàn. Cóng shān shàng wǎng xià kàn, fēicháng piàoliang. Shān shàng yǒu hěn duō shù, hái yǒu hěn duō huā. Gōngyuán lǐ yǒu yí gè hěn dà de hú. Hú shàng yǒu yí zuò báisè de qiáo. Hěn duō rén zài húbiān sànbù, hái yǒu bùshǎo rén zài hú shàng huáchuán. Luólán shuō, zhège gōngyuán zhēn dà, zhēn piàoliang.\nWǒ hé Luólán zài shān shàng zhào le hěn duō xiàng. Zhào wán xiàng wǒmen jiù xià shān le.\nWǒmen zài gōngyuán lǐ wán le yí gè shàngwǔ, kàn le hěn duō dìfang.\nWǒ duì Luólán shuō, xuéxiào lí zhège gōngyuán bú tài yuǎn. Kěyǐ jīngcháng qí chē dào zhèr lái wánr. Pápa shān, huáhua chuán huòzhě gēn péngyou yìqǐ lái sànsan bù, liáoliaotiān. Luólán shuō, yǐhòu wǒmen kěyǐ zài lái.",
+            "id": "b18-i01",
+            "meaning": "Tối hôm qua tôi nói với Roland rằng nghe nói phía tây trường ta có một công viên rất lớn. Trong công viên có núi có nước, rất đẹp. Ngày mai là thứ Bảy, chúng ta đi công viên chơi một chút nhé? Roland nói bạn ấy cũng đang muốn đi công viên dạo bộ. Tôi hỏi Roland đi bằng cách nào, Roland nói thứ Bảy người đi xe buýt khá đông, tốt nhất chúng ta đạp xe đạp đi, lại còn có thể rèn luyện sức khỏe.\nSáng hôm nay, chúng tôi dậy rất sớm, ăn sáng xong liền xuất phát, nửa tiếng là tới công viên rồi.\nHôm nay người đi dạo công viên thật đông, mua vé phải xếp hàng, chúng tôi xếp hàng năm phút mới mua được vé. Mua vé xong chúng tôi liền vào trong. Tôi và Roland leo núi trước, leo hơn hai mươi phút là lên tới đỉnh núi. Vì leo quá nhanh nên tôi toát hết cả mồ hôi. Từ trên núi nhìn xuống vô cùng đẹp. Trên núi có rất nhiều cây và rất nhiều hoa. Trong công viên có một hồ nước rất lớn. Trên hồ có một cây cầu màu trắng. Rất nhiều người đi dạo bên bờ hồ, còn có không ít người chèo thuyền trên hồ. Roland nói công viên này thật lớn, thật đẹp.\nTôi và Roland chụp rất nhiều ảnh trên núi. Chụp ảnh xong chúng tôi liền xuống núi.\nChúng tôi chơi trong công viên cả một buổi sáng, xem rất nhiều nơi.\nTôi nói với Roland rằng trường học cách công viên này không xa lắm, có thể thường xuyên đạp xe đến đây chơi, leo núi, chèo thuyền hoặc cùng bạn bè dạo bộ, trò chuyện. Roland nói sau này chúng ta có thể đến nữa."
+          }
+        ],
+        "id": "b18",
+        "pages": [
+          29
+        ]
+      },
+      {
+        "kind": "writing",
+        "format": "stroke-writing",
+        "title": "Viết chữ Hán",
+        "sourceHeading": "写汉字 Learn to write. Viết chữ Hán.",
+        "origin": "source",
+        "instructions": "Viết chữ Hán.",
+        "items": [
+          {
+            "page": 30,
+            "hanzi": "变",
+            "id": "b19-i01"
+          },
+          {
+            "page": 30,
+            "hanzi": "迷",
+            "id": "b19-i02"
+          },
+          {
+            "page": 30,
+            "hanzi": "古",
+            "id": "b19-i03"
+          },
+          {
+            "page": 30,
+            "hanzi": "商",
+            "id": "b19-i04"
+          },
+          {
+            "page": 30,
+            "hanzi": "响",
+            "id": "b19-i05"
+          },
+          {
+            "page": 30,
+            "hanzi": "曲",
+            "id": "b19-i06"
+          },
+          {
+            "page": 30,
+            "hanzi": "城",
+            "id": "b19-i07"
+          },
+          {
+            "page": 30,
+            "hanzi": "漂",
+            "id": "b19-i08"
+          },
+          {
+            "page": 30,
+            "hanzi": "亮",
+            "id": "b19-i09"
+          },
+          {
+            "page": 30,
+            "hanzi": "流",
+            "id": "b19-i10"
+          },
+          {
+            "page": 30,
+            "hanzi": "增",
+            "id": "b19-i11"
+          },
+          {
+            "page": 30,
+            "hanzi": "更",
+            "id": "b19-i12"
+          },
+          {
+            "page": 30,
+            "hanzi": "温",
+            "id": "b19-i13"
+          },
+          {
+            "page": 30,
+            "hanzi": "暖",
+            "id": "b19-i14"
+          },
+          {
+            "page": 30,
+            "hanzi": "度",
+            "id": "b19-i15"
+          },
+          {
+            "page": 30,
+            "hanzi": "轻",
+            "id": "b19-i16"
+          }
+        ],
+        "id": "b19",
+        "pages": [
+          30
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "page": 10,
+        "blockIds": [
+          "b01"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 11,
+        "blockIds": [
+          "b01",
+          "b02"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 12,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 13,
+        "blockIds": [
+          "b03"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 14,
+        "blockIds": [
+          "b04"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 15,
+        "blockIds": [
+          "b04",
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 16,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 17,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 18,
+        "blockIds": [
+          "b05"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 19,
+        "blockIds": [
+          "b06",
+          "b07"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 20,
+        "blockIds": [
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 21,
+        "blockIds": [
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 22,
+        "blockIds": [
+          "b09"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 23,
+        "blockIds": [
+          "b10",
+          "b11"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 24,
+        "blockIds": [
+          "b12",
+          "b13"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 25,
+        "blockIds": [
+          "b14",
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 26,
+        "blockIds": [
+          "b15"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 27,
+        "blockIds": [
+          "b15",
+          "b16"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 28,
+        "blockIds": [
+          "b16",
+          "b17"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 29,
+        "blockIds": [
+          "b18"
+        ],
+        "unreadable": []
+      },
+      {
+        "page": 30,
+        "blockIds": [
+          "b19"
+        ],
+        "unreadable": []
+      }
+    ],
+    "unresolved": []
+  },
+  "sidecar": {
+    "schemaVersion": 1,
+    "lessonKey": "hanyu/v3/l1",
+    "sourceSha256": "c07e320038c41bac87fd1db88cc8838d0da22f5988efa102d3606a404701af88",
+    "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+    "tokensHumanVerified": false,
+    "firstVocabularyMs": 251035,
+    "cues": [
+      {
+        "itemId": "b01-i01",
+        "startMs": 48295,
+        "endMs": 55810,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i02",
+        "startMs": 56445,
+        "endMs": 74105,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i03",
+        "startMs": 75665,
+        "endMs": 77865,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i04",
+        "startMs": 79145,
+        "endMs": 104395,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i05",
+        "startMs": 105785,
+        "endMs": 109130,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i06",
+        "startMs": 110425,
+        "endMs": 119200,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i07",
+        "startMs": 120855,
+        "endMs": 125130,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i08",
+        "startMs": 126355,
+        "endMs": 130090,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i09",
+        "startMs": 131495,
+        "endMs": 137785,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i10",
+        "startMs": 139305,
+        "endMs": 155290,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i11",
+        "startMs": 156445,
+        "endMs": 158975,
+        "tokens": []
+      },
+      {
+        "itemId": "b01-i12",
+        "startMs": 160455,
+        "endMs": 167770,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i01",
+        "startMs": 175345,
+        "endMs": 178780,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i02",
+        "startMs": 180115,
+        "endMs": 186995,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i03",
+        "startMs": 187835,
+        "endMs": 199725,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i04",
+        "startMs": 201385,
+        "endMs": 208805,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i05",
+        "startMs": 210295,
+        "endMs": 215580,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i06",
+        "startMs": 217225,
+        "endMs": 228030,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i07",
+        "startMs": 229125,
+        "endMs": 234160,
+        "tokens": []
+      },
+      {
+        "itemId": "b02-i08",
+        "startMs": 234735,
+        "endMs": 245825,
+        "tokens": []
+      }
+    ]
+  },
+  "approvedCorrectionIds": [],
+  "presentation": {
+    "b09-i02": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i01"
+    },
+    "b09-i03": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b09-i01"
+    },
+    "b09-i05": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i04"
+    },
+    "b09-i06": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b09-i04"
+    },
+    "b09-i08": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i07"
+    },
+    "b09-i09": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b09-i07"
+    },
+    "b09-i11": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b09-i10"
+    },
+    "b09-i13": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i12"
+    },
+    "b09-i14": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b09-i12"
+    },
+    "b09-i16": {
+      "role": "context",
+      "category": "pattern-context",
+      "target": "b09-i15"
+    },
+    "b09-i17": {
+      "role": "context",
+      "category": "source-context",
+      "target": "b09-i15"
+    }
+  },
+  "notes": {},
+  "approvals": {}
+}

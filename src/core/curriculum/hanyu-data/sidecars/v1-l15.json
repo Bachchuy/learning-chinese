@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "lessonKey": "hanyu/v1/l15",
+  "sourceSha256": "befc891383835b47d51aeee64b49535a260ea9670ac0f56feb77294fa648512c",
+  "method": "manifest-human-reviewed-sentence-bounds+conservative-single-Hanzi-ASR",
+  "tokensHumanVerified": false,
+  "firstVocabularyMs": 116995,
+  "cues": [
+    {
+      "itemId": "b01-i01",
+      "startMs": 18065,
+      "endMs": 19960,
+      "tokens": [
+        {
+          "text": "你",
+          "pinyin": "Nǐ",
+          "startMs": 18065,
+          "endMs": 18290
+        },
+        {
+          "text": "家",
+          "pinyin": "jiā",
+          "startMs": 18290,
+          "endMs": 18570
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "startMs": 18570,
+          "endMs": 18850
+        },
+        {
+          "text": "几",
+          "pinyin": "jǐ",
+          "startMs": 18850,
+          "endMs": 19190
+        },
+        {
+          "text": "口",
+          "pinyin": "kǒu",
+          "startMs": 19190,
+          "endMs": 19490
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "startMs": 19490,
+          "endMs": 19790
+        }
+      ]
+    },
+    {
+      "itemId": "b01-i02",
+      "startMs": 21055,
+      "endMs": 29450,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i03",
+      "startMs": 30915,
+      "endMs": 33665,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i04",
+      "startMs": 34905,
+      "endMs": 43575,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i05",
+      "startMs": 44545,
+      "endMs": 51530,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i06",
+      "startMs": 52645,
+      "endMs": 56280,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i07",
+      "startMs": 57395,
+      "endMs": 66380,
+      "tokens": []
+    },
+    {
+      "itemId": "b01-i08",
+      "startMs": 67715,
+      "endMs": 73110,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i01",
+      "startMs": 81785,
+      "endMs": 84510,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i02",
+      "startMs": 85385,
+      "endMs": 87490,
+      "tokens": [
+        {
+          "text": "是",
+          "pinyin": "Guān",
+          "startMs": 85385,
+          "endMs": 85670
+        },
+        {
+          "text": "一",
+          "pinyin": "jīnglǐ",
+          "startMs": 85670,
+          "endMs": 85910
+        },
+        {
+          "text": "家",
+          "pinyin": "Shì",
+          "startMs": 85910,
+          "endMs": 86190
+        },
+        {
+          "text": "外",
+          "pinyin": "yì",
+          "startMs": 86190,
+          "endMs": 86610
+        },
+        {
+          "text": "贸",
+          "pinyin": "jiā",
+          "startMs": 86610,
+          "endMs": 86790
+        },
+        {
+          "text": "公",
+          "pinyin": "wàimào",
+          "startMs": 86790,
+          "endMs": 87110
+        },
+        {
+          "text": "司",
+          "pinyin": "gōngsī",
+          "startMs": 87110,
+          "endMs": 87390
+        }
+      ]
+    },
+    {
+      "itemId": "b02-i03",
+      "startMs": 88675,
+      "endMs": 90685,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i04",
+      "startMs": 91755,
+      "endMs": 95335,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i05",
+      "startMs": 96525,
+      "endMs": 98190,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i06",
+      "startMs": 99155,
+      "endMs": 101965,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i07",
+      "startMs": 103055,
+      "endMs": 105520,
+      "tokens": []
+    },
+    {
+      "itemId": "b02-i08",
+      "startMs": 106565,
+      "endMs": 110980,
+      "tokens": []
+    }
+  ]
+}
